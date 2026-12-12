@@ -1,0 +1,3942 @@
+{
+  "stationID": "vcrr",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "vcrr-0001",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.7735,
+      "audioFileName": "VCRR - Jingle 1 (1).mp3"
+    },
+    {
+      "id": "vcrr-0002",
+      "title": "Cookin",
+      "artist": "21savage, Metroboomin, Future",
+      "type": "dj",
+      "duration": 8.76,
+      "audioFileName": "VCRR - DJ intro - Cookin (1).mp3"
+    },
+    {
+      "id": "vcrr-0003",
+      "title": "Cookin",
+      "artist": "21savage, Metroboomin, Future",
+      "type": "music",
+      "duration": 111.3735,
+      "audioFileName": "VCRR - 21savage, Metroboomin, Future - Cookin.mp3"
+    },
+    {
+      "id": "vcrr-0004",
+      "title": "Cookin",
+      "artist": "21savage, Metroboomin, Future",
+      "type": "dj",
+      "duration": 2.16,
+      "audioFileName": "VCRR - DJ outro - Cookin (1).mp3"
+    },
+    {
+      "id": "vcrr-0005",
+      "title": "Coming up: advertisements",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 3.888,
+      "audioFileName": "VCRR - DJ - over to the adverts 1 (1).mp3"
+    },
+    {
+      "id": "vcrr-0006",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 37.2335,
+      "audioFileName": "VCRR - Advert 001.mp3"
+    },
+    {
+      "id": "vcrr-0007",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 26.8335,
+      "audioFileName": "VCRR - Advert 002.mp3"
+    },
+    {
+      "id": "vcrr-0008",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 27.1735,
+      "audioFileName": "VCRR - Advert 012.mp3"
+    },
+    {
+      "id": "vcrr-0009",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.4,
+      "audioFileName": "VCRR - DJ line 248.mp3"
+    },
+    {
+      "id": "vcrr-0010",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.8935,
+      "audioFileName": "VCRR - Jingle 2 (1).mp3"
+    },
+    {
+      "id": "vcrr-0011",
+      "title": "Soak City",
+      "artist": "310babii, Blueface, Tyga, Bluebucksclan, Ohgeesy",
+      "type": "dj",
+      "duration": 6.456,
+      "audioFileName": "VCRR - DJ intro - Soak City (1).mp3"
+    },
+    {
+      "id": "vcrr-0012",
+      "title": "Soak City",
+      "artist": "310babii, Blueface, Tyga, Bluebucksclan, Ohgeesy",
+      "type": "music",
+      "duration": 239.2935,
+      "audioFileName": "VCRR - 310babii, Blueface, Tyga, Bluebucksclan, Ohgeesy - Soak City.mp3"
+    },
+    {
+      "id": "vcrr-0013",
+      "title": "Soak City",
+      "artist": "310babii, Blueface, Tyga, Bluebucksclan, Ohgeesy",
+      "type": "dj",
+      "duration": 9.72,
+      "audioFileName": "VCRR - DJ outro - Soak City (1).mp3"
+    },
+    {
+      "id": "vcrr-0014",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 3.24,
+      "audioFileName": "VCRR - DJ line 249.mp3"
+    },
+    {
+      "id": "vcrr-0015",
+      "title": "Dance With Me",
+      "artist": "A Boogie Wit da Hoodie feat. elkan",
+      "type": "dj",
+      "duration": 7.56,
+      "audioFileName": "VCRR - DJ intro - Dance With Me (1).mp3"
+    },
+    {
+      "id": "vcrr-0016",
+      "title": "Dance With Me",
+      "artist": "A Boogie Wit da Hoodie feat. elkan",
+      "type": "music",
+      "duration": 138.6335,
+      "audioFileName": "VCRR - A Boogie Wit da Hoodie feat. elkan - Dance With Me.mp3"
+    },
+    {
+      "id": "vcrr-0017",
+      "title": "Dance With Me",
+      "artist": "A Boogie Wit da Hoodie feat. elkan",
+      "type": "dj",
+      "duration": 3.48,
+      "audioFileName": "VCRR - DJ outro - Dance With Me (1).mp3"
+    },
+    {
+      "id": "vcrr-0018",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 1.656,
+      "audioFileName": "VCRR - DJ line 250.mp3"
+    },
+    {
+      "id": "vcrr-0019",
+      "title": "Im A Monster",
+      "artist": "Atljacob",
+      "type": "dj",
+      "duration": 4.512,
+      "audioFileName": "VCRR - DJ intro - Im A Monster (1).mp3"
+    },
+    {
+      "id": "vcrr-0020",
+      "title": "Im A Monster",
+      "artist": "Atljacob",
+      "type": "music",
+      "duration": 129.6535,
+      "audioFileName": "VCRR - Atljacob - Im A Monster.mp3"
+    },
+    {
+      "id": "vcrr-0021",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 6.288,
+      "audioFileName": "VCRR - DJ outro 1 (1).mp3"
+    },
+    {
+      "id": "vcrr-0023",
+      "title": "Boss Shit",
+      "artist": "Atljacob, Bigbossvette, Rushdee",
+      "type": "dj",
+      "duration": 4.632,
+      "audioFileName": "VCRR - DJ intro - Boss Shit (1).mp3"
+    },
+    {
+      "id": "vcrr-0024",
+      "title": "Boss Shit",
+      "artist": "Atljacob, Bigbossvette, Rushdee",
+      "type": "music",
+      "duration": 136.2535,
+      "audioFileName": "VCRR - Atljacob, Bigbossvette, Rushdee - Boss Shit.mp3"
+    },
+    {
+      "id": "vcrr-0025",
+      "title": "Boss Shit",
+      "artist": "Atljacob, Bigbossvette, Rushdee",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "VCRR - DJ outro - Boss Shit (1).mp3"
+    },
+    {
+      "id": "vcrr-0026",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.256,
+      "audioFileName": "VCRR - DJ line 252.mp3"
+    },
+    {
+      "id": "vcrr-0027",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 17.5335,
+      "audioFileName": "VCRR - Jingle 3 (1).mp3"
+    },
+    {
+      "id": "vcrr-0028",
+      "title": "Friend Do Remix",
+      "artist": "Bellygangkushington, Ykniece",
+      "type": "dj",
+      "duration": 6.168,
+      "audioFileName": "VCRR - DJ intro - Friend Do Remix (1).mp3"
+    },
+    {
+      "id": "vcrr-0029",
+      "title": "Friend Do Remix",
+      "artist": "Bellygangkushington, Ykniece",
+      "type": "music",
+      "duration": 163.3735,
+      "audioFileName": "VCRR - Bellygangkushington, Ykniece - Friend Do Remix.mp3"
+    },
+    {
+      "id": "vcrr-0030",
+      "title": "Friend Do Remix",
+      "artist": "Bellygangkushington, Ykniece",
+      "type": "dj",
+      "duration": 7.2,
+      "audioFileName": "VCRR - DJ outro - Friend Do Remix (1).mp3"
+    },
+    {
+      "id": "vcrr-0031",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.376,
+      "audioFileName": "VCRR - DJ line 253.mp3"
+    },
+    {
+      "id": "vcrr-0032",
+      "title": "Left Wrist",
+      "artist": "Bossmandlow",
+      "type": "dj",
+      "duration": 4.632,
+      "audioFileName": "VCRR - DJ intro - Left Wrist (1).mp3"
+    },
+    {
+      "id": "vcrr-0033",
+      "title": "Left Wrist",
+      "artist": "Bossmandlow",
+      "type": "music",
+      "duration": 101.1735,
+      "audioFileName": "VCRR - Bossmandlow - Left Wrist.mp3"
+    },
+    {
+      "id": "vcrr-0034",
+      "title": "Left Wrist",
+      "artist": "Bossmandlow",
+      "type": "dj",
+      "duration": 7.2,
+      "audioFileName": "VCRR - DJ outro - Left Wrist (1).mp3"
+    },
+    {
+      "id": "vcrr-0035",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 35.2735,
+      "audioFileName": "VCRR - Advert 023.mp3"
+    },
+    {
+      "id": "vcrr-0036",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 28.1535,
+      "audioFileName": "VCRR - Advert 025.mp3"
+    },
+    {
+      "id": "vcrr-0037",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 41.1935,
+      "audioFileName": "VCRR - Advert 028.mp3"
+    },
+    {
+      "id": "vcrr-0038",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 8.64,
+      "audioFileName": "VCRR - DJ intro 2 (1).mp3"
+    },
+    {
+      "id": "vcrr-0039",
+      "title": "Mr Pot Scraper",
+      "artist": "Bossmandlow",
+      "type": "music",
+      "duration": 127.2935,
+      "audioFileName": "VCRR - Bossmandlow - Mr Pot Scraper.mp3"
+    },
+    {
+      "id": "vcrr-0040",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.52,
+      "audioFileName": "VCRR - DJ line 254.mp3"
+    },
+    {
+      "id": "vcrr-0041",
+      "title": "Shake Dat Ass",
+      "artist": "Bossmandlow",
+      "type": "dj",
+      "duration": 6,
+      "audioFileName": "VCRR - DJ intro - Shake Dat Ass (1).mp3"
+    },
+    {
+      "id": "vcrr-0042",
+      "title": "Shake Dat Ass",
+      "artist": "Bossmandlow",
+      "type": "music",
+      "duration": 186.8135,
+      "audioFileName": "VCRR - Bossmandlow - Shake Dat Ass.mp3"
+    },
+    {
+      "id": "vcrr-0043",
+      "title": "Shake Dat Ass",
+      "artist": "Bossmandlow",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "VCRR - DJ outro - Shake Dat Ass (1).mp3"
+    },
+    {
+      "id": "vcrr-0044",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.304,
+      "audioFileName": "VCRR - DJ line 255.mp3"
+    },
+    {
+      "id": "vcrr-0045",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.8335,
+      "audioFileName": "VCRR - Jingle 4 (1).mp3"
+    },
+    {
+      "id": "vcrr-0046",
+      "title": "Go Go Go",
+      "artist": "Bunnab",
+      "type": "dj",
+      "duration": 5.352,
+      "audioFileName": "VCRR - DJ intro - Go Go Go (2).mp3"
+    },
+    {
+      "id": "vcrr-0047",
+      "title": "Go Go Go",
+      "artist": "Bunnab",
+      "type": "music",
+      "duration": 142.6335,
+      "audioFileName": "VCRR - Bunnab - Go Go Go.mp3"
+    },
+    {
+      "id": "vcrr-0048",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 7.56,
+      "audioFileName": "VCRR - DJ outro 2.mp3"
+    },
+    {
+      "id": "vcrr-0049",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.472,
+      "audioFileName": "VCRR - DJ line 256.mp3"
+    },
+    {
+      "id": "vcrr-0050",
+      "title": "Dont Chart",
+      "artist": "Cardib",
+      "type": "dj",
+      "duration": 3.84,
+      "audioFileName": "VCRR - DJ intro - Dont Chart (1).mp3"
+    },
+    {
+      "id": "vcrr-0051",
+      "title": "Dont Chart",
+      "artist": "Cardib",
+      "type": "music",
+      "duration": 161.4535,
+      "audioFileName": "VCRR - Cardib - Dont Chart.mp3"
+    },
+    {
+      "id": "vcrr-0052",
+      "title": "Dont Chart",
+      "artist": "Cardib",
+      "type": "dj",
+      "duration": 3.048,
+      "audioFileName": "VCRR - DJ outro - Dont Chart (1).mp3"
+    },
+    {
+      "id": "vcrr-0053",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.832,
+      "audioFileName": "VCRR - DJ line 257.mp3"
+    },
+    {
+      "id": "vcrr-0054",
+      "title": "Outside",
+      "artist": "Cardib",
+      "type": "dj",
+      "duration": 5.328,
+      "audioFileName": "VCRR - DJ intro - Outside (1).mp3"
+    },
+    {
+      "id": "vcrr-0055",
+      "title": "Outside",
+      "artist": "Cardib",
+      "type": "music",
+      "duration": 205.3735,
+      "audioFileName": "VCRR - Cardib - Outside.mp3"
+    },
+    {
+      "id": "vcrr-0056",
+      "title": "Outside",
+      "artist": "Cardib",
+      "type": "dj",
+      "duration": 4.032,
+      "audioFileName": "VCRR - DJ outro - Outside (1).mp3"
+    },
+    {
+      "id": "vcrr-0057",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.184,
+      "audioFileName": "VCRR - DJ line 258.mp3"
+    },
+    {
+      "id": "vcrr-0058",
+      "title": "Up",
+      "artist": "Cardib",
+      "type": "dj",
+      "duration": 5.04,
+      "audioFileName": "VCRR - DJ intro - Up (1).mp3"
+    },
+    {
+      "id": "vcrr-0059",
+      "title": "Up",
+      "artist": "Cardib",
+      "type": "music",
+      "duration": 154.4735,
+      "audioFileName": "VCRR - Cardib - Up.mp3"
+    },
+    {
+      "id": "vcrr-0060",
+      "title": "Up",
+      "artist": "Cardib",
+      "type": "dj",
+      "duration": 3.768,
+      "audioFileName": "VCRR - DJ outro - Up (1).mp3"
+    },
+    {
+      "id": "vcrr-0061",
+      "title": "Coming up: advertisements",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "VCRR - DJ - over to the adverts 2 (1).mp3"
+    },
+    {
+      "id": "vcrr-0062",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 54.6335,
+      "audioFileName": "VCRR - Advert 036.mp3"
+    },
+    {
+      "id": "vcrr-0063",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 29.4735,
+      "audioFileName": "VCRR - Advert 039.mp3"
+    },
+    {
+      "id": "vcrr-0064",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 27.8335,
+      "audioFileName": "VCRR - Advert 050.mp3"
+    },
+    {
+      "id": "vcrr-0065",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 1.776,
+      "audioFileName": "VCRR - DJ line 259.mp3"
+    },
+    {
+      "id": "vcrr-0066",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.3735,
+      "audioFileName": "VCRR - Jingle 5 (1).mp3"
+    },
+    {
+      "id": "vcrr-0067",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 9.6,
+      "audioFileName": "VCRR - DJ intro 3.mp3"
+    },
+    {
+      "id": "vcrr-0068",
+      "title": "Rock N Roll",
+      "artist": "Centralcee",
+      "type": "music",
+      "duration": 115.8735,
+      "audioFileName": "VCRR - Centralcee - Rock N Roll.mp3"
+    },
+    {
+      "id": "vcrr-0069",
+      "title": "Rock N Roll",
+      "artist": "Centralcee",
+      "type": "dj",
+      "duration": 5.88,
+      "audioFileName": "VCRR - DJ outro - Rock N Roll (1).mp3"
+    },
+    {
+      "id": "vcrr-0070",
+      "title": "Band4band",
+      "artist": "Centralcee, Lilbaby",
+      "type": "dj",
+      "duration": 7.728,
+      "audioFileName": "VCRR - DJ intro - Band4band (1).mp3"
+    },
+    {
+      "id": "vcrr-0071",
+      "title": "Band4band",
+      "artist": "Centralcee, Lilbaby",
+      "type": "music",
+      "duration": 139.1735,
+      "audioFileName": "VCRR - Centralcee, Lilbaby - Band4band.mp3"
+    },
+    {
+      "id": "vcrr-0072",
+      "title": "Band4band",
+      "artist": "Centralcee, Lilbaby",
+      "type": "dj",
+      "duration": 2.904,
+      "audioFileName": "VCRR - DJ outro - Band4band (1).mp3"
+    },
+    {
+      "id": "vcrr-0073",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.28,
+      "audioFileName": "VCRR - DJ line 260.mp3"
+    },
+    {
+      "id": "vcrr-0074",
+      "title": "Players",
+      "artist": "Coileray",
+      "type": "dj",
+      "duration": 3.984,
+      "audioFileName": "VCRR - DJ intro - Players (1).mp3"
+    },
+    {
+      "id": "vcrr-0075",
+      "title": "Players",
+      "artist": "Coileray",
+      "type": "music",
+      "duration": 138.6535,
+      "audioFileName": "VCRR - Coileray - Players.mp3"
+    },
+    {
+      "id": "vcrr-0076",
+      "title": "Players",
+      "artist": "Coileray",
+      "type": "dj",
+      "duration": 2.64,
+      "audioFileName": "VCRR - DJ outro - Players (1).mp3"
+    },
+    {
+      "id": "vcrr-0077",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 5.592,
+      "audioFileName": "VCRR - DJ line 262.mp3"
+    },
+    {
+      "id": "vcrr-0078",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 7.416,
+      "audioFileName": "VCRR - DJ intro 4 (1).mp3"
+    },
+    {
+      "id": "vcrr-0079",
+      "title": "Fla Flow",
+      "artist": "Denzelcurry, 454, Dwnply",
+      "type": "music",
+      "duration": 182.0535,
+      "audioFileName": "VCRR - Denzelcurry, 454, Dwnply - Fla Flow.mp3"
+    },
+    {
+      "id": "vcrr-0080",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 1.704,
+      "audioFileName": "VCRR - DJ line 263.mp3"
+    },
+    {
+      "id": "vcrr-0081",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.4335,
+      "audioFileName": "VCRR - Jingle 6 (1).mp3"
+    },
+    {
+      "id": "vcrr-0082",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 7.92,
+      "audioFileName": "VCRR - DJ intro 5 (1).mp3"
+    },
+    {
+      "id": "vcrr-0083",
+      "title": "Bills Paid",
+      "artist": "Djkhaled, Latto, Citygirls, Jt",
+      "type": "music",
+      "duration": 193.4935,
+      "audioFileName": "VCRR - Djkhaled, Latto, Citygirls, Jt - Bills Paid.mp3"
+    },
+    {
+      "id": "vcrr-0084",
+      "title": "Bills Paid",
+      "artist": "Djkhaled, Latto, Citygirls, Jt",
+      "type": "dj",
+      "duration": 10.824,
+      "audioFileName": "VCRR - DJ outro - Bills Paid (1).mp3"
+    },
+    {
+      "id": "vcrr-0085",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 4.776,
+      "audioFileName": "VCRR - DJ line 264.mp3"
+    },
+    {
+      "id": "vcrr-0086",
+      "title": "Off My Chest",
+      "artist": "Djsteviej",
+      "type": "dj",
+      "duration": 6.408,
+      "audioFileName": "VCRR - DJ intro - Off My Chest (1).mp3"
+    },
+    {
+      "id": "vcrr-0087",
+      "title": "Off My Chest",
+      "artist": "Djsteviej",
+      "type": "music",
+      "duration": 87.1535,
+      "audioFileName": "VCRR - Djsteviej - Off My Chest.mp3"
+    },
+    {
+      "id": "vcrr-0088",
+      "title": "Off My Chest",
+      "artist": "Djsteviej",
+      "type": "dj",
+      "duration": 6.144,
+      "audioFileName": "VCRR - DJ outro - Off My Chest (1).mp3"
+    },
+    {
+      "id": "vcrr-0089",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 35.6335,
+      "audioFileName": "VCRR - Advert 054.mp3"
+    },
+    {
+      "id": "vcrr-0090",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 35.9935,
+      "audioFileName": "VCRR - Advert 059.mp3"
+    },
+    {
+      "id": "vcrr-0091",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 44.6735,
+      "audioFileName": "VCRR - Advert 062.mp3"
+    },
+    {
+      "id": "vcrr-0092",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 3.144,
+      "audioFileName": "VCRR - DJ line 265.mp3"
+    },
+    {
+      "id": "vcrr-0093",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 6.84,
+      "audioFileName": "VCRR - DJ intro 6 (1).mp3"
+    },
+    {
+      "id": "vcrr-0094",
+      "title": "H Two O",
+      "artist": "Dontoliver",
+      "type": "music",
+      "duration": 147.0535,
+      "audioFileName": "VCRR - Dontoliver - H Two O.mp3"
+    },
+    {
+      "id": "vcrr-0095",
+      "title": "H Two O",
+      "artist": "Dontoliver",
+      "type": "dj",
+      "duration": 1.128,
+      "audioFileName": "VCRR - DJ outro - H Two O (1).mp3"
+    },
+    {
+      "id": "vcrr-0096",
+      "title": "Nokia",
+      "artist": "Drake",
+      "type": "dj",
+      "duration": 5.04,
+      "audioFileName": "VCRR - DJ intro - Nokia (1).mp3"
+    },
+    {
+      "id": "vcrr-0097",
+      "title": "Nokia",
+      "artist": "Drake",
+      "type": "music",
+      "duration": 241.0135,
+      "audioFileName": "VCRR - Drake - Nokia.mp3"
+    },
+    {
+      "id": "vcrr-0098",
+      "title": "Nokia",
+      "artist": "Drake",
+      "type": "dj",
+      "duration": 3.624,
+      "audioFileName": "VCRR - DJ outro - Nokia (1).mp3"
+    },
+    {
+      "id": "vcrr-0100",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.4535,
+      "audioFileName": "VCRR - Jingle 7 (1).mp3"
+    },
+    {
+      "id": "vcrr-0101",
+      "title": "Nonstop",
+      "artist": "Drake",
+      "type": "dj",
+      "duration": 3.12,
+      "audioFileName": "VCRR - DJ intro - Nonstop (1).mp3"
+    },
+    {
+      "id": "vcrr-0102",
+      "title": "Nonstop",
+      "artist": "Drake",
+      "type": "music",
+      "duration": 236.6335,
+      "audioFileName": "VCRR - Drake - Nonstop.mp3"
+    },
+    {
+      "id": "vcrr-0103",
+      "title": "Nonstop",
+      "artist": "Drake",
+      "type": "dj",
+      "duration": 1.944,
+      "audioFileName": "VCRR - DJ outro - Nonstop (1).mp3"
+    },
+    {
+      "id": "vcrr-0105",
+      "title": "Wassup Gway",
+      "artist": "Famoussally, Yb",
+      "type": "dj",
+      "duration": 4.536,
+      "audioFileName": "VCRR - DJ intro - Wassup Gway (1).mp3"
+    },
+    {
+      "id": "vcrr-0106",
+      "title": "Wassup Gway",
+      "artist": "Famoussally, Yb",
+      "type": "music",
+      "duration": 133.9935,
+      "audioFileName": "VCRR - Famoussally, Yb - Wassup Gway.mp3"
+    },
+    {
+      "id": "vcrr-0107",
+      "title": "Wassup Gway",
+      "artist": "Famoussally, Yb",
+      "type": "dj",
+      "duration": 7.32,
+      "audioFileName": "VCRR - DJ outro - Wassup Gway (1).mp3"
+    },
+    {
+      "id": "vcrr-0108",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 5.832,
+      "audioFileName": "VCRR - DJ line 268.mp3"
+    },
+    {
+      "id": "vcrr-0109",
+      "title": "Unforgettable",
+      "artist": "Frenchmontana, Swaelee",
+      "type": "dj",
+      "duration": 8.28,
+      "audioFileName": "VCRR - DJ intro - Unforgettable (1).mp3"
+    },
+    {
+      "id": "vcrr-0110",
+      "title": "Unforgettable",
+      "artist": "Frenchmontana, Swaelee",
+      "type": "music",
+      "duration": 229.1735,
+      "audioFileName": "VCRR - Frenchmontana, Swaelee - Unforgettable.mp3"
+    },
+    {
+      "id": "vcrr-0111",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.016,
+      "audioFileName": "VCRR - DJ line 270.mp3"
+    },
+    {
+      "id": "vcrr-0112",
+      "title": "712pm",
+      "artist": "Future",
+      "type": "dj",
+      "duration": 4.776,
+      "audioFileName": "VCRR - DJ intro - 712pm (1).mp3"
+    },
+    {
+      "id": "vcrr-0113",
+      "title": "712pm",
+      "artist": "Future",
+      "type": "music",
+      "duration": 151.6335,
+      "audioFileName": "VCRR - Future - 712pm.mp3"
+    },
+    {
+      "id": "vcrr-0114",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 6.72,
+      "audioFileName": "VCRR - DJ outro 3 (1).mp3"
+    },
+    {
+      "id": "vcrr-0115",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 40.6535,
+      "audioFileName": "VCRR - Advert 063.mp3"
+    },
+    {
+      "id": "vcrr-0116",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 40.3935,
+      "audioFileName": "VCRR - Advert 067.mp3"
+    },
+    {
+      "id": "vcrr-0117",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 37.6535,
+      "audioFileName": "VCRR - Advert 069.mp3"
+    },
+    {
+      "id": "vcrr-0119",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.4335,
+      "audioFileName": "VCRR - Jingle 8 (1).mp3"
+    },
+    {
+      "id": "vcrr-0120",
+      "title": "Xanny Family",
+      "artist": "Future",
+      "type": "dj",
+      "duration": 5.52,
+      "audioFileName": "VCRR - DJ intro - Xanny Family (1).mp3"
+    },
+    {
+      "id": "vcrr-0121",
+      "title": "Xanny Family",
+      "artist": "Future",
+      "type": "music",
+      "duration": 161.3335,
+      "audioFileName": "VCRR - Future - Xanny Family.mp3"
+    },
+    {
+      "id": "vcrr-0122",
+      "title": "Xanny Family",
+      "artist": "Future",
+      "type": "dj",
+      "duration": 9.432,
+      "audioFileName": "VCRR - DJ outro - Xanny Family (1).mp3"
+    },
+    {
+      "id": "vcrr-0123",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.976,
+      "audioFileName": "VCRR - DJ line 273.mp3"
+    },
+    {
+      "id": "vcrr-0124",
+      "title": "Fried",
+      "artist": "Future, Metroboomin",
+      "type": "dj",
+      "duration": 4.272,
+      "audioFileName": "VCRR - DJ intro - Fried (1).mp3"
+    },
+    {
+      "id": "vcrr-0125",
+      "title": "Fried",
+      "artist": "Future, Metroboomin",
+      "type": "music",
+      "duration": 196.5335,
+      "audioFileName": "VCRR - Future, Metroboomin - Fried.mp3"
+    },
+    {
+      "id": "vcrr-0126",
+      "title": "Fried",
+      "artist": "Future, Metroboomin",
+      "type": "dj",
+      "duration": 3.192,
+      "audioFileName": "VCRR - DJ outro - Fried (1).mp3"
+    },
+    {
+      "id": "vcrr-0127",
+      "title": "Type Shit",
+      "artist": "Future, Metroboomin, Travisscott, Playboicarti",
+      "type": "dj",
+      "duration": 3.624,
+      "audioFileName": "VCRR - DJ intro - Type Shit (1).mp3"
+    },
+    {
+      "id": "vcrr-0128",
+      "title": "Type Shit",
+      "artist": "Future, Metroboomin, Travisscott, Playboicarti",
+      "type": "music",
+      "duration": 226.3935,
+      "audioFileName": "VCRR - Future, Metroboomin, Travisscott, Playboicarti - Type Shit.mp3"
+    },
+    {
+      "id": "vcrr-0129",
+      "title": "Type Shit",
+      "artist": "Future, Metroboomin, Travisscott, Playboicarti",
+      "type": "dj",
+      "duration": 3.48,
+      "audioFileName": "VCRR - DJ outro - Type Shit (1).mp3"
+    },
+    {
+      "id": "vcrr-0130",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 1.272,
+      "audioFileName": "VCRR - DJ line 274.mp3"
+    },
+    {
+      "id": "vcrr-0131",
+      "title": "All Da Smoke",
+      "artist": "Future, Youngthug",
+      "type": "dj",
+      "duration": 5.808,
+      "audioFileName": "VCRR - DJ intro - All Da Smoke (1).mp3"
+    },
+    {
+      "id": "vcrr-0132",
+      "title": "All Da Smoke",
+      "artist": "Future, Youngthug",
+      "type": "music",
+      "duration": 164.4735,
+      "audioFileName": "VCRR - Future, Youngthug - All Da Smoke.mp3"
+    },
+    {
+      "id": "vcrr-0133",
+      "title": "All Da Smoke",
+      "artist": "Future, Youngthug",
+      "type": "dj",
+      "duration": 6.288,
+      "audioFileName": "VCRR - DJ outro - All Da Smoke (1).mp3"
+    },
+    {
+      "id": "vcrr-0134",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.76,
+      "audioFileName": "VCRR - DJ line 276.mp3"
+    },
+    {
+      "id": "vcrr-0135",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.4135,
+      "audioFileName": "VCRR - Jingle 9 (1).mp3"
+    },
+    {
+      "id": "vcrr-0136",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "VCRR - DJ intro 7 (1).mp3"
+    },
+    {
+      "id": "vcrr-0137",
+      "title": "Whatchu Kno About Me",
+      "artist": "GloRilla & Sexyy Red",
+      "type": "music",
+      "duration": 150.8535,
+      "audioFileName": "VCRR - GloRilla & Sexyy Red – Whatchu Kno About Me.mp3"
+    },
+    {
+      "id": "vcrr-0138",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 1.92,
+      "audioFileName": "VCRR - DJ line 277.mp3"
+    },
+    {
+      "id": "vcrr-0139",
+      "title": "Tgif",
+      "artist": "Glorilla",
+      "type": "dj",
+      "duration": 4.512,
+      "audioFileName": "VCRR - DJ intro - Tgif (1).mp3"
+    },
+    {
+      "id": "vcrr-0140",
+      "title": "Tgif",
+      "artist": "Glorilla",
+      "type": "music",
+      "duration": 158.7335,
+      "audioFileName": "VCRR - Glorilla - Tgif.mp3"
+    },
+    {
+      "id": "vcrr-0141",
+      "title": "Tgif",
+      "artist": "Glorilla",
+      "type": "dj",
+      "duration": 4.944,
+      "audioFileName": "VCRR - DJ outro - Tgif (1).mp3"
+    },
+    {
+      "id": "vcrr-0142",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.52,
+      "audioFileName": "VCRR - DJ line 278.mp3"
+    },
+    {
+      "id": "vcrr-0143",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 5.52,
+      "audioFileName": "VCRR - DJ intro 8 (1).mp3"
+    },
+    {
+      "id": "vcrr-0144",
+      "title": "Count Up",
+      "artist": "Gunna",
+      "type": "music",
+      "duration": 151.1535,
+      "audioFileName": "VCRR - Gunna - Count Up.mp3"
+    },
+    {
+      "id": "vcrr-0145",
+      "title": "Count Up",
+      "artist": "Gunna",
+      "type": "dj",
+      "duration": 1.68,
+      "audioFileName": "VCRR - DJ outro - Count Up (1).mp3"
+    },
+    {
+      "id": "vcrr-0146",
+      "title": "Coming up: advertisements",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.76,
+      "audioFileName": "VCRR - DJ - over to the adverts 3.mp3"
+    },
+    {
+      "id": "vcrr-0147",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 46.4935,
+      "audioFileName": "VCRR - Advert 076.mp3"
+    },
+    {
+      "id": "vcrr-0148",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 38.5735,
+      "audioFileName": "VCRR - Advert 081.mp3"
+    },
+    {
+      "id": "vcrr-0149",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 28.0335,
+      "audioFileName": "VCRR - Advert 086.mp3"
+    },
+    {
+      "id": "vcrr-0150",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.064,
+      "audioFileName": "VCRR - DJ line 279.mp3"
+    },
+    {
+      "id": "vcrr-0151",
+      "title": "Rckstrliving",
+      "artist": "Hxg, Tana, Quavo",
+      "type": "dj",
+      "duration": 8.76,
+      "audioFileName": "VCRR - DJ intro - Rckstrliving (1).mp3"
+    },
+    {
+      "id": "vcrr-0152",
+      "title": "Rckstrliving",
+      "artist": "Hxg, Tana, Quavo",
+      "type": "music",
+      "duration": 184.6535,
+      "audioFileName": "VCRR - Hxg, Tana, Quavo - Rckstrliving.mp3"
+    },
+    {
+      "id": "vcrr-0153",
+      "title": "Rckstrliving",
+      "artist": "Hxg, Tana, Quavo",
+      "type": "dj",
+      "duration": 6.696,
+      "audioFileName": "VCRR - DJ outro - Rckstrliving (1).mp3"
+    },
+    {
+      "id": "vcrr-0154",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.8935,
+      "audioFileName": "VCRR - Jingle 10 (1).mp3"
+    },
+    {
+      "id": "vcrr-0155",
+      "title": "Back On The Road",
+      "artist": "Icewearvezzo",
+      "type": "dj",
+      "duration": 5.712,
+      "audioFileName": "VCRR - DJ intro - Back On The Road (1).mp3"
+    },
+    {
+      "id": "vcrr-0156",
+      "title": "Back On The Road",
+      "artist": "Icewearvezzo",
+      "type": "music",
+      "duration": 97.4935,
+      "audioFileName": "VCRR - Icewearvezzo - Back On The Road.mp3"
+    },
+    {
+      "id": "vcrr-0157",
+      "title": "Back On The Road",
+      "artist": "Icewearvezzo",
+      "type": "dj",
+      "duration": 6.504,
+      "audioFileName": "VCRR - DJ outro - Back On The Road (1).mp3"
+    },
+    {
+      "id": "vcrr-0158",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 4.8,
+      "audioFileName": "VCRR - DJ line 280.mp3"
+    },
+    {
+      "id": "vcrr-0159",
+      "title": "All There",
+      "artist": "Jeezy, Bankrollfresh",
+      "type": "dj",
+      "duration": 8.808,
+      "audioFileName": "VCRR - DJ intro - All There (1).mp3"
+    },
+    {
+      "id": "vcrr-0160",
+      "title": "All There",
+      "artist": "Jeezy, Bankrollfresh",
+      "type": "music",
+      "duration": 183.2535,
+      "audioFileName": "VCRR - Jeezy, Bankrollfresh - All There.mp3"
+    },
+    {
+      "id": "vcrr-0161",
+      "title": "All There",
+      "artist": "Jeezy, Bankrollfresh",
+      "type": "dj",
+      "duration": 9.672,
+      "audioFileName": "VCRR - DJ outro - All There (1).mp3"
+    },
+    {
+      "id": "vcrr-0162",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 4.392,
+      "audioFileName": "VCRR - DJ line 282.mp3"
+    },
+    {
+      "id": "vcrr-0163",
+      "title": "Get Money Anthem",
+      "artist": "Jt, Citygirls",
+      "type": "dj",
+      "duration": 9,
+      "audioFileName": "VCRR - DJ intro - Get Money Anthem (1).mp3"
+    },
+    {
+      "id": "vcrr-0164",
+      "title": "Get Money Anthem",
+      "artist": "Jt, Citygirls",
+      "type": "music",
+      "duration": 128.9135,
+      "audioFileName": "VCRR - Jt, Citygirls - Get Money Anthem.mp3"
+    },
+    {
+      "id": "vcrr-0165",
+      "title": "Get Money Anthem",
+      "artist": "Jt, Citygirls",
+      "type": "dj",
+      "duration": 2.52,
+      "audioFileName": "VCRR - DJ outro - Get Money Anthem (1).mp3"
+    },
+    {
+      "id": "vcrr-0166",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.4,
+      "audioFileName": "VCRR - DJ line 283.mp3"
+    },
+    {
+      "id": "vcrr-0167",
+      "title": "2 Phones",
+      "artist": "Kevingates",
+      "type": "dj",
+      "duration": 8.04,
+      "audioFileName": "VCRR - DJ intro - 2 Phones (1).mp3"
+    },
+    {
+      "id": "vcrr-0168",
+      "title": "2 Phones",
+      "artist": "Kevingates",
+      "type": "music",
+      "duration": 214.0335,
+      "audioFileName": "VCRR - Kevingates - 2 Phones.mp3"
+    },
+    {
+      "id": "vcrr-0169",
+      "title": "2 Phones",
+      "artist": "Kevingates",
+      "type": "dj",
+      "duration": 6.672,
+      "audioFileName": "VCRR - DJ outro - 2 Phones (1).mp3"
+    },
+    {
+      "id": "vcrr-0170",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 14.616,
+      "audioFileName": "VCRR - DJ talk 1 (1).mp3"
+    },
+    {
+      "id": "vcrr-0171",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.0735,
+      "audioFileName": "VCRR - Jingle 11 (1).mp3"
+    },
+    {
+      "id": "vcrr-0172",
+      "title": "Dummy",
+      "artist": "Keyglock",
+      "type": "dj",
+      "duration": 3.768,
+      "audioFileName": "VCRR - DJ intro - Dummy (1).mp3"
+    },
+    {
+      "id": "vcrr-0173",
+      "title": "Dummy",
+      "artist": "Keyglock",
+      "type": "music",
+      "duration": 145.2935,
+      "audioFileName": "VCRR - Keyglock - Dummy.mp3"
+    },
+    {
+      "id": "vcrr-0174",
+      "title": "Dummy",
+      "artist": "Keyglock",
+      "type": "dj",
+      "duration": 2.4,
+      "audioFileName": "VCRR - DJ outro - Dummy (1).mp3"
+    },
+    {
+      "id": "vcrr-0175",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 43.8535,
+      "audioFileName": "VCRR - Advert 089.mp3"
+    },
+    {
+      "id": "vcrr-0176",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 36.8535,
+      "audioFileName": "VCRR - Advert 090.mp3"
+    },
+    {
+      "id": "vcrr-0177",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 46.0335,
+      "audioFileName": "VCRR - Advert 093.mp3"
+    },
+    {
+      "id": "vcrr-0178",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 12.6,
+      "audioFileName": "VCRR - DJ talk 2 (1).mp3"
+    },
+    {
+      "id": "vcrr-0179",
+      "title": "Maybach Coupe",
+      "artist": "Keyglock, Taykeith",
+      "type": "dj",
+      "duration": 4.2,
+      "audioFileName": "VCRR - DJ intro - Maybach Coupe (2).mp3"
+    },
+    {
+      "id": "vcrr-0180",
+      "title": "Maybach Coupe",
+      "artist": "Keyglock, Taykeith",
+      "type": "music",
+      "duration": 131.5335,
+      "audioFileName": "VCRR - Keyglock, Taykeith - Maybach Coupe.mp3"
+    },
+    {
+      "id": "vcrr-0181",
+      "title": "Maybach Coupe",
+      "artist": "Keyglock, Taykeith",
+      "type": "dj",
+      "duration": 5.208,
+      "audioFileName": "VCRR - DJ outro - Maybach Coupe (1).mp3"
+    },
+    {
+      "id": "vcrr-0182",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 27.6,
+      "audioFileName": "VCRR - DJ talk 3 (1).mp3"
+    },
+    {
+      "id": "vcrr-0183",
+      "title": "No Flockin",
+      "artist": "Kodakblack",
+      "type": "dj",
+      "duration": 5.688,
+      "audioFileName": "VCRR - DJ intro - No Flockin (1).mp3"
+    },
+    {
+      "id": "vcrr-0184",
+      "title": "No Flockin",
+      "artist": "Kodakblack",
+      "type": "music",
+      "duration": 158.3135,
+      "audioFileName": "VCRR - Kodakblack - No Flockin.mp3"
+    },
+    {
+      "id": "vcrr-0185",
+      "title": "No Flockin",
+      "artist": "Kodakblack",
+      "type": "dj",
+      "duration": 2.832,
+      "audioFileName": "VCRR - DJ outro - No Flockin (1).mp3"
+    },
+    {
+      "id": "vcrr-0186",
+      "title": "Super Gremlin",
+      "artist": "Kodakblack",
+      "type": "dj",
+      "duration": 5.472,
+      "audioFileName": "VCRR - DJ intro - Super Gremlin (1).mp3"
+    },
+    {
+      "id": "vcrr-0187",
+      "title": "Super Gremlin",
+      "artist": "Kodakblack",
+      "type": "music",
+      "duration": 172.1935,
+      "audioFileName": "VCRR - Kodakblack - Super Gremlin.mp3"
+    },
+    {
+      "id": "vcrr-0188",
+      "title": "Super Gremlin",
+      "artist": "Kodakblack",
+      "type": "dj",
+      "duration": 3.624,
+      "audioFileName": "VCRR - DJ outro - Super Gremlin (1).mp3"
+    },
+    {
+      "id": "vcrr-0189",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 16.08,
+      "audioFileName": "VCRR - DJ talk 4 (1).mp3"
+    },
+    {
+      "id": "vcrr-0190",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.0535,
+      "audioFileName": "VCRR - Jingle 12 (1).mp3"
+    },
+    {
+      "id": "vcrr-0191",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 6.432,
+      "audioFileName": "VCRR - DJ intro 9.mp3"
+    },
+    {
+      "id": "vcrr-0192",
+      "title": "Lets Rock",
+      "artist": "Kodakblack, Dontoliver",
+      "type": "music",
+      "duration": 149.2935,
+      "audioFileName": "VCRR - Kodakblack, Dontoliver - Lets Rock.mp3"
+    },
+    {
+      "id": "vcrr-0193",
+      "title": "Lets Rock",
+      "artist": "Kodakblack, Dontoliver",
+      "type": "dj",
+      "duration": 3.312,
+      "audioFileName": "VCRR - DJ outro - Lets Rock (1).mp3"
+    },
+    {
+      "id": "vcrr-0194",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 16.632,
+      "audioFileName": "VCRR - DJ talk 5 (1).mp3"
+    },
+    {
+      "id": "vcrr-0195",
+      "title": "Roll In Peace",
+      "artist": "Kodakblack, Xxxtentacion",
+      "type": "dj",
+      "duration": 6.504,
+      "audioFileName": "VCRR - DJ intro - Roll In Peace (1).mp3"
+    },
+    {
+      "id": "vcrr-0196",
+      "title": "Roll In Peace",
+      "artist": "Kodakblack, Xxxtentacion",
+      "type": "music",
+      "duration": 182.9135,
+      "audioFileName": "VCRR - Kodakblack, Xxxtentacion - Roll In Peace.mp3"
+    },
+    {
+      "id": "vcrr-0197",
+      "title": "Roll In Peace",
+      "artist": "Kodakblack, Xxxtentacion",
+      "type": "dj",
+      "duration": 7.944,
+      "audioFileName": "VCRR - DJ outro - Roll In Peace (1).mp3"
+    },
+    {
+      "id": "vcrr-0198",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 15.192,
+      "audioFileName": "VCRR - DJ talk 6 (1).mp3"
+    },
+    {
+      "id": "vcrr-0199",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 4.632,
+      "audioFileName": "VCRR - DJ intro 10 (1).mp3"
+    },
+    {
+      "id": "vcrr-0200",
+      "title": "Big Mama",
+      "artist": "Latto",
+      "type": "music",
+      "duration": 86.6535,
+      "audioFileName": "VCRR - Latto - Big Mama.mp3"
+    },
+    {
+      "id": "vcrr-0201",
+      "title": "Big Mama",
+      "artist": "Latto",
+      "type": "dj",
+      "duration": 2.664,
+      "audioFileName": "VCRR - DJ outro - Big Mama (1).mp3"
+    },
+    {
+      "id": "vcrr-0202",
+      "title": "Coming up: advertisements",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 3.48,
+      "audioFileName": "VCRR - DJ - over to the adverts 4 (1).mp3"
+    },
+    {
+      "id": "vcrr-0203",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 55.0135,
+      "audioFileName": "VCRR - Advert 095.mp3"
+    },
+    {
+      "id": "vcrr-0204",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 33.0535,
+      "audioFileName": "VCRR - Advert 110.mp3"
+    },
+    {
+      "id": "vcrr-0205",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 38.7335,
+      "audioFileName": "VCRR - Advert 116.mp3"
+    },
+    {
+      "id": "vcrr-0206",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 12.672,
+      "audioFileName": "VCRR - DJ talk 7 (1).mp3"
+    },
+    {
+      "id": "vcrr-0207",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 6.84,
+      "audioFileName": "VCRR - DJ intro 11 (1).mp3"
+    },
+    {
+      "id": "vcrr-0208",
+      "title": "Brokey",
+      "artist": "Latto",
+      "type": "music",
+      "duration": 218.8335,
+      "audioFileName": "VCRR - Latto - Brokey.mp3"
+    },
+    {
+      "id": "vcrr-0209",
+      "title": "Brokey",
+      "artist": "Latto",
+      "type": "dj",
+      "duration": 5.736,
+      "audioFileName": "VCRR - DJ outro - Brokey (1).mp3"
+    },
+    {
+      "id": "vcrr-0210",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 24.36,
+      "audioFileName": "VCRR - DJ talk 8 (1).mp3"
+    },
+    {
+      "id": "vcrr-0211",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.9335,
+      "audioFileName": "VCRR - Jingle 13 (1).mp3"
+    },
+    {
+      "id": "vcrr-0212",
+      "title": "Go Shorty",
+      "artist": "Latto, Flomilli",
+      "type": "dj",
+      "duration": 8.28,
+      "audioFileName": "VCRR - DJ intro - Go Shorty (2).mp3"
+    },
+    {
+      "id": "vcrr-0213",
+      "title": "Go Shorty",
+      "artist": "Latto, Flomilli",
+      "type": "music",
+      "duration": 147.0935,
+      "audioFileName": "VCRR - Latto, Flomilli - Go Shorty.mp3"
+    },
+    {
+      "id": "vcrr-0214",
+      "title": "Go Shorty",
+      "artist": "Latto, Flomilli",
+      "type": "dj",
+      "duration": 6.312,
+      "audioFileName": "VCRR - DJ outro - Go Shorty (2).mp3"
+    },
+    {
+      "id": "vcrr-0215",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 30.672,
+      "audioFileName": "VCRR - DJ talk 9 (1).mp3"
+    },
+    {
+      "id": "vcrr-0216",
+      "title": "No Sucker",
+      "artist": "Lilbaby, Moneybaggyo",
+      "type": "dj",
+      "duration": 5.184,
+      "audioFileName": "VCRR - DJ intro - No Sucker (1).mp3"
+    },
+    {
+      "id": "vcrr-0217",
+      "title": "No Sucker",
+      "artist": "Lilbaby, Moneybaggyo",
+      "type": "music",
+      "duration": 181.9735,
+      "audioFileName": "VCRR - Lilbaby, Moneybaggyo - No Sucker.mp3"
+    },
+    {
+      "id": "vcrr-0218",
+      "title": "No Sucker",
+      "artist": "Lilbaby, Moneybaggyo",
+      "type": "dj",
+      "duration": 6.744,
+      "audioFileName": "VCRR - DJ outro - No Sucker (1).mp3"
+    },
+    {
+      "id": "vcrr-0219",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 5.88,
+      "audioFileName": "VCRR - DJ intro 12.mp3"
+    },
+    {
+      "id": "vcrr-0220",
+      "title": "Dum Dumb And Dumber",
+      "artist": "Lilbaby, Youngthug, Future",
+      "type": "music",
+      "duration": 222.6535,
+      "audioFileName": "VCRR - Lilbaby, Youngthug, Future - Dum Dumb And Dumber.mp3"
+    },
+    {
+      "id": "vcrr-0221",
+      "title": "Dum Dumb And Dumber",
+      "artist": "Lilbaby, Youngthug, Future",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "VCRR - DJ outro - Dum Dumb And Dumber (1).mp3"
+    },
+    {
+      "id": "vcrr-0222",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 25.272,
+      "audioFileName": "VCRR - DJ talk 10 (1).mp3"
+    },
+    {
+      "id": "vcrr-0223",
+      "title": "Just Wanna Rock",
+      "artist": "Liluzivert",
+      "type": "dj",
+      "duration": 8.52,
+      "audioFileName": "VCRR - DJ intro - Just Wanna Rock (1).mp3"
+    },
+    {
+      "id": "vcrr-0224",
+      "title": "Just Wanna Rock",
+      "artist": "Liluzivert",
+      "type": "music",
+      "duration": 111.7135,
+      "audioFileName": "VCRR - Liluzivert - Just Wanna Rock.mp3"
+    },
+    {
+      "id": "vcrr-0225",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 25.632,
+      "audioFileName": "VCRR - DJ talk 11 (1).mp3"
+    },
+    {
+      "id": "vcrr-0226",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.8135,
+      "audioFileName": "VCRR - Jingle 14 (1).mp3"
+    },
+    {
+      "id": "vcrr-0104",
+      "title": "T-Shirt",
+      "artist": "Migos",
+      "type": "dj",
+      "duration": 9.072,
+      "audioFileName": "VCRR - DJ line 267.mp3"
+    },
+    {
+      "id": "vcrr-0228",
+      "title": "T-Shirt",
+      "artist": "Migos",
+      "type": "music",
+      "duration": 236.0135,
+      "audioFileName": "VCRR - Migos - T-Shirt.mp3"
+    },
+    {
+      "id": "vcrr-0099",
+      "title": "T-Shirt",
+      "artist": "Migos",
+      "type": "dj",
+      "duration": 8.592,
+      "audioFileName": "VCRR - DJ line 266.mp3"
+    },
+    {
+      "id": "vcrr-0229",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "VCRR - DJ outro 4.mp3"
+    },
+    {
+      "id": "vcrr-0230",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 45.2535,
+      "audioFileName": "VCRR - Advert 121.mp3"
+    },
+    {
+      "id": "vcrr-0231",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 42.0535,
+      "audioFileName": "VCRR - Advert 122.mp3"
+    },
+    {
+      "id": "vcrr-0232",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 51.7135,
+      "audioFileName": "VCRR - Advert 127.mp3"
+    },
+    {
+      "id": "vcrr-0233",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 22.752,
+      "audioFileName": "VCRR - DJ talk 12 (1).mp3"
+    },
+    {
+      "id": "vcrr-0234",
+      "title": "Bad And Boujee",
+      "artist": "Migos, Liluzivert",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "VCRR - DJ intro - Bad And Boujee (1).mp3"
+    },
+    {
+      "id": "vcrr-0235",
+      "title": "Bad And Boujee",
+      "artist": "Migos, Liluzivert",
+      "type": "music",
+      "duration": 311.0535,
+      "audioFileName": "VCRR - Migos, Liluzivert - Bad And Boujee.mp3"
+    },
+    {
+      "id": "vcrr-0236",
+      "title": "Bad And Boujee",
+      "artist": "Migos, Liluzivert",
+      "type": "dj",
+      "duration": 15.432,
+      "audioFileName": "VCRR - DJ outro - Bad And Boujee (1).mp3"
+    },
+    {
+      "id": "vcrr-0237",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 22.2,
+      "audioFileName": "VCRR - DJ talk 13 (1).mp3"
+    },
+    {
+      "id": "vcrr-0238",
+      "title": "One Of Them Ones",
+      "artist": "Mustard, Quavo, Rob49",
+      "type": "dj",
+      "duration": 6.216,
+      "audioFileName": "VCRR - DJ intro - One Of Them Ones (1).mp3"
+    },
+    {
+      "id": "vcrr-0239",
+      "title": "One Of Them Ones",
+      "artist": "Mustard, Quavo, Rob49",
+      "type": "music",
+      "duration": 192.1335,
+      "audioFileName": "VCRR - Mustard, Quavo, Rob49 - One Of Them Ones.mp3"
+    },
+    {
+      "id": "vcrr-0240",
+      "title": "One Of Them Ones",
+      "artist": "Mustard, Quavo, Rob49",
+      "type": "dj",
+      "duration": 6.84,
+      "audioFileName": "VCRR - DJ outro - One Of Them Ones (1).mp3"
+    },
+    {
+      "id": "vcrr-0241",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 19.872,
+      "audioFileName": "VCRR - DJ talk 14.mp3"
+    },
+    {
+      "id": "vcrr-0242",
+      "title": "I Just Came To Pop It",
+      "artist": "Offset",
+      "type": "dj",
+      "duration": 9.504,
+      "audioFileName": "VCRR - DJ intro - I Just Came To Pop It (1).mp3"
+    },
+    {
+      "id": "vcrr-0243",
+      "title": "I Just Came To Pop It",
+      "artist": "Offset",
+      "type": "music",
+      "duration": 129.4335,
+      "audioFileName": "VCRR - Offset - I Just Came To Pop It.mp3"
+    },
+    {
+      "id": "vcrr-0244",
+      "title": "I Just Came To Pop It",
+      "artist": "Offset",
+      "type": "dj",
+      "duration": 6,
+      "audioFileName": "VCRR - DJ outro - I Just Came To Pop It (1).mp3"
+    },
+    {
+      "id": "vcrr-0245",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.1735,
+      "audioFileName": "VCRR - Jingle 15 (1).mp3"
+    },
+    {
+      "id": "vcrr-0246",
+      "title": "Ahh Yeah",
+      "artist": "Playboicarti",
+      "type": "dj",
+      "duration": 6.912,
+      "audioFileName": "VCRR - DJ intro - Ahh Yeah (1).mp3"
+    },
+    {
+      "id": "vcrr-0247",
+      "title": "Ahh Yeah",
+      "artist": "Playboicarti",
+      "type": "music",
+      "duration": 104.8935,
+      "audioFileName": "VCRR - Playboicarti - Ahh Yeah.mp3"
+    },
+    {
+      "id": "vcrr-0248",
+      "title": "Ahh Yeah",
+      "artist": "Playboicarti",
+      "type": "dj",
+      "duration": 4.704,
+      "audioFileName": "VCRR - DJ outro - Ahh Yeah (1).mp3"
+    },
+    {
+      "id": "vcrr-0249",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 28.68,
+      "audioFileName": "VCRR - DJ talk 15 (1).mp3"
+    },
+    {
+      "id": "vcrr-0250",
+      "title": "Whim Whamiee",
+      "artist": "Pluto, Ykniece",
+      "type": "dj",
+      "duration": 7.008,
+      "audioFileName": "VCRR - DJ intro - Whim Whamiee (1).mp3"
+    },
+    {
+      "id": "vcrr-0251",
+      "title": "Whim Whamiee",
+      "artist": "Pluto, Ykniece",
+      "type": "music",
+      "duration": 121.2935,
+      "audioFileName": "VCRR - Pluto, Ykniece - Whim Whamiee.mp3"
+    },
+    {
+      "id": "vcrr-0252",
+      "title": "Whim Whamiee",
+      "artist": "Pluto, Ykniece",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "VCRR - DJ outro - Whim Whamiee (1).mp3"
+    },
+    {
+      "id": "vcrr-0253",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 23.832,
+      "audioFileName": "VCRR - DJ talk 16 (1).mp3"
+    },
+    {
+      "id": "vcrr-0254",
+      "title": "7 62 God",
+      "artist": "Poohshiesty",
+      "type": "dj",
+      "duration": 5.256,
+      "audioFileName": "VCRR - DJ intro - 7 62 God (1).mp3"
+    },
+    {
+      "id": "vcrr-0255",
+      "title": "7 62 God",
+      "artist": "Poohshiesty",
+      "type": "music",
+      "duration": 151.6335,
+      "audioFileName": "VCRR - Poohshiesty - 7 62 God.mp3"
+    },
+    {
+      "id": "vcrr-0256",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 26.28,
+      "audioFileName": "VCRR - DJ talk 17 (1).mp3"
+    },
+    {
+      "id": "vcrr-0257",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 13.488,
+      "audioFileName": "VCRR - DJ intro 14.mp3"
+    },
+    {
+      "id": "vcrr-0258",
+      "title": "Got Dat",
+      "artist": "Poohshiesty",
+      "type": "music",
+      "duration": 190.5735,
+      "audioFileName": "VCRR - Poohshiesty - Got Dat.mp3"
+    },
+    {
+      "id": "vcrr-0259",
+      "title": "Got Dat",
+      "artist": "Poohshiesty",
+      "type": "dj",
+      "duration": 4.752,
+      "audioFileName": "VCRR - DJ outro - Got Dat (1).mp3"
+    },
+    {
+      "id": "vcrr-0260",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 29.2735,
+      "audioFileName": "VCRR - Advert 129.mp3"
+    },
+    {
+      "id": "vcrr-0261",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 47.3935,
+      "audioFileName": "VCRR - Advert 131.mp3"
+    },
+    {
+      "id": "vcrr-0262",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 38.3335,
+      "audioFileName": "VCRR - Advert 136.mp3"
+    },
+    {
+      "id": "vcrr-0263",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 19.8,
+      "audioFileName": "VCRR - DJ talk 18 (1).mp3"
+    },
+    {
+      "id": "vcrr-0264",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.1735,
+      "audioFileName": "VCRR - Jingle 16 (1).mp3"
+    },
+    {
+      "id": "vcrr-0265",
+      "title": "Dior",
+      "artist": "Popsmoke",
+      "type": "dj",
+      "duration": 8.352,
+      "audioFileName": "VCRR - DJ intro - Dior (1).mp3"
+    },
+    {
+      "id": "vcrr-0266",
+      "title": "Dior",
+      "artist": "Popsmoke",
+      "type": "music",
+      "duration": 194.8335,
+      "audioFileName": "VCRR - Popsmoke - Dior.mp3"
+    },
+    {
+      "id": "vcrr-0267",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 20.688,
+      "audioFileName": "VCRR - DJ talk 19 (1).mp3"
+    },
+    {
+      "id": "vcrr-0268",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 9.168,
+      "audioFileName": "VCRR - DJ intro 15.mp3"
+    },
+    {
+      "id": "vcrr-0269",
+      "title": "Help Me",
+      "artist": "Realbostonrichey",
+      "type": "music",
+      "duration": 166.3935,
+      "audioFileName": "VCRR - Realbostonrichey - Help Me.mp3"
+    },
+    {
+      "id": "vcrr-0270",
+      "title": "Help Me",
+      "artist": "Realbostonrichey",
+      "type": "dj",
+      "duration": 9.168,
+      "audioFileName": "VCRR - DJ outro - Help Me (1).mp3"
+    },
+    {
+      "id": "vcrr-0271",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 17.808,
+      "audioFileName": "VCRR - DJ talk 20 (1).mp3"
+    },
+    {
+      "id": "vcrr-0272",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 7.2,
+      "audioFileName": "VCRR - DJ intro 16.mp3"
+    },
+    {
+      "id": "vcrr-0273",
+      "title": "Dimez Fth Clean",
+      "artist": "Realdimez",
+      "type": "music",
+      "duration": 126.4735,
+      "audioFileName": "VCRR - Realdimez - Dimez Fth Clean.mp3"
+    },
+    {
+      "id": "vcrr-0274",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 8.88,
+      "audioFileName": "VCRR - DJ outro 5.mp3"
+    },
+    {
+      "id": "vcrr-0275",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 3.912,
+      "audioFileName": "VCRR - DJ intro 17.mp3"
+    },
+    {
+      "id": "vcrr-0276",
+      "title": "Dimez Fth Dirty",
+      "artist": "Realdimez",
+      "type": "music",
+      "duration": 126.3935,
+      "audioFileName": "VCRR - Realdimez - Dimez Fth Dirty.mp3"
+    },
+    {
+      "id": "vcrr-0022",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 6.048,
+      "audioFileName": "VCRR - DJ line 251.mp3"
+    },
+    {
+      "id": "vcrr-0277",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 90.4735,
+      "audioFileName": "VCRR - Talk 1.mp3"
+    },
+    {
+      "id": "vcrr-0278",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.7535,
+      "audioFileName": "VCRR - Jingle 17 (1).mp3"
+    },
+    {
+      "id": "vcrr-0279",
+      "title": "Vibin With The Dimez",
+      "artist": "Realdimez",
+      "type": "dj",
+      "duration": 7.416,
+      "audioFileName": "VCRR - DJ intro - Vibin With The Dimez (1).mp3"
+    },
+    {
+      "id": "vcrr-0280",
+      "title": "Vibin With The Dimez",
+      "artist": "Realdimez",
+      "type": "music",
+      "duration": 118.5535,
+      "audioFileName": "VCRR - Realdimez - Vibin With The Dimez.mp3"
+    },
+    {
+      "id": "vcrr-0281",
+      "title": "Vibin With The Dimez",
+      "artist": "Realdimez",
+      "type": "dj",
+      "duration": 5.904,
+      "audioFileName": "VCRR - DJ outro - Vibin With The Dimez (2).mp3"
+    },
+    {
+      "id": "vcrr-0282",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 104.4535,
+      "audioFileName": "VCRR - Talk 2.mp3"
+    },
+    {
+      "id": "vcrr-0283",
+      "title": "Bulletproof Ski Mask",
+      "artist": "Realdimez, Dwnply, Denzelcurry",
+      "type": "dj",
+      "duration": 11.64,
+      "audioFileName": "VCRR - DJ intro - Bulletproof Ski Mask (1).mp3"
+    },
+    {
+      "id": "vcrr-0284",
+      "title": "Bulletproof Ski Mask",
+      "artist": "Realdimez, Dwnply, Denzelcurry",
+      "type": "music",
+      "duration": 227.3935,
+      "audioFileName": "VCRR - Realdimez, Dwnply, Denzelcurry - Bulletproof Ski Mask.mp3"
+    },
+    {
+      "id": "vcrr-0285",
+      "title": "Bulletproof Ski Mask",
+      "artist": "Realdimez, Dwnply, Denzelcurry",
+      "type": "dj",
+      "duration": 7.536,
+      "audioFileName": "VCRR - DJ outro - Bulletproof Ski Mask (1).mp3"
+    },
+    {
+      "id": "vcrr-0286",
+      "title": "Coming up: advertisements",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.28,
+      "audioFileName": "VCRR - DJ - over to the adverts 5 (1).mp3"
+    },
+    {
+      "id": "vcrr-0287",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 56.1135,
+      "audioFileName": "VCRR - Advert 137.mp3"
+    },
+    {
+      "id": "vcrr-0288",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 26.5135,
+      "audioFileName": "VCRR - Advert 138.mp3"
+    },
+    {
+      "id": "vcrr-0289",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 31.5135,
+      "audioFileName": "VCRR - Advert 152.mp3"
+    },
+    {
+      "id": "vcrr-0290",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 106.2135,
+      "audioFileName": "VCRR - Talk 3.mp3"
+    },
+    {
+      "id": "vcrr-0291",
+      "title": "Cooties Remix",
+      "artist": "Realdimez, Sexyyred",
+      "type": "dj",
+      "duration": 9.072,
+      "audioFileName": "VCRR - DJ intro - Cooties Remix (1).mp3"
+    },
+    {
+      "id": "vcrr-0292",
+      "title": "Cooties Remix",
+      "artist": "Realdimez, Sexyyred",
+      "type": "music",
+      "duration": 164.0535,
+      "audioFileName": "VCRR - Realdimez, Sexyyred - Cooties Remix.mp3"
+    },
+    {
+      "id": "vcrr-0293",
+      "title": "Cooties Remix",
+      "artist": "Realdimez, Sexyyred",
+      "type": "dj",
+      "duration": 4.704,
+      "audioFileName": "VCRR - DJ outro - Cooties Remix (1).mp3"
+    },
+    {
+      "id": "vcrr-0294",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 107.3735,
+      "audioFileName": "VCRR - Talk 4.mp3"
+    },
+    {
+      "id": "vcrr-0295",
+      "title": "Hoochie Coochie",
+      "artist": "Sexyyred",
+      "type": "dj",
+      "duration": 5.64,
+      "audioFileName": "VCRR - DJ intro - Hoochie Coochie (1).mp3"
+    },
+    {
+      "id": "vcrr-0296",
+      "title": "Hoochie Coochie",
+      "artist": "Sexyyred",
+      "type": "music",
+      "duration": 142.4735,
+      "audioFileName": "VCRR - Sexyyred - Hoochie Coochie.mp3"
+    },
+    {
+      "id": "vcrr-0297",
+      "title": "Hoochie Coochie",
+      "artist": "Sexyyred",
+      "type": "dj",
+      "duration": 6.696,
+      "audioFileName": "VCRR - DJ outro - Hoochie Coochie (1).mp3"
+    },
+    {
+      "id": "vcrr-0298",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 99.0735,
+      "audioFileName": "VCRR - Talk 5.mp3"
+    },
+    {
+      "id": "vcrr-0299",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.8335,
+      "audioFileName": "VCRR - Jingle 18 (1).mp3"
+    },
+    {
+      "id": "vcrr-0300",
+      "title": "Skeeyee",
+      "artist": "Sexyyred",
+      "type": "dj",
+      "duration": 4.992,
+      "audioFileName": "VCRR - DJ intro - Skeeyee (1).mp3"
+    },
+    {
+      "id": "vcrr-0301",
+      "title": "Skeeyee",
+      "artist": "Sexyyred",
+      "type": "music",
+      "duration": 152.6135,
+      "audioFileName": "VCRR - Sexyyred - Skeeyee.mp3"
+    },
+    {
+      "id": "vcrr-0302",
+      "title": "Skeeyee",
+      "artist": "Sexyyred",
+      "type": "dj",
+      "duration": 6.648,
+      "audioFileName": "VCRR - DJ outro - Skeeyee (1).mp3"
+    },
+    {
+      "id": "vcrr-0303",
+      "title": "Pound Town",
+      "artist": "Sexyyred, Taykeith",
+      "type": "dj",
+      "duration": 8.664,
+      "audioFileName": "VCRR - DJ intro - Pound Town (1).mp3"
+    },
+    {
+      "id": "vcrr-0304",
+      "title": "Pound Town",
+      "artist": "Sexyyred, Taykeith",
+      "type": "music",
+      "duration": 109.2935,
+      "audioFileName": "VCRR - Sexyyred, Taykeith - Pound Town.mp3"
+    },
+    {
+      "id": "vcrr-0305",
+      "title": "Pound Town",
+      "artist": "Sexyyred, Taykeith",
+      "type": "dj",
+      "duration": 3.84,
+      "audioFileName": "VCRR - DJ outro - Pound Town (1).mp3"
+    },
+    {
+      "id": "vcrr-0306",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 103.3935,
+      "audioFileName": "VCRR - Talk 6.mp3"
+    },
+    {
+      "id": "vcrr-0307",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 3.264,
+      "audioFileName": "VCRR - DJ intro 18.mp3"
+    },
+    {
+      "id": "vcrr-0308",
+      "title": "Mo Bamba",
+      "artist": "Sheckwes",
+      "type": "music",
+      "duration": 172.3735,
+      "audioFileName": "VCRR - Sheckwes - Mo Bamba.mp3"
+    },
+    {
+      "id": "vcrr-0309",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 111.9935,
+      "audioFileName": "VCRR - Talk 7.mp3"
+    },
+    {
+      "id": "vcrr-0310",
+      "title": "Cashout",
+      "artist": "Sofaygo",
+      "type": "dj",
+      "duration": 5.928,
+      "audioFileName": "VCRR - DJ intro - Cashout (2).mp3"
+    },
+    {
+      "id": "vcrr-0311",
+      "title": "Cashout",
+      "artist": "Sofaygo",
+      "type": "music",
+      "duration": 86.4535,
+      "audioFileName": "VCRR - Sofaygo - Cashout.mp3"
+    },
+    {
+      "id": "vcrr-0312",
+      "title": "Cashout",
+      "artist": "Sofaygo",
+      "type": "dj",
+      "duration": 3.528,
+      "audioFileName": "VCRR - DJ outro - Cashout (1).mp3"
+    },
+    {
+      "id": "vcrr-0313",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 52.1535,
+      "audioFileName": "VCRR - Advert 155.mp3"
+    },
+    {
+      "id": "vcrr-0314",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 65.4535,
+      "audioFileName": "VCRR - Advert 156.mp3"
+    },
+    {
+      "id": "vcrr-0315",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 19.9935,
+      "audioFileName": "VCRR - Advert 158.mp3"
+    },
+    {
+      "id": "vcrr-0316",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 146.9335,
+      "audioFileName": "VCRR - Talk 8.mp3"
+    },
+    {
+      "id": "vcrr-0317",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.6135,
+      "audioFileName": "VCRR - Jingle 19 (1).mp3"
+    },
+    {
+      "id": "vcrr-0318",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 14.448,
+      "audioFileName": "VCRR - DJ intro 19.mp3"
+    },
+    {
+      "id": "vcrr-0319",
+      "title": "She Make It Clap",
+      "artist": "Souljaboy, Frenchmontana",
+      "type": "music",
+      "duration": 177.0335,
+      "audioFileName": "VCRR - Souljaboy, Frenchmontana - She Make It Clap.mp3"
+    },
+    {
+      "id": "vcrr-0320",
+      "title": "She Make It Clap",
+      "artist": "Souljaboy, Frenchmontana",
+      "type": "dj",
+      "duration": 4.968,
+      "audioFileName": "VCRR - DJ outro - She Make It Clap (1).mp3"
+    },
+    {
+      "id": "vcrr-0321",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 94.1335,
+      "audioFileName": "VCRR - Talk 9.mp3"
+    },
+    {
+      "id": "vcrr-0322",
+      "title": "Ikyfl",
+      "artist": "Teegrizzley",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "VCRR - DJ intro - Ikyfl (1).mp3"
+    },
+    {
+      "id": "vcrr-0323",
+      "title": "Ikyfl",
+      "artist": "Teegrizzley",
+      "type": "music",
+      "duration": 139.7335,
+      "audioFileName": "VCRR - Teegrizzley - Ikyfl.mp3"
+    },
+    {
+      "id": "vcrr-0324",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 4.728,
+      "audioFileName": "VCRR - DJ outro 6 (1).mp3"
+    },
+    {
+      "id": "vcrr-0118",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 3.936,
+      "audioFileName": "VCRR - DJ line 272.mp3"
+    },
+    {
+      "id": "vcrr-0325",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 101.4535,
+      "audioFileName": "VCRR - Talk 10.mp3"
+    },
+    {
+      "id": "vcrr-0326",
+      "title": "Rhyno",
+      "artist": "Travisscott",
+      "type": "dj",
+      "duration": 5.544,
+      "audioFileName": "VCRR - DJ intro - Rhyno (1).mp3"
+    },
+    {
+      "id": "vcrr-0327",
+      "title": "Rhyno",
+      "artist": "Travisscott",
+      "type": "music",
+      "duration": 163.0335,
+      "audioFileName": "VCRR - Travisscott - Rhyno.mp3"
+    },
+    {
+      "id": "vcrr-0328",
+      "title": "Rhyno",
+      "artist": "Travisscott",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "VCRR - DJ outro - Rhyno (1).mp3"
+    },
+    {
+      "id": "vcrr-0329",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 145.7935,
+      "audioFileName": "VCRR - Talk 11.mp3"
+    },
+    {
+      "id": "vcrr-0330",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 7.44,
+      "audioFileName": "VCRR - DJ intro 20.mp3"
+    },
+    {
+      "id": "vcrr-0331",
+      "title": "Sicko Mode",
+      "artist": "Travisscott, Drake",
+      "type": "music",
+      "duration": 299.6335,
+      "audioFileName": "VCRR - Travisscott, Drake - Sicko Mode.mp3"
+    },
+    {
+      "id": "vcrr-0332",
+      "title": "Sicko Mode",
+      "artist": "Travisscott, Drake",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "VCRR - DJ outro - Sicko Mode (1).mp3"
+    },
+    {
+      "id": "vcrr-0333",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.4935,
+      "audioFileName": "VCRR - Jingle 20 (1).mp3"
+    },
+    {
+      "id": "vcrr-0334",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 9.528,
+      "audioFileName": "VCRR - DJ intro 21.mp3"
+    },
+    {
+      "id": "vcrr-0335",
+      "title": "Gass",
+      "artist": "Travisscott, Nemzzz",
+      "type": "music",
+      "duration": 120.7535,
+      "audioFileName": "VCRR - Travisscott, Nemzzz - Gass.mp3"
+    },
+    {
+      "id": "vcrr-0336",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 108.5535,
+      "audioFileName": "VCRR - Talk 12.mp3"
+    },
+    {
+      "id": "vcrr-0337",
+      "title": "Fien",
+      "artist": "Travisscott, Playboicarti",
+      "type": "dj",
+      "duration": 3.624,
+      "audioFileName": "VCRR - DJ intro - Fien (1).mp3"
+    },
+    {
+      "id": "vcrr-0338",
+      "title": "Fien",
+      "artist": "Travisscott, Playboicarti",
+      "type": "music",
+      "duration": 192.5935,
+      "audioFileName": "VCRR - Travisscott, Playboicarti - Fien.mp3"
+    },
+    {
+      "id": "vcrr-0339",
+      "title": "Fien",
+      "artist": "Travisscott, Playboicarti",
+      "type": "dj",
+      "duration": 3.192,
+      "audioFileName": "VCRR - DJ outro - Fien (1).mp3"
+    },
+    {
+      "id": "vcrr-0340",
+      "title": "Coming up: advertisements",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 5.928,
+      "audioFileName": "VCRR - DJ - over to the adverts 6.mp3"
+    },
+    {
+      "id": "vcrr-0341",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 29.6735,
+      "audioFileName": "VCRR - Advert 162.mp3"
+    },
+    {
+      "id": "vcrr-0342",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 34.2135,
+      "audioFileName": "VCRR - Advert 165.mp3"
+    },
+    {
+      "id": "vcrr-0343",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 41.0735,
+      "audioFileName": "VCRR - Advert 167.mp3"
+    },
+    {
+      "id": "vcrr-0344",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 123.8135,
+      "audioFileName": "VCRR - Talk 13.mp3"
+    },
+    {
+      "id": "vcrr-0345",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 9.24,
+      "audioFileName": "VCRR - DJ intro 22.mp3"
+    },
+    {
+      "id": "vcrr-0346",
+      "title": "Contest",
+      "artist": "Travisscott, Sofaygo",
+      "type": "music",
+      "duration": 273.5535,
+      "audioFileName": "VCRR - Travisscott, Sofaygo - Contest.mp3"
+    },
+    {
+      "id": "vcrr-0347",
+      "title": "Contest",
+      "artist": "Travisscott, Sofaygo",
+      "type": "dj",
+      "duration": 3.24,
+      "audioFileName": "VCRR - DJ outro - Contest (1).mp3"
+    },
+    {
+      "id": "vcrr-0348",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 134.7335,
+      "audioFileName": "VCRR - Talk 14.mp3"
+    },
+    {
+      "id": "vcrr-0349",
+      "title": "Rake It Up",
+      "artist": "Yogotti, Nickiminaj",
+      "type": "dj",
+      "duration": 6.096,
+      "audioFileName": "VCRR - DJ intro - Rake It Up (1).mp3"
+    },
+    {
+      "id": "vcrr-0350",
+      "title": "Rake It Up",
+      "artist": "Yogotti, Nickiminaj",
+      "type": "music",
+      "duration": 263.6535,
+      "audioFileName": "VCRR - Yogotti, Nickiminaj - Rake It Up.mp3"
+    },
+    {
+      "id": "vcrr-0351",
+      "title": "Rake It Up",
+      "artist": "Yogotti, Nickiminaj",
+      "type": "dj",
+      "duration": 4.104,
+      "audioFileName": "VCRR - DJ outro - Rake It Up (1).mp3"
+    },
+    {
+      "id": "vcrr-0352",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 137.3935,
+      "audioFileName": "VCRR - Talk 15.mp3"
+    },
+    {
+      "id": "vcrr-0353",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.9735,
+      "audioFileName": "VCRR - Jingle 21 (1).mp3"
+    },
+    {
+      "id": "vcrr-0354",
+      "title": "Don Da Da",
+      "artist": "Youngnudy",
+      "type": "dj",
+      "duration": 5.064,
+      "audioFileName": "VCRR - DJ intro - Don Da Da (1).mp3"
+    },
+    {
+      "id": "vcrr-0355",
+      "title": "Don Da Da",
+      "artist": "Youngnudy",
+      "type": "music",
+      "duration": 198.4935,
+      "audioFileName": "VCRR - Youngnudy - Don Da Da.mp3"
+    },
+    {
+      "id": "vcrr-0356",
+      "title": "Don Da Da",
+      "artist": "Youngnudy",
+      "type": "dj",
+      "duration": 3.36,
+      "audioFileName": "VCRR - DJ outro - Don Da Da (1).mp3"
+    },
+    {
+      "id": "vcrr-0357",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 153.0535,
+      "audioFileName": "VCRR - Talk 16.mp3"
+    },
+    {
+      "id": "vcrr-0358",
+      "title": "Digits",
+      "artist": "Youngthug",
+      "type": "dj",
+      "duration": 5.256,
+      "audioFileName": "VCRR - DJ intro - Digits (1).mp3"
+    },
+    {
+      "id": "vcrr-0359",
+      "title": "Digits",
+      "artist": "Youngthug",
+      "type": "music",
+      "duration": 168.3135,
+      "audioFileName": "VCRR - Youngthug - Digits.mp3"
+    },
+    {
+      "id": "vcrr-0360",
+      "title": "Digits",
+      "artist": "Youngthug",
+      "type": "dj",
+      "duration": 4.2,
+      "audioFileName": "VCRR - DJ outro - Digits (1).mp3"
+    },
+    {
+      "id": "vcrr-0361",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 76.4935,
+      "audioFileName": "VCRR - Talk 17.mp3"
+    },
+    {
+      "id": "vcrr-0362",
+      "title": "Wakin Up Flex",
+      "artist": "Youngthug, Metroboomin",
+      "type": "dj",
+      "duration": 5.664,
+      "audioFileName": "VCRR - DJ intro - Wakin Up Flex (1).mp3"
+    },
+    {
+      "id": "vcrr-0363",
+      "title": "Wakin Up Flex",
+      "artist": "Youngthug, Metroboomin",
+      "type": "music",
+      "duration": 108.9135,
+      "audioFileName": "VCRR - Youngthug, Metroboomin - Wakin Up Flex.mp3"
+    },
+    {
+      "id": "vcrr-0364",
+      "title": "Wakin Up Flex",
+      "artist": "Youngthug, Metroboomin",
+      "type": "dj",
+      "duration": 7.056,
+      "audioFileName": "VCRR - DJ outro - Wakin Up Flex (1).mp3"
+    },
+    {
+      "id": "vcrr-0365",
+      "title": "Thats It",
+      "artist": "Yunglean, Future, Metroboomin",
+      "type": "dj",
+      "duration": 5.64,
+      "audioFileName": "VCRR - DJ intro - Thats It (1).mp3"
+    },
+    {
+      "id": "vcrr-0366",
+      "title": "Thats It",
+      "artist": "Yunglean, Future, Metroboomin",
+      "type": "music",
+      "duration": 157.8935,
+      "audioFileName": "VCRR - Yunglean, Future, Metroboomin - Thats It.mp3"
+    },
+    {
+      "id": "vcrr-0367",
+      "title": "Thats It",
+      "artist": "Yunglean, Future, Metroboomin",
+      "type": "dj",
+      "duration": 6.432,
+      "audioFileName": "VCRR - DJ outro - Thats It (1).mp3"
+    },
+    {
+      "id": "vcrr-0368",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 54.9135,
+      "audioFileName": "VCRR - Advert 168.mp3"
+    },
+    {
+      "id": "vcrr-0369",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 37.8335,
+      "audioFileName": "VCRR - Advert 171.mp3"
+    },
+    {
+      "id": "vcrr-0370",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 51.1135,
+      "audioFileName": "VCRR - Advert 173.mp3"
+    },
+    {
+      "id": "vcrr-0371",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 182.5735,
+      "audioFileName": "VCRR - Talk 18.mp3"
+    },
+    {
+      "id": "vcrr-0372",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.2935,
+      "audioFileName": "VCRR - Jingle 22 (1).mp3"
+    },
+    {
+      "id": "vcrr-0373",
+      "title": "Blow A Check",
+      "artist": "Zoeydollaz",
+      "type": "dj",
+      "duration": 5.856,
+      "audioFileName": "VCRR - DJ intro - Blow A Check (1).mp3"
+    },
+    {
+      "id": "vcrr-0374",
+      "title": "Blow A Check",
+      "artist": "Zoeydollaz",
+      "type": "music",
+      "duration": 179.2135,
+      "audioFileName": "VCRR - Zoeydollaz - Blow A Check.mp3"
+    },
+    {
+      "id": "vcrr-0375",
+      "title": "Blow A Check",
+      "artist": "Zoeydollaz",
+      "type": "dj",
+      "duration": 3.864,
+      "audioFileName": "VCRR - DJ outro - Blow A Check (1).mp3"
+    },
+    {
+      "id": "vcrr-0376",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 148.9535,
+      "audioFileName": "VCRR - Talk 19.mp3"
+    },
+    {
+      "id": "vcrr-0377",
+      "title": "Dance With Me",
+      "artist": "A Boogie Wit da Hoodie feat. elkan",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "VCRR - DJ intro - Dance With Me (2).mp3"
+    },
+    {
+      "id": "vcrr-0378",
+      "title": "Dance With Me",
+      "artist": "A Boogie Wit da Hoodie feat. elkan",
+      "type": "music",
+      "duration": 138.6335,
+      "audioFileName": "VCRR - A Boogie Wit da Hoodie feat. elkan - Dance With Me.mp3"
+    },
+    {
+      "id": "vcrr-0379",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 123.5535,
+      "audioFileName": "VCRR - Talk 20.mp3"
+    },
+    {
+      "id": "vcrr-0380",
+      "title": "Dont Chart",
+      "artist": "Cardib",
+      "type": "dj",
+      "duration": 2.688,
+      "audioFileName": "VCRR - DJ intro - Dont Chart (2).mp3"
+    },
+    {
+      "id": "vcrr-0381",
+      "title": "Dont Chart",
+      "artist": "Cardib",
+      "type": "music",
+      "duration": 161.4535,
+      "audioFileName": "VCRR - Cardib - Dont Chart.mp3"
+    },
+    {
+      "id": "vcrr-0382",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 9.6,
+      "audioFileName": "VCRR - DJ outro 7 (1).mp3"
+    },
+    {
+      "id": "vcrr-0383",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 139.1135,
+      "audioFileName": "VCRR - Talk 21.mp3"
+    },
+    {
+      "id": "vcrr-0384",
+      "title": "Nonstop",
+      "artist": "Drake",
+      "type": "dj",
+      "duration": 5.208,
+      "audioFileName": "VCRR - DJ intro - Nonstop (2).mp3"
+    },
+    {
+      "id": "vcrr-0385",
+      "title": "Nonstop",
+      "artist": "Drake",
+      "type": "music",
+      "duration": 236.6335,
+      "audioFileName": "VCRR - Drake - Nonstop.mp3"
+    },
+    {
+      "id": "vcrr-0386",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 145.7335,
+      "audioFileName": "VCRR - Talk 22.mp3"
+    },
+    {
+      "id": "vcrr-0387",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.8135,
+      "audioFileName": "VCRR - Jingle 23 (1).mp3"
+    },
+    {
+      "id": "vcrr-0388",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 8.808,
+      "audioFileName": "VCRR - DJ intro 23.mp3"
+    },
+    {
+      "id": "vcrr-0389",
+      "title": "Count Up",
+      "artist": "Gunna",
+      "type": "music",
+      "duration": 151.1535,
+      "audioFileName": "VCRR - Gunna - Count Up.mp3"
+    },
+    {
+      "id": "vcrr-0390",
+      "title": "Count Up",
+      "artist": "Gunna",
+      "type": "dj",
+      "duration": 1.56,
+      "audioFileName": "VCRR - DJ outro - Count Up (2).mp3"
+    },
+    {
+      "id": "vcrr-0391",
+      "title": "Rckstrliving",
+      "artist": "Hxg, Tana, Quavo",
+      "type": "dj",
+      "duration": 7.92,
+      "audioFileName": "VCRR - DJ intro - Rckstrliving (2).mp3"
+    },
+    {
+      "id": "vcrr-0392",
+      "title": "Rckstrliving",
+      "artist": "Hxg, Tana, Quavo",
+      "type": "music",
+      "duration": 184.6535,
+      "audioFileName": "VCRR - Hxg, Tana, Quavo - Rckstrliving.mp3"
+    },
+    {
+      "id": "vcrr-0393",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 143.8935,
+      "audioFileName": "VCRR - Talk 23.mp3"
+    },
+    {
+      "id": "vcrr-0394",
+      "title": "All There",
+      "artist": "Jeezy, Bankrollfresh",
+      "type": "dj",
+      "duration": 5.376,
+      "audioFileName": "VCRR - DJ intro - All There (2).mp3"
+    },
+    {
+      "id": "vcrr-0395",
+      "title": "All There",
+      "artist": "Jeezy, Bankrollfresh",
+      "type": "music",
+      "duration": 183.2535,
+      "audioFileName": "VCRR - Jeezy, Bankrollfresh - All There.mp3"
+    },
+    {
+      "id": "vcrr-0396",
+      "title": "All There",
+      "artist": "Jeezy, Bankrollfresh",
+      "type": "dj",
+      "duration": 5.376,
+      "audioFileName": "VCRR - DJ outro - All There (2).mp3"
+    },
+    {
+      "id": "vcrr-0397",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 46.7535,
+      "audioFileName": "VCRR - Advert 174.mp3"
+    },
+    {
+      "id": "vcrr-0398",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 35.4935,
+      "audioFileName": "VCRR - Advert 178.mp3"
+    },
+    {
+      "id": "vcrr-0399",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 44.9135,
+      "audioFileName": "VCRR - Advert 180.mp3"
+    },
+    {
+      "id": "vcrr-0400",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 149.2935,
+      "audioFileName": "VCRR - Talk 24.mp3"
+    },
+    {
+      "id": "vcrr-0401",
+      "title": "Get Money Anthem",
+      "artist": "Jt, Citygirls",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "VCRR - DJ intro - Get Money Anthem (2).mp3"
+    },
+    {
+      "id": "vcrr-0402",
+      "title": "Get Money Anthem",
+      "artist": "Jt, Citygirls",
+      "type": "music",
+      "duration": 128.9135,
+      "audioFileName": "VCRR - Jt, Citygirls - Get Money Anthem.mp3"
+    },
+    {
+      "id": "vcrr-0403",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 4.32,
+      "audioFileName": "VCRR - DJ outro 8.mp3"
+    },
+    {
+      "id": "vcrr-0404",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 153.1335,
+      "audioFileName": "VCRR - Talk 25.mp3"
+    },
+    {
+      "id": "vcrr-0405",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.5135,
+      "audioFileName": "VCRR - Jingle 24 (1).mp3"
+    },
+    {
+      "id": "vcrr-0406",
+      "title": "2 Phones",
+      "artist": "Kevingates",
+      "type": "dj",
+      "duration": 6.864,
+      "audioFileName": "VCRR - DJ intro - 2 Phones (2).mp3"
+    },
+    {
+      "id": "vcrr-0407",
+      "title": "2 Phones",
+      "artist": "Kevingates",
+      "type": "music",
+      "duration": 214.0335,
+      "audioFileName": "VCRR - Kevingates - 2 Phones.mp3"
+    },
+    {
+      "id": "vcrr-0408",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 101.6735,
+      "audioFileName": "VCRR - Talk 26.mp3"
+    },
+    {
+      "id": "vcrr-0409",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 9.072,
+      "audioFileName": "VCRR - DJ intro 24.mp3"
+    },
+    {
+      "id": "vcrr-0410",
+      "title": "No Flockin",
+      "artist": "Kodakblack",
+      "type": "music",
+      "duration": 158.3135,
+      "audioFileName": "VCRR - Kodakblack - No Flockin.mp3"
+    },
+    {
+      "id": "vcrr-0411",
+      "title": "No Flockin",
+      "artist": "Kodakblack",
+      "type": "dj",
+      "duration": 7.416,
+      "audioFileName": "VCRR - DJ outro - No Flockin (2).mp3"
+    },
+    {
+      "id": "vcrr-0412",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 106.0335,
+      "audioFileName": "VCRR - Talk 27.mp3"
+    },
+    {
+      "id": "vcrr-0413",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 10.512,
+      "audioFileName": "VCRR - DJ intro 25.mp3"
+    },
+    {
+      "id": "vcrr-0414",
+      "title": "Bad And Boujee",
+      "artist": "Migos, Liluzivert",
+      "type": "music",
+      "duration": 311.0535,
+      "audioFileName": "VCRR - Migos, Liluzivert - Bad And Boujee.mp3"
+    },
+    {
+      "id": "vcrr-0415",
+      "title": "Bad And Boujee",
+      "artist": "Migos, Liluzivert",
+      "type": "dj",
+      "duration": 12.456,
+      "audioFileName": "VCRR - DJ outro - Bad And Boujee (2).mp3"
+    },
+    {
+      "id": "vcrr-0416",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 82.8535,
+      "audioFileName": "VCRR - Talk 28.mp3"
+    },
+    {
+      "id": "vcrr-0417",
+      "title": "I Just Came To Pop It",
+      "artist": "Offset",
+      "type": "dj",
+      "duration": 4.848,
+      "audioFileName": "VCRR - DJ intro - I Just Came To Pop It (2).mp3"
+    },
+    {
+      "id": "vcrr-0418",
+      "title": "I Just Came To Pop It",
+      "artist": "Offset",
+      "type": "music",
+      "duration": 129.4335,
+      "audioFileName": "VCRR - Offset - I Just Came To Pop It.mp3"
+    },
+    {
+      "id": "vcrr-0419",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 3.528,
+      "audioFileName": "VCRR - DJ outro 9 (1).mp3"
+    },
+    {
+      "id": "vcrr-0420",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.5935,
+      "audioFileName": "VCRR - Jingle 25 (1).mp3"
+    },
+    {
+      "id": "vcrr-0421",
+      "title": "Ahh Yeah",
+      "artist": "Playboicarti",
+      "type": "dj",
+      "duration": 3.12,
+      "audioFileName": "VCRR - DJ intro - Ahh Yeah (2).mp3"
+    },
+    {
+      "id": "vcrr-0422",
+      "title": "Ahh Yeah",
+      "artist": "Playboicarti",
+      "type": "music",
+      "duration": 104.8935,
+      "audioFileName": "VCRR - Playboicarti - Ahh Yeah.mp3"
+    },
+    {
+      "id": "vcrr-0423",
+      "title": "Coming up: advertisements",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "VCRR - DJ - over to the adverts 7 (1).mp3"
+    },
+    {
+      "id": "vcrr-0424",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 41.3735,
+      "audioFileName": "VCRR - Advert 181.mp3"
+    },
+    {
+      "id": "vcrr-0425",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 33.6535,
+      "audioFileName": "VCRR - Advert 185.mp3"
+    },
+    {
+      "id": "vcrr-0426",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 33.2935,
+      "audioFileName": "VCRR - Advert 188.mp3"
+    },
+    {
+      "id": "vcrr-0427",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 74.9735,
+      "audioFileName": "VCRR - Talk 29.mp3"
+    },
+    {
+      "id": "vcrr-0428",
+      "title": "Dior",
+      "artist": "Popsmoke",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "VCRR - DJ intro - Dior (2).mp3"
+    },
+    {
+      "id": "vcrr-0429",
+      "title": "Dior",
+      "artist": "Popsmoke",
+      "type": "music",
+      "duration": 194.8335,
+      "audioFileName": "VCRR - Popsmoke - Dior.mp3"
+    },
+    {
+      "id": "vcrr-0430",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 115.9535,
+      "audioFileName": "VCRR - Talk 30.mp3"
+    },
+    {
+      "id": "vcrr-0431",
+      "title": "Vibin With The Dimez",
+      "artist": "Realdimez",
+      "type": "dj",
+      "duration": 6.288,
+      "audioFileName": "VCRR - DJ intro - Vibin With The Dimez (2).mp3"
+    },
+    {
+      "id": "vcrr-0432",
+      "title": "Vibin With The Dimez",
+      "artist": "Realdimez",
+      "type": "music",
+      "duration": 118.5535,
+      "audioFileName": "VCRR - Realdimez - Vibin With The Dimez.mp3"
+    },
+    {
+      "id": "vcrr-0433",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 7.344,
+      "audioFileName": "VCRR - DJ outro 10.mp3"
+    },
+    {
+      "id": "vcrr-0434",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 114.0535,
+      "audioFileName": "VCRR - Talk 31.mp3"
+    },
+    {
+      "id": "vcrr-0435",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 9.432,
+      "audioFileName": "VCRR - DJ intro 26.mp3"
+    },
+    {
+      "id": "vcrr-0436",
+      "title": "Bulletproof Ski Mask",
+      "artist": "Realdimez, Dwnply, Denzelcurry",
+      "type": "music",
+      "duration": 227.3935,
+      "audioFileName": "VCRR - Realdimez, Dwnply, Denzelcurry - Bulletproof Ski Mask.mp3"
+    },
+    {
+      "id": "vcrr-0437",
+      "title": "Bulletproof Ski Mask",
+      "artist": "Realdimez, Dwnply, Denzelcurry",
+      "type": "dj",
+      "duration": 10.248,
+      "audioFileName": "VCRR - DJ outro - Bulletproof Ski Mask (2).mp3"
+    },
+    {
+      "id": "vcrr-0438",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 103.5935,
+      "audioFileName": "VCRR - Talk 32.mp3"
+    },
+    {
+      "id": "vcrr-0439",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.0535,
+      "audioFileName": "VCRR - Jingle 26 (1).mp3"
+    },
+    {
+      "id": "vcrr-0440",
+      "title": "Hoochie Coochie",
+      "artist": "Sexyyred",
+      "type": "dj",
+      "duration": 5.064,
+      "audioFileName": "VCRR - DJ intro - Hoochie Coochie (2).mp3"
+    },
+    {
+      "id": "vcrr-0441",
+      "title": "Hoochie Coochie",
+      "artist": "Sexyyred",
+      "type": "music",
+      "duration": 142.4735,
+      "audioFileName": "VCRR - Sexyyred - Hoochie Coochie.mp3"
+    },
+    {
+      "id": "vcrr-0442",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 146.8935,
+      "audioFileName": "VCRR - Talk 33.mp3"
+    },
+    {
+      "id": "vcrr-0443",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 7.632,
+      "audioFileName": "VCRR - DJ intro 27.mp3"
+    },
+    {
+      "id": "vcrr-0444",
+      "title": "Don Da Da",
+      "artist": "Youngnudy",
+      "type": "music",
+      "duration": 198.4935,
+      "audioFileName": "VCRR - Youngnudy - Don Da Da.mp3"
+    },
+    {
+      "id": "vcrr-0445",
+      "title": "Don Da Da",
+      "artist": "Youngnudy",
+      "type": "dj",
+      "duration": 5.808,
+      "audioFileName": "VCRR - DJ outro - Don Da Da (2).mp3"
+    },
+    {
+      "id": "vcrr-0446",
+      "title": "Nonstop",
+      "artist": "Drake",
+      "type": "dj",
+      "duration": 6.888,
+      "audioFileName": "VCRR - DJ intro - Nonstop (3).mp3"
+    },
+    {
+      "id": "vcrr-0447",
+      "title": "Nonstop",
+      "artist": "Drake",
+      "type": "music",
+      "duration": 236.6335,
+      "audioFileName": "VCRR - Drake - Nonstop.mp3"
+    },
+    {
+      "id": "vcrr-0448",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 23.9935,
+      "audioFileName": "VCRR - Advert 192.mp3"
+    },
+    {
+      "id": "vcrr-0449",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 28.7335,
+      "audioFileName": "VCRR - Advert 206.mp3"
+    },
+    {
+      "id": "vcrr-0450",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 42.8535,
+      "audioFileName": "VCRR - Advert 210.mp3"
+    },
+    {
+      "id": "vcrr-0451",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 124.5535,
+      "audioFileName": "VCRR - Talk 34.mp3"
+    },
+    {
+      "id": "vcrr-0452",
+      "title": "Vibin With The Dimez",
+      "artist": "Realdimez",
+      "type": "dj",
+      "duration": 5.568,
+      "audioFileName": "VCRR - DJ intro - Vibin With The Dimez (3).mp3"
+    },
+    {
+      "id": "vcrr-0453",
+      "title": "Vibin With The Dimez",
+      "artist": "Realdimez",
+      "type": "music",
+      "duration": 118.5535,
+      "audioFileName": "VCRR - Realdimez - Vibin With The Dimez.mp3"
+    },
+    {
+      "id": "vcrr-0454",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 7.92,
+      "audioFileName": "VCRR - DJ outro 11.mp3"
+    },
+    {
+      "id": "vcrr-0455",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 98.2335,
+      "audioFileName": "VCRR - Talk 35.mp3"
+    },
+    {
+      "id": "vcrr-0456",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.6935,
+      "audioFileName": "VCRR - Jingle 27 (1).mp3"
+    },
+    {
+      "id": "vcrr-0457",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 12.48,
+      "audioFileName": "VCRR - DJ intro 28.mp3"
+    },
+    {
+      "id": "vcrr-0458",
+      "title": "Cookin",
+      "artist": "21savage, Metroboomin, Future",
+      "type": "music",
+      "duration": 111.3735,
+      "audioFileName": "VCRR - 21savage, Metroboomin, Future - Cookin.mp3"
+    },
+    {
+      "id": "vcrr-0459",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 137.2335,
+      "audioFileName": "VCRR - Talk 36.mp3"
+    },
+    {
+      "id": "vcrr-0460",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 10.32,
+      "audioFileName": "VCRR - DJ intro 29.mp3"
+    },
+    {
+      "id": "vcrr-0461",
+      "title": "Soak City",
+      "artist": "310babii, Blueface, Tyga, Bluebucksclan, Ohgeesy",
+      "type": "music",
+      "duration": 239.2935,
+      "audioFileName": "VCRR - 310babii, Blueface, Tyga, Bluebucksclan, Ohgeesy - Soak City.mp3"
+    },
+    {
+      "id": "vcrr-0462",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 129.4335,
+      "audioFileName": "VCRR - Talk 37.mp3"
+    },
+    {
+      "id": "vcrr-0463",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 12.528,
+      "audioFileName": "VCRR - DJ intro 30.mp3"
+    },
+    {
+      "id": "vcrr-0464",
+      "title": "Dance With Me",
+      "artist": "A Boogie Wit da Hoodie feat. elkan",
+      "type": "music",
+      "duration": 138.6335,
+      "audioFileName": "VCRR - A Boogie Wit da Hoodie feat. elkan - Dance With Me.mp3"
+    },
+    {
+      "id": "vcrr-0465",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 3.672,
+      "audioFileName": "VCRR - DJ outro 12.mp3"
+    },
+    {
+      "id": "vcrr-0466",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 125.6935,
+      "audioFileName": "VCRR - Talk 38.mp3"
+    },
+    {
+      "id": "vcrr-0467",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 12.36,
+      "audioFileName": "VCRR - DJ intro 31.mp3"
+    },
+    {
+      "id": "vcrr-0468",
+      "title": "Im A Monster",
+      "artist": "Atljacob",
+      "type": "music",
+      "duration": 129.6535,
+      "audioFileName": "VCRR - Atljacob - Im A Monster.mp3"
+    },
+    {
+      "id": "vcrr-0469",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 96.7935,
+      "audioFileName": "VCRR - Talk 39.mp3"
+    },
+    {
+      "id": "vcrr-0470",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.7735,
+      "audioFileName": "VCRR - Jingle 28 (1).mp3"
+    },
+    {
+      "id": "vcrr-0471",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 16.2,
+      "audioFileName": "VCRR - DJ intro 32.mp3"
+    },
+    {
+      "id": "vcrr-0472",
+      "title": "Boss Shit",
+      "artist": "Atljacob, Bigbossvette, Rushdee",
+      "type": "music",
+      "duration": 136.2535,
+      "audioFileName": "VCRR - Atljacob, Bigbossvette, Rushdee - Boss Shit.mp3"
+    },
+    {
+      "id": "vcrr-0473",
+      "title": "Advertisement",
+      "artist": "Vice City Rap Radio",
+      "type": "advertisement",
+      "duration": 31.8935,
+      "audioFileName": "VCRR - Advert 211.mp3"
+    },
+    {
+      "id": "vcrr-0474",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 12.432,
+      "audioFileName": "VCRR - DJ intro 33.mp3"
+    },
+    {
+      "id": "vcrr-0475",
+      "title": "Friend Do Remix",
+      "artist": "Bellygangkushington, Ykniece",
+      "type": "music",
+      "duration": 163.3735,
+      "audioFileName": "VCRR - Bellygangkushington, Ykniece - Friend Do Remix.mp3"
+    },
+    {
+      "id": "vcrr-0476",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 9.528,
+      "audioFileName": "VCRR - DJ outro 13.mp3"
+    },
+    {
+      "id": "vcrr-0477",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 6.48,
+      "audioFileName": "VCRR - Show link 1.mp3"
+    },
+    {
+      "id": "vcrr-0478",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 11.784,
+      "audioFileName": "VCRR - DJ intro 34.mp3"
+    },
+    {
+      "id": "vcrr-0479",
+      "title": "Left Wrist",
+      "artist": "Bossmandlow",
+      "type": "music",
+      "duration": 101.1735,
+      "audioFileName": "VCRR - Bossmandlow - Left Wrist.mp3"
+    },
+    {
+      "id": "vcrr-0480",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "VCRR - Show link 2.mp3"
+    },
+    {
+      "id": "vcrr-0481",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 7.128,
+      "audioFileName": "VCRR - DJ intro 35.mp3"
+    },
+    {
+      "id": "vcrr-0482",
+      "title": "Mr Pot Scraper",
+      "artist": "Bossmandlow",
+      "type": "music",
+      "duration": 127.2935,
+      "audioFileName": "VCRR - Bossmandlow - Mr Pot Scraper.mp3"
+    },
+    {
+      "id": "vcrr-0483",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 2.856,
+      "audioFileName": "VCRR - Show link 3.mp3"
+    },
+    {
+      "id": "vcrr-0484",
+      "title": "Vice City Rap Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.7135,
+      "audioFileName": "VCRR - Jingle 29 (1).mp3"
+    },
+    {
+      "id": "vcrr-0485",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 5.64,
+      "audioFileName": "VCRR - DJ intro 37.mp3"
+    },
+    {
+      "id": "vcrr-0486",
+      "title": "Shake Dat Ass",
+      "artist": "Bossmandlow",
+      "type": "music",
+      "duration": 186.8135,
+      "audioFileName": "VCRR - Bossmandlow - Shake Dat Ass.mp3"
+    },
+    {
+      "id": "vcrr-0487",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 5.016,
+      "audioFileName": "VCRR - DJ outro 14.mp3"
+    },
+    {
+      "id": "vcrr-0488",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 7.56,
+      "audioFileName": "VCRR - Show link 4.mp3"
+    },
+    {
+      "id": "vcrr-0489",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 9.888,
+      "audioFileName": "VCRR - DJ intro 38.mp3"
+    },
+    {
+      "id": "vcrr-0490",
+      "title": "Go Go Go",
+      "artist": "Bunnab",
+      "type": "music",
+      "duration": 142.6335,
+      "audioFileName": "VCRR - Bunnab - Go Go Go.mp3"
+    },
+    {
+      "id": "vcrr-0491",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 6.48,
+      "audioFileName": "VCRR - Show link 5.mp3"
+    },
+    {
+      "id": "vcrr-0492",
+      "title": "DJ Segment",
+      "artist": "Vice City Rap Radio",
+      "type": "dj",
+      "duration": 12.72,
+      "audioFileName": "VCRR - DJ intro 39.mp3"
+    },
+    {
+      "id": "vcrr-0493",
+      "title": "Dont Chart",
+      "artist": "Cardib",
+      "type": "music",
+      "duration": 161.4535,
+      "audioFileName": "VCRR - Cardib - Dont Chart.mp3"
+    }
+  ]
+}

@@ -1,0 +1,2014 @@
+{
+  "stationID": "emotion983",
+  "revision": 2,
+  "segments": [
+    {
+      "id": "emotion983-0001",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.592,
+      "audioFileName": "Emotion983 - Jingle 1.mp3"
+    },
+    {
+      "id": "emotion983-0002",
+      "title": "Drive",
+      "artist": "Thecars",
+      "type": "dj",
+      "duration": 10.656,
+      "audioFileName": "Emotion983 - DJ intro - Drive (1).mp3"
+    },
+    {
+      "id": "emotion983-0004",
+      "title": "Drive",
+      "artist": "Thecars",
+      "type": "music",
+      "duration": 228.072,
+      "audioFileName": "Emotion983 - Thecars - Drive.mp3"
+    },
+    {
+      "id": "emotion983-0005",
+      "title": "Drive",
+      "artist": "Thecars",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "Emotion983 - DJ outro - Drive (1).mp3"
+    },
+    {
+      "id": "emotion983-0006",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 18.288,
+      "audioFileName": "Emotion983 - Jingle 2.mp3"
+    },
+    {
+      "id": "emotion983-0008",
+      "title": "News Update",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 4.752,
+      "audioFileName": "Emotion983 - DJ - over to the adverts 1.mp3"
+    },
+    {
+      "id": "emotion983-0007",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 56.832,
+      "audioFileName": "Emotion983 - Advert 007.mp3"
+    },
+    {
+      "id": "emotion983-0009",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 10.272,
+      "audioFileName": "Emotion983 - DJ intro 1.mp3"
+    },
+    {
+      "id": "emotion983-0010",
+      "title": "Music Bed",
+      "artist": "Emotion 98.3",
+      "type": "other",
+      "duration": 76.32,
+      "audioFileName": "Emotion983 - Music bed 1.mp3"
+    },
+    {
+      "id": "emotion983-0011",
+      "title": "Love Bites",
+      "artist": "Defleppard",
+      "type": "dj",
+      "duration": 4.032,
+      "audioFileName": "Emotion983 - DJ intro - Love Bites (1).mp3"
+    },
+    {
+      "id": "emotion983-0012",
+      "title": "Love Bites",
+      "artist": "Defleppard",
+      "type": "music",
+      "duration": 304.392,
+      "audioFileName": "Emotion983 - Defleppard - Love Bites.mp3"
+    },
+    {
+      "id": "emotion983-0013",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 17.472,
+      "audioFileName": "Emotion983 - Jingle 3.mp3"
+    },
+    {
+      "id": "emotion983-0014",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 33.312,
+      "audioFileName": "Emotion983 - Advert 008.mp3"
+    },
+    {
+      "id": "emotion983-0003",
+      "title": "Drive",
+      "artist": "Thecars",
+      "type": "dj",
+      "duration": 8.424,
+      "audioFileName": "Emotion983 - DJ intro - Drive (2).mp3"
+    },
+    {
+      "id": "emotion983-0004-intro-variant-2",
+      "title": "Drive",
+      "artist": "Thecars",
+      "type": "music",
+      "duration": 228.072,
+      "audioFileName": "Emotion983 - Thecars - Drive.mp3"
+    },
+    {
+      "id": "emotion983-0016",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 10.08,
+      "audioFileName": "Emotion983 - DJ intro 2.mp3"
+    },
+    {
+      "id": "emotion983-0017",
+      "title": "Music Bed",
+      "artist": "Emotion 98.3",
+      "type": "other",
+      "duration": 109.176,
+      "audioFileName": "Emotion983 - Music bed 2.mp3"
+    },
+    {
+      "id": "emotion983-0018",
+      "title": "When Youre In Love",
+      "artist": "Drhook",
+      "type": "dj",
+      "duration": 13.776,
+      "audioFileName": "Emotion983 - DJ intro - When Youre In Love (1).mp3"
+    },
+    {
+      "id": "emotion983-0019",
+      "title": "When Youre In Love",
+      "artist": "Drhook",
+      "type": "music",
+      "duration": 160.104,
+      "audioFileName": "Emotion983 - Drhook - When Youre In Love.mp3"
+    },
+    {
+      "id": "emotion983-0020",
+      "title": "When Youre In Love",
+      "artist": "Drhook",
+      "type": "dj",
+      "duration": 7.704,
+      "audioFileName": "Emotion983 - DJ outro - When Youre In Love (1).mp3"
+    },
+    {
+      "id": "emotion983-0021",
+      "title": "When Youre In Love",
+      "artist": "Drhook",
+      "type": "dj",
+      "duration": 7.752,
+      "audioFileName": "Emotion983 - DJ outro - When Youre In Love (2).mp3"
+    },
+    {
+      "id": "emotion983-0022",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 20.592,
+      "audioFileName": "Emotion983 - Jingle 4.mp3"
+    },
+    {
+      "id": "emotion983-0023",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 40.752,
+      "audioFileName": "Emotion983 - Advert 017.mp3"
+    },
+    {
+      "id": "emotion983-0025",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 10.2,
+      "audioFileName": "Emotion983 - DJ intro 3.mp3"
+    },
+    {
+      "id": "emotion983-0026",
+      "title": "Stranger In My House",
+      "artist": "Ronniemilsap",
+      "type": "music",
+      "duration": 237.12,
+      "audioFileName": "Emotion983 - Ronniemilsap - Stranger In My House.mp3"
+    },
+    {
+      "id": "emotion983-0027",
+      "title": "Stranger In My House",
+      "artist": "Ronniemilsap",
+      "type": "dj",
+      "duration": 5.112,
+      "audioFileName": "Emotion983 - DJ outro - Stranger In My House (1).mp3"
+    },
+    {
+      "id": "emotion983-0028",
+      "title": "Music Bed",
+      "artist": "Emotion 98.3",
+      "type": "other",
+      "duration": 23.496,
+      "audioFileName": "Emotion983 - Music bed 3.mp3"
+    },
+    {
+      "id": "emotion983-0029",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.008,
+      "audioFileName": "Emotion983 - Jingle 5.mp3"
+    },
+    {
+      "id": "emotion983-0030",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 41.664,
+      "audioFileName": "Emotion983 - Advert 018.mp3"
+    },
+    {
+      "id": "emotion983-0032",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 12.576,
+      "audioFileName": "Emotion983 - DJ intro 4.mp3"
+    },
+    {
+      "id": "emotion983-0033",
+      "title": "Fool",
+      "artist": "Chrisrea",
+      "type": "dj",
+      "duration": 4.104,
+      "audioFileName": "Emotion983 - DJ intro - Fool (1).mp3"
+    },
+    {
+      "id": "emotion983-0034",
+      "title": "Fool",
+      "artist": "Chrisrea",
+      "type": "music",
+      "duration": 271.344,
+      "audioFileName": "Emotion983 - Chrisrea - Fool.mp3"
+    },
+    {
+      "id": "emotion983-0035",
+      "title": "Fool",
+      "artist": "Chrisrea",
+      "type": "dj",
+      "duration": 4.416,
+      "audioFileName": "Emotion983 - DJ outro - Fool (1).mp3"
+    },
+    {
+      "id": "emotion983-0036",
+      "title": "Music Bed",
+      "artist": "Emotion 98.3",
+      "type": "other",
+      "duration": 109.176,
+      "audioFileName": "Emotion983 - Music bed 4.mp3"
+    },
+    {
+      "id": "emotion983-0037",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.08,
+      "audioFileName": "Emotion983 - Jingle 6.mp3"
+    },
+    {
+      "id": "emotion983-0038",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 42.36,
+      "audioFileName": "Emotion983 - Advert 027.mp3"
+    },
+    {
+      "id": "emotion983-0040",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 14.76,
+      "audioFileName": "Emotion983 - DJ intro 9.mp3"
+    },
+    {
+      "id": "emotion983-0041",
+      "title": "Dream Weaver",
+      "artist": "Garywright",
+      "type": "dj",
+      "duration": 5.784,
+      "audioFileName": "Emotion983 - DJ intro - Dream Weaver (1).mp3"
+    },
+    {
+      "id": "emotion983-0042",
+      "title": "Dream Weaver",
+      "artist": "Garywright",
+      "type": "music",
+      "duration": 195.72,
+      "audioFileName": "Emotion983 - Garywright - Dream Weaver.mp3"
+    },
+    {
+      "id": "emotion983-0043",
+      "title": "Dream Weaver",
+      "artist": "Garywright",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "Emotion983 - DJ outro - Dream Weaver (1).mp3"
+    },
+    {
+      "id": "emotion983-0044",
+      "title": "Music Bed",
+      "artist": "Emotion 98.3",
+      "type": "other",
+      "duration": 166.44,
+      "audioFileName": "Emotion983 - Music bed 5.mp3"
+    },
+    {
+      "id": "emotion983-0045",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.696,
+      "audioFileName": "Emotion983 - Jingle 7.mp3"
+    },
+    {
+      "id": "emotion983-0015",
+      "title": "News Update",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 10.8,
+      "audioFileName": "Emotion983 - DJ - over to the adverts 3.mp3"
+    },
+    {
+      "id": "emotion983-0046",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 46.416,
+      "audioFileName": "Emotion983 - Advert 030.mp3"
+    },
+    {
+      "id": "emotion983-0048",
+      "title": "Devil Woman",
+      "artist": "Cliffrichard",
+      "type": "music",
+      "duration": 207.024,
+      "audioFileName": "Emotion983 - Cliffrichard - Devil Woman.mp3"
+    },
+    {
+      "id": "emotion983-0049",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 11.88,
+      "audioFileName": "Emotion983 - DJ intro 12.mp3"
+    },
+    {
+      "id": "emotion983-0050",
+      "title": "Music Bed",
+      "artist": "Emotion 98.3",
+      "type": "other",
+      "duration": 35.784,
+      "audioFileName": "Emotion983 - Music bed 6.mp3"
+    },
+    {
+      "id": "emotion983-0051",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.032,
+      "audioFileName": "Emotion983 - Jingle 8.mp3"
+    },
+    {
+      "id": "emotion983-0052",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 54.912,
+      "audioFileName": "Emotion983 - Advert 031.mp3"
+    },
+    {
+      "id": "emotion983-0054",
+      "title": "Trouble",
+      "artist": "Lindseybuckingham",
+      "type": "dj",
+      "duration": 7.032,
+      "audioFileName": "Emotion983 - DJ intro - Trouble (1).mp3"
+    },
+    {
+      "id": "emotion983-0055",
+      "title": "Trouble",
+      "artist": "Lindseybuckingham",
+      "type": "music",
+      "duration": 212.184,
+      "audioFileName": "Emotion983 - Lindseybuckingham - Trouble.mp3"
+    },
+    {
+      "id": "emotion983-0056",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 7.68,
+      "audioFileName": "Emotion983 - DJ intro 13.mp3"
+    },
+    {
+      "id": "emotion983-0057",
+      "title": "Music Bed",
+      "artist": "Emotion 98.3",
+      "type": "other",
+      "duration": 57.24,
+      "audioFileName": "Emotion983 - Music bed 7.mp3"
+    },
+    {
+      "id": "emotion983-0058",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.24,
+      "audioFileName": "Emotion983 - Jingle 9.mp3"
+    },
+    {
+      "id": "emotion983-0059",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 69.48,
+      "audioFileName": "Emotion983 - Advert 041.mp3"
+    },
+    {
+      "id": "emotion983-0061",
+      "title": "The Flame",
+      "artist": "Cheaptrick",
+      "type": "dj",
+      "duration": 5.928,
+      "audioFileName": "Emotion983 - DJ intro - The Flame (1).mp3"
+    },
+    {
+      "id": "emotion983-0062",
+      "title": "The Flame",
+      "artist": "Cheaptrick",
+      "type": "music",
+      "duration": 315.432,
+      "audioFileName": "Emotion983 - Cheaptrick - The Flame.mp3"
+    },
+    {
+      "id": "emotion983-0063",
+      "title": "The Flame",
+      "artist": "Cheaptrick",
+      "type": "dj",
+      "duration": 4.872,
+      "audioFileName": "Emotion983 - DJ outro - The Flame (1).mp3"
+    },
+    {
+      "id": "emotion983-0064",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 11.4,
+      "audioFileName": "Emotion983 - DJ intro 14.mp3"
+    },
+    {
+      "id": "emotion983-0065",
+      "title": "Music Bed",
+      "artist": "Emotion 98.3",
+      "type": "other",
+      "duration": 67.272,
+      "audioFileName": "Emotion983 - Music bed 8.mp3"
+    },
+    {
+      "id": "emotion983-0066",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.136,
+      "audioFileName": "Emotion983 - Jingle 10.mp3"
+    },
+    {
+      "id": "emotion983-0067",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 38.424,
+      "audioFileName": "Emotion983 - Advert 046.mp3"
+    },
+    {
+      "id": "emotion983-0068",
+      "title": "Captain Of Her Heart",
+      "artist": "Double",
+      "type": "dj",
+      "duration": 3.072,
+      "audioFileName": "Emotion983 - DJ intro - Captain Of Her Heart (1).mp3"
+    },
+    {
+      "id": "emotion983-0069",
+      "title": "Captain Of Her Heart",
+      "artist": "Double",
+      "type": "music",
+      "duration": 260.88,
+      "audioFileName": "Emotion983 - Double - Captain Of Her Heart.mp3"
+    },
+    {
+      "id": "emotion983-0070",
+      "title": "Captain Of Her Heart",
+      "artist": "Double",
+      "type": "dj",
+      "duration": 3.624,
+      "audioFileName": "Emotion983 - DJ outro - Captain Of Her Heart (1).mp3"
+    },
+    {
+      "id": "emotion983-0072",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 13.392,
+      "audioFileName": "Emotion983 - DJ intro 16.mp3"
+    },
+    {
+      "id": "emotion983-0073",
+      "title": "Music Bed",
+      "artist": "Emotion 98.3",
+      "type": "other",
+      "duration": 60.072,
+      "audioFileName": "Emotion983 - Music bed 9.mp3"
+    },
+    {
+      "id": "emotion983-0074",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.32,
+      "audioFileName": "Emotion983 - Jingle 11.mp3"
+    },
+    {
+      "id": "emotion983-0075",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 47.256,
+      "audioFileName": "Emotion983 - Advert 049.mp3"
+    },
+    {
+      "id": "emotion983-0076",
+      "title": "On My Own",
+      "artist": "Pattilabelle, Michaelmcdonald",
+      "type": "music",
+      "duration": 273.888,
+      "audioFileName": "Emotion983 - Pattilabelle, Michaelmcdonald - On My Own.mp3"
+    },
+    {
+      "id": "emotion983-0077",
+      "title": "On My Own",
+      "artist": "Pattilabelle, Michaelmcdonald",
+      "type": "dj",
+      "duration": 3.504,
+      "audioFileName": "Emotion983 - DJ outro - On My Own (1).mp3"
+    },
+    {
+      "id": "emotion983-0079",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 8.688,
+      "audioFileName": "Emotion983 - DJ intro 17.mp3"
+    },
+    {
+      "id": "emotion983-0080",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 17.592,
+      "audioFileName": "Emotion983 - Jingle 12.mp3"
+    },
+    {
+      "id": "emotion983-0081",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 55.248,
+      "audioFileName": "Emotion983 - Advert 058.mp3"
+    },
+    {
+      "id": "emotion983-0082",
+      "title": "No Regrets",
+      "artist": "Thewalkerbrothers",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "Emotion983 - DJ intro - No Regrets (1).mp3"
+    },
+    {
+      "id": "emotion983-0083",
+      "title": "No Regrets",
+      "artist": "Thewalkerbrothers",
+      "type": "music",
+      "duration": 327.72,
+      "audioFileName": "Emotion983 - Thewalkerbrothers - No Regrets.mp3"
+    },
+    {
+      "id": "emotion983-0084",
+      "title": "No Regrets",
+      "artist": "Thewalkerbrothers",
+      "type": "dj",
+      "duration": 3.72,
+      "audioFileName": "Emotion983 - DJ outro - No Regrets (1).mp3"
+    },
+    {
+      "id": "emotion983-0086",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 12.24,
+      "audioFileName": "Emotion983 - DJ intro 18.mp3"
+    },
+    {
+      "id": "emotion983-0087",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.776,
+      "audioFileName": "Emotion983 - Jingle 13.mp3"
+    },
+    {
+      "id": "emotion983-0024",
+      "title": "News Update",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 7.08,
+      "audioFileName": "Emotion983 - DJ - over to the adverts 4.mp3"
+    },
+    {
+      "id": "emotion983-0088",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 42.792,
+      "audioFileName": "Emotion983 - Advert 065.mp3"
+    },
+    {
+      "id": "emotion983-0090",
+      "title": "All Out Of Love",
+      "artist": "Airsupply",
+      "type": "dj",
+      "duration": 5.784,
+      "audioFileName": "Emotion983 - DJ intro - All Out Of Love (1).mp3"
+    },
+    {
+      "id": "emotion983-0091",
+      "title": "All Out Of Love",
+      "artist": "Airsupply",
+      "type": "music",
+      "duration": 232.872,
+      "audioFileName": "Emotion983 - Airsupply - All Out Of Love.mp3"
+    },
+    {
+      "id": "emotion983-0092",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 8.136,
+      "audioFileName": "Emotion983 - DJ intro 19.mp3"
+    },
+    {
+      "id": "emotion983-0093",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.336,
+      "audioFileName": "Emotion983 - Jingle 14.mp3"
+    },
+    {
+      "id": "emotion983-0094",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 37.392,
+      "audioFileName": "Emotion983 - Advert 073.mp3"
+    },
+    {
+      "id": "emotion983-0095",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 9.768,
+      "audioFileName": "Emotion983 - DJ line 144.mp3"
+    },
+    {
+      "id": "emotion983-0096",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 12.6,
+      "audioFileName": "Emotion983 - DJ intro 20.mp3"
+    },
+    {
+      "id": "emotion983-0097",
+      "title": "In The Air Tonight",
+      "artist": "Philcollins, Genesis",
+      "type": "dj",
+      "duration": 6.144,
+      "audioFileName": "Emotion983 - DJ intro - In The Air Tonight (3).mp3"
+    },
+    {
+      "id": "emotion983-0098",
+      "title": "In The Air Tonight",
+      "artist": "Philcollins, Genesis",
+      "type": "music",
+      "duration": 280.104,
+      "audioFileName": "Emotion983 - Philcollins, Genesis - In The Air Tonight.mp3"
+    },
+    {
+      "id": "emotion983-0099",
+      "title": "In The Air Tonight",
+      "artist": "Philcollins, Genesis",
+      "type": "dj",
+      "duration": 2.952,
+      "audioFileName": "Emotion983 - DJ outro - In The Air Tonight (1).mp3"
+    },
+    {
+      "id": "emotion983-0100",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.552,
+      "audioFileName": "Emotion983 - Jingle 15.mp3"
+    },
+    {
+      "id": "emotion983-0101",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 44.04,
+      "audioFileName": "Emotion983 - Advert 078.mp3"
+    },
+    {
+      "id": "emotion983-0102",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 11.016,
+      "audioFileName": "Emotion983 - DJ line 146.mp3"
+    },
+    {
+      "id": "emotion983-0103",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 12.096,
+      "audioFileName": "Emotion983 - DJ intro 24.mp3"
+    },
+    {
+      "id": "emotion983-0104",
+      "title": "Coming Around Again",
+      "artist": "Carlysimon",
+      "type": "dj",
+      "duration": 5.832,
+      "audioFileName": "Emotion983 - DJ intro - Coming Around Again (1).mp3"
+    },
+    {
+      "id": "emotion983-0105",
+      "title": "Coming Around Again",
+      "artist": "Carlysimon",
+      "type": "music",
+      "duration": 207.6,
+      "audioFileName": "Emotion983 - Carlysimon - Coming Around Again.mp3"
+    },
+    {
+      "id": "emotion983-0106",
+      "title": "Coming Around Again",
+      "artist": "Carlysimon",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "Emotion983 - DJ outro - Coming Around Again (1).mp3"
+    },
+    {
+      "id": "emotion983-0107",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.52,
+      "audioFileName": "Emotion983 - Jingle 16.mp3"
+    },
+    {
+      "id": "emotion983-0108",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 54.504,
+      "audioFileName": "Emotion983 - Advert 082.mp3"
+    },
+    {
+      "id": "emotion983-0109",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 7.056,
+      "audioFileName": "Emotion983 - DJ line 149.mp3"
+    },
+    {
+      "id": "emotion983-0110",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 7.056,
+      "audioFileName": "Emotion983 - DJ outro 1.mp3"
+    },
+    {
+      "id": "emotion983-0111",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.84,
+      "audioFileName": "Emotion983 - Jingle 17.mp3"
+    },
+    {
+      "id": "emotion983-0112",
+      "title": "But I Think Its A Dream",
+      "artist": "Captainandtennille",
+      "type": "dj",
+      "duration": 6.936,
+      "audioFileName": "Emotion983 - DJ intro - But I Think Its A Dream (1).mp3"
+    },
+    {
+      "id": "emotion983-0113",
+      "title": "But I Think Its A Dream",
+      "artist": "Captainandtennille",
+      "type": "music",
+      "duration": 243.24,
+      "audioFileName": "Emotion983 - Captainandtennille - But I Think Its A Dream.mp3"
+    },
+    {
+      "id": "emotion983-0114",
+      "title": "But I Think Its A Dream",
+      "artist": "Captainandtennille",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "Emotion983 - DJ outro - But I Think Its A Dream (1).mp3"
+    },
+    {
+      "id": "emotion983-0115",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 28.08,
+      "audioFileName": "Emotion983 - Advert 086.mp3"
+    },
+    {
+      "id": "emotion983-0116",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 6.984,
+      "audioFileName": "Emotion983 - DJ line 150.mp3"
+    },
+    {
+      "id": "emotion983-0117",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 10.68,
+      "audioFileName": "Emotion983 - DJ outro 2.mp3"
+    },
+    {
+      "id": "emotion983-0118",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.16,
+      "audioFileName": "Emotion983 - Jingle 18.mp3"
+    },
+    {
+      "id": "emotion983-0119",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 33.96,
+      "audioFileName": "Emotion983 - Advert 088.mp3"
+    },
+    {
+      "id": "emotion983-0120",
+      "title": "The Way It Is",
+      "artist": "Brucehornsbyandtherange",
+      "type": "dj",
+      "duration": 7.632,
+      "audioFileName": "Emotion983 - DJ intro - The Way It Is (1).mp3"
+    },
+    {
+      "id": "emotion983-0121",
+      "title": "The Way It Is",
+      "artist": "Brucehornsbyandtherange",
+      "type": "music",
+      "duration": 241.008,
+      "audioFileName": "Emotion983 - Brucehornsbyandtherange - The Way It Is.mp3"
+    },
+    {
+      "id": "emotion983-0122",
+      "title": "The Way It Is",
+      "artist": "Brucehornsbyandtherange",
+      "type": "dj",
+      "duration": 5.64,
+      "audioFileName": "Emotion983 - DJ outro - The Way It Is (1).mp3"
+    },
+    {
+      "id": "emotion983-0123",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 7.008,
+      "audioFileName": "Emotion983 - DJ line 151.mp3"
+    },
+    {
+      "id": "emotion983-0124",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 8.112,
+      "audioFileName": "Emotion983 - DJ outro 3.mp3"
+    },
+    {
+      "id": "emotion983-0125",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.736,
+      "audioFileName": "Emotion983 - Jingle 19.mp3"
+    },
+    {
+      "id": "emotion983-0031",
+      "title": "News Update",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 6.168,
+      "audioFileName": "Emotion983 - DJ - over to the adverts 5.mp3"
+    },
+    {
+      "id": "emotion983-0126",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 36.888,
+      "audioFileName": "Emotion983 - Advert 090.mp3"
+    },
+    {
+      "id": "emotion983-0127",
+      "title": "How Long",
+      "artist": "Ace",
+      "type": "dj",
+      "duration": 4.896,
+      "audioFileName": "Emotion983 - DJ intro - How Long (1).mp3"
+    },
+    {
+      "id": "emotion983-0128",
+      "title": "How Long",
+      "artist": "Ace",
+      "type": "music",
+      "duration": 184.32,
+      "audioFileName": "Emotion983 - Ace - How Long.mp3"
+    },
+    {
+      "id": "emotion983-0129",
+      "title": "How Long",
+      "artist": "Ace",
+      "type": "dj",
+      "duration": 2.928,
+      "audioFileName": "Emotion983 - DJ outro - How Long (1).mp3"
+    },
+    {
+      "id": "emotion983-0130",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 9.816,
+      "audioFileName": "Emotion983 - DJ line 154.mp3"
+    },
+    {
+      "id": "emotion983-0131",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 8.472,
+      "audioFileName": "Emotion983 - DJ outro 4.mp3"
+    },
+    {
+      "id": "emotion983-0132",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.384,
+      "audioFileName": "Emotion983 - Jingle 20.mp3"
+    },
+    {
+      "id": "emotion983-0133",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 32.592,
+      "audioFileName": "Emotion983 - Advert 091.mp3"
+    },
+    {
+      "id": "emotion983-0134",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 11.328,
+      "audioFileName": "Emotion983 - DJ line 155.mp3"
+    },
+    {
+      "id": "emotion983-0135",
+      "title": "Overnite",
+      "artist": "Scrittipolitti",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "Emotion983 - DJ intro - Overnite (1).mp3"
+    },
+    {
+      "id": "emotion983-0136",
+      "title": "Overnite",
+      "artist": "Scrittipolitti",
+      "type": "music",
+      "duration": 259.296,
+      "audioFileName": "Emotion983 - Scrittipolitti - Overnite.mp3"
+    },
+    {
+      "id": "emotion983-0137",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 11.76,
+      "audioFileName": "Emotion983 - DJ outro 5.mp3"
+    },
+    {
+      "id": "emotion983-0138",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.672,
+      "audioFileName": "Emotion983 - Jingle 21.mp3"
+    },
+    {
+      "id": "emotion983-0139",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 46.08,
+      "audioFileName": "Emotion983 - Advert 093.mp3"
+    },
+    {
+      "id": "emotion983-0140",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 7.56,
+      "audioFileName": "Emotion983 - DJ line 156.mp3"
+    },
+    {
+      "id": "emotion983-0141",
+      "title": "All By Myself",
+      "artist": "Ericcarmen",
+      "type": "music",
+      "duration": 257.928,
+      "audioFileName": "Emotion983 - Ericcarmen - All By Myself.mp3"
+    },
+    {
+      "id": "emotion983-0142",
+      "title": "All By Myself",
+      "artist": "Ericcarmen",
+      "type": "dj",
+      "duration": 4.248,
+      "audioFileName": "Emotion983 - DJ outro - All By Myself (1).mp3"
+    },
+    {
+      "id": "emotion983-0143",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 9.984,
+      "audioFileName": "Emotion983 - DJ outro 6.mp3"
+    },
+    {
+      "id": "emotion983-0144",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.896,
+      "audioFileName": "Emotion983 - Jingle 22.mp3"
+    },
+    {
+      "id": "emotion983-0145",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 33.888,
+      "audioFileName": "Emotion983 - Advert 098.mp3"
+    },
+    {
+      "id": "emotion983-0146",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 10.08,
+      "audioFileName": "Emotion983 - DJ line 157.mp3"
+    },
+    {
+      "id": "emotion983-0147",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 8.616,
+      "audioFileName": "Emotion983 - DJ outro 7.mp3"
+    },
+    {
+      "id": "emotion983-0148",
+      "title": "Against All Odds",
+      "artist": "Philcollins, Genesis",
+      "type": "dj",
+      "duration": 4.32,
+      "audioFileName": "Emotion983 - DJ intro - Against All Odds (1).mp3"
+    },
+    {
+      "id": "emotion983-0149",
+      "title": "Against All Odds",
+      "artist": "Philcollins, Genesis",
+      "type": "music",
+      "duration": 193.08,
+      "audioFileName": "Emotion983 - Philcollins, Genesis - Against All Odds.mp3"
+    },
+    {
+      "id": "emotion983-0150",
+      "title": "Against All Odds",
+      "artist": "Philcollins, Genesis",
+      "type": "dj",
+      "duration": 4.752,
+      "audioFileName": "Emotion983 - DJ outro - Against All Odds (1).mp3"
+    },
+    {
+      "id": "emotion983-0151",
+      "title": "Emotion 98.3",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.496,
+      "audioFileName": "Emotion983 - Jingle 23.mp3"
+    },
+    {
+      "id": "emotion983-0152",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 62.064,
+      "audioFileName": "Emotion983 - Advert 103.mp3"
+    },
+    {
+      "id": "emotion983-0153",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 10.128,
+      "audioFileName": "Emotion983 - DJ line 158.mp3"
+    },
+    {
+      "id": "emotion983-0154",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 8.52,
+      "audioFileName": "Emotion983 - DJ outro 8.mp3"
+    },
+    {
+      "id": "emotion983-0155",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 37.872,
+      "audioFileName": "Emotion983 - Advert 104.mp3"
+    },
+    {
+      "id": "emotion983-0156",
+      "title": "Kiss You All Over",
+      "artist": "Exile",
+      "type": "music",
+      "duration": 204.936,
+      "audioFileName": "Emotion983 - Exile - Kiss You All Over.mp3"
+    },
+    {
+      "id": "emotion983-0157",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 9.552,
+      "audioFileName": "Emotion983 - DJ line 160.mp3"
+    },
+    {
+      "id": "emotion983-0158",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 8.304,
+      "audioFileName": "Emotion983 - DJ outro 9.mp3"
+    },
+    {
+      "id": "emotion983-0039",
+      "title": "News Update",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 7.2,
+      "audioFileName": "Emotion983 - DJ - over to the adverts 6.mp3"
+    },
+    {
+      "id": "emotion983-0159",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 45.6,
+      "audioFileName": "Emotion983 - Advert 111.mp3"
+    },
+    {
+      "id": "emotion983-0160",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 6.84,
+      "audioFileName": "Emotion983 - DJ line 161.mp3"
+    },
+    {
+      "id": "emotion983-0161",
+      "title": "In The Mood",
+      "artist": "Robertplant",
+      "type": "music",
+      "duration": 241.224,
+      "audioFileName": "Emotion983 - Robertplant - In The Mood.mp3"
+    },
+    {
+      "id": "emotion983-0162",
+      "title": "In The Mood",
+      "artist": "Robertplant",
+      "type": "dj",
+      "duration": 3.864,
+      "audioFileName": "Emotion983 - DJ outro - In The Mood (1).mp3"
+    },
+    {
+      "id": "emotion983-0163",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 12.288,
+      "audioFileName": "Emotion983 - DJ outro 12.mp3"
+    },
+    {
+      "id": "emotion983-0164",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 30.192,
+      "audioFileName": "Emotion983 - Advert 118.mp3"
+    },
+    {
+      "id": "emotion983-0165",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 5.568,
+      "audioFileName": "Emotion983 - DJ line 163.mp3"
+    },
+    {
+      "id": "emotion983-0166",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 8.16,
+      "audioFileName": "Emotion983 - DJ outro 14.mp3"
+    },
+    {
+      "id": "emotion983-0167",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 39.0,
+      "audioFileName": "Emotion983 - Advert 120.mp3"
+    },
+    {
+      "id": "emotion983-0168",
+      "title": "Father Figure",
+      "artist": "Georgemichael",
+      "type": "dj",
+      "duration": 6.456,
+      "audioFileName": "Emotion983 - DJ intro - Father Figure (1).mp3"
+    },
+    {
+      "id": "emotion983-0169",
+      "title": "Father Figure",
+      "artist": "Georgemichael",
+      "type": "music",
+      "duration": 328.968,
+      "audioFileName": "Emotion983 - Georgemichael - Father Figure.mp3"
+    },
+    {
+      "id": "emotion983-0170",
+      "title": "Father Figure",
+      "artist": "Georgemichael",
+      "type": "dj",
+      "duration": 3.648,
+      "audioFileName": "Emotion983 - DJ outro - Father Figure (1).mp3"
+    },
+    {
+      "id": "emotion983-0171",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 4.824,
+      "audioFileName": "Emotion983 - DJ line 165.mp3"
+    },
+    {
+      "id": "emotion983-0172",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 7.464,
+      "audioFileName": "Emotion983 - DJ outro 15.mp3"
+    },
+    {
+      "id": "emotion983-0173",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 37.032,
+      "audioFileName": "Emotion983 - Advert 125.mp3"
+    },
+    {
+      "id": "emotion983-0174",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 8.232,
+      "audioFileName": "Emotion983 - DJ line 167.mp3"
+    },
+    {
+      "id": "emotion983-0175",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 7.392,
+      "audioFileName": "Emotion983 - DJ outro 16.mp3"
+    },
+    {
+      "id": "emotion983-0176",
+      "title": "I Guess Thats Why They Call It The Blues",
+      "artist": "Eltonjohn",
+      "type": "dj",
+      "duration": 5.88,
+      "audioFileName": "Emotion983 - DJ intro - I Guess Thats Why They Call It The Blues (1).mp3"
+    },
+    {
+      "id": "emotion983-0177",
+      "title": "I Guess Thats Why They Call It The Blues",
+      "artist": "Eltonjohn",
+      "type": "music",
+      "duration": 277.872,
+      "audioFileName": "Emotion983 - Eltonjohn - I Guess Thats Why They Call It The Blues.mp3"
+    },
+    {
+      "id": "emotion983-0178",
+      "title": "I Guess Thats Why They Call It The Blues",
+      "artist": "Eltonjohn",
+      "type": "dj",
+      "duration": 6.816,
+      "audioFileName": "Emotion983 - DJ outro - I Guess Thats Why They Call It The Blues (1).mp3"
+    },
+    {
+      "id": "emotion983-0179",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 55.56,
+      "audioFileName": "Emotion983 - Advert 126.mp3"
+    },
+    {
+      "id": "emotion983-0180",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 6.072,
+      "audioFileName": "Emotion983 - DJ line 169.mp3"
+    },
+    {
+      "id": "emotion983-0181",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "dj",
+      "duration": 4.704,
+      "audioFileName": "Emotion983 - DJ outro 19.mp3"
+    },
+    {
+      "id": "emotion983-0182",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 27.12,
+      "audioFileName": "Emotion983 - Advert 139.mp3"
+    },
+    {
+      "id": "emotion983-0183",
+      "title": "Tonight Tonight Tonight",
+      "artist": "Genesis, Philcollins",
+      "type": "dj",
+      "duration": 13.92,
+      "audioFileName": "Emotion983 - DJ intro - Tonight Tonight Tonight (1).mp3"
+    },
+    {
+      "id": "emotion983-0184",
+      "title": "Tonight Tonight Tonight",
+      "artist": "Genesis, Philcollins",
+      "type": "music",
+      "duration": 521.064,
+      "audioFileName": "Emotion983 - Genesis, Philcollins - Tonight Tonight Tonight.mp3"
+    },
+    {
+      "id": "emotion983-0185",
+      "title": "Tonight Tonight Tonight",
+      "artist": "Genesis, Philcollins",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "Emotion983 - DJ outro - Tonight Tonight Tonight (1).mp3"
+    },
+    {
+      "id": "emotion983-0186",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 6.84,
+      "audioFileName": "Emotion983 - DJ line 170.mp3"
+    },
+    {
+      "id": "emotion983-0047",
+      "title": "News Update",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 7.704,
+      "audioFileName": "Emotion983 - DJ - over to the adverts 7.mp3"
+    },
+    {
+      "id": "emotion983-0187",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 52.44,
+      "audioFileName": "Emotion983 - Advert 146.mp3"
+    },
+    {
+      "id": "emotion983-0188",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 6.216,
+      "audioFileName": "Emotion983 - DJ line 171.mp3"
+    },
+    {
+      "id": "emotion983-0189",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 56.304,
+      "audioFileName": "Emotion983 - Advert 149.mp3"
+    },
+    {
+      "id": "emotion983-0190",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 4.872,
+      "audioFileName": "Emotion983 - DJ line 173.mp3"
+    },
+    {
+      "id": "emotion983-0234",
+      "title": "It Keeps You Running",
+      "artist": "Thedoobiebrothers",
+      "type": "dj",
+      "duration": 7.224,
+      "audioFileName": "Emotion983 - DJ intro - It Keeps You Running (2).mp3"
+    },
+    {
+      "id": "emotion983-0235-intro-variant-2",
+      "title": "It Keeps You Running",
+      "artist": "Thedoobiebrothers",
+      "type": "music",
+      "duration": 235.944,
+      "audioFileName": "Emotion983 - Thedoobiebrothers - It Keeps You Running.mp3"
+    },
+    {
+      "id": "emotion983-0191",
+      "title": "Listen To Your Heart",
+      "artist": "Roxette",
+      "type": "dj",
+      "duration": 5.976,
+      "audioFileName": "Emotion983 - DJ intro - Listen To Your Heart (1).mp3"
+    },
+    {
+      "id": "emotion983-0192",
+      "title": "Listen To Your Heart",
+      "artist": "Roxette",
+      "type": "music",
+      "duration": 305.52,
+      "audioFileName": "Emotion983 - Roxette - Listen To Your Heart.mp3"
+    },
+    {
+      "id": "emotion983-0193",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 47.016,
+      "audioFileName": "Emotion983 - Advert 153.mp3"
+    },
+    {
+      "id": "emotion983-0194",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 4.56,
+      "audioFileName": "Emotion983 - DJ line 174.mp3"
+    },
+    {
+      "id": "emotion983-0195",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 38.904,
+      "audioFileName": "Emotion983 - Advert 163.mp3"
+    },
+    {
+      "id": "emotion983-0196",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 6.048,
+      "audioFileName": "Emotion983 - DJ line 175.mp3"
+    },
+    {
+      "id": "emotion983-0197",
+      "title": "Alone",
+      "artist": "Heart",
+      "type": "dj",
+      "duration": 3.84,
+      "audioFileName": "Emotion983 - DJ intro - Alone (1).mp3"
+    },
+    {
+      "id": "emotion983-0198",
+      "title": "Alone",
+      "artist": "Heart",
+      "type": "music",
+      "duration": 210.528,
+      "audioFileName": "Emotion983 - Heart - Alone.mp3"
+    },
+    {
+      "id": "emotion983-0199",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 38.352,
+      "audioFileName": "Emotion983 - Advert 166.mp3"
+    },
+    {
+      "id": "emotion983-0200",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 8.424,
+      "audioFileName": "Emotion983 - DJ line 176.mp3"
+    },
+    {
+      "id": "emotion983-0201",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 20.784,
+      "audioFileName": "Emotion983 - Advert 172.mp3"
+    },
+    {
+      "id": "emotion983-0202",
+      "title": "DJ Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 5.76,
+      "audioFileName": "Emotion983 - DJ line 177.mp3"
+    },
+    {
+      "id": "emotion983-0053",
+      "title": "News Update",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 6.48,
+      "audioFileName": "Emotion983 - DJ - over to the adverts 8.mp3"
+    },
+    {
+      "id": "emotion983-0203",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 51.144,
+      "audioFileName": "Emotion983 - Advert 173.mp3"
+    },
+    {
+      "id": "emotion983-0204",
+      "title": "Stop Draggin My Heart",
+      "artist": "Stevienicks, Tompetty, Theheartbreakers, Fleetwoodmac",
+      "type": "dj",
+      "duration": 7.416,
+      "audioFileName": "Emotion983 - DJ intro - Stop Draggin My Heart (1).mp3"
+    },
+    {
+      "id": "emotion983-0205",
+      "title": "Stop Draggin My Heart",
+      "artist": "Stevienicks, Tompetty, Theheartbreakers, Fleetwoodmac",
+      "type": "music",
+      "duration": 226.56,
+      "audioFileName": "Emotion983 - Stevienicks, Tompetty, Theheartbreakers, Fleetwoodmac - Stop Draggin My Heart.mp3"
+    },
+    {
+      "id": "emotion983-0206",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 19.56,
+      "audioFileName": "Emotion983 - DJ talk 1.mp3"
+    },
+    {
+      "id": "emotion983-0207",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 32.16,
+      "audioFileName": "Emotion983 - Advert 193.mp3"
+    },
+    {
+      "id": "emotion983-0208",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 32.232,
+      "audioFileName": "Emotion983 - DJ talk 2.mp3"
+    },
+    {
+      "id": "emotion983-0209",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 45.936,
+      "audioFileName": "Emotion983 - Advert 200.mp3"
+    },
+    {
+      "id": "emotion983-0210",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 17.76,
+      "audioFileName": "Emotion983 - DJ talk 3.mp3"
+    },
+    {
+      "id": "emotion983-0211",
+      "title": "Baby I Love Your Way",
+      "artist": "Willtopower",
+      "type": "dj",
+      "duration": 4.752,
+      "audioFileName": "Emotion983 - DJ intro - Baby I Love Your Way (1).mp3"
+    },
+    {
+      "id": "emotion983-0212",
+      "title": "Baby I Love Your Way",
+      "artist": "Willtopower",
+      "type": "music",
+      "duration": 236.88,
+      "audioFileName": "Emotion983 - Willtopower - Baby I Love Your Way.mp3"
+    },
+    {
+      "id": "emotion983-0213",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 35.976,
+      "audioFileName": "Emotion983 - Advert 205.mp3"
+    },
+    {
+      "id": "emotion983-0214",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 26.592,
+      "audioFileName": "Emotion983 - DJ talk 4.mp3"
+    },
+    {
+      "id": "emotion983-0215",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 28.776,
+      "audioFileName": "Emotion983 - Advert 206.mp3"
+    },
+    {
+      "id": "emotion983-0216",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 18.672,
+      "audioFileName": "Emotion983 - DJ talk 5.mp3"
+    },
+    {
+      "id": "emotion983-0217",
+      "title": "Voices",
+      "artist": "Russballard",
+      "type": "dj",
+      "duration": 4.248,
+      "audioFileName": "Emotion983 - DJ intro - Voices (1).mp3"
+    },
+    {
+      "id": "emotion983-0218",
+      "title": "Voices",
+      "artist": "Russballard",
+      "type": "music",
+      "duration": 296.448,
+      "audioFileName": "Emotion983 - Russballard - Voices.mp3"
+    },
+    {
+      "id": "emotion983-0219",
+      "title": "Voices",
+      "artist": "Russballard",
+      "type": "dj",
+      "duration": 4.488,
+      "audioFileName": "Emotion983 - DJ outro - Voices (1).mp3"
+    },
+    {
+      "id": "emotion983-0220",
+      "title": "Advertisement",
+      "artist": "Emotion 98.3",
+      "type": "advertisement",
+      "duration": 38.544,
+      "audioFileName": "Emotion983 - Advert 209.mp3"
+    },
+    {
+      "id": "emotion983-0221",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 23.136,
+      "audioFileName": "Emotion983 - DJ talk 6.mp3"
+    },
+    {
+      "id": "emotion983-0222",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 36.312,
+      "audioFileName": "Emotion983 - DJ talk 7.mp3"
+    },
+    {
+      "id": "emotion983-0223",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 23.088,
+      "audioFileName": "Emotion983 - DJ talk 8.mp3"
+    },
+    {
+      "id": "emotion983-0224",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 23.64,
+      "audioFileName": "Emotion983 - DJ talk 9.mp3"
+    },
+    {
+      "id": "emotion983-0225",
+      "title": "Hard To Say Im Sorry",
+      "artist": "Chicago",
+      "type": "dj",
+      "duration": 16.464,
+      "audioFileName": "Emotion983 - DJ intro - Hard To Say Im Sorry (1).mp3"
+    },
+    {
+      "id": "emotion983-0226",
+      "title": "Hard To Say Im Sorry",
+      "artist": "Chicago",
+      "type": "music",
+      "duration": 303.888,
+      "audioFileName": "Emotion983 - Chicago - Hard To Say Im Sorry.mp3"
+    },
+    {
+      "id": "emotion983-0227",
+      "title": "Hard To Say Im Sorry",
+      "artist": "Chicago",
+      "type": "dj",
+      "duration": 7.176,
+      "audioFileName": "Emotion983 - DJ outro - Hard To Say Im Sorry (1).mp3"
+    },
+    {
+      "id": "emotion983-0228",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 19.872,
+      "audioFileName": "Emotion983 - DJ talk 10.mp3"
+    },
+    {
+      "id": "emotion983-0229",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 12.192,
+      "audioFileName": "Emotion983 - DJ talk 11.mp3"
+    },
+    {
+      "id": "emotion983-0230",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 25.776,
+      "audioFileName": "Emotion983 - DJ talk 12.mp3"
+    },
+    {
+      "id": "emotion983-0231",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 31.944,
+      "audioFileName": "Emotion983 - DJ talk 13.mp3"
+    },
+    {
+      "id": "emotion983-0232",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 18.048,
+      "audioFileName": "Emotion983 - DJ talk 14.mp3"
+    },
+    {
+      "id": "emotion983-0233",
+      "title": "It Keeps You Running",
+      "artist": "Thedoobiebrothers",
+      "type": "dj",
+      "duration": 3.312,
+      "audioFileName": "Emotion983 - DJ intro - It Keeps You Running (1).mp3"
+    },
+    {
+      "id": "emotion983-0235",
+      "title": "It Keeps You Running",
+      "artist": "Thedoobiebrothers",
+      "type": "music",
+      "duration": 235.944,
+      "audioFileName": "Emotion983 - Thedoobiebrothers - It Keeps You Running.mp3"
+    },
+    {
+      "id": "emotion983-0236",
+      "title": "It Keeps You Running",
+      "artist": "Thedoobiebrothers",
+      "type": "dj",
+      "duration": 2.88,
+      "audioFileName": "Emotion983 - DJ outro - It Keeps You Running (1).mp3"
+    },
+    {
+      "id": "emotion983-0237",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 19.44,
+      "audioFileName": "Emotion983 - DJ talk 15.mp3"
+    },
+    {
+      "id": "emotion983-0238",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 33.24,
+      "audioFileName": "Emotion983 - DJ talk 16.mp3"
+    },
+    {
+      "id": "emotion983-0239",
+      "title": "DJ Talk",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 93.6,
+      "audioFileName": "Emotion983 - DJ talk 17.mp3"
+    },
+    {
+      "id": "emotion983-0240",
+      "title": "Talk Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 211.56,
+      "audioFileName": "Emotion983 - Talk 1.mp3"
+    },
+    {
+      "id": "emotion983-0241",
+      "title": "Angel Of The Morning",
+      "artist": "Juicenewton",
+      "type": "dj",
+      "duration": 5.88,
+      "audioFileName": "Emotion983 - DJ intro - Angel Of The Morning (1).mp3"
+    },
+    {
+      "id": "emotion983-0242",
+      "title": "Angel Of The Morning",
+      "artist": "Juicenewton",
+      "type": "music",
+      "duration": 240.648,
+      "audioFileName": "Emotion983 - Juicenewton - Angel Of The Morning.mp3"
+    },
+    {
+      "id": "emotion983-0243",
+      "title": "Angel Of The Morning",
+      "artist": "Juicenewton",
+      "type": "dj",
+      "duration": 3.6,
+      "audioFileName": "Emotion983 - DJ outro - Angel Of The Morning (1).mp3"
+    },
+    {
+      "id": "emotion983-0244",
+      "title": "Talk Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 164.568,
+      "audioFileName": "Emotion983 - Talk 2.mp3"
+    },
+    {
+      "id": "emotion983-0245",
+      "title": "Talk Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 114.072,
+      "audioFileName": "Emotion983 - Talk 3.mp3"
+    },
+    {
+      "id": "emotion983-0246",
+      "title": "Talk Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 91.08,
+      "audioFileName": "Emotion983 - Talk 4.mp3"
+    },
+    {
+      "id": "emotion983-0247",
+      "title": "Talk Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 113.064,
+      "audioFileName": "Emotion983 - Talk 5.mp3"
+    },
+    {
+      "id": "emotion983-0248",
+      "title": "Talk Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 165.144,
+      "audioFileName": "Emotion983 - Talk 6.mp3"
+    },
+    {
+      "id": "emotion983-0249",
+      "title": "Lie To Me",
+      "artist": "Chrisisaak",
+      "type": "dj",
+      "duration": 6.504,
+      "audioFileName": "Emotion983 - DJ intro - Lie To Me (1).mp3"
+    },
+    {
+      "id": "emotion983-0250",
+      "title": "Lie To Me",
+      "artist": "Chrisisaak",
+      "type": "music",
+      "duration": 248.88,
+      "audioFileName": "Emotion983 - Chrisisaak - Lie To Me.mp3"
+    },
+    {
+      "id": "emotion983-0251",
+      "title": "Talk Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 202.08,
+      "audioFileName": "Emotion983 - Talk 7.mp3"
+    },
+    {
+      "id": "emotion983-0252",
+      "title": "Talk Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 163.08,
+      "audioFileName": "Emotion983 - Talk 8.mp3"
+    },
+    {
+      "id": "emotion983-0253",
+      "title": "Talk Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 94.08,
+      "audioFileName": "Emotion983 - Talk 9.mp3"
+    },
+    {
+      "id": "emotion983-0254",
+      "title": "Talk Segment",
+      "artist": "Emotion 98.3",
+      "type": "talk",
+      "duration": 187.128,
+      "audioFileName": "Emotion983 - Talk 10.mp3"
+    }
+  ]
+}

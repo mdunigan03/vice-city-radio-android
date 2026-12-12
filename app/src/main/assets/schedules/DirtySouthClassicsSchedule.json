@@ -1,0 +1,4054 @@
+{
+  "stationID": "dirtySouthClassics",
+  "revision": 2,
+  "segments": [
+    {
+      "id": "dirtySouthClassics-0001",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.24,
+      "audioFileName": "DirtySouth - Jingle 1.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0002",
+      "title": "Freaky Girl",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 3.6,
+      "audioFileName": "DirtySouth - DJ intro - Freaky Girl (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0005",
+      "title": "Freaky Girl",
+      "artist": "Guccimane",
+      "type": "music",
+      "duration": 217.56,
+      "audioFileName": "DirtySouth - Guccimane - Freaky Girl.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0006",
+      "title": "Freaky Girl",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 2.52,
+      "audioFileName": "DirtySouth - DJ outro - Freaky Girl (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0007",
+      "title": "Freaky Girl",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "DirtySouth - DJ outro - Freaky Girl (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0008",
+      "title": "Freaky Girl",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "DirtySouth - DJ outro - Freaky Girl (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0009",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.912,
+      "audioFileName": "DirtySouth - Jingle 2.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0011",
+      "title": "News Update",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 3.96,
+      "audioFileName": "DirtySouth - DJ - over to the adverts 1.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0010",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 26.88,
+      "audioFileName": "DirtySouth - Advert 002.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0012",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 13.08,
+      "audioFileName": "DirtySouth - DJ intro 1.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0013",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.84,
+      "audioFileName": "DirtySouth - Jingle 3.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0014",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 33.144,
+      "audioFileName": "DirtySouth - Advert 009.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0029",
+      "title": "Slow Motion Dsc",
+      "artist": "Juvenile, Souljaslim",
+      "type": "dj",
+      "duration": 12.168,
+      "audioFileName": "DirtySouth - DJ intro - Slow Motion Dsc (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0030-intro-variant-2",
+      "title": "Slow Motion Dsc",
+      "artist": "Juvenile, Souljaslim",
+      "type": "music",
+      "duration": 246.576,
+      "audioFileName": "DirtySouth - Juvenile, Souljaslim - Slow Motion Dsc.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0016",
+      "title": "Shorty Wanna Ride",
+      "artist": "Youngbuck",
+      "type": "dj",
+      "duration": 4.776,
+      "audioFileName": "DirtySouth - DJ intro - Shorty Wanna Ride (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0018",
+      "title": "Shorty Wanna Ride",
+      "artist": "Youngbuck",
+      "type": "music",
+      "duration": 258.408,
+      "audioFileName": "DirtySouth - Youngbuck - Shorty Wanna Ride.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0019",
+      "title": "Shorty Wanna Ride",
+      "artist": "Youngbuck",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "DirtySouth - DJ outro - Shorty Wanna Ride (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0020",
+      "title": "Shorty Wanna Ride",
+      "artist": "Youngbuck",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "DirtySouth - DJ outro - Shorty Wanna Ride (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0021",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 7.224,
+      "audioFileName": "DirtySouth - DJ intro 2.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0022",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.144,
+      "audioFileName": "DirtySouth - Jingle 4.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0023",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 27.216,
+      "audioFileName": "DirtySouth - Advert 012.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0003",
+      "title": "Freaky Girl",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 3.816,
+      "audioFileName": "DirtySouth - DJ intro - Freaky Girl (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0005-intro-variant-2",
+      "title": "Freaky Girl",
+      "artist": "Guccimane",
+      "type": "music",
+      "duration": 217.56,
+      "audioFileName": "DirtySouth - Guccimane - Freaky Girl.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0025",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 9.552,
+      "audioFileName": "DirtySouth - DJ intro 3.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0026",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.992,
+      "audioFileName": "DirtySouth - Jingle 5.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0027",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 35.28,
+      "audioFileName": "DirtySouth - Advert 015.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0050",
+      "title": "Da Baddest Bitch",
+      "artist": "Trina",
+      "type": "dj",
+      "duration": 6.744,
+      "audioFileName": "DirtySouth - DJ intro - Da Baddest Bitch (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0051-intro-variant-2",
+      "title": "Da Baddest Bitch",
+      "artist": "Trina",
+      "type": "music",
+      "duration": 191.76,
+      "audioFileName": "DirtySouth - Trina - Da Baddest Bitch.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0028",
+      "title": "Slow Motion Dsc",
+      "artist": "Juvenile, Souljaslim",
+      "type": "dj",
+      "duration": 9.48,
+      "audioFileName": "DirtySouth - DJ intro - Slow Motion Dsc (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0030",
+      "title": "Slow Motion Dsc",
+      "artist": "Juvenile, Souljaslim",
+      "type": "music",
+      "duration": 246.576,
+      "audioFileName": "DirtySouth - Juvenile, Souljaslim - Slow Motion Dsc.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0031",
+      "title": "Slow Motion Dsc",
+      "artist": "Juvenile, Souljaslim",
+      "type": "dj",
+      "duration": 7.2,
+      "audioFileName": "DirtySouth - DJ outro - Slow Motion Dsc (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0032",
+      "title": "Slow Motion Dsc",
+      "artist": "Juvenile, Souljaslim",
+      "type": "dj",
+      "duration": 6.96,
+      "audioFileName": "DirtySouth - DJ outro - Slow Motion Dsc (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0034",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 16.32,
+      "audioFileName": "DirtySouth - DJ intro 4.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0035",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.624,
+      "audioFileName": "DirtySouth - Jingle 6.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0036",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 51.24,
+      "audioFileName": "DirtySouth - Advert 024.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0017",
+      "title": "Shorty Wanna Ride",
+      "artist": "Youngbuck",
+      "type": "dj",
+      "duration": 3.768,
+      "audioFileName": "DirtySouth - DJ intro - Shorty Wanna Ride (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0018-intro-variant-2",
+      "title": "Shorty Wanna Ride",
+      "artist": "Youngbuck",
+      "type": "music",
+      "duration": 258.408,
+      "audioFileName": "DirtySouth - Youngbuck - Shorty Wanna Ride.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0038",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 15.552,
+      "audioFileName": "DirtySouth - DJ intro 5.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0039",
+      "title": "What U Gon Do",
+      "artist": "Liljon, Eastsideboyz, Lilscrappy",
+      "type": "dj",
+      "duration": 6.984,
+      "audioFileName": "DirtySouth - DJ intro - What U Gon Do (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0040",
+      "title": "What U Gon Do",
+      "artist": "Liljon, Eastsideboyz, Lilscrappy",
+      "type": "music",
+      "duration": 295.872,
+      "audioFileName": "DirtySouth - Liljon, Eastsideboyz, Lilscrappy - What U Gon Do.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0041",
+      "title": "What U Gon Do",
+      "artist": "Liljon, Eastsideboyz, Lilscrappy",
+      "type": "dj",
+      "duration": 4.488,
+      "audioFileName": "DirtySouth - DJ outro - What U Gon Do (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0042",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.864,
+      "audioFileName": "DirtySouth - Jingle 7.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0043",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 32.904,
+      "audioFileName": "DirtySouth - Advert 026.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0061",
+      "title": "Step In The Arena",
+      "artist": "Gangstarr",
+      "type": "dj",
+      "duration": 4.968,
+      "audioFileName": "DirtySouth - DJ intro - Step In The Arena (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0062-intro-variant-2",
+      "title": "Step In The Arena",
+      "artist": "Gangstarr",
+      "type": "music",
+      "duration": 203.52,
+      "audioFileName": "DirtySouth - Gangstarr - Step In The Arena.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0045",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 14.4,
+      "audioFileName": "DirtySouth - DJ intro 6.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0046",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.672,
+      "audioFileName": "DirtySouth - Jingle 8.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0047",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 46.416,
+      "audioFileName": "DirtySouth - Advert 030.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0075",
+      "title": "Hustlin",
+      "artist": "Rickross",
+      "type": "dj",
+      "duration": 4.632,
+      "audioFileName": "DirtySouth - DJ intro - Hustlin (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0076-intro-variant-2",
+      "title": "Hustlin",
+      "artist": "Rickross",
+      "type": "music",
+      "duration": 243.0,
+      "audioFileName": "DirtySouth - Rickross - Hustlin.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0049",
+      "title": "Da Baddest Bitch",
+      "artist": "Trina",
+      "type": "dj",
+      "duration": 6.456,
+      "audioFileName": "DirtySouth - DJ intro - Da Baddest Bitch (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0051",
+      "title": "Da Baddest Bitch",
+      "artist": "Trina",
+      "type": "music",
+      "duration": 191.76,
+      "audioFileName": "DirtySouth - Trina - Da Baddest Bitch.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0052",
+      "title": "Da Baddest Bitch",
+      "artist": "Trina",
+      "type": "dj",
+      "duration": 2.568,
+      "audioFileName": "DirtySouth - DJ outro - Da Baddest Bitch (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0053",
+      "title": "Da Baddest Bitch",
+      "artist": "Trina",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "DirtySouth - DJ outro - Da Baddest Bitch (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0054",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 14.184,
+      "audioFileName": "DirtySouth - DJ intro 7.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0055",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.032,
+      "audioFileName": "DirtySouth - Jingle 9.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0056",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 42.504,
+      "audioFileName": "DirtySouth - Advert 035.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0087",
+      "title": "Born And Raised",
+      "artist": "Djkhaled, Trickdaddy, Rickross, Pitbull",
+      "type": "dj",
+      "duration": 4.464,
+      "audioFileName": "DirtySouth - DJ intro - Born And Raised (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0088-intro-variant-2",
+      "title": "Born And Raised",
+      "artist": "Djkhaled, Trickdaddy, Rickross, Pitbull",
+      "type": "music",
+      "duration": 252.864,
+      "audioFileName": "DirtySouth - Djkhaled, Trickdaddy, Rickross, Pitbull - Born And Raised.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0058",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 8.76,
+      "audioFileName": "DirtySouth - DJ intro 8.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0059",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.688,
+      "audioFileName": "DirtySouth - Jingle 10.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0060",
+      "title": "Step In The Arena",
+      "artist": "Gangstarr",
+      "type": "dj",
+      "duration": 3.12,
+      "audioFileName": "DirtySouth - DJ intro - Step In The Arena (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0062",
+      "title": "Step In The Arena",
+      "artist": "Gangstarr",
+      "type": "music",
+      "duration": 203.52,
+      "audioFileName": "DirtySouth - Gangstarr - Step In The Arena.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0063",
+      "title": "Step In The Arena",
+      "artist": "Gangstarr",
+      "type": "dj",
+      "duration": 3.168,
+      "audioFileName": "DirtySouth - DJ outro - Step In The Arena (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0064",
+      "title": "Step In The Arena",
+      "artist": "Gangstarr",
+      "type": "dj",
+      "duration": 3.84,
+      "audioFileName": "DirtySouth - DJ outro - Step In The Arena (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0065",
+      "title": "Step In The Arena",
+      "artist": "Gangstarr",
+      "type": "dj",
+      "duration": 10.272,
+      "audioFileName": "DirtySouth - DJ outro - Step In The Arena (4).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0066",
+      "title": "Step In The Arena",
+      "artist": "Gangstarr",
+      "type": "dj",
+      "duration": 10.608,
+      "audioFileName": "DirtySouth - DJ outro - Step In The Arena (5).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0067",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 29.52,
+      "audioFileName": "DirtySouth - Advert 039.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0100",
+      "title": "Still Ballin",
+      "artist": "2pac, Trickdaddy",
+      "type": "dj",
+      "duration": 8.184,
+      "audioFileName": "DirtySouth - DJ intro - Still Ballin (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0102-intro-variant-2",
+      "title": "Still Ballin",
+      "artist": "2pac, Trickdaddy",
+      "type": "music",
+      "duration": 162.072,
+      "audioFileName": "DirtySouth - 2pac, Trickdaddy - Still Ballin.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0069",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 13.752,
+      "audioFileName": "DirtySouth - DJ intro 9.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0070",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.04,
+      "audioFileName": "DirtySouth - Jingle 11.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0015",
+      "title": "News Update",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 3.6,
+      "audioFileName": "DirtySouth - DJ - over to the adverts 2.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0071",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 27.864,
+      "audioFileName": "DirtySouth - Advert 050.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0113",
+      "title": "Knuck If You Buck Dsc",
+      "artist": "Crimemob, Lilscrappy",
+      "type": "dj",
+      "duration": 6.888,
+      "audioFileName": "DirtySouth - DJ intro - Knuck If You Buck Dsc (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0115-intro-variant-2",
+      "title": "Knuck If You Buck Dsc",
+      "artist": "Crimemob, Lilscrappy",
+      "type": "music",
+      "duration": 206.808,
+      "audioFileName": "DirtySouth - Crimemob, Lilscrappy - Knuck If You Buck Dsc.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0073",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 21.768,
+      "audioFileName": "DirtySouth - DJ intro 10.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0074",
+      "title": "Hustlin",
+      "artist": "Rickross",
+      "type": "dj",
+      "duration": 8.04,
+      "audioFileName": "DirtySouth - DJ intro - Hustlin (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0076",
+      "title": "Hustlin",
+      "artist": "Rickross",
+      "type": "music",
+      "duration": 243.0,
+      "audioFileName": "DirtySouth - Rickross - Hustlin.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0077",
+      "title": "Hustlin",
+      "artist": "Rickross",
+      "type": "dj",
+      "duration": 4.224,
+      "audioFileName": "DirtySouth - DJ outro - Hustlin (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0078",
+      "title": "Hustlin",
+      "artist": "Rickross",
+      "type": "dj",
+      "duration": 1.896,
+      "audioFileName": "DirtySouth - DJ outro - Hustlin (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0079",
+      "title": "Hustlin",
+      "artist": "Rickross",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "DirtySouth - DJ outro - Hustlin (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0080",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.464,
+      "audioFileName": "DirtySouth - Jingle 12.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0081",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 42.96,
+      "audioFileName": "DirtySouth - Advert 055.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0136",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "dj",
+      "duration": 9.336,
+      "audioFileName": "DirtySouth - DJ intro - Where Dem Dollas At (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0141-intro-variant-2",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "music",
+      "duration": 261.0,
+      "audioFileName": "DirtySouth - Gangstaboo, Djpaul, Juicyj - Where Dem Dollas At.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0083",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 8.928,
+      "audioFileName": "DirtySouth - DJ intro 11.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0084",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.128,
+      "audioFileName": "DirtySouth - Jingle 13.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0085",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 32.496,
+      "audioFileName": "DirtySouth - Advert 056.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0086",
+      "title": "Born And Raised",
+      "artist": "Djkhaled, Trickdaddy, Rickross, Pitbull",
+      "type": "dj",
+      "duration": 7.632,
+      "audioFileName": "DirtySouth - DJ intro - Born And Raised (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0088",
+      "title": "Born And Raised",
+      "artist": "Djkhaled, Trickdaddy, Rickross, Pitbull",
+      "type": "music",
+      "duration": 252.864,
+      "audioFileName": "DirtySouth - Djkhaled, Trickdaddy, Rickross, Pitbull - Born And Raised.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0089",
+      "title": "Born And Raised",
+      "artist": "Djkhaled, Trickdaddy, Rickross, Pitbull",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "DirtySouth - DJ outro - Born And Raised (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0090",
+      "title": "Born And Raised",
+      "artist": "Djkhaled, Trickdaddy, Rickross, Pitbull",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "DirtySouth - DJ outro - Born And Raised (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0091",
+      "title": "Born And Raised",
+      "artist": "Djkhaled, Trickdaddy, Rickross, Pitbull",
+      "type": "dj",
+      "duration": 4.872,
+      "audioFileName": "DirtySouth - DJ outro - Born And Raised (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0093",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 10.44,
+      "audioFileName": "DirtySouth - DJ intro 12.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0094",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.0,
+      "audioFileName": "DirtySouth - Jingle 14.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0095",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 36.024,
+      "audioFileName": "DirtySouth - Advert 059.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0151",
+      "title": "Bitch Im Me",
+      "artist": "Brisco",
+      "type": "dj",
+      "duration": 5.52,
+      "audioFileName": "DirtySouth - DJ intro - Bitch Im Me (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0152-intro-variant-2",
+      "title": "Bitch Im Me",
+      "artist": "Brisco",
+      "type": "music",
+      "duration": 143.952,
+      "audioFileName": "DirtySouth - Brisco - Bitch Im Me.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0097",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 7.68,
+      "audioFileName": "DirtySouth - DJ intro 13.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0098",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.248,
+      "audioFileName": "DirtySouth - Jingle 17.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0099",
+      "title": "Still Ballin",
+      "artist": "2pac, Trickdaddy",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "DirtySouth - DJ intro - Still Ballin (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0102",
+      "title": "Still Ballin",
+      "artist": "2pac, Trickdaddy",
+      "type": "music",
+      "duration": 162.072,
+      "audioFileName": "DirtySouth - 2pac, Trickdaddy - Still Ballin.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0103",
+      "title": "Still Ballin",
+      "artist": "2pac, Trickdaddy",
+      "type": "dj",
+      "duration": 4.32,
+      "audioFileName": "DirtySouth - DJ outro - Still Ballin (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0104",
+      "title": "Still Ballin",
+      "artist": "2pac, Trickdaddy",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "DirtySouth - DJ outro - Still Ballin (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0105",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 44.712,
+      "audioFileName": "DirtySouth - Advert 062.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0162",
+      "title": "Pop Bottles",
+      "artist": "Birdman, Lilwayne",
+      "type": "dj",
+      "duration": 4.464,
+      "audioFileName": "DirtySouth - DJ intro - Pop Bottles (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0163-intro-variant-2",
+      "title": "Pop Bottles",
+      "artist": "Birdman, Lilwayne",
+      "type": "music",
+      "duration": 200.52,
+      "audioFileName": "DirtySouth - Birdman, Lilwayne - Pop Bottles.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0107",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 9.6,
+      "audioFileName": "DirtySouth - DJ intro 14.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0108",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.96,
+      "audioFileName": "DirtySouth - Jingle 18.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0109",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 40.68,
+      "audioFileName": "DirtySouth - Advert 063.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0173",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 4.872,
+      "audioFileName": "DirtySouth - DJ intro - Lemonade (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0178-intro-variant-2",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "music",
+      "duration": 247.08,
+      "audioFileName": "DirtySouth - Guccimane - Lemonade.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0111",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 10.92,
+      "audioFileName": "DirtySouth - DJ intro 15.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0112",
+      "title": "Knuck If You Buck Dsc",
+      "artist": "Crimemob, Lilscrappy",
+      "type": "dj",
+      "duration": 7.464,
+      "audioFileName": "DirtySouth - DJ intro - Knuck If You Buck Dsc (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0115",
+      "title": "Knuck If You Buck Dsc",
+      "artist": "Crimemob, Lilscrappy",
+      "type": "music",
+      "duration": 206.808,
+      "audioFileName": "DirtySouth - Crimemob, Lilscrappy - Knuck If You Buck Dsc.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0116",
+      "title": "Knuck If You Buck Dsc",
+      "artist": "Crimemob, Lilscrappy",
+      "type": "dj",
+      "duration": 4.32,
+      "audioFileName": "DirtySouth - DJ outro - Knuck If You Buck Dsc (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0117",
+      "title": "Knuck If You Buck Dsc",
+      "artist": "Crimemob, Lilscrappy",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "DirtySouth - DJ outro - Knuck If You Buck Dsc (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0118",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.856,
+      "audioFileName": "DirtySouth - Jingle 19.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0119",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 40.44,
+      "audioFileName": "DirtySouth - Advert 067.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0189",
+      "title": "Im A Thug",
+      "artist": "Trickdaddy",
+      "type": "dj",
+      "duration": 3.216,
+      "audioFileName": "DirtySouth - DJ intro - Im A Thug (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0191-intro-variant-2",
+      "title": "Im A Thug",
+      "artist": "Trickdaddy",
+      "type": "music",
+      "duration": 242.64,
+      "audioFileName": "DirtySouth - Trickdaddy - Im A Thug.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0120",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.016,
+      "audioFileName": "DirtySouth - DJ line 242.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0121",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 11.76,
+      "audioFileName": "DirtySouth - DJ intro 16.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0122",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.752,
+      "audioFileName": "DirtySouth - Jingle 20.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0123",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 37.68,
+      "audioFileName": "DirtySouth - Advert 069.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0209",
+      "title": "Helluvalife",
+      "artist": "Gorillazoe, Guccimane, Ojdajuiceman",
+      "type": "dj",
+      "duration": 5.736,
+      "audioFileName": "DirtySouth - DJ intro - Helluvalife (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0211-intro-variant-2",
+      "title": "Helluvalife",
+      "artist": "Gorillazoe, Guccimane, Ojdajuiceman",
+      "type": "music",
+      "duration": 201.6,
+      "audioFileName": "DirtySouth - Gorillazoe, Guccimane, Ojdajuiceman - Helluvalife.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0124",
+      "title": "Push It",
+      "artist": "Rickross",
+      "type": "dj",
+      "duration": 3.288,
+      "audioFileName": "DirtySouth - DJ intro - Push It (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0125",
+      "title": "Push It",
+      "artist": "Rickross",
+      "type": "music",
+      "duration": 207.6,
+      "audioFileName": "DirtySouth - Rickross - Push It.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0126",
+      "title": "Push It",
+      "artist": "Rickross",
+      "type": "dj",
+      "duration": 2.808,
+      "audioFileName": "DirtySouth - DJ outro - Push It (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0127",
+      "title": "Push It",
+      "artist": "Rickross",
+      "type": "dj",
+      "duration": 4.152,
+      "audioFileName": "DirtySouth - DJ outro - Push It (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0128",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 6.648,
+      "audioFileName": "DirtySouth - DJ line 243.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0129",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 8.424,
+      "audioFileName": "DirtySouth - DJ intro 17.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0130",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.216,
+      "audioFileName": "DirtySouth - Jingle 21.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0131",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 52.128,
+      "audioFileName": "DirtySouth - Advert 071.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0133",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 13.824,
+      "audioFileName": "DirtySouth - DJ intro 18.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0134",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.432,
+      "audioFileName": "DirtySouth - Jingle 22.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0135",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "dj",
+      "duration": 9.528,
+      "audioFileName": "DirtySouth - DJ intro - Where Dem Dollas At (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0141",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "music",
+      "duration": 261.0,
+      "audioFileName": "DirtySouth - Gangstaboo, Djpaul, Juicyj - Where Dem Dollas At.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0142",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "dj",
+      "duration": 5.664,
+      "audioFileName": "DirtySouth - DJ outro - Where Dem Dollas At (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0143",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "dj",
+      "duration": 6.72,
+      "audioFileName": "DirtySouth - DJ outro - Where Dem Dollas At (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0024",
+      "title": "News Update",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 7.128,
+      "audioFileName": "DirtySouth - DJ - over to the adverts 3.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0144",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 46.536,
+      "audioFileName": "DirtySouth - Advert 076.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0222",
+      "title": "Back Then",
+      "artist": "Mikejones",
+      "type": "dj",
+      "duration": 2.64,
+      "audioFileName": "DirtySouth - DJ intro - Back Then (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0223-intro-variant-2",
+      "title": "Back Then",
+      "artist": "Mikejones",
+      "type": "music",
+      "duration": 242.688,
+      "audioFileName": "DirtySouth - Mikejones - Back Then.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0145",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 11.88,
+      "audioFileName": "DirtySouth - DJ line 245.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0146",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 11.568,
+      "audioFileName": "DirtySouth - DJ intro 19.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0147",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.08,
+      "audioFileName": "DirtySouth - Jingle 23.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0148",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 38.616,
+      "audioFileName": "DirtySouth - Advert 081.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0233",
+      "title": "Freekaleek",
+      "artist": "Peteypablo",
+      "type": "dj",
+      "duration": 2.688,
+      "audioFileName": "DirtySouth - DJ intro - Freekaleek (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0234-intro-variant-2",
+      "title": "Freekaleek",
+      "artist": "Peteypablo",
+      "type": "music",
+      "duration": 184.944,
+      "audioFileName": "DirtySouth - Peteypablo - Freekaleek.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0150",
+      "title": "Bitch Im Me",
+      "artist": "Brisco",
+      "type": "dj",
+      "duration": 4.056,
+      "audioFileName": "DirtySouth - DJ intro - Bitch Im Me (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0152",
+      "title": "Bitch Im Me",
+      "artist": "Brisco",
+      "type": "music",
+      "duration": 143.952,
+      "audioFileName": "DirtySouth - Brisco - Bitch Im Me.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0153",
+      "title": "Bitch Im Me",
+      "artist": "Brisco",
+      "type": "dj",
+      "duration": 2.928,
+      "audioFileName": "DirtySouth - DJ outro - Bitch Im Me (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0154",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 13.824,
+      "audioFileName": "DirtySouth - DJ intro 20.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0155",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.28,
+      "audioFileName": "DirtySouth - Jingle 24.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0156",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 43.608,
+      "audioFileName": "DirtySouth - Advert 085.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0244",
+      "title": "Skrilla",
+      "artist": "Kodakblack",
+      "type": "dj",
+      "duration": 2.688,
+      "audioFileName": "DirtySouth - DJ intro - Skrilla (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0246-intro-variant-2",
+      "title": "Skrilla",
+      "artist": "Kodakblack",
+      "type": "music",
+      "duration": 203.184,
+      "audioFileName": "DirtySouth - Kodakblack - Skrilla.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0158",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 15.84,
+      "audioFileName": "DirtySouth - DJ intro 21.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0159",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.448,
+      "audioFileName": "DirtySouth - Jingle 25.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0160",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 43.896,
+      "audioFileName": "DirtySouth - Advert 089.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0257",
+      "title": "Like A Pimp Dsc",
+      "artist": "Davidbanner, Lilflip",
+      "type": "dj",
+      "duration": 5.88,
+      "audioFileName": "DirtySouth - DJ intro - Like A Pimp Dsc (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0259-intro-variant-2",
+      "title": "Like A Pimp Dsc",
+      "artist": "Davidbanner, Lilflip",
+      "type": "music",
+      "duration": 248.496,
+      "audioFileName": "DirtySouth - Davidbanner, Lilflip - Like A Pimp Dsc.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0161",
+      "title": "Pop Bottles",
+      "artist": "Birdman, Lilwayne",
+      "type": "dj",
+      "duration": 7.248,
+      "audioFileName": "DirtySouth - DJ intro - Pop Bottles (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0163",
+      "title": "Pop Bottles",
+      "artist": "Birdman, Lilwayne",
+      "type": "music",
+      "duration": 200.52,
+      "audioFileName": "DirtySouth - Birdman, Lilwayne - Pop Bottles.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0164",
+      "title": "Pop Bottles",
+      "artist": "Birdman, Lilwayne",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "DirtySouth - DJ outro - Pop Bottles (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0165",
+      "title": "Pop Bottles",
+      "artist": "Birdman, Lilwayne",
+      "type": "dj",
+      "duration": 3.696,
+      "audioFileName": "DirtySouth - DJ outro - Pop Bottles (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0166",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.08,
+      "audioFileName": "DirtySouth - DJ line 248.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0167",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 9.36,
+      "audioFileName": "DirtySouth - DJ intro 22.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0168",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.352,
+      "audioFileName": "DirtySouth - Jingle 26.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0169",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 36.888,
+      "audioFileName": "DirtySouth - Advert 090.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0270",
+      "title": "One Stunna",
+      "artist": "Bigtymers, Juvenile, Lilwayne",
+      "type": "dj",
+      "duration": 8.88,
+      "audioFileName": "DirtySouth - DJ intro - One Stunna (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0273-intro-variant-2",
+      "title": "One Stunna",
+      "artist": "Bigtymers, Juvenile, Lilwayne",
+      "type": "music",
+      "duration": 282.48,
+      "audioFileName": "DirtySouth - Bigtymers, Juvenile, Lilwayne - One Stunna.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0170",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 3.24,
+      "audioFileName": "DirtySouth - DJ line 249.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0171",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 11.208,
+      "audioFileName": "DirtySouth - DJ intro 23.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0172",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "DirtySouth - DJ intro - Lemonade (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0178",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "music",
+      "duration": 247.08,
+      "audioFileName": "DirtySouth - Guccimane - Lemonade.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0179",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 3.096,
+      "audioFileName": "DirtySouth - DJ outro - Lemonade (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0180",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 3.264,
+      "audioFileName": "DirtySouth - DJ outro - Lemonade (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0181",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.68,
+      "audioFileName": "DirtySouth - Jingle 27.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0182",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 46.08,
+      "audioFileName": "DirtySouth - Advert 093.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0183",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 7.752,
+      "audioFileName": "DirtySouth - DJ line 250.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0184",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 10.488,
+      "audioFileName": "DirtySouth - DJ intro 24.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0185",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.928,
+      "audioFileName": "DirtySouth - Jingle 28.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0186",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 58.08,
+      "audioFileName": "DirtySouth - Advert 094.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0284",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "dj",
+      "duration": 6.528,
+      "audioFileName": "DirtySouth - DJ intro - Bling Bling (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0289-intro-variant-2",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "music",
+      "duration": 307.752,
+      "audioFileName": "DirtySouth - Bg, Bigtymers, Hotboys - Bling Bling.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0187",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.68,
+      "audioFileName": "DirtySouth - DJ line 251.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0188",
+      "title": "Im A Thug",
+      "artist": "Trickdaddy",
+      "type": "dj",
+      "duration": 3.024,
+      "audioFileName": "DirtySouth - DJ intro - Im A Thug (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0191",
+      "title": "Im A Thug",
+      "artist": "Trickdaddy",
+      "type": "music",
+      "duration": 242.64,
+      "audioFileName": "DirtySouth - Trickdaddy - Im A Thug.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0192",
+      "title": "Im A Thug",
+      "artist": "Trickdaddy",
+      "type": "dj",
+      "duration": 8.04,
+      "audioFileName": "DirtySouth - DJ outro - Im A Thug (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0193",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 9.12,
+      "audioFileName": "DirtySouth - DJ intro 25.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0194",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.8,
+      "audioFileName": "DirtySouth - Jingle 29.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0195",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 30.12,
+      "audioFileName": "DirtySouth - Advert 105.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0319",
+      "title": "Its Goin Down",
+      "artist": "Yungjoc, Nitti",
+      "type": "dj",
+      "duration": 5.856,
+      "audioFileName": "DirtySouth - DJ intro - Its Goin Down (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0320-intro-variant-2",
+      "title": "Its Goin Down",
+      "artist": "Yungjoc, Nitti",
+      "type": "music",
+      "duration": 230.712,
+      "audioFileName": "DirtySouth - Yungjoc, Nitti - Its Goin Down.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0196",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 2.376,
+      "audioFileName": "DirtySouth - DJ line 252.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0197",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 8.208,
+      "audioFileName": "DirtySouth - DJ intro 26.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0198",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.88,
+      "audioFileName": "DirtySouth - Jingle 30.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0199",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 33.096,
+      "audioFileName": "DirtySouth - Advert 110.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0340",
+      "title": "Big Pimpin",
+      "artist": "Jayz, Ugk",
+      "type": "dj",
+      "duration": 6.432,
+      "audioFileName": "DirtySouth - DJ intro - Big Pimpin (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0342-intro-variant-2",
+      "title": "Big Pimpin",
+      "artist": "Jayz, Ugk",
+      "type": "music",
+      "duration": 266.352,
+      "audioFileName": "DirtySouth - Jayz, Ugk - Big Pimpin.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0200",
+      "title": "White Tee",
+      "artist": "Demfranchizeboyz",
+      "type": "dj",
+      "duration": 2.904,
+      "audioFileName": "DirtySouth - DJ intro - White Tee (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0201",
+      "title": "White Tee",
+      "artist": "Demfranchizeboyz",
+      "type": "music",
+      "duration": 254.28,
+      "audioFileName": "DirtySouth - Demfranchizeboyz - White Tee.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0311",
+      "title": "White Tee",
+      "artist": "Demfranchizeboyz",
+      "type": "dj",
+      "duration": 6.0,
+      "audioFileName": "DirtySouth - DJ outro - No Lie (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0203",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 10.32,
+      "audioFileName": "DirtySouth - DJ intro 27.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0204",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.376,
+      "audioFileName": "DirtySouth - Jingle 31.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0033",
+      "title": "News Update",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.424,
+      "audioFileName": "DirtySouth - DJ - over to the adverts 4.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0205",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 40.896,
+      "audioFileName": "DirtySouth - Advert 113.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0361",
+      "title": "A Milli",
+      "artist": "Lilwayne",
+      "type": "dj",
+      "duration": 2.928,
+      "audioFileName": "DirtySouth - DJ intro - A Milli (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0362-intro-variant-2",
+      "title": "A Milli",
+      "artist": "Lilwayne",
+      "type": "music",
+      "duration": 207.456,
+      "audioFileName": "DirtySouth - Lilwayne - A Milli.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0206",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.92,
+      "audioFileName": "DirtySouth - DJ line 254.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0207",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 12.576,
+      "audioFileName": "DirtySouth - DJ intro 28.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0208",
+      "title": "Helluvalife",
+      "artist": "Gorillazoe, Guccimane, Ojdajuiceman",
+      "type": "dj",
+      "duration": 11.64,
+      "audioFileName": "DirtySouth - DJ intro - Helluvalife (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0211",
+      "title": "Helluvalife",
+      "artist": "Gorillazoe, Guccimane, Ojdajuiceman",
+      "type": "music",
+      "duration": 201.6,
+      "audioFileName": "DirtySouth - Gorillazoe, Guccimane, Ojdajuiceman - Helluvalife.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0212",
+      "title": "Helluvalife",
+      "artist": "Gorillazoe, Guccimane, Ojdajuiceman",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "DirtySouth - DJ outro - Helluvalife (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0213",
+      "title": "Helluvalife",
+      "artist": "Gorillazoe, Guccimane, Ojdajuiceman",
+      "type": "dj",
+      "duration": 5.496,
+      "audioFileName": "DirtySouth - DJ outro - Helluvalife (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0214",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.56,
+      "audioFileName": "DirtySouth - Jingle 32.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0215",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 49.416,
+      "audioFileName": "DirtySouth - Advert 114.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0373",
+      "title": "Side To Side",
+      "artist": "Three6mafia",
+      "type": "dj",
+      "duration": 2.472,
+      "audioFileName": "DirtySouth - DJ intro - Side To Side (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0374-intro-variant-2",
+      "title": "Side To Side",
+      "artist": "Three6mafia",
+      "type": "music",
+      "duration": 207.792,
+      "audioFileName": "DirtySouth - Three6mafia - Side To Side.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0216",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.32,
+      "audioFileName": "DirtySouth - DJ line 255.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0217",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 8.664,
+      "audioFileName": "DirtySouth - DJ intro 29.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0218",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.632,
+      "audioFileName": "DirtySouth - Jingle 33.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0219",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 38.76,
+      "audioFileName": "DirtySouth - Advert 116.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0220",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.896,
+      "audioFileName": "DirtySouth - DJ line 256.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0221",
+      "title": "Back Then",
+      "artist": "Mikejones",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "DirtySouth - DJ intro - Back Then (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0223",
+      "title": "Back Then",
+      "artist": "Mikejones",
+      "type": "music",
+      "duration": 242.688,
+      "audioFileName": "DirtySouth - Mikejones - Back Then.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0224",
+      "title": "Back Then",
+      "artist": "Mikejones",
+      "type": "dj",
+      "duration": 7.92,
+      "audioFileName": "DirtySouth - DJ outro - Back Then (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0225",
+      "title": "Back Then",
+      "artist": "Mikejones",
+      "type": "dj",
+      "duration": 3.0,
+      "audioFileName": "DirtySouth - DJ outro - Back Then (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0226",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 5.664,
+      "audioFileName": "DirtySouth - DJ intro 30.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0227",
+      "title": "Dirty South Classics",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.472,
+      "audioFileName": "DirtySouth - Jingle 34.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0228",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 42.096,
+      "audioFileName": "DirtySouth - Advert 122.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0394",
+      "title": "Damn It Feels Good",
+      "artist": "Getoboys",
+      "type": "dj",
+      "duration": 3.72,
+      "audioFileName": "DirtySouth - DJ intro - Damn It Feels Good (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0396-intro-variant-2",
+      "title": "Damn It Feels Good",
+      "artist": "Getoboys",
+      "type": "music",
+      "duration": 194.04,
+      "audioFileName": "DirtySouth - Getoboys - Damn It Feels Good.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0229",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 2.952,
+      "audioFileName": "DirtySouth - DJ line 257.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0230",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 10.728,
+      "audioFileName": "DirtySouth - DJ intro 31.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0231",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 51.744,
+      "audioFileName": "DirtySouth - Advert 127.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0408",
+      "title": "Holidae In",
+      "artist": "Chingy, Ludacris, Snoopdogg",
+      "type": "dj",
+      "duration": 7.056,
+      "audioFileName": "DirtySouth - DJ intro - Holidae In (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0411-intro-variant-2",
+      "title": "Holidae In",
+      "artist": "Chingy, Ludacris, Snoopdogg",
+      "type": "music",
+      "duration": 306.408,
+      "audioFileName": "DirtySouth - Chingy, Ludacris, Snoopdogg - Holidae In.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0232",
+      "title": "Freekaleek",
+      "artist": "Peteypablo",
+      "type": "dj",
+      "duration": 3.384,
+      "audioFileName": "DirtySouth - DJ intro - Freekaleek (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0234",
+      "title": "Freekaleek",
+      "artist": "Peteypablo",
+      "type": "music",
+      "duration": 184.944,
+      "audioFileName": "DirtySouth - Peteypablo - Freekaleek.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0235",
+      "title": "Freekaleek",
+      "artist": "Peteypablo",
+      "type": "dj",
+      "duration": 2.76,
+      "audioFileName": "DirtySouth - DJ outro - Freekaleek (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0237",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "DirtySouth - DJ intro 32.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0238",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 64.08,
+      "audioFileName": "DirtySouth - Advert 128.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0422",
+      "title": "Whats Happenin",
+      "artist": "Yingyangtwins, Trickdaddy",
+      "type": "dj",
+      "duration": 4.056,
+      "audioFileName": "DirtySouth - DJ intro - Whats Happenin (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0423-intro-variant-2",
+      "title": "Whats Happenin",
+      "artist": "Yingyangtwins, Trickdaddy",
+      "type": "music",
+      "duration": 251.4,
+      "audioFileName": "DirtySouth - Yingyangtwins, Trickdaddy - Whats Happenin.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0239",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.832,
+      "audioFileName": "DirtySouth - DJ line 259.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0240",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 5.064,
+      "audioFileName": "DirtySouth - DJ intro 33.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0241",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 29.304,
+      "audioFileName": "DirtySouth - Advert 129.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0004",
+      "title": "Freaky Girl",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 5.136,
+      "audioFileName": "DirtySouth - DJ intro - Freaky Girl (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0005-intro-variant-3",
+      "title": "Freaky Girl",
+      "artist": "Guccimane",
+      "type": "music",
+      "duration": 217.56,
+      "audioFileName": "DirtySouth - Guccimane - Freaky Girl.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0243",
+      "title": "Skrilla",
+      "artist": "Kodakblack",
+      "type": "dj",
+      "duration": 3.84,
+      "audioFileName": "DirtySouth - DJ intro - Skrilla (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0246",
+      "title": "Skrilla",
+      "artist": "Kodakblack",
+      "type": "music",
+      "duration": 203.184,
+      "audioFileName": "DirtySouth - Kodakblack - Skrilla.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0247",
+      "title": "Skrilla",
+      "artist": "Kodakblack",
+      "type": "dj",
+      "duration": 4.176,
+      "audioFileName": "DirtySouth - DJ outro - Skrilla (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0248",
+      "title": "Skrilla",
+      "artist": "Kodakblack",
+      "type": "dj",
+      "duration": 6.12,
+      "audioFileName": "DirtySouth - DJ outro - Skrilla (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0249",
+      "title": "Skrilla",
+      "artist": "Kodakblack",
+      "type": "dj",
+      "duration": 2.88,
+      "audioFileName": "DirtySouth - DJ outro - Skrilla (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0250",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "DirtySouth - DJ intro 34.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0251",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 43.392,
+      "audioFileName": "DirtySouth - Advert 130.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0252",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.896,
+      "audioFileName": "DirtySouth - DJ line 261.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0254",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 47.424,
+      "audioFileName": "DirtySouth - Advert 131.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0101",
+      "title": "Still Ballin",
+      "artist": "2pac, Trickdaddy",
+      "type": "dj",
+      "duration": 3.72,
+      "audioFileName": "DirtySouth - DJ intro - Still Ballin (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0102-intro-variant-3",
+      "title": "Still Ballin",
+      "artist": "2pac, Trickdaddy",
+      "type": "music",
+      "duration": 162.072,
+      "audioFileName": "DirtySouth - 2pac, Trickdaddy - Still Ballin.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0255",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.92,
+      "audioFileName": "DirtySouth - DJ line 262.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0256",
+      "title": "Like A Pimp Dsc",
+      "artist": "Davidbanner, Lilflip",
+      "type": "dj",
+      "duration": 9.48,
+      "audioFileName": "DirtySouth - DJ intro - Like A Pimp Dsc (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0259",
+      "title": "Like A Pimp Dsc",
+      "artist": "Davidbanner, Lilflip",
+      "type": "music",
+      "duration": 248.496,
+      "audioFileName": "DirtySouth - Davidbanner, Lilflip - Like A Pimp Dsc.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0260",
+      "title": "Like A Pimp Dsc",
+      "artist": "Davidbanner, Lilflip",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "DirtySouth - DJ outro - Like A Pimp Dsc (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0261",
+      "title": "Like A Pimp Dsc",
+      "artist": "Davidbanner, Lilflip",
+      "type": "dj",
+      "duration": 3.408,
+      "audioFileName": "DirtySouth - DJ outro - Like A Pimp Dsc (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0262",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 5.784,
+      "audioFileName": "DirtySouth - DJ outro 1.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0037",
+      "title": "News Update",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 2.544,
+      "audioFileName": "DirtySouth - DJ - over to the adverts 5.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0263",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 38.376,
+      "audioFileName": "DirtySouth - Advert 136.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0114",
+      "title": "Knuck If You Buck Dsc",
+      "artist": "Crimemob, Lilscrappy",
+      "type": "dj",
+      "duration": 3.24,
+      "audioFileName": "DirtySouth - DJ intro - Knuck If You Buck Dsc (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0115-intro-variant-3",
+      "title": "Knuck If You Buck Dsc",
+      "artist": "Crimemob, Lilscrappy",
+      "type": "music",
+      "duration": 206.808,
+      "audioFileName": "DirtySouth - Crimemob, Lilscrappy - Knuck If You Buck Dsc.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0264",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 9.36,
+      "audioFileName": "DirtySouth - DJ line 263.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0265",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 8.28,
+      "audioFileName": "DirtySouth - DJ outro 2.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0266",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 56.16,
+      "audioFileName": "DirtySouth - Advert 137.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0137",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "dj",
+      "duration": 7.272,
+      "audioFileName": "DirtySouth - DJ intro - Where Dem Dollas At (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0141-intro-variant-3",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "music",
+      "duration": 261.0,
+      "audioFileName": "DirtySouth - Gangstaboo, Djpaul, Juicyj - Where Dem Dollas At.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0267",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 10.08,
+      "audioFileName": "DirtySouth - DJ line 264.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0268",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 6.432,
+      "audioFileName": "DirtySouth - DJ outro 3.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0269",
+      "title": "One Stunna",
+      "artist": "Bigtymers, Juvenile, Lilwayne",
+      "type": "dj",
+      "duration": 5.76,
+      "audioFileName": "DirtySouth - DJ intro - One Stunna (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0273",
+      "title": "One Stunna",
+      "artist": "Bigtymers, Juvenile, Lilwayne",
+      "type": "music",
+      "duration": 282.48,
+      "audioFileName": "DirtySouth - Bigtymers, Juvenile, Lilwayne - One Stunna.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0274",
+      "title": "One Stunna",
+      "artist": "Bigtymers, Juvenile, Lilwayne",
+      "type": "dj",
+      "duration": 11.52,
+      "audioFileName": "DirtySouth - DJ outro - One Stunna (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0275",
+      "title": "One Stunna",
+      "artist": "Bigtymers, Juvenile, Lilwayne",
+      "type": "dj",
+      "duration": 4.656,
+      "audioFileName": "DirtySouth - DJ outro - One Stunna (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0276",
+      "title": "One Stunna",
+      "artist": "Bigtymers, Juvenile, Lilwayne",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "DirtySouth - DJ outro - One Stunna (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0277",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 26.544,
+      "audioFileName": "DirtySouth - Advert 138.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0174",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 4.632,
+      "audioFileName": "DirtySouth - DJ intro - Lemonade (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0178-intro-variant-3",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "music",
+      "duration": 247.08,
+      "audioFileName": "DirtySouth - Guccimane - Lemonade.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0279",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 7.824,
+      "audioFileName": "DirtySouth - DJ outro 4.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0280",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 31.272,
+      "audioFileName": "DirtySouth - Advert 151.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0190",
+      "title": "Im A Thug",
+      "artist": "Trickdaddy",
+      "type": "dj",
+      "duration": 2.88,
+      "audioFileName": "DirtySouth - DJ intro - Im A Thug (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0191-intro-variant-3",
+      "title": "Im A Thug",
+      "artist": "Trickdaddy",
+      "type": "music",
+      "duration": 242.64,
+      "audioFileName": "DirtySouth - Trickdaddy - Im A Thug.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0281",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.592,
+      "audioFileName": "DirtySouth - DJ line 266.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0282",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 5.208,
+      "audioFileName": "DirtySouth - DJ outro 5.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0283",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "dj",
+      "duration": 3.6,
+      "audioFileName": "DirtySouth - DJ intro - Bling Bling (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0289",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "music",
+      "duration": 307.752,
+      "audioFileName": "DirtySouth - Bg, Bigtymers, Hotboys - Bling Bling.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0290",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "dj",
+      "duration": 2.208,
+      "audioFileName": "DirtySouth - DJ outro - Bling Bling (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0291",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "dj",
+      "duration": 2.28,
+      "audioFileName": "DirtySouth - DJ outro - Bling Bling (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0292",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 31.56,
+      "audioFileName": "DirtySouth - Advert 152.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0293",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.2,
+      "audioFileName": "DirtySouth - DJ line 267.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0294",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 5.088,
+      "audioFileName": "DirtySouth - DJ outro 6.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0295",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 52.2,
+      "audioFileName": "DirtySouth - Advert 155.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0210",
+      "title": "Helluvalife",
+      "artist": "Gorillazoe, Guccimane, Ojdajuiceman",
+      "type": "dj",
+      "duration": 5.304,
+      "audioFileName": "DirtySouth - DJ intro - Helluvalife (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0211-intro-variant-3",
+      "title": "Helluvalife",
+      "artist": "Gorillazoe, Guccimane, Ojdajuiceman",
+      "type": "music",
+      "duration": 201.6,
+      "audioFileName": "DirtySouth - Gorillazoe, Guccimane, Ojdajuiceman - Helluvalife.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0297",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 7.272,
+      "audioFileName": "DirtySouth - DJ outro 7.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0298",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 65.496,
+      "audioFileName": "DirtySouth - Advert 156.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0245",
+      "title": "Skrilla",
+      "artist": "Kodakblack",
+      "type": "dj",
+      "duration": 5.832,
+      "audioFileName": "DirtySouth - DJ intro - Skrilla (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0246-intro-variant-3",
+      "title": "Skrilla",
+      "artist": "Kodakblack",
+      "type": "music",
+      "duration": 203.184,
+      "audioFileName": "DirtySouth - Kodakblack - Skrilla.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0253",
+      "title": "Seen It All",
+      "artist": "Jeezy, Jayz",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "DirtySouth - DJ intro 35.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0299",
+      "title": "Seen It All",
+      "artist": "Jeezy, Jayz",
+      "type": "music",
+      "duration": 192.312,
+      "audioFileName": "DirtySouth - Jeezy, Jayz - Seen It All.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0300",
+      "title": "Seen It All",
+      "artist": "Jeezy, Jayz",
+      "type": "dj",
+      "duration": 2.904,
+      "audioFileName": "DirtySouth - DJ outro - Seen It All (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0302",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 5.112,
+      "audioFileName": "DirtySouth - DJ outro 8.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0303",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 20.04,
+      "audioFileName": "DirtySouth - Advert 158.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0258",
+      "title": "Like A Pimp Dsc",
+      "artist": "Davidbanner, Lilflip",
+      "type": "dj",
+      "duration": 3.768,
+      "audioFileName": "DirtySouth - DJ intro - Like A Pimp Dsc (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0259-intro-variant-3",
+      "title": "Like A Pimp Dsc",
+      "artist": "Davidbanner, Lilflip",
+      "type": "music",
+      "duration": 248.496,
+      "audioFileName": "DirtySouth - Davidbanner, Lilflip - Like A Pimp Dsc.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0304",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 6.72,
+      "audioFileName": "DirtySouth - DJ line 270.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0305",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 5.016,
+      "audioFileName": "DirtySouth - DJ outro 9.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0306",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 62.16,
+      "audioFileName": "DirtySouth - Advert 159.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0271",
+      "title": "One Stunna",
+      "artist": "Bigtymers, Juvenile, Lilwayne",
+      "type": "dj",
+      "duration": 8.448,
+      "audioFileName": "DirtySouth - DJ intro - One Stunna (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0273-intro-variant-3",
+      "title": "One Stunna",
+      "artist": "Bigtymers, Juvenile, Lilwayne",
+      "type": "music",
+      "duration": 282.48,
+      "audioFileName": "DirtySouth - Bigtymers, Juvenile, Lilwayne - One Stunna.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0307",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.616,
+      "audioFileName": "DirtySouth - DJ line 271.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0308",
+      "title": "No Lie",
+      "artist": "2chainz, Drake",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "DirtySouth - DJ intro - No Lie (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0309",
+      "title": "No Lie",
+      "artist": "2chainz, Drake",
+      "type": "music",
+      "duration": 238.08,
+      "audioFileName": "DirtySouth - 2chainz, Drake - No Lie.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0310",
+      "title": "No Lie",
+      "artist": "2chainz, Drake",
+      "type": "dj",
+      "duration": 3.096,
+      "audioFileName": "DirtySouth - DJ outro - No Lie (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0312",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 6.744,
+      "audioFileName": "DirtySouth - DJ outro 10.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0044",
+      "title": "News Update",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 3.168,
+      "audioFileName": "DirtySouth - DJ - over to the adverts 7.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0313",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 22.536,
+      "audioFileName": "DirtySouth - Advert 161.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0285",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "dj",
+      "duration": 7.08,
+      "audioFileName": "DirtySouth - DJ intro - Bling Bling (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0289-intro-variant-3",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "music",
+      "duration": 307.752,
+      "audioFileName": "DirtySouth - Bg, Bigtymers, Hotboys - Bling Bling.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0315",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 7.92,
+      "audioFileName": "DirtySouth - DJ outro 11.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0316",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 34.248,
+      "audioFileName": "DirtySouth - Advert 165.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0318",
+      "title": "Its Goin Down",
+      "artist": "Yungjoc, Nitti",
+      "type": "dj",
+      "duration": 5.76,
+      "audioFileName": "DirtySouth - DJ intro - Its Goin Down (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0320",
+      "title": "Its Goin Down",
+      "artist": "Yungjoc, Nitti",
+      "type": "music",
+      "duration": 230.712,
+      "audioFileName": "DirtySouth - Yungjoc, Nitti - Its Goin Down.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0321",
+      "title": "Its Goin Down",
+      "artist": "Yungjoc, Nitti",
+      "type": "dj",
+      "duration": 2.784,
+      "audioFileName": "DirtySouth - DJ outro - Its Goin Down (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0322",
+      "title": "Its Goin Down",
+      "artist": "Yungjoc, Nitti",
+      "type": "dj",
+      "duration": 5.928,
+      "audioFileName": "DirtySouth - DJ outro - Its Goin Down (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0323",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "DirtySouth - DJ outro 12.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0324",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 54.96,
+      "audioFileName": "DirtySouth - Advert 168.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0341",
+      "title": "Big Pimpin",
+      "artist": "Jayz, Ugk",
+      "type": "dj",
+      "duration": 3.36,
+      "audioFileName": "DirtySouth - DJ intro - Big Pimpin (4).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0342-intro-variant-3",
+      "title": "Big Pimpin",
+      "artist": "Jayz, Ugk",
+      "type": "music",
+      "duration": 266.352,
+      "audioFileName": "DirtySouth - Jayz, Ugk - Big Pimpin.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0326",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 3.624,
+      "audioFileName": "DirtySouth - DJ outro 13.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0327",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 42.84,
+      "audioFileName": "DirtySouth - Advert 169.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0395",
+      "title": "Damn It Feels Good",
+      "artist": "Getoboys",
+      "type": "dj",
+      "duration": 8.328,
+      "audioFileName": "DirtySouth - DJ intro - Damn It Feels Good (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0396-intro-variant-3",
+      "title": "Damn It Feels Good",
+      "artist": "Getoboys",
+      "type": "music",
+      "duration": 194.04,
+      "audioFileName": "DirtySouth - Getoboys - Damn It Feels Good.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0329",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 3.264,
+      "audioFileName": "DirtySouth - DJ outro 14.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0330",
+      "title": "Rubber Band Man",
+      "artist": "Ti",
+      "type": "dj",
+      "duration": 3.48,
+      "audioFileName": "DirtySouth - DJ intro - Rubber Band Man (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0331",
+      "title": "Rubber Band Man",
+      "artist": "Ti",
+      "type": "music",
+      "duration": 262.776,
+      "audioFileName": "DirtySouth - Ti - Rubber Band Man.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0332",
+      "title": "Rubber Band Man",
+      "artist": "Ti",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "DirtySouth - DJ outro - Rubber Band Man (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0333",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 37.872,
+      "audioFileName": "DirtySouth - Advert 171.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0409",
+      "title": "Holidae In",
+      "artist": "Chingy, Ludacris, Snoopdogg",
+      "type": "dj",
+      "duration": 5.136,
+      "audioFileName": "DirtySouth - DJ intro - Holidae In (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0411-intro-variant-3",
+      "title": "Holidae In",
+      "artist": "Chingy, Ludacris, Snoopdogg",
+      "type": "music",
+      "duration": 306.408,
+      "audioFileName": "DirtySouth - Chingy, Ludacris, Snoopdogg - Holidae In.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0334",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 7.848,
+      "audioFileName": "DirtySouth - DJ line 276.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0335",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "DirtySouth - DJ outro 15.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0336",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 46.8,
+      "audioFileName": "DirtySouth - Advert 174.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0138",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "dj",
+      "duration": 8.832,
+      "audioFileName": "DirtySouth - DJ intro - Where Dem Dollas At (4).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0141-intro-variant-4",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "music",
+      "duration": 261.0,
+      "audioFileName": "DirtySouth - Gangstaboo, Djpaul, Juicyj - Where Dem Dollas At.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0337",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 2.76,
+      "audioFileName": "DirtySouth - DJ line 277.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0338",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 7.752,
+      "audioFileName": "DirtySouth - DJ outro 16.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0339",
+      "title": "Big Pimpin",
+      "artist": "Jayz, Ugk",
+      "type": "dj",
+      "duration": 14.76,
+      "audioFileName": "DirtySouth - DJ intro - Big Pimpin (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0342",
+      "title": "Big Pimpin",
+      "artist": "Jayz, Ugk",
+      "type": "music",
+      "duration": 266.352,
+      "audioFileName": "DirtySouth - Jayz, Ugk - Big Pimpin.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0343",
+      "title": "Big Pimpin",
+      "artist": "Jayz, Ugk",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "DirtySouth - DJ outro - Big Pimpin (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0344",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 36.672,
+      "audioFileName": "DirtySouth - Advert 176.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0175",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 1.992,
+      "audioFileName": "DirtySouth - DJ intro - Lemonade (4).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0178-intro-variant-4",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "music",
+      "duration": 247.08,
+      "audioFileName": "DirtySouth - Guccimane - Lemonade.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0345",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.472,
+      "audioFileName": "DirtySouth - DJ line 279.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0346",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 5.688,
+      "audioFileName": "DirtySouth - DJ outro 17.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0347",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 35.52,
+      "audioFileName": "DirtySouth - Advert 178.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0349",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 9.6,
+      "audioFileName": "DirtySouth - DJ outro 18.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0350",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 44.952,
+      "audioFileName": "DirtySouth - Advert 180.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0272",
+      "title": "One Stunna",
+      "artist": "Bigtymers, Juvenile, Lilwayne",
+      "type": "dj",
+      "duration": 4.368,
+      "audioFileName": "DirtySouth - DJ intro - One Stunna (4).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0273-intro-variant-4",
+      "title": "One Stunna",
+      "artist": "Bigtymers, Juvenile, Lilwayne",
+      "type": "music",
+      "duration": 282.48,
+      "audioFileName": "DirtySouth - Bigtymers, Juvenile, Lilwayne - One Stunna.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0351",
+      "title": "Dey Know",
+      "artist": "Shawtylo",
+      "type": "dj",
+      "duration": 7.032,
+      "audioFileName": "DirtySouth - DJ intro - Dey Know (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0352",
+      "title": "Dey Know",
+      "artist": "Shawtylo",
+      "type": "music",
+      "duration": 192.432,
+      "audioFileName": "DirtySouth - Shawtylo - Dey Know.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0353",
+      "title": "Dey Know",
+      "artist": "Shawtylo",
+      "type": "dj",
+      "duration": 3.84,
+      "audioFileName": "DirtySouth - DJ outro - Dey Know (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0355",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "dj",
+      "duration": 11.592,
+      "audioFileName": "DirtySouth - DJ outro 19.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0048",
+      "title": "News Update",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 2.76,
+      "audioFileName": "DirtySouth - DJ - over to the adverts 8.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0356",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 30.24,
+      "audioFileName": "DirtySouth - Advert 183.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0286",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "dj",
+      "duration": 7.56,
+      "audioFileName": "DirtySouth - DJ intro - Bling Bling (4).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0289-intro-variant-4",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "music",
+      "duration": 307.752,
+      "audioFileName": "DirtySouth - Bg, Bigtymers, Hotboys - Bling Bling.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0357",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.592,
+      "audioFileName": "DirtySouth - DJ line 282.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0358",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 52.68,
+      "audioFileName": "DirtySouth - Advert 184.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0410",
+      "title": "Holidae In",
+      "artist": "Chingy, Ludacris, Snoopdogg",
+      "type": "dj",
+      "duration": 4.104,
+      "audioFileName": "DirtySouth - DJ intro - Holidae In (4).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0411-intro-variant-4",
+      "title": "Holidae In",
+      "artist": "Chingy, Ludacris, Snoopdogg",
+      "type": "music",
+      "duration": 306.408,
+      "audioFileName": "DirtySouth - Chingy, Ludacris, Snoopdogg - Holidae In.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0359",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 9.24,
+      "audioFileName": "DirtySouth - DJ line 283.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0360",
+      "title": "A Milli",
+      "artist": "Lilwayne",
+      "type": "dj",
+      "duration": 5.784,
+      "audioFileName": "DirtySouth - DJ intro - A Milli (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0362",
+      "title": "A Milli",
+      "artist": "Lilwayne",
+      "type": "music",
+      "duration": 207.456,
+      "audioFileName": "DirtySouth - Lilwayne - A Milli.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0363",
+      "title": "A Milli",
+      "artist": "Lilwayne",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "DirtySouth - DJ outro - A Milli (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0364",
+      "title": "A Milli",
+      "artist": "Lilwayne",
+      "type": "dj",
+      "duration": 4.392,
+      "audioFileName": "DirtySouth - DJ outro - A Milli (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0365",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 33.336,
+      "audioFileName": "DirtySouth - Advert 188.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0139",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "DirtySouth - DJ intro - Where Dem Dollas At (5).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0141-intro-variant-5",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "music",
+      "duration": 261.0,
+      "audioFileName": "DirtySouth - Gangstaboo, Djpaul, Juicyj - Where Dem Dollas At.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0367",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 27.312,
+      "audioFileName": "DirtySouth - Advert 190.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0176",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 5.76,
+      "audioFileName": "DirtySouth - DJ intro - Lemonade (5).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0178-intro-variant-5",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "music",
+      "duration": 247.08,
+      "audioFileName": "DirtySouth - Guccimane - Lemonade.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0369",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 24.024,
+      "audioFileName": "DirtySouth - Advert 192.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0371",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 47.496,
+      "audioFileName": "DirtySouth - Advert 195.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0287",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "dj",
+      "duration": 5.04,
+      "audioFileName": "DirtySouth - DJ intro - Bling Bling (5).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0289-intro-variant-5",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "music",
+      "duration": 307.752,
+      "audioFileName": "DirtySouth - Bg, Bigtymers, Hotboys - Bling Bling.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0372",
+      "title": "Side To Side",
+      "artist": "Three6mafia",
+      "type": "dj",
+      "duration": 4.128,
+      "audioFileName": "DirtySouth - DJ intro - Side To Side (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0374",
+      "title": "Side To Side",
+      "artist": "Three6mafia",
+      "type": "music",
+      "duration": 207.792,
+      "audioFileName": "DirtySouth - Three6mafia - Side To Side.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0375",
+      "title": "Side To Side",
+      "artist": "Three6mafia",
+      "type": "dj",
+      "duration": 2.592,
+      "audioFileName": "DirtySouth - DJ outro - Side To Side (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0376",
+      "title": "Side To Side",
+      "artist": "Three6mafia",
+      "type": "dj",
+      "duration": 4.608,
+      "audioFileName": "DirtySouth - DJ outro - Side To Side (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0377",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 3.048,
+      "audioFileName": "DirtySouth - DJ line 287.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0378",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 35.976,
+      "audioFileName": "DirtySouth - Advert 205.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0140",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "dj",
+      "duration": 6.816,
+      "audioFileName": "DirtySouth - DJ intro - Where Dem Dollas At (6).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0141-intro-variant-6",
+      "title": "Where Dem Dollas At",
+      "artist": "Gangstaboo, Djpaul, Juicyj",
+      "type": "music",
+      "duration": 261.0,
+      "audioFileName": "DirtySouth - Gangstaboo, Djpaul, Juicyj - Where Dem Dollas At.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0380",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 28.776,
+      "audioFileName": "DirtySouth - Advert 206.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0177",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "DirtySouth - DJ intro - Lemonade (6).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0178-intro-variant-6",
+      "title": "Lemonade",
+      "artist": "Guccimane",
+      "type": "music",
+      "duration": 247.08,
+      "audioFileName": "DirtySouth - Guccimane - Lemonade.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0382",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 42.888,
+      "audioFileName": "DirtySouth - Advert 210.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0288",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "dj",
+      "duration": 2.736,
+      "audioFileName": "DirtySouth - DJ intro - Bling Bling (6).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0289-intro-variant-6",
+      "title": "Bling Bling",
+      "artist": "Bg, Bigtymers, Hotboys",
+      "type": "music",
+      "duration": 307.752,
+      "audioFileName": "DirtySouth - Bg, Bigtymers, Hotboys - Bling Bling.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0383",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 2.64,
+      "audioFileName": "DirtySouth - DJ line 290.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0384",
+      "title": "Players Ball",
+      "artist": "Outkast",
+      "type": "dj",
+      "duration": 5.76,
+      "audioFileName": "DirtySouth - DJ intro - Players Ball (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0385",
+      "title": "Players Ball",
+      "artist": "Outkast",
+      "type": "music",
+      "duration": 258.192,
+      "audioFileName": "DirtySouth - Outkast - Players Ball.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0386",
+      "title": "Players Ball",
+      "artist": "Outkast",
+      "type": "dj",
+      "duration": 6.6,
+      "audioFileName": "DirtySouth - DJ outro - Players Ball (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0387",
+      "title": "Advertisement",
+      "artist": "Dirty South Classics",
+      "type": "advertisement",
+      "duration": 35.64,
+      "audioFileName": "DirtySouth - Advert 212.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0388",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 6.504,
+      "audioFileName": "DirtySouth - DJ line 291.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0390",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 3.696,
+      "audioFileName": "DirtySouth - DJ line 293.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0391",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 10.104,
+      "audioFileName": "DirtySouth - DJ line 295.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0392",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 6.24,
+      "audioFileName": "DirtySouth - DJ line 296.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0393",
+      "title": "Damn It Feels Good",
+      "artist": "Getoboys",
+      "type": "dj",
+      "duration": 5.832,
+      "audioFileName": "DirtySouth - DJ intro - Damn It Feels Good (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0396",
+      "title": "Damn It Feels Good",
+      "artist": "Getoboys",
+      "type": "music",
+      "duration": 194.04,
+      "audioFileName": "DirtySouth - Getoboys - Damn It Feels Good.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0397",
+      "title": "Damn It Feels Good",
+      "artist": "Getoboys",
+      "type": "dj",
+      "duration": 3.096,
+      "audioFileName": "DirtySouth - DJ outro - Damn It Feels Good (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0398",
+      "title": "Damn It Feels Good",
+      "artist": "Getoboys",
+      "type": "dj",
+      "duration": 4.248,
+      "audioFileName": "DirtySouth - DJ outro - Damn It Feels Good (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0399",
+      "title": "Damn It Feels Good",
+      "artist": "Getoboys",
+      "type": "dj",
+      "duration": 11.256,
+      "audioFileName": "DirtySouth - DJ outro - Damn It Feels Good (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0402",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 12.696,
+      "audioFileName": "DirtySouth - DJ talk 1.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0403",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 10.488,
+      "audioFileName": "DirtySouth - DJ talk 2.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0404",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 13.872,
+      "audioFileName": "DirtySouth - DJ talk 3.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0405",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 10.512,
+      "audioFileName": "DirtySouth - DJ talk 4.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0406",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 11.976,
+      "audioFileName": "DirtySouth - DJ talk 5.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0407",
+      "title": "Holidae In",
+      "artist": "Chingy, Ludacris, Snoopdogg",
+      "type": "dj",
+      "duration": 7.248,
+      "audioFileName": "DirtySouth - DJ intro - Holidae In (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0411",
+      "title": "Holidae In",
+      "artist": "Chingy, Ludacris, Snoopdogg",
+      "type": "music",
+      "duration": 306.408,
+      "audioFileName": "DirtySouth - Chingy, Ludacris, Snoopdogg - Holidae In.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0412",
+      "title": "Holidae In",
+      "artist": "Chingy, Ludacris, Snoopdogg",
+      "type": "dj",
+      "duration": 9.816,
+      "audioFileName": "DirtySouth - DJ outro - Holidae In (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0413",
+      "title": "Holidae In",
+      "artist": "Chingy, Ludacris, Snoopdogg",
+      "type": "dj",
+      "duration": 5.76,
+      "audioFileName": "DirtySouth - DJ outro - Holidae In (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0414",
+      "title": "Holidae In",
+      "artist": "Chingy, Ludacris, Snoopdogg",
+      "type": "dj",
+      "duration": 4.104,
+      "audioFileName": "DirtySouth - DJ outro - Holidae In (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0415",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 11.376,
+      "audioFileName": "DirtySouth - DJ talk 6.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0416",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 14.16,
+      "audioFileName": "DirtySouth - DJ talk 7.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0417",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 18.48,
+      "audioFileName": "DirtySouth - DJ talk 8.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0418",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 8.496,
+      "audioFileName": "DirtySouth - DJ talk 9.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0419",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 19.296,
+      "audioFileName": "DirtySouth - DJ talk 11.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0420",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 16.704,
+      "audioFileName": "DirtySouth - DJ talk 12.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0421",
+      "title": "Whats Happenin",
+      "artist": "Yingyangtwins, Trickdaddy",
+      "type": "dj",
+      "duration": 6.792,
+      "audioFileName": "DirtySouth - DJ intro - Whats Happenin (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0423",
+      "title": "Whats Happenin",
+      "artist": "Yingyangtwins, Trickdaddy",
+      "type": "music",
+      "duration": 251.4,
+      "audioFileName": "DirtySouth - Yingyangtwins, Trickdaddy - Whats Happenin.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0424",
+      "title": "Whats Happenin",
+      "artist": "Yingyangtwins, Trickdaddy",
+      "type": "dj",
+      "duration": 5.04,
+      "audioFileName": "DirtySouth - DJ outro - Whats Happenin (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0425",
+      "title": "Whats Happenin",
+      "artist": "Yingyangtwins, Trickdaddy",
+      "type": "dj",
+      "duration": 4.8,
+      "audioFileName": "DirtySouth - DJ outro - Whats Happenin (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0426",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 16.896,
+      "audioFileName": "DirtySouth - DJ talk 13.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0427",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 15.216,
+      "audioFileName": "DirtySouth - DJ talk 14.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0428",
+      "title": "DJ Talk",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 12.72,
+      "audioFileName": "DirtySouth - DJ talk 15.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0149",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 3.48,
+      "audioFileName": "DirtySouth - DJ line 246.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0429",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 30.168,
+      "audioFileName": "DirtySouth - Talk 1.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0296",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.568,
+      "audioFileName": "DirtySouth - DJ line 268.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0110",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 1.896,
+      "audioFileName": "DirtySouth - DJ line 241.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0430",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 42.576,
+      "audioFileName": "DirtySouth - Talk 2.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0132",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 8.52,
+      "audioFileName": "DirtySouth - DJ line 244.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0431",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 56.352,
+      "audioFileName": "DirtySouth - Talk 3.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0157",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.8,
+      "audioFileName": "DirtySouth - DJ line 247.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0432",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 54.936,
+      "audioFileName": "DirtySouth - Talk 5.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0433",
+      "title": "Hard Out Here",
+      "artist": "Three6mafia, Paulacampbell",
+      "type": "dj",
+      "duration": 7.344,
+      "audioFileName": "DirtySouth - DJ intro - Hard Out Here (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0434",
+      "title": "Hard Out Here",
+      "artist": "Three6mafia, Paulacampbell",
+      "type": "music",
+      "duration": 160.104,
+      "audioFileName": "DirtySouth - Three6mafia, Paulacampbell - Hard Out Here.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0435",
+      "title": "Hard Out Here",
+      "artist": "Three6mafia, Paulacampbell",
+      "type": "dj",
+      "duration": 7.536,
+      "audioFileName": "DirtySouth - DJ outro - Hard Out Here (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0436",
+      "title": "Hard Out Here",
+      "artist": "Three6mafia, Paulacampbell",
+      "type": "dj",
+      "duration": 5.64,
+      "audioFileName": "DirtySouth - DJ outro - Hard Out Here (2).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0437",
+      "title": "Hard Out Here",
+      "artist": "Three6mafia, Paulacampbell",
+      "type": "dj",
+      "duration": 10.128,
+      "audioFileName": "DirtySouth - DJ outro - Hard Out Here (3).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0438",
+      "title": "Hard Out Here",
+      "artist": "Three6mafia, Paulacampbell",
+      "type": "dj",
+      "duration": 6.0,
+      "audioFileName": "DirtySouth - DJ outro - Hard Out Here (4).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0236",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.04,
+      "audioFileName": "DirtySouth - DJ line 258.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0439",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 43.944,
+      "audioFileName": "DirtySouth - Talk 6.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0202",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 6.792,
+      "audioFileName": "DirtySouth - DJ line 253.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0440",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 52.56,
+      "audioFileName": "DirtySouth - Talk 7.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0242",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.856,
+      "audioFileName": "DirtySouth - DJ line 260.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0441",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 53.808,
+      "audioFileName": "DirtySouth - Talk 8.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0278",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.608,
+      "audioFileName": "DirtySouth - DJ line 265.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0442",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 38.256,
+      "audioFileName": "DirtySouth - Talk 9.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0301",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.88,
+      "audioFileName": "DirtySouth - DJ line 269.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0443",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 45.528,
+      "audioFileName": "DirtySouth - Talk 11.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0314",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.232,
+      "audioFileName": "DirtySouth - DJ line 272.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0444",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 47.064,
+      "audioFileName": "DirtySouth - Talk 12.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0445",
+      "title": "Who Dat",
+      "artist": "Jtmoney, Sole",
+      "type": "dj",
+      "duration": 3.6,
+      "audioFileName": "DirtySouth - DJ intro - Who Dat (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0446",
+      "title": "Who Dat",
+      "artist": "Jtmoney, Sole",
+      "type": "music",
+      "duration": 222.24,
+      "audioFileName": "DirtySouth - Jtmoney, Sole - Who Dat.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0447",
+      "title": "Who Dat",
+      "artist": "Jtmoney, Sole",
+      "type": "dj",
+      "duration": 5.976,
+      "audioFileName": "DirtySouth - DJ outro - Who Dat (1).mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0317",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.136,
+      "audioFileName": "DirtySouth - DJ line 273.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0448",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 34.344,
+      "audioFileName": "DirtySouth - Talk 13.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0325",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 8.616,
+      "audioFileName": "DirtySouth - DJ line 274.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0449",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 39.336,
+      "audioFileName": "DirtySouth - Talk 14.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0328",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.368,
+      "audioFileName": "DirtySouth - DJ line 275.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0450",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 46.944,
+      "audioFileName": "DirtySouth - Talk 15.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0348",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.784,
+      "audioFileName": "DirtySouth - DJ line 280.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0451",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 42.984,
+      "audioFileName": "DirtySouth - Talk 16.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0354",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.28,
+      "audioFileName": "DirtySouth - DJ line 281.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0452",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 44.088,
+      "audioFileName": "DirtySouth - Talk 17.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0366",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.04,
+      "audioFileName": "DirtySouth - DJ line 284.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0453",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 45.72,
+      "audioFileName": "DirtySouth - Talk 18.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0368",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.32,
+      "audioFileName": "DirtySouth - DJ line 285.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0454",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 44.52,
+      "audioFileName": "DirtySouth - Talk 19.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0455",
+      "title": "Choppa Style",
+      "artist": "Choppastyle, Masterp",
+      "type": "music",
+      "duration": 252.072,
+      "audioFileName": "DirtySouth - Choppastyle, Masterp - Choppa Style.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0370",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 4.56,
+      "audioFileName": "DirtySouth - DJ line 286.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0456",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 45.288,
+      "audioFileName": "DirtySouth - Talk 20.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0379",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.904,
+      "audioFileName": "DirtySouth - DJ line 288.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0457",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 42.96,
+      "audioFileName": "DirtySouth - Talk 21.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0381",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.4,
+      "audioFileName": "DirtySouth - DJ line 289.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0458",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 42.624,
+      "audioFileName": "DirtySouth - Talk 22.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0400",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 5.136,
+      "audioFileName": "DirtySouth - DJ line 297.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0459",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 38.736,
+      "audioFileName": "DirtySouth - Talk 23.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0401",
+      "title": "DJ Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 9.408,
+      "audioFileName": "DirtySouth - DJ line 298.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0460",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 35.52,
+      "audioFileName": "DirtySouth - Talk 24.mp3"
+    },
+    {
+      "id": "dirtySouthClassics-0461",
+      "title": "Talk Segment",
+      "artist": "Dirty South Classics",
+      "type": "talk",
+      "duration": 41.04,
+      "audioFileName": "DirtySouth - Talk 25.mp3"
+    }
+  ]
+}

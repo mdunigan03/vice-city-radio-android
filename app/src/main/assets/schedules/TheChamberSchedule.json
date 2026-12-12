@@ -1,0 +1,1662 @@
+{
+  "stationID": "theChamber",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "theChamber-0001",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.7935,
+      "audioFileName": "TheChamber - Jingle 1 (1).mp3"
+    },
+    {
+      "id": "theChamber-0002",
+      "title": "I Am The Law",
+      "artist": "Anthrax",
+      "type": "dj",
+      "duration": 9.792,
+      "audioFileName": "TheChamber - DJ intro - I Am The Law (1).mp3"
+    },
+    {
+      "id": "theChamber-0003",
+      "title": "I Am The Law",
+      "artist": "Anthrax",
+      "type": "music",
+      "duration": 353.2935,
+      "audioFileName": "TheChamber - Anthrax - I Am The Law.mp3"
+    },
+    {
+      "id": "theChamber-0004",
+      "title": "I Am The Law",
+      "artist": "Anthrax",
+      "type": "dj",
+      "duration": 4.224,
+      "audioFileName": "TheChamber - DJ outro - I Am The Law (1).mp3"
+    },
+    {
+      "id": "theChamber-0005",
+      "title": "Coming up: advertisements",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 4.896,
+      "audioFileName": "TheChamber - DJ - over to the adverts 1 (1).mp3"
+    },
+    {
+      "id": "theChamber-0006",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 35.0335,
+      "audioFileName": "TheChamber - Advert 006.mp3"
+    },
+    {
+      "id": "theChamber-0007",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 54.3135,
+      "audioFileName": "TheChamber - Advert 014.mp3"
+    },
+    {
+      "id": "theChamber-0008",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 37.7935,
+      "audioFileName": "TheChamber - Advert 021.mp3"
+    },
+    {
+      "id": "theChamber-0009",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.064,
+      "audioFileName": "TheChamber - DJ line 131 (1).mp3"
+    },
+    {
+      "id": "theChamber-0010",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.5335,
+      "audioFileName": "TheChamber - Jingle 2 (1).mp3"
+    },
+    {
+      "id": "theChamber-0011",
+      "title": "I",
+      "artist": "Blacksabbath, Dio",
+      "type": "dj",
+      "duration": 9.96,
+      "audioFileName": "TheChamber - DJ intro - I (1).mp3"
+    },
+    {
+      "id": "theChamber-0012",
+      "title": "I",
+      "artist": "Blacksabbath, Dio",
+      "type": "music",
+      "duration": 291.3335,
+      "audioFileName": "TheChamber - Blacksabbath, Dio - I.mp3"
+    },
+    {
+      "id": "theChamber-0013",
+      "title": "I",
+      "artist": "Blacksabbath, Dio",
+      "type": "dj",
+      "duration": 9.312,
+      "audioFileName": "TheChamber - DJ outro - I (1).mp3"
+    },
+    {
+      "id": "theChamber-0014",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "TheChamber - DJ line 132 (1).mp3"
+    },
+    {
+      "id": "theChamber-0015",
+      "title": "We Rock",
+      "artist": "Dio, Blacksabbath",
+      "type": "dj",
+      "duration": 8.64,
+      "audioFileName": "TheChamber - DJ intro - We Rock (1).mp3"
+    },
+    {
+      "id": "theChamber-0016",
+      "title": "We Rock",
+      "artist": "Dio, Blacksabbath",
+      "type": "music",
+      "duration": 251.9935,
+      "audioFileName": "TheChamber - Dio, Blacksabbath - We Rock.mp3"
+    },
+    {
+      "id": "theChamber-0017",
+      "title": "We Rock",
+      "artist": "Dio, Blacksabbath",
+      "type": "dj",
+      "duration": 4.704,
+      "audioFileName": "TheChamber - DJ outro - We Rock (1).mp3"
+    },
+    {
+      "id": "theChamber-0018",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 3.888,
+      "audioFileName": "TheChamber - DJ line 133.mp3"
+    },
+    {
+      "id": "theChamber-0019",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.6735,
+      "audioFileName": "TheChamber - Jingle 3 (1).mp3"
+    },
+    {
+      "id": "theChamber-0020",
+      "title": "Bonded By Blood",
+      "artist": "Exodus",
+      "type": "dj",
+      "duration": 8.424,
+      "audioFileName": "TheChamber - DJ intro - Bonded By Blood (1).mp3"
+    },
+    {
+      "id": "theChamber-0021",
+      "title": "Bonded By Blood",
+      "artist": "Exodus",
+      "type": "music",
+      "duration": 196.9535,
+      "audioFileName": "TheChamber - Exodus - Bonded By Blood.mp3"
+    },
+    {
+      "id": "theChamber-0022",
+      "title": "Bonded By Blood",
+      "artist": "Exodus",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "TheChamber - DJ outro - Bonded By Blood (1).mp3"
+    },
+    {
+      "id": "theChamber-0023",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.472,
+      "audioFileName": "TheChamber - DJ line 134 (1).mp3"
+    },
+    {
+      "id": "theChamber-0024",
+      "title": "Hammerhead",
+      "artist": "Flotsamandjetsam",
+      "type": "dj",
+      "duration": 6.696,
+      "audioFileName": "TheChamber - DJ intro - Hammerhead (1).mp3"
+    },
+    {
+      "id": "theChamber-0025",
+      "title": "Hammerhead",
+      "artist": "Flotsamandjetsam",
+      "type": "music",
+      "duration": 349.5535,
+      "audioFileName": "TheChamber - Flotsamandjetsam - Hammerhead.mp3"
+    },
+    {
+      "id": "theChamber-0026",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 14.16,
+      "audioFileName": "TheChamber - DJ outro 2.mp3"
+    },
+    {
+      "id": "theChamber-0027",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 38.3935,
+      "audioFileName": "TheChamber - Advert 046.mp3"
+    },
+    {
+      "id": "theChamber-0028",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 35.2335,
+      "audioFileName": "TheChamber - Advert 051.mp3"
+    },
+    {
+      "id": "theChamber-0029",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 26.5335,
+      "audioFileName": "TheChamber - Advert 053.mp3"
+    },
+    {
+      "id": "theChamber-0030",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 6.648,
+      "audioFileName": "TheChamber - DJ line 136 (1).mp3"
+    },
+    {
+      "id": "theChamber-0031",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.7535,
+      "audioFileName": "TheChamber - Jingle 4 (1).mp3"
+    },
+    {
+      "id": "theChamber-0032",
+      "title": "The Trooper",
+      "artist": "Ironmaiden",
+      "type": "dj",
+      "duration": 8.304,
+      "audioFileName": "TheChamber - DJ intro - The Trooper (1).mp3"
+    },
+    {
+      "id": "theChamber-0033",
+      "title": "The Trooper",
+      "artist": "Ironmaiden",
+      "type": "music",
+      "duration": 251.2135,
+      "audioFileName": "TheChamber - Ironmaiden - The Trooper.mp3"
+    },
+    {
+      "id": "theChamber-0034",
+      "title": "The Trooper",
+      "artist": "Ironmaiden",
+      "type": "dj",
+      "duration": 5.04,
+      "audioFileName": "TheChamber - DJ outro - The Trooper (1).mp3"
+    },
+    {
+      "id": "theChamber-0035",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 7.464,
+      "audioFileName": "TheChamber - DJ line 137 (1).mp3"
+    },
+    {
+      "id": "theChamber-0036",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.232,
+      "audioFileName": "TheChamber - DJ intro 4 (1).mp3"
+    },
+    {
+      "id": "theChamber-0037",
+      "title": "Freewheel Burning",
+      "artist": "Judaspriest",
+      "type": "music",
+      "duration": 262.2935,
+      "audioFileName": "TheChamber - Judaspriest - Freewheel Burning.mp3"
+    },
+    {
+      "id": "theChamber-0038",
+      "title": "Freewheel Burning",
+      "artist": "Judaspriest",
+      "type": "dj",
+      "duration": 4.776,
+      "audioFileName": "TheChamber - DJ outro - Freewheel Burning (1).mp3"
+    },
+    {
+      "id": "theChamber-0039",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.688,
+      "audioFileName": "TheChamber - DJ line 138.mp3"
+    },
+    {
+      "id": "theChamber-0040",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.9935,
+      "audioFileName": "TheChamber - Jingle 5 (1).mp3"
+    },
+    {
+      "id": "theChamber-0041",
+      "title": "Blood And Thunder",
+      "artist": "Mastodon",
+      "type": "dj",
+      "duration": 8.04,
+      "audioFileName": "TheChamber - DJ intro - Blood And Thunder (2).mp3"
+    },
+    {
+      "id": "theChamber-0042",
+      "title": "Blood And Thunder",
+      "artist": "Mastodon",
+      "type": "music",
+      "duration": 228.9335,
+      "audioFileName": "TheChamber - Mastodon - Blood And Thunder.mp3"
+    },
+    {
+      "id": "theChamber-0043",
+      "title": "Blood And Thunder",
+      "artist": "Mastodon",
+      "type": "dj",
+      "duration": 3.552,
+      "audioFileName": "TheChamber - DJ outro - Blood And Thunder (1).mp3"
+    },
+    {
+      "id": "theChamber-0044",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.856,
+      "audioFileName": "TheChamber - DJ line 141.mp3"
+    },
+    {
+      "id": "theChamber-0045",
+      "title": "Symphony Of Destruction",
+      "artist": "Megadeth",
+      "type": "dj",
+      "duration": 7.8,
+      "audioFileName": "TheChamber - DJ intro - Symphony Of Destruction (2).mp3"
+    },
+    {
+      "id": "theChamber-0046",
+      "title": "Symphony Of Destruction",
+      "artist": "Megadeth",
+      "type": "music",
+      "duration": 229.5935,
+      "audioFileName": "TheChamber - Megadeth - Symphony Of Destruction.mp3"
+    },
+    {
+      "id": "theChamber-0047",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 14.328,
+      "audioFileName": "TheChamber - DJ outro 3 (1).mp3"
+    },
+    {
+      "id": "theChamber-0048",
+      "title": "Coming up: advertisements",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 4.776,
+      "audioFileName": "TheChamber - DJ - over to the adverts 2 (1).mp3"
+    },
+    {
+      "id": "theChamber-0049",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 36.9335,
+      "audioFileName": "TheChamber - Advert 077.mp3"
+    },
+    {
+      "id": "theChamber-0050",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 58.0335,
+      "audioFileName": "TheChamber - Advert 080.mp3"
+    },
+    {
+      "id": "theChamber-0051",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 31.6735,
+      "audioFileName": "TheChamber - Advert 092.mp3"
+    },
+    {
+      "id": "theChamber-0052",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 9.024,
+      "audioFileName": "TheChamber - DJ line 143 (1).mp3"
+    },
+    {
+      "id": "theChamber-0053",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.3335,
+      "audioFileName": "TheChamber - Jingle 6 (1).mp3"
+    },
+    {
+      "id": "theChamber-0054",
+      "title": "Master Of Puppets",
+      "artist": "Metallica",
+      "type": "dj",
+      "duration": 9.288,
+      "audioFileName": "TheChamber - DJ intro - Master Of Puppets (1).mp3"
+    },
+    {
+      "id": "theChamber-0055",
+      "title": "Master Of Puppets",
+      "artist": "Metallica",
+      "type": "music",
+      "duration": 503.3535,
+      "audioFileName": "TheChamber - Metallica - Master Of Puppets.mp3"
+    },
+    {
+      "id": "theChamber-0056",
+      "title": "Master Of Puppets",
+      "artist": "Metallica",
+      "type": "dj",
+      "duration": 5.592,
+      "audioFileName": "TheChamber - DJ outro - Master Of Puppets (1).mp3"
+    },
+    {
+      "id": "theChamber-0057",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 10.224,
+      "audioFileName": "TheChamber - DJ line 145 (1).mp3"
+    },
+    {
+      "id": "theChamber-0058",
+      "title": "Seek And Destroy",
+      "artist": "Metallica",
+      "type": "dj",
+      "duration": 10.728,
+      "audioFileName": "TheChamber - DJ intro - Seek And Destroy (1).mp3"
+    },
+    {
+      "id": "theChamber-0059",
+      "title": "Seek And Destroy",
+      "artist": "Metallica",
+      "type": "music",
+      "duration": 411.1335,
+      "audioFileName": "TheChamber - Metallica - Seek And Destroy.mp3"
+    },
+    {
+      "id": "theChamber-0060",
+      "title": "Seek And Destroy",
+      "artist": "Metallica",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "TheChamber - DJ outro - Seek And Destroy (1).mp3"
+    },
+    {
+      "id": "theChamber-0061",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 6.912,
+      "audioFileName": "TheChamber - DJ line 148 (1).mp3"
+    },
+    {
+      "id": "theChamber-0062",
+      "title": "Rotten To The Core",
+      "artist": "Overkill",
+      "type": "dj",
+      "duration": 6.48,
+      "audioFileName": "TheChamber - DJ intro - Rotten To The Core (2).mp3"
+    },
+    {
+      "id": "theChamber-0063",
+      "title": "Rotten To The Core",
+      "artist": "Overkill",
+      "type": "music",
+      "duration": 300.4535,
+      "audioFileName": "TheChamber - Overkill - Rotten To The Core.mp3"
+    },
+    {
+      "id": "theChamber-0064",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 14.664,
+      "audioFileName": "TheChamber - DJ outro 4.mp3"
+    },
+    {
+      "id": "theChamber-0065",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.208,
+      "audioFileName": "TheChamber - DJ line 150 (1).mp3"
+    },
+    {
+      "id": "theChamber-0066",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.9135,
+      "audioFileName": "TheChamber - Jingle 7 (1).mp3"
+    },
+    {
+      "id": "theChamber-0067",
+      "title": "Im Broken",
+      "artist": "Pantera",
+      "type": "dj",
+      "duration": 9.456,
+      "audioFileName": "TheChamber - DJ intro - Im Broken (2).mp3"
+    },
+    {
+      "id": "theChamber-0068",
+      "title": "Im Broken",
+      "artist": "Pantera",
+      "type": "music",
+      "duration": 241.4135,
+      "audioFileName": "TheChamber - Pantera - Im Broken.mp3"
+    },
+    {
+      "id": "theChamber-0069",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 7.632,
+      "audioFileName": "TheChamber - DJ outro 5.mp3"
+    },
+    {
+      "id": "theChamber-0070",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 30.4935,
+      "audioFileName": "TheChamber - Advert 097.mp3"
+    },
+    {
+      "id": "theChamber-0071",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 29.0935,
+      "audioFileName": "TheChamber - Advert 099.mp3"
+    },
+    {
+      "id": "theChamber-0072",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 65.8335,
+      "audioFileName": "TheChamber - Advert 101.mp3"
+    },
+    {
+      "id": "theChamber-0073",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.256,
+      "audioFileName": "TheChamber - DJ line 152 (1).mp3"
+    },
+    {
+      "id": "theChamber-0074",
+      "title": "Mutual Death Warrant",
+      "artist": "Powertrip",
+      "type": "dj",
+      "duration": 3.888,
+      "audioFileName": "TheChamber - DJ intro - Mutual Death Warrant (1).mp3"
+    },
+    {
+      "id": "theChamber-0075",
+      "title": "Mutual Death Warrant",
+      "artist": "Powertrip",
+      "type": "music",
+      "duration": 221.5135,
+      "audioFileName": "TheChamber - Powertrip - Mutual Death Warrant.mp3"
+    },
+    {
+      "id": "theChamber-0076",
+      "title": "Mutual Death Warrant",
+      "artist": "Powertrip",
+      "type": "dj",
+      "duration": 3.336,
+      "audioFileName": "TheChamber - DJ outro - Mutual Death Warrant (1).mp3"
+    },
+    {
+      "id": "theChamber-0077",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.064,
+      "audioFileName": "TheChamber - DJ line 155.mp3"
+    },
+    {
+      "id": "theChamber-0078",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.1135,
+      "audioFileName": "TheChamber - Jingle 8 (1).mp3"
+    },
+    {
+      "id": "theChamber-0079",
+      "title": "Territory",
+      "artist": "Sepultura",
+      "type": "dj",
+      "duration": 12.552,
+      "audioFileName": "TheChamber - DJ intro - Territory (2).mp3"
+    },
+    {
+      "id": "theChamber-0080",
+      "title": "Territory",
+      "artist": "Sepultura",
+      "type": "music",
+      "duration": 287.6735,
+      "audioFileName": "TheChamber - Sepultura - Territory.mp3"
+    },
+    {
+      "id": "theChamber-0081",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 9,
+      "audioFileName": "TheChamber - DJ outro 6 (1).mp3"
+    },
+    {
+      "id": "theChamber-0082",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.808,
+      "audioFileName": "TheChamber - DJ line 156.mp3"
+    },
+    {
+      "id": "theChamber-0083",
+      "title": "Payback",
+      "artist": "Slayer",
+      "type": "dj",
+      "duration": 8.208,
+      "audioFileName": "TheChamber - DJ intro - Payback (1).mp3"
+    },
+    {
+      "id": "theChamber-0084",
+      "title": "Payback",
+      "artist": "Slayer",
+      "type": "music",
+      "duration": 182.5335,
+      "audioFileName": "TheChamber - Slayer - Payback.mp3"
+    },
+    {
+      "id": "theChamber-0085",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 14.688,
+      "audioFileName": "TheChamber - DJ outro 7 (1).mp3"
+    },
+    {
+      "id": "theChamber-0086",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "TheChamber - DJ line 158.mp3"
+    },
+    {
+      "id": "theChamber-0087",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.3335,
+      "audioFileName": "TheChamber - Jingle 9 (1).mp3"
+    },
+    {
+      "id": "theChamber-0088",
+      "title": "Raining Blood",
+      "artist": "Slayer",
+      "type": "dj",
+      "duration": 3.36,
+      "audioFileName": "TheChamber - DJ intro - Raining Blood (1).mp3"
+    },
+    {
+      "id": "theChamber-0089",
+      "title": "Raining Blood",
+      "artist": "Slayer",
+      "type": "music",
+      "duration": 176.8335,
+      "audioFileName": "TheChamber - Slayer - Raining Blood.mp3"
+    },
+    {
+      "id": "theChamber-0090",
+      "title": "Raining Blood",
+      "artist": "Slayer",
+      "type": "dj",
+      "duration": 5.04,
+      "audioFileName": "TheChamber - DJ outro - Raining Blood (1).mp3"
+    },
+    {
+      "id": "theChamber-0091",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 42.0335,
+      "audioFileName": "TheChamber - Advert 106.mp3"
+    },
+    {
+      "id": "theChamber-0092",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 40.8535,
+      "audioFileName": "TheChamber - Advert 113.mp3"
+    },
+    {
+      "id": "theChamber-0093",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 40.1935,
+      "audioFileName": "TheChamber - Advert 117.mp3"
+    },
+    {
+      "id": "theChamber-0094",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 7.92,
+      "audioFileName": "TheChamber - DJ line 159.mp3"
+    },
+    {
+      "id": "theChamber-0095",
+      "title": "Sugar",
+      "artist": "Systemofadown",
+      "type": "dj",
+      "duration": 10.296,
+      "audioFileName": "TheChamber - DJ intro - Sugar (1).mp3"
+    },
+    {
+      "id": "theChamber-0096",
+      "title": "Sugar",
+      "artist": "Systemofadown",
+      "type": "music",
+      "duration": 154.0335,
+      "audioFileName": "TheChamber - Systemofadown - Sugar.mp3"
+    },
+    {
+      "id": "theChamber-0097",
+      "title": "Sugar",
+      "artist": "Systemofadown",
+      "type": "dj",
+      "duration": 2.88,
+      "audioFileName": "TheChamber - DJ outro - Sugar (1).mp3"
+    },
+    {
+      "id": "theChamber-0098",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 7.416,
+      "audioFileName": "TheChamber - DJ line 160.mp3"
+    },
+    {
+      "id": "theChamber-0099",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 18.4935,
+      "audioFileName": "TheChamber - Jingle 10 (1).mp3"
+    },
+    {
+      "id": "theChamber-0100",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 4.416,
+      "audioFileName": "TheChamber - DJ intro 6 (1).mp3"
+    },
+    {
+      "id": "theChamber-0101",
+      "title": "Over The Wall",
+      "artist": "Testament",
+      "type": "music",
+      "duration": 245.7535,
+      "audioFileName": "TheChamber - Testament - Over The Wall.mp3"
+    },
+    {
+      "id": "theChamber-0102",
+      "title": "Over The Wall",
+      "artist": "Testament",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "TheChamber - DJ outro - Over The Wall (1).mp3"
+    },
+    {
+      "id": "theChamber-0103",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 6.504,
+      "audioFileName": "TheChamber - DJ line 161.mp3"
+    },
+    {
+      "id": "theChamber-0104",
+      "title": "Sober",
+      "artist": "Tool",
+      "type": "dj",
+      "duration": 8.184,
+      "audioFileName": "TheChamber - DJ intro - Sober (1).mp3"
+    },
+    {
+      "id": "theChamber-0105",
+      "title": "Sober",
+      "artist": "Tool",
+      "type": "music",
+      "duration": 302.0735,
+      "audioFileName": "TheChamber - Tool - Sober.mp3"
+    },
+    {
+      "id": "theChamber-0106",
+      "title": "Sober",
+      "artist": "Tool",
+      "type": "dj",
+      "duration": 3.312,
+      "audioFileName": "TheChamber - DJ outro - Sober (1).mp3"
+    },
+    {
+      "id": "theChamber-0107",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 8.808,
+      "audioFileName": "TheChamber - DJ line 162.mp3"
+    },
+    {
+      "id": "theChamber-0108",
+      "title": "Countess Bathory",
+      "artist": "Venom",
+      "type": "dj",
+      "duration": 7.368,
+      "audioFileName": "TheChamber - DJ intro - Countess Bathory (1).mp3"
+    },
+    {
+      "id": "theChamber-0109",
+      "title": "Countess Bathory",
+      "artist": "Venom",
+      "type": "music",
+      "duration": 221.5935,
+      "audioFileName": "TheChamber - Venom - Countess Bathory.mp3"
+    },
+    {
+      "id": "theChamber-0110",
+      "title": "Countess Bathory",
+      "artist": "Venom",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "TheChamber - DJ outro - Countess Bathory (1).mp3"
+    },
+    {
+      "id": "theChamber-0111",
+      "title": "Coming up: advertisements",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.016,
+      "audioFileName": "TheChamber - DJ - over to the adverts 3.mp3"
+    },
+    {
+      "id": "theChamber-0112",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 45.2535,
+      "audioFileName": "TheChamber - Advert 121.mp3"
+    },
+    {
+      "id": "theChamber-0113",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 43.3535,
+      "audioFileName": "TheChamber - Advert 130.mp3"
+    },
+    {
+      "id": "theChamber-0114",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 47.3935,
+      "audioFileName": "TheChamber - Advert 131.mp3"
+    },
+    {
+      "id": "theChamber-0115",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.256,
+      "audioFileName": "TheChamber - DJ line 163.mp3"
+    },
+    {
+      "id": "theChamber-0116",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.8735,
+      "audioFileName": "TheChamber - Jingle 11 (1).mp3"
+    },
+    {
+      "id": "theChamber-0117",
+      "title": "Panorama",
+      "artist": "Voivod",
+      "type": "dj",
+      "duration": 8.88,
+      "audioFileName": "TheChamber - DJ intro - Panorama (1).mp3"
+    },
+    {
+      "id": "theChamber-0118",
+      "title": "Panorama",
+      "artist": "Voivod",
+      "type": "music",
+      "duration": 186.6735,
+      "audioFileName": "TheChamber - Voivod - Panorama.mp3"
+    },
+    {
+      "id": "theChamber-0119",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 17.16,
+      "audioFileName": "TheChamber - DJ outro 9 (1).mp3"
+    },
+    {
+      "id": "theChamber-0120",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 6.72,
+      "audioFileName": "TheChamber - DJ line 164.mp3"
+    },
+    {
+      "id": "theChamber-0121",
+      "title": "We Rock",
+      "artist": "Dio, Blacksabbath",
+      "type": "dj",
+      "duration": 5.616,
+      "audioFileName": "TheChamber - DJ intro - We Rock (2).mp3"
+    },
+    {
+      "id": "theChamber-0122",
+      "title": "We Rock",
+      "artist": "Dio, Blacksabbath",
+      "type": "music",
+      "duration": 251.9935,
+      "audioFileName": "TheChamber - Dio, Blacksabbath - We Rock.mp3"
+    },
+    {
+      "id": "theChamber-0123",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 13.32,
+      "audioFileName": "TheChamber - DJ outro 10.mp3"
+    },
+    {
+      "id": "theChamber-0124",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 16.464,
+      "audioFileName": "TheChamber - DJ talk 1 (1).mp3"
+    },
+    {
+      "id": "theChamber-0125",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.0935,
+      "audioFileName": "TheChamber - Jingle 12 (1).mp3"
+    },
+    {
+      "id": "theChamber-0126",
+      "title": "Bonded By Blood",
+      "artist": "Exodus",
+      "type": "dj",
+      "duration": 9.96,
+      "audioFileName": "TheChamber - DJ intro - Bonded By Blood (2).mp3"
+    },
+    {
+      "id": "theChamber-0127",
+      "title": "Bonded By Blood",
+      "artist": "Exodus",
+      "type": "music",
+      "duration": 196.9535,
+      "audioFileName": "TheChamber - Exodus - Bonded By Blood.mp3"
+    },
+    {
+      "id": "theChamber-0128",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 11.424,
+      "audioFileName": "TheChamber - DJ talk 2 (1).mp3"
+    },
+    {
+      "id": "theChamber-0129",
+      "title": "Hammerhead",
+      "artist": "Flotsamandjetsam",
+      "type": "dj",
+      "duration": 9.576,
+      "audioFileName": "TheChamber - DJ intro - Hammerhead (2).mp3"
+    },
+    {
+      "id": "theChamber-0130",
+      "title": "Hammerhead",
+      "artist": "Flotsamandjetsam",
+      "type": "music",
+      "duration": 349.5535,
+      "audioFileName": "TheChamber - Flotsamandjetsam - Hammerhead.mp3"
+    },
+    {
+      "id": "theChamber-0131",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "TheChamber - DJ outro 11.mp3"
+    },
+    {
+      "id": "theChamber-0132",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 34.9935,
+      "audioFileName": "TheChamber - Advert 133.mp3"
+    },
+    {
+      "id": "theChamber-0133",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 32.5735,
+      "audioFileName": "TheChamber - Advert 154.mp3"
+    },
+    {
+      "id": "theChamber-0134",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 65.4535,
+      "audioFileName": "TheChamber - Advert 156.mp3"
+    },
+    {
+      "id": "theChamber-0135",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 15.504,
+      "audioFileName": "TheChamber - DJ talk 3 (1).mp3"
+    },
+    {
+      "id": "theChamber-0136",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 17.3735,
+      "audioFileName": "TheChamber - Jingle 13 (1).mp3"
+    },
+    {
+      "id": "theChamber-0137",
+      "title": "Seek And Destroy",
+      "artist": "Metallica",
+      "type": "dj",
+      "duration": 9.12,
+      "audioFileName": "TheChamber - DJ intro - Seek And Destroy (2).mp3"
+    },
+    {
+      "id": "theChamber-0138",
+      "title": "Seek And Destroy",
+      "artist": "Metallica",
+      "type": "music",
+      "duration": 411.1335,
+      "audioFileName": "TheChamber - Metallica - Seek And Destroy.mp3"
+    },
+    {
+      "id": "theChamber-0139",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 9.84,
+      "audioFileName": "TheChamber - DJ outro 15.mp3"
+    },
+    {
+      "id": "theChamber-0140",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 11.52,
+      "audioFileName": "TheChamber - DJ talk 4 (1).mp3"
+    },
+    {
+      "id": "theChamber-0141",
+      "title": "Raining Blood",
+      "artist": "Slayer",
+      "type": "dj",
+      "duration": 11.064,
+      "audioFileName": "TheChamber - DJ intro - Raining Blood (2).mp3"
+    },
+    {
+      "id": "theChamber-0142",
+      "title": "Raining Blood",
+      "artist": "Slayer",
+      "type": "music",
+      "duration": 176.8335,
+      "audioFileName": "TheChamber - Slayer - Raining Blood.mp3"
+    },
+    {
+      "id": "theChamber-0143",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 14.544,
+      "audioFileName": "TheChamber - DJ outro 16.mp3"
+    },
+    {
+      "id": "theChamber-0144",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 16.056,
+      "audioFileName": "TheChamber - DJ talk 5 (1).mp3"
+    },
+    {
+      "id": "theChamber-0145",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.2535,
+      "audioFileName": "TheChamber - Jingle 14 (1).mp3"
+    },
+    {
+      "id": "theChamber-0146",
+      "title": "Sugar",
+      "artist": "Systemofadown",
+      "type": "dj",
+      "duration": 10.176,
+      "audioFileName": "TheChamber - DJ intro - Sugar (2).mp3"
+    },
+    {
+      "id": "theChamber-0147",
+      "title": "Sugar",
+      "artist": "Systemofadown",
+      "type": "music",
+      "duration": 154.0335,
+      "audioFileName": "TheChamber - Systemofadown - Sugar.mp3"
+    },
+    {
+      "id": "theChamber-0148",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 7.68,
+      "audioFileName": "TheChamber - DJ outro 17.mp3"
+    },
+    {
+      "id": "theChamber-0149",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 17.376,
+      "audioFileName": "TheChamber - DJ talk 7 (1).mp3"
+    },
+    {
+      "id": "theChamber-0150",
+      "title": "Sober",
+      "artist": "Tool",
+      "type": "dj",
+      "duration": 6.96,
+      "audioFileName": "TheChamber - DJ intro - Sober (2).mp3"
+    },
+    {
+      "id": "theChamber-0151",
+      "title": "Sober",
+      "artist": "Tool",
+      "type": "music",
+      "duration": 302.0735,
+      "audioFileName": "TheChamber - Tool - Sober.mp3"
+    },
+    {
+      "id": "theChamber-0152",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "TheChamber - DJ outro 18.mp3"
+    },
+    {
+      "id": "theChamber-0153",
+      "title": "Coming up: advertisements",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 4.128,
+      "audioFileName": "TheChamber - DJ - over to the adverts 6.mp3"
+    },
+    {
+      "id": "theChamber-0154",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 33.4135,
+      "audioFileName": "TheChamber - Advert 170.mp3"
+    },
+    {
+      "id": "theChamber-0155",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 46.7535,
+      "audioFileName": "TheChamber - Advert 174.mp3"
+    },
+    {
+      "id": "theChamber-0156",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 44.9135,
+      "audioFileName": "TheChamber - Advert 180.mp3"
+    },
+    {
+      "id": "theChamber-0157",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 12.864,
+      "audioFileName": "TheChamber - DJ talk 9 (1).mp3"
+    },
+    {
+      "id": "theChamber-0158",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.0935,
+      "audioFileName": "TheChamber - Jingle 15 (1).mp3"
+    },
+    {
+      "id": "theChamber-0159",
+      "title": "Countess Bathory",
+      "artist": "Venom",
+      "type": "dj",
+      "duration": 7.92,
+      "audioFileName": "TheChamber - DJ intro - Countess Bathory (2).mp3"
+    },
+    {
+      "id": "theChamber-0160",
+      "title": "Countess Bathory",
+      "artist": "Venom",
+      "type": "music",
+      "duration": 221.5935,
+      "audioFileName": "TheChamber - Venom - Countess Bathory.mp3"
+    },
+    {
+      "id": "theChamber-0161",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 9.72,
+      "audioFileName": "TheChamber - DJ outro 20.mp3"
+    },
+    {
+      "id": "theChamber-0162",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 15.264,
+      "audioFileName": "TheChamber - DJ talk 12 (1).mp3"
+    },
+    {
+      "id": "theChamber-0163",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 4.056,
+      "audioFileName": "TheChamber - DJ intro 7 (1).mp3"
+    },
+    {
+      "id": "theChamber-0164",
+      "title": "I Am The Law",
+      "artist": "Anthrax",
+      "type": "music",
+      "duration": 353.2935,
+      "audioFileName": "TheChamber - Anthrax - I Am The Law.mp3"
+    },
+    {
+      "id": "theChamber-0165",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 10.224,
+      "audioFileName": "TheChamber - DJ outro 22.mp3"
+    },
+    {
+      "id": "theChamber-0166",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 15.96,
+      "audioFileName": "TheChamber - DJ talk 13 (1).mp3"
+    },
+    {
+      "id": "theChamber-0167",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 4.104,
+      "audioFileName": "TheChamber - DJ intro 8 (1).mp3"
+    },
+    {
+      "id": "theChamber-0168",
+      "title": "I",
+      "artist": "Blacksabbath, Dio",
+      "type": "music",
+      "duration": 291.3335,
+      "audioFileName": "TheChamber - Blacksabbath, Dio - I.mp3"
+    },
+    {
+      "id": "theChamber-0169",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 14.112,
+      "audioFileName": "TheChamber - DJ talk 14.mp3"
+    },
+    {
+      "id": "theChamber-0170",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.6335,
+      "audioFileName": "TheChamber - Jingle 16 (1).mp3"
+    },
+    {
+      "id": "theChamber-0171",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 3.288,
+      "audioFileName": "TheChamber - DJ intro 10 (1).mp3"
+    },
+    {
+      "id": "theChamber-0172",
+      "title": "We Rock",
+      "artist": "Dio, Blacksabbath",
+      "type": "music",
+      "duration": 251.9935,
+      "audioFileName": "TheChamber - Dio, Blacksabbath - We Rock.mp3"
+    },
+    {
+      "id": "theChamber-0173",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 8.184,
+      "audioFileName": "TheChamber - DJ outro 24.mp3"
+    },
+    {
+      "id": "theChamber-0174",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 52.6535,
+      "audioFileName": "TheChamber - Advert 184.mp3"
+    },
+    {
+      "id": "theChamber-0175",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 33.5335,
+      "audioFileName": "TheChamber - Advert 187.mp3"
+    },
+    {
+      "id": "theChamber-0176",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 32.8735,
+      "audioFileName": "TheChamber - Advert 191.mp3"
+    },
+    {
+      "id": "theChamber-0177",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 17.208,
+      "audioFileName": "TheChamber - DJ talk 15 (1).mp3"
+    },
+    {
+      "id": "theChamber-0178",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 5.184,
+      "audioFileName": "TheChamber - DJ intro 13.mp3"
+    },
+    {
+      "id": "theChamber-0179",
+      "title": "Bonded By Blood",
+      "artist": "Exodus",
+      "type": "music",
+      "duration": 196.9535,
+      "audioFileName": "TheChamber - Exodus - Bonded By Blood.mp3"
+    },
+    {
+      "id": "theChamber-0180",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 8.736,
+      "audioFileName": "TheChamber - DJ outro 25.mp3"
+    },
+    {
+      "id": "theChamber-0181",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 10.896,
+      "audioFileName": "TheChamber - DJ talk 16 (1).mp3"
+    },
+    {
+      "id": "theChamber-0182",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.8135,
+      "audioFileName": "TheChamber - Jingle 17 (1).mp3"
+    },
+    {
+      "id": "theChamber-0183",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 6.432,
+      "audioFileName": "TheChamber - DJ intro 14.mp3"
+    },
+    {
+      "id": "theChamber-0184",
+      "title": "Hammerhead",
+      "artist": "Flotsamandjetsam",
+      "type": "music",
+      "duration": 349.5535,
+      "audioFileName": "TheChamber - Flotsamandjetsam - Hammerhead.mp3"
+    },
+    {
+      "id": "theChamber-0185",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 12.792,
+      "audioFileName": "TheChamber - DJ outro 27.mp3"
+    },
+    {
+      "id": "theChamber-0186",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 15.36,
+      "audioFileName": "TheChamber - DJ talk 17 (1).mp3"
+    },
+    {
+      "id": "theChamber-0187",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 10.584,
+      "audioFileName": "TheChamber - DJ intro 15.mp3"
+    },
+    {
+      "id": "theChamber-0188",
+      "title": "The Trooper",
+      "artist": "Ironmaiden",
+      "type": "music",
+      "duration": 251.2135,
+      "audioFileName": "TheChamber - Ironmaiden - The Trooper.mp3"
+    },
+    {
+      "id": "theChamber-0189",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 11.496,
+      "audioFileName": "TheChamber - DJ outro 28.mp3"
+    },
+    {
+      "id": "theChamber-0190",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 11.4,
+      "audioFileName": "TheChamber - DJ talk 19 (1).mp3"
+    },
+    {
+      "id": "theChamber-0191",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.1935,
+      "audioFileName": "TheChamber - Jingle 18 (1).mp3"
+    },
+    {
+      "id": "theChamber-0192",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 11.64,
+      "audioFileName": "TheChamber - DJ intro 16.mp3"
+    },
+    {
+      "id": "theChamber-0193",
+      "title": "Freewheel Burning",
+      "artist": "Judaspriest",
+      "type": "music",
+      "duration": 262.2935,
+      "audioFileName": "TheChamber - Judaspriest - Freewheel Burning.mp3"
+    },
+    {
+      "id": "theChamber-0194",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 9.648,
+      "audioFileName": "TheChamber - DJ outro 29.mp3"
+    },
+    {
+      "id": "theChamber-0195",
+      "title": "Advertisement",
+      "artist": "The Chamber 106.6",
+      "type": "advertisement",
+      "duration": 35.9335,
+      "audioFileName": "TheChamber - Advert 205.mp3"
+    },
+    {
+      "id": "theChamber-0196",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 11.736,
+      "audioFileName": "TheChamber - DJ talk 20 (1).mp3"
+    },
+    {
+      "id": "theChamber-0197",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 8.928,
+      "audioFileName": "TheChamber - DJ intro 18.mp3"
+    },
+    {
+      "id": "theChamber-0198",
+      "title": "Blood And Thunder",
+      "artist": "Mastodon",
+      "type": "music",
+      "duration": 228.9335,
+      "audioFileName": "TheChamber - Mastodon - Blood And Thunder.mp3"
+    },
+    {
+      "id": "theChamber-0199",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 11.52,
+      "audioFileName": "TheChamber - DJ outro 31.mp3"
+    },
+    {
+      "id": "theChamber-0200",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 15.96,
+      "audioFileName": "TheChamber - DJ talk 21.mp3"
+    },
+    {
+      "id": "theChamber-0201",
+      "title": "The Chamber 106.6",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.0735,
+      "audioFileName": "TheChamber - Jingle 19 (1).mp3"
+    },
+    {
+      "id": "theChamber-0202",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 6.864,
+      "audioFileName": "TheChamber - DJ intro 19.mp3"
+    },
+    {
+      "id": "theChamber-0203",
+      "title": "Symphony Of Destruction",
+      "artist": "Megadeth",
+      "type": "music",
+      "duration": 229.5935,
+      "audioFileName": "TheChamber - Megadeth - Symphony Of Destruction.mp3"
+    },
+    {
+      "id": "theChamber-0204",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 7.056,
+      "audioFileName": "TheChamber - DJ outro 32.mp3"
+    },
+    {
+      "id": "theChamber-0205",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 15.456,
+      "audioFileName": "TheChamber - DJ talk 22.mp3"
+    },
+    {
+      "id": "theChamber-0206",
+      "title": "Master Of Puppets",
+      "artist": "Metallica",
+      "type": "music",
+      "duration": 503.3535,
+      "audioFileName": "TheChamber - Metallica - Master Of Puppets.mp3"
+    },
+    {
+      "id": "theChamber-0207",
+      "title": "DJ Segment",
+      "artist": "The Chamber 106.6",
+      "type": "dj",
+      "duration": 16.56,
+      "audioFileName": "TheChamber - DJ talk 24.mp3"
+    }
+  ]
+}

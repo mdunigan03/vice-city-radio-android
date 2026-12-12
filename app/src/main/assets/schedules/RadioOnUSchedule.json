@@ -1,0 +1,14 @@
+{
+  "stationID": "radioOnU",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "radioOnU-0001",
+      "title": "Radio On-U",
+      "artist": "Reggae and dub",
+      "type": "music",
+      "duration": 3004.7335,
+      "audioFileName": "RadioOnU - Radio On-U.mp3"
+    }
+  ]
+}

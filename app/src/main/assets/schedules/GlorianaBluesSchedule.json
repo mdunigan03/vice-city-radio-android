@@ -1,0 +1,1294 @@
+{
+  "stationID": "glorianaBlues",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "glorianaBlues-0001",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.232,
+      "audioFileName": "GlorianaBlues - Jingle 1.mp3"
+    },
+    {
+      "id": "glorianaBlues-0019",
+      "title": "Bumble Bee",
+      "artist": "Bigmamathornton",
+      "type": "dj",
+      "duration": 34.968,
+      "audioFileName": "GlorianaBlues - DJ intro - Bumble Bee (2).mp3"
+    },
+    {
+      "id": "glorianaBlues-0020-intro-variant-2",
+      "title": "Bumble Bee",
+      "artist": "Bigmamathornton",
+      "type": "music",
+      "duration": 249.072,
+      "audioFileName": "GlorianaBlues - Bigmamathornton - Bumble Bee.mp3"
+    },
+    {
+      "id": "glorianaBlues-0002",
+      "title": "Ice Pick",
+      "artist": "Albertcollins",
+      "type": "dj",
+      "duration": 7.584,
+      "audioFileName": "GlorianaBlues - DJ intro - Ice Pick (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0003",
+      "title": "Ice Pick",
+      "artist": "Albertcollins",
+      "type": "music",
+      "duration": 187.56,
+      "audioFileName": "GlorianaBlues - Albertcollins - Ice Pick.mp3"
+    },
+    {
+      "id": "glorianaBlues-0004",
+      "title": "Ice Pick",
+      "artist": "Albertcollins",
+      "type": "dj",
+      "duration": 4.248,
+      "audioFileName": "GlorianaBlues - DJ outro - Ice Pick (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0005",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.792,
+      "audioFileName": "GlorianaBlues - Jingle 2.mp3"
+    },
+    {
+      "id": "glorianaBlues-0006",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.064,
+      "audioFileName": "GlorianaBlues - Jingle 3.mp3"
+    },
+    {
+      "id": "glorianaBlues-0007",
+      "title": "Chains And Things",
+      "artist": "Bbking",
+      "type": "dj",
+      "duration": 9.12,
+      "audioFileName": "GlorianaBlues - DJ intro - Chains And Things (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0008",
+      "title": "Chains And Things",
+      "artist": "Bbking",
+      "type": "music",
+      "duration": 293.064,
+      "audioFileName": "GlorianaBlues - Bbking - Chains And Things.mp3"
+    },
+    {
+      "id": "glorianaBlues-0009",
+      "title": "Chains And Things",
+      "artist": "Bbking",
+      "type": "dj",
+      "duration": 7.824,
+      "audioFileName": "GlorianaBlues - DJ outro - Chains And Things (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0010",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.808,
+      "audioFileName": "GlorianaBlues - Jingle 4.mp3"
+    },
+    {
+      "id": "glorianaBlues-0011",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 11.112,
+      "audioFileName": "GlorianaBlues - DJ intro 1.mp3"
+    },
+    {
+      "id": "glorianaBlues-0013",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 42.144,
+      "audioFileName": "GlorianaBlues - DJ talk 1.mp3"
+    },
+    {
+      "id": "glorianaBlues-0014",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 90.432,
+      "audioFileName": "GlorianaBlues - DJ talk 2.mp3"
+    },
+    {
+      "id": "glorianaBlues-0015",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 23.232,
+      "audioFileName": "GlorianaBlues - DJ talk 3.mp3"
+    },
+    {
+      "id": "glorianaBlues-0016",
+      "title": "Music Bed",
+      "artist": "Gloriana Blues Radio",
+      "type": "other",
+      "duration": 175.848,
+      "audioFileName": "GlorianaBlues - Music bed 1.mp3"
+    },
+    {
+      "id": "glorianaBlues-0017",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.056,
+      "audioFileName": "GlorianaBlues - Jingle 6.mp3"
+    },
+    {
+      "id": "glorianaBlues-0018",
+      "title": "Bumble Bee",
+      "artist": "Bigmamathornton",
+      "type": "dj",
+      "duration": 38.496,
+      "audioFileName": "GlorianaBlues - DJ intro - Bumble Bee (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0020",
+      "title": "Bumble Bee",
+      "artist": "Bigmamathornton",
+      "type": "music",
+      "duration": 249.072,
+      "audioFileName": "GlorianaBlues - Bigmamathornton - Bumble Bee.mp3"
+    },
+    {
+      "id": "glorianaBlues-0021",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.44,
+      "audioFileName": "GlorianaBlues - Jingle 7.mp3"
+    },
+    {
+      "id": "glorianaBlues-0022",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 17.856,
+      "audioFileName": "GlorianaBlues - Jingle 8.mp3"
+    },
+    {
+      "id": "glorianaBlues-0023",
+      "title": "Im A Man",
+      "artist": "Bodiddley",
+      "type": "dj",
+      "duration": 40.392,
+      "audioFileName": "GlorianaBlues - DJ intro - Im A Man (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0024",
+      "title": "Im A Man",
+      "artist": "Bodiddley",
+      "type": "music",
+      "duration": 162.24,
+      "audioFileName": "GlorianaBlues - Bodiddley - Im A Man.mp3"
+    },
+    {
+      "id": "glorianaBlues-0025",
+      "title": "Im A Man",
+      "artist": "Bodiddley",
+      "type": "dj",
+      "duration": 3.984,
+      "audioFileName": "GlorianaBlues - DJ outro - Im A Man (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0026",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.464,
+      "audioFileName": "GlorianaBlues - Jingle 9.mp3"
+    },
+    {
+      "id": "glorianaBlues-0027",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 4.656,
+      "audioFileName": "GlorianaBlues - DJ intro 2.mp3"
+    },
+    {
+      "id": "glorianaBlues-0028",
+      "title": "Ad Break",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 5.016,
+      "audioFileName": "GlorianaBlues - DJ - over to the adverts 1.mp3"
+    },
+    {
+      "id": "glorianaBlues-0029",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 56.832,
+      "audioFileName": "GlorianaBlues - Advert 007.mp3"
+    },
+    {
+      "id": "glorianaBlues-0030",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 37.824,
+      "audioFileName": "GlorianaBlues - Advert 021.mp3"
+    },
+    {
+      "id": "glorianaBlues-0031",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 70.248,
+      "audioFileName": "GlorianaBlues - Advert 022.mp3"
+    },
+    {
+      "id": "glorianaBlues-0032",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 33.456,
+      "audioFileName": "GlorianaBlues - Advert 042.mp3"
+    },
+    {
+      "id": "glorianaBlues-0033",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 45.816,
+      "audioFileName": "GlorianaBlues - Advert 064.mp3"
+    },
+    {
+      "id": "glorianaBlues-0034",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 42.792,
+      "audioFileName": "GlorianaBlues - Advert 065.mp3"
+    },
+    {
+      "id": "glorianaBlues-0035",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.776,
+      "audioFileName": "GlorianaBlues - Jingle 10.mp3"
+    },
+    {
+      "id": "glorianaBlues-0036",
+      "title": "Stone Crazy",
+      "artist": "Buddyguy",
+      "type": "dj",
+      "duration": 25.224,
+      "audioFileName": "GlorianaBlues - DJ intro - Stone Crazy (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0037",
+      "title": "Stone Crazy",
+      "artist": "Buddyguy",
+      "type": "music",
+      "duration": 177.072,
+      "audioFileName": "GlorianaBlues - Buddyguy - Stone Crazy.mp3"
+    },
+    {
+      "id": "glorianaBlues-0038",
+      "title": "Stone Crazy",
+      "artist": "Buddyguy",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "GlorianaBlues - DJ outro - Stone Crazy (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0039",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.12,
+      "audioFileName": "GlorianaBlues - Jingle 11.mp3"
+    },
+    {
+      "id": "glorianaBlues-0040",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 7.728,
+      "audioFileName": "GlorianaBlues - DJ intro 3.mp3"
+    },
+    {
+      "id": "glorianaBlues-0041",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.984,
+      "audioFileName": "GlorianaBlues - Jingle 12.mp3"
+    },
+    {
+      "id": "glorianaBlues-0042",
+      "title": "One Scotch One Bourbon One Beer",
+      "artist": "Championjackdupree",
+      "type": "dj",
+      "duration": 11.88,
+      "audioFileName": "GlorianaBlues - DJ intro - One Scotch One Bourbon One Beer (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0043",
+      "title": "One Scotch One Bourbon One Beer",
+      "artist": "Championjackdupree",
+      "type": "music",
+      "duration": 247.08,
+      "audioFileName": "GlorianaBlues - Championjackdupree - One Scotch One Bourbon One Beer.mp3"
+    },
+    {
+      "id": "glorianaBlues-0044",
+      "title": "One Scotch One Bourbon One Beer",
+      "artist": "Championjackdupree",
+      "type": "dj",
+      "duration": 6.576,
+      "audioFileName": "GlorianaBlues - DJ outro - One Scotch One Bourbon One Beer (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0045",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 4.8,
+      "audioFileName": "GlorianaBlues - Jingle 15.mp3"
+    },
+    {
+      "id": "glorianaBlues-0046",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 7.8,
+      "audioFileName": "GlorianaBlues - DJ intro 4.mp3"
+    },
+    {
+      "id": "glorianaBlues-0048",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 88.536,
+      "audioFileName": "GlorianaBlues - DJ talk 4.mp3"
+    },
+    {
+      "id": "glorianaBlues-0049",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 29.16,
+      "audioFileName": "GlorianaBlues - DJ talk 5.mp3"
+    },
+    {
+      "id": "glorianaBlues-0050",
+      "title": "Music Bed",
+      "artist": "Gloriana Blues Radio",
+      "type": "other",
+      "duration": 150.936,
+      "audioFileName": "GlorianaBlues - Music bed 2.mp3"
+    },
+    {
+      "id": "glorianaBlues-0051",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.888,
+      "audioFileName": "GlorianaBlues - Jingle 17.mp3"
+    },
+    {
+      "id": "glorianaBlues-0052",
+      "title": "Blue Guitar",
+      "artist": "Earlhooker",
+      "type": "dj",
+      "duration": 4.608,
+      "audioFileName": "GlorianaBlues - DJ intro - Blue Guitar (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0053",
+      "title": "Blue Guitar",
+      "artist": "Earlhooker",
+      "type": "music",
+      "duration": 158.04,
+      "audioFileName": "GlorianaBlues - Earlhooker - Blue Guitar.mp3"
+    },
+    {
+      "id": "glorianaBlues-0054",
+      "title": "Blue Guitar",
+      "artist": "Earlhooker",
+      "type": "dj",
+      "duration": 7.68,
+      "audioFileName": "GlorianaBlues - DJ outro - Blue Guitar (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0055",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.184,
+      "audioFileName": "GlorianaBlues - Jingle 18.mp3"
+    },
+    {
+      "id": "glorianaBlues-0056",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.824,
+      "audioFileName": "GlorianaBlues - Jingle 19.mp3"
+    },
+    {
+      "id": "glorianaBlues-0085",
+      "title": "Thats All Right",
+      "artist": "Jimmyrodgers",
+      "type": "dj",
+      "duration": 22.68,
+      "audioFileName": "GlorianaBlues - DJ intro - Thats All Right (2).mp3"
+    },
+    {
+      "id": "glorianaBlues-0086-intro-variant-2",
+      "title": "Thats All Right",
+      "artist": "Jimmyrodgers",
+      "type": "music",
+      "duration": 166.056,
+      "audioFileName": "GlorianaBlues - Jimmyrodgers - Thats All Right.mp3"
+    },
+    {
+      "id": "glorianaBlues-0057",
+      "title": "Trouble In Mind",
+      "artist": "Ellafitzgerald",
+      "type": "music",
+      "duration": 212.28,
+      "audioFileName": "GlorianaBlues - Ellafitzgerald - Trouble In Mind.mp3"
+    },
+    {
+      "id": "glorianaBlues-0058",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.224,
+      "audioFileName": "GlorianaBlues - Jingle 20.mp3"
+    },
+    {
+      "id": "glorianaBlues-0059",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 9.648,
+      "audioFileName": "GlorianaBlues - DJ intro 5.mp3"
+    },
+    {
+      "id": "glorianaBlues-0061",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 34.104,
+      "audioFileName": "GlorianaBlues - DJ talk 6.mp3"
+    },
+    {
+      "id": "glorianaBlues-0062",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 75.672,
+      "audioFileName": "GlorianaBlues - DJ talk 7.mp3"
+    },
+    {
+      "id": "glorianaBlues-0063",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 26.4,
+      "audioFileName": "GlorianaBlues - DJ talk 8.mp3"
+    },
+    {
+      "id": "glorianaBlues-0064",
+      "title": "Music Bed",
+      "artist": "Gloriana Blues Radio",
+      "type": "other",
+      "duration": 96.072,
+      "audioFileName": "GlorianaBlues - Music bed 3.mp3"
+    },
+    {
+      "id": "glorianaBlues-0065",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.8,
+      "audioFileName": "GlorianaBlues - Jingle 21.mp3"
+    },
+    {
+      "id": "glorianaBlues-0066",
+      "title": "Yonder Wall",
+      "artist": "Freddieking",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "GlorianaBlues - DJ intro - Yonder Wall (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0067",
+      "title": "Yonder Wall",
+      "artist": "Freddieking",
+      "type": "music",
+      "duration": 198.576,
+      "audioFileName": "GlorianaBlues - Freddieking - Yonder Wall.mp3"
+    },
+    {
+      "id": "glorianaBlues-0068",
+      "title": "Yonder Wall",
+      "artist": "Freddieking",
+      "type": "dj",
+      "duration": 8.52,
+      "audioFileName": "GlorianaBlues - DJ outro - Yonder Wall (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0069",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.64,
+      "audioFileName": "GlorianaBlues - Jingle 22.mp3"
+    },
+    {
+      "id": "glorianaBlues-0070",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.288,
+      "audioFileName": "GlorianaBlues - Jingle 23.mp3"
+    },
+    {
+      "id": "glorianaBlues-0071",
+      "title": "Smokestack Lightnin",
+      "artist": "Howlinwolf",
+      "type": "dj",
+      "duration": 16.776,
+      "audioFileName": "GlorianaBlues - DJ intro - Smokestack Lightnin (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0072",
+      "title": "Smokestack Lightnin",
+      "artist": "Howlinwolf",
+      "type": "music",
+      "duration": 183.12,
+      "audioFileName": "GlorianaBlues - Howlinwolf - Smokestack Lightnin.mp3"
+    },
+    {
+      "id": "glorianaBlues-0073",
+      "title": "Smokestack Lightnin",
+      "artist": "Howlinwolf",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "GlorianaBlues - DJ outro - Smokestack Lightnin (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0074",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.816,
+      "audioFileName": "GlorianaBlues - Jingle 24.mp3"
+    },
+    {
+      "id": "glorianaBlues-0075",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 11.64,
+      "audioFileName": "GlorianaBlues - DJ intro 6.mp3"
+    },
+    {
+      "id": "glorianaBlues-0076",
+      "title": "Ad Break",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 6.456,
+      "audioFileName": "GlorianaBlues - DJ - over to the adverts 2.mp3"
+    },
+    {
+      "id": "glorianaBlues-0077",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 55.008,
+      "audioFileName": "GlorianaBlues - Advert 074.mp3"
+    },
+    {
+      "id": "glorianaBlues-0078",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 33.96,
+      "audioFileName": "GlorianaBlues - Advert 088.mp3"
+    },
+    {
+      "id": "glorianaBlues-0079",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 30.528,
+      "audioFileName": "GlorianaBlues - Advert 097.mp3"
+    },
+    {
+      "id": "glorianaBlues-0080",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 33.888,
+      "audioFileName": "GlorianaBlues - Advert 098.mp3"
+    },
+    {
+      "id": "glorianaBlues-0081",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 31.2,
+      "audioFileName": "GlorianaBlues - Advert 107.mp3"
+    },
+    {
+      "id": "glorianaBlues-0082",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 40.224,
+      "audioFileName": "GlorianaBlues - Advert 117.mp3"
+    },
+    {
+      "id": "glorianaBlues-0083",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.776,
+      "audioFileName": "GlorianaBlues - Jingle 25.mp3"
+    },
+    {
+      "id": "glorianaBlues-0084",
+      "title": "Thats All Right",
+      "artist": "Jimmyrodgers",
+      "type": "dj",
+      "duration": 2.928,
+      "audioFileName": "GlorianaBlues - DJ intro - Thats All Right (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0086",
+      "title": "Thats All Right",
+      "artist": "Jimmyrodgers",
+      "type": "music",
+      "duration": 166.056,
+      "audioFileName": "GlorianaBlues - Jimmyrodgers - Thats All Right.mp3"
+    },
+    {
+      "id": "glorianaBlues-0087",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.456,
+      "audioFileName": "GlorianaBlues - Jingle 26.mp3"
+    },
+    {
+      "id": "glorianaBlues-0088",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 7.248,
+      "audioFileName": "GlorianaBlues - DJ intro 7.mp3"
+    },
+    {
+      "id": "glorianaBlues-0089",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.712,
+      "audioFileName": "GlorianaBlues - Jingle 27.mp3"
+    },
+    {
+      "id": "glorianaBlues-0090",
+      "title": "Boogie Chillen",
+      "artist": "Johnleehooker",
+      "type": "dj",
+      "duration": 4.848,
+      "audioFileName": "GlorianaBlues - DJ intro - Boogie Chillen (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0091",
+      "title": "Boogie Chillen",
+      "artist": "Johnleehooker",
+      "type": "music",
+      "duration": 187.2,
+      "audioFileName": "GlorianaBlues - Johnleehooker - Boogie Chillen.mp3"
+    },
+    {
+      "id": "glorianaBlues-0092",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.56,
+      "audioFileName": "GlorianaBlues - Jingle 28.mp3"
+    },
+    {
+      "id": "glorianaBlues-0093",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 11.424,
+      "audioFileName": "GlorianaBlues - DJ intro 8.mp3"
+    },
+    {
+      "id": "glorianaBlues-0095",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 45.936,
+      "audioFileName": "GlorianaBlues - DJ talk 9.mp3"
+    },
+    {
+      "id": "glorianaBlues-0096",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 30.72,
+      "audioFileName": "GlorianaBlues - DJ talk 10.mp3"
+    },
+    {
+      "id": "glorianaBlues-0097",
+      "title": "Music Bed",
+      "artist": "Gloriana Blues Radio",
+      "type": "other",
+      "duration": 96.408,
+      "audioFileName": "GlorianaBlues - Music bed 4.mp3"
+    },
+    {
+      "id": "glorianaBlues-0098",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.96,
+      "audioFileName": "GlorianaBlues - Jingle 29.mp3"
+    },
+    {
+      "id": "glorianaBlues-0099",
+      "title": "Dimples",
+      "artist": "Johnleehooker",
+      "type": "dj",
+      "duration": 7.632,
+      "audioFileName": "GlorianaBlues - DJ intro - Dimples (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0100",
+      "title": "Dimples",
+      "artist": "Johnleehooker",
+      "type": "music",
+      "duration": 130.08,
+      "audioFileName": "GlorianaBlues - Johnleehooker - Dimples.mp3"
+    },
+    {
+      "id": "glorianaBlues-0101",
+      "title": "Dimples",
+      "artist": "Johnleehooker",
+      "type": "dj",
+      "duration": 2.808,
+      "audioFileName": "GlorianaBlues - DJ outro - Dimples (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0102",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.72,
+      "audioFileName": "GlorianaBlues - Jingle 30.mp3"
+    },
+    {
+      "id": "glorianaBlues-0103",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.648,
+      "audioFileName": "GlorianaBlues - Jingle 31.mp3"
+    },
+    {
+      "id": "glorianaBlues-0104",
+      "title": "Feels So Good",
+      "artist": "Juniorkimbrough",
+      "type": "dj",
+      "duration": 6.168,
+      "audioFileName": "GlorianaBlues - DJ intro - Feels So Good (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0105",
+      "title": "Feels So Good",
+      "artist": "Juniorkimbrough",
+      "type": "music",
+      "duration": 131.568,
+      "audioFileName": "GlorianaBlues - Juniorkimbrough - Feels So Good.mp3"
+    },
+    {
+      "id": "glorianaBlues-0106",
+      "title": "Feels So Good",
+      "artist": "Juniorkimbrough",
+      "type": "dj",
+      "duration": 9.552,
+      "audioFileName": "GlorianaBlues - DJ outro - Feels So Good (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0107",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.04,
+      "audioFileName": "GlorianaBlues - Jingle 32.mp3"
+    },
+    {
+      "id": "glorianaBlues-0108",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 8.136,
+      "audioFileName": "GlorianaBlues - DJ intro 9.mp3"
+    },
+    {
+      "id": "glorianaBlues-0109",
+      "title": "Ad Break",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 8.064,
+      "audioFileName": "GlorianaBlues - DJ - over to the adverts 3.mp3"
+    },
+    {
+      "id": "glorianaBlues-0110",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 36.72,
+      "audioFileName": "GlorianaBlues - Advert 124.mp3"
+    },
+    {
+      "id": "glorianaBlues-0111",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 64.08,
+      "audioFileName": "GlorianaBlues - Advert 128.mp3"
+    },
+    {
+      "id": "glorianaBlues-0112",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 43.392,
+      "audioFileName": "GlorianaBlues - Advert 130.mp3"
+    },
+    {
+      "id": "glorianaBlues-0113",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 26.952,
+      "audioFileName": "GlorianaBlues - Advert 141.mp3"
+    },
+    {
+      "id": "glorianaBlues-0114",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 52.44,
+      "audioFileName": "GlorianaBlues - Advert 146.mp3"
+    },
+    {
+      "id": "glorianaBlues-0115",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 43.344,
+      "audioFileName": "GlorianaBlues - Advert 147.mp3"
+    },
+    {
+      "id": "glorianaBlues-0116",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.768,
+      "audioFileName": "GlorianaBlues - Jingle 33.mp3"
+    },
+    {
+      "id": "glorianaBlues-0145",
+      "title": "Got My Mojo Working",
+      "artist": "Muddywaters",
+      "type": "dj",
+      "duration": 13.824,
+      "audioFileName": "GlorianaBlues - DJ intro - Got My Mojo Working (2).mp3"
+    },
+    {
+      "id": "glorianaBlues-0146-intro-variant-2",
+      "title": "Got My Mojo Working",
+      "artist": "Muddywaters",
+      "type": "music",
+      "duration": 167.04,
+      "audioFileName": "GlorianaBlues - Muddywaters - Got My Mojo Working.mp3"
+    },
+    {
+      "id": "glorianaBlues-0117",
+      "title": "Bright Lights Big City",
+      "artist": "Keithrichards",
+      "type": "dj",
+      "duration": 3.792,
+      "audioFileName": "GlorianaBlues - DJ intro - Bright Lights Big City (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0118",
+      "title": "Bright Lights Big City",
+      "artist": "Keithrichards",
+      "type": "music",
+      "duration": 201.0,
+      "audioFileName": "GlorianaBlues - Keithrichards - Bright Lights Big City.mp3"
+    },
+    {
+      "id": "glorianaBlues-0119",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.72,
+      "audioFileName": "GlorianaBlues - Jingle 34.mp3"
+    },
+    {
+      "id": "glorianaBlues-0120",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.432,
+      "audioFileName": "GlorianaBlues - Jingle 35.mp3"
+    },
+    {
+      "id": "glorianaBlues-0121",
+      "title": "I Got What It Takes",
+      "artist": "Kokotaylor",
+      "type": "music",
+      "duration": 222.576,
+      "audioFileName": "GlorianaBlues - Kokotaylor - I Got What It Takes.mp3"
+    },
+    {
+      "id": "glorianaBlues-0122",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.72,
+      "audioFileName": "GlorianaBlues - Jingle 36.mp3"
+    },
+    {
+      "id": "glorianaBlues-0123",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 6.432,
+      "audioFileName": "GlorianaBlues - DJ intro 10.mp3"
+    },
+    {
+      "id": "glorianaBlues-0125",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 85.656,
+      "audioFileName": "GlorianaBlues - DJ talk 11.mp3"
+    },
+    {
+      "id": "glorianaBlues-0126",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 58.68,
+      "audioFileName": "GlorianaBlues - DJ talk 12.mp3"
+    },
+    {
+      "id": "glorianaBlues-0127",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 100.92,
+      "audioFileName": "GlorianaBlues - DJ talk 13.mp3"
+    },
+    {
+      "id": "glorianaBlues-0128",
+      "title": "Music Bed",
+      "artist": "Gloriana Blues Radio",
+      "type": "other",
+      "duration": 181.632,
+      "audioFileName": "GlorianaBlues - Music bed 5.mp3"
+    },
+    {
+      "id": "glorianaBlues-0129",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.92,
+      "audioFileName": "GlorianaBlues - Jingle 37.mp3"
+    },
+    {
+      "id": "glorianaBlues-0130",
+      "title": "Back To New Orleans",
+      "artist": "Lightninhopkins",
+      "type": "dj",
+      "duration": 8.184,
+      "audioFileName": "GlorianaBlues - DJ intro - Back To New Orleans (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0131",
+      "title": "Back To New Orleans",
+      "artist": "Lightninhopkins",
+      "type": "music",
+      "duration": 200.304,
+      "audioFileName": "GlorianaBlues - Lightninhopkins - Back To New Orleans.mp3"
+    },
+    {
+      "id": "glorianaBlues-0132",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.424,
+      "audioFileName": "GlorianaBlues - Jingle 38.mp3"
+    },
+    {
+      "id": "glorianaBlues-0133",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 10.536,
+      "audioFileName": "GlorianaBlues - DJ intro 11.mp3"
+    },
+    {
+      "id": "glorianaBlues-0134",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.024,
+      "audioFileName": "GlorianaBlues - Jingle 39.mp3"
+    },
+    {
+      "id": "glorianaBlues-0135",
+      "title": "Hoodoo Blues",
+      "artist": "Lightninslim",
+      "type": "music",
+      "duration": 192.504,
+      "audioFileName": "GlorianaBlues - Lightninslim - Hoodoo Blues.mp3"
+    },
+    {
+      "id": "glorianaBlues-0136",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.984,
+      "audioFileName": "GlorianaBlues - Jingle 40.mp3"
+    },
+    {
+      "id": "glorianaBlues-0137",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "GlorianaBlues - DJ intro 12.mp3"
+    },
+    {
+      "id": "glorianaBlues-0139",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 31.752,
+      "audioFileName": "GlorianaBlues - DJ talk 14.mp3"
+    },
+    {
+      "id": "glorianaBlues-0140",
+      "title": "DJ Talk",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 15.048,
+      "audioFileName": "GlorianaBlues - DJ talk 15.mp3"
+    },
+    {
+      "id": "glorianaBlues-0141",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.44,
+      "audioFileName": "GlorianaBlues - Jingle 41.mp3"
+    },
+    {
+      "id": "glorianaBlues-0142",
+      "title": "Me And My Chaffeur",
+      "artist": "Memphisminnie, Littlewalter",
+      "type": "music",
+      "duration": 170.28,
+      "audioFileName": "GlorianaBlues - Memphisminnie, Littlewalter - Me And My Chaffeur.mp3"
+    },
+    {
+      "id": "glorianaBlues-0143",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.208,
+      "audioFileName": "GlorianaBlues - Jingle 42.mp3"
+    },
+    {
+      "id": "glorianaBlues-0144",
+      "title": "Got My Mojo Working",
+      "artist": "Muddywaters",
+      "type": "dj",
+      "duration": 42.072,
+      "audioFileName": "GlorianaBlues - DJ intro - Got My Mojo Working (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0146",
+      "title": "Got My Mojo Working",
+      "artist": "Muddywaters",
+      "type": "music",
+      "duration": 167.04,
+      "audioFileName": "GlorianaBlues - Muddywaters - Got My Mojo Working.mp3"
+    },
+    {
+      "id": "glorianaBlues-0147",
+      "title": "Got My Mojo Working",
+      "artist": "Muddywaters",
+      "type": "dj",
+      "duration": 8.568,
+      "audioFileName": "GlorianaBlues - DJ outro - Got My Mojo Working (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0148",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.224,
+      "audioFileName": "GlorianaBlues - Jingle 43.mp3"
+    },
+    {
+      "id": "glorianaBlues-0149",
+      "title": "DJ Segment",
+      "artist": "Gloriana Blues Radio",
+      "type": "dj",
+      "duration": 8.4,
+      "audioFileName": "GlorianaBlues - DJ intro 14.mp3"
+    },
+    {
+      "id": "glorianaBlues-0150",
+      "title": "Ad Break",
+      "artist": "Gloriana Blues Radio",
+      "type": "talk",
+      "duration": 2.04,
+      "audioFileName": "GlorianaBlues - DJ - over to the adverts 4.mp3"
+    },
+    {
+      "id": "glorianaBlues-0151",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 32.616,
+      "audioFileName": "GlorianaBlues - Advert 154.mp3"
+    },
+    {
+      "id": "glorianaBlues-0152",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 39.384,
+      "audioFileName": "GlorianaBlues - Advert 182.mp3"
+    },
+    {
+      "id": "glorianaBlues-0153",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 45.936,
+      "audioFileName": "GlorianaBlues - Advert 200.mp3"
+    },
+    {
+      "id": "glorianaBlues-0154",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 35.976,
+      "audioFileName": "GlorianaBlues - Advert 205.mp3"
+    },
+    {
+      "id": "glorianaBlues-0155",
+      "title": "Advertisement",
+      "artist": "Gloriana Blues Radio",
+      "type": "advertisement",
+      "duration": 28.776,
+      "audioFileName": "GlorianaBlues - Advert 206.mp3"
+    },
+    {
+      "id": "glorianaBlues-0156",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.672,
+      "audioFileName": "GlorianaBlues - Jingle 44.mp3"
+    },
+    {
+      "id": "glorianaBlues-0157",
+      "title": "Didnt It Rain",
+      "artist": "Sisterrosettatharpe, Marieknight, Sampricetrio",
+      "type": "music",
+      "duration": 154.488,
+      "audioFileName": "GlorianaBlues - Sisterrosettatharpe, Marieknight, Sampricetrio - Didnt It Rain.mp3"
+    },
+    {
+      "id": "glorianaBlues-0158",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.8,
+      "audioFileName": "GlorianaBlues - Jingle 45.mp3"
+    },
+    {
+      "id": "glorianaBlues-0159",
+      "title": "Baby Scratch My Back",
+      "artist": "Slimharpo",
+      "type": "dj",
+      "duration": 7.44,
+      "audioFileName": "GlorianaBlues - DJ intro - Baby Scratch My Back (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0160",
+      "title": "Baby Scratch My Back",
+      "artist": "Slimharpo",
+      "type": "music",
+      "duration": 170.328,
+      "audioFileName": "GlorianaBlues - Slimharpo - Baby Scratch My Back.mp3"
+    },
+    {
+      "id": "glorianaBlues-0161",
+      "title": "Baby Scratch My Back",
+      "artist": "Slimharpo",
+      "type": "dj",
+      "duration": 5.592,
+      "audioFileName": "GlorianaBlues - DJ outro - Baby Scratch My Back (1).mp3"
+    },
+    {
+      "id": "glorianaBlues-0162",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.16,
+      "audioFileName": "GlorianaBlues - Jingle 46.mp3"
+    },
+    {
+      "id": "glorianaBlues-0163",
+      "title": "Bring It On Home",
+      "artist": "Sonnyboywilliamsonii",
+      "type": "music",
+      "duration": 152.136,
+      "audioFileName": "GlorianaBlues - Sonnyboywilliamsonii - Bring It On Home.mp3"
+    },
+    {
+      "id": "glorianaBlues-0164",
+      "title": "Gloriana Blues Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.696,
+      "audioFileName": "GlorianaBlues - Jingle 47.mp3"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "stationID": "worldwideFM",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "worldwideFM-0001",
+      "title": "Worldwide FM",
+      "artist": "World music and jazz",
+      "type": "music",
+      "duration": 7231.7535,
+      "audioFileName": "WorldwideFM - Worldwide FM.mp3"
+    }
+  ]
+}

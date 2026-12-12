@@ -1,0 +1,2718 @@
+{
+  "stationID": "vicecityfm",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "vicecityfm-0001",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.2535,
+      "audioFileName": "ViceCityFM - Jingle 1 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0002",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 9.36,
+      "audioFileName": "ViceCityFM - DJ intro 1 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0003",
+      "title": "Vanity Kills",
+      "artist": "Abc",
+      "type": "music",
+      "duration": 209.2335,
+      "audioFileName": "ViceCityFM - Abc - Vanity Kills.mp3"
+    },
+    {
+      "id": "vicecityfm-0004",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 10.776,
+      "audioFileName": "ViceCityFM - DJ outro 1 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0005",
+      "title": "Coming up: advertisements",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 5.112,
+      "audioFileName": "ViceCityFM - DJ - over to the adverts 1 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0006",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 35.0335,
+      "audioFileName": "ViceCityFM - Advert 006.mp3"
+    },
+    {
+      "id": "vicecityfm-0007",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 56.7935,
+      "audioFileName": "ViceCityFM - Advert 007.mp3"
+    },
+    {
+      "id": "vicecityfm-0008",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 33.1135,
+      "audioFileName": "ViceCityFM - Advert 009.mp3"
+    },
+    {
+      "id": "vicecityfm-0009",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 11.64,
+      "audioFileName": "ViceCityFM - DJ line 166.mp3"
+    },
+    {
+      "id": "vicecityfm-0010",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.1935,
+      "audioFileName": "ViceCityFM - Jingle 2 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0011",
+      "title": "Wishing",
+      "artist": "Aflockofseagulls",
+      "type": "dj",
+      "duration": 10.848,
+      "audioFileName": "ViceCityFM - DJ intro - Wishing (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0012",
+      "title": "Wishing",
+      "artist": "Aflockofseagulls",
+      "type": "music",
+      "duration": 328.7335,
+      "audioFileName": "ViceCityFM - Aflockofseagulls - Wishing.mp3"
+    },
+    {
+      "id": "vicecityfm-0013",
+      "title": "Wishing",
+      "artist": "Aflockofseagulls",
+      "type": "dj",
+      "duration": 3.048,
+      "audioFileName": "ViceCityFM - DJ outro - Wishing (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0014",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 8.256,
+      "audioFileName": "ViceCityFM - DJ line 167.mp3"
+    },
+    {
+      "id": "vicecityfm-0015",
+      "title": "Fake",
+      "artist": "Alexanderoneal",
+      "type": "dj",
+      "duration": 5.016,
+      "audioFileName": "ViceCityFM - DJ intro - Fake (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0016",
+      "title": "Fake",
+      "artist": "Alexanderoneal",
+      "type": "music",
+      "duration": 219.0135,
+      "audioFileName": "ViceCityFM - Alexanderoneal - Fake.mp3"
+    },
+    {
+      "id": "vicecityfm-0017",
+      "title": "Fake",
+      "artist": "Alexanderoneal",
+      "type": "dj",
+      "duration": 5.304,
+      "audioFileName": "ViceCityFM - DJ outro - Fake (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0018",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 7.296,
+      "audioFileName": "ViceCityFM - DJ line 169.mp3"
+    },
+    {
+      "id": "vicecityfm-0019",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.9335,
+      "audioFileName": "ViceCityFM - Jingle 3 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0020",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 7.392,
+      "audioFileName": "ViceCityFM - DJ intro 2 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0021",
+      "title": "Imagination",
+      "artist": "Belouissome",
+      "type": "music",
+      "duration": 207.0935,
+      "audioFileName": "ViceCityFM - Belouissome - Imagination.mp3"
+    },
+    {
+      "id": "vicecityfm-0022",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 54.3135,
+      "audioFileName": "ViceCityFM - Advert 014.mp3"
+    },
+    {
+      "id": "vicecityfm-0023",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 35.2335,
+      "audioFileName": "ViceCityFM - Advert 015.mp3"
+    },
+    {
+      "id": "vicecityfm-0024",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 40.7135,
+      "audioFileName": "ViceCityFM - Advert 017.mp3"
+    },
+    {
+      "id": "vicecityfm-0025",
+      "title": "E Mc2",
+      "artist": "Bigaudiodynamite",
+      "type": "dj",
+      "duration": 9.36,
+      "audioFileName": "ViceCityFM - DJ intro - E Mc2 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0026",
+      "title": "E Mc2",
+      "artist": "Bigaudiodynamite",
+      "type": "music",
+      "duration": 354.4535,
+      "audioFileName": "ViceCityFM - Bigaudiodynamite - E Mc2.mp3"
+    },
+    {
+      "id": "vicecityfm-0027",
+      "title": "E Mc2",
+      "artist": "Bigaudiodynamite",
+      "type": "dj",
+      "duration": 7.56,
+      "audioFileName": "ViceCityFM - DJ outro - E Mc2 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0028",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 8.016,
+      "audioFileName": "ViceCityFM - DJ line 170.mp3"
+    },
+    {
+      "id": "vicecityfm-0029",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.1935,
+      "audioFileName": "ViceCityFM - Jingle 4 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0030",
+      "title": "Flesh For Fantasy",
+      "artist": "Billyidol",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "ViceCityFM - DJ intro - Flesh For Fantasy (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0031",
+      "title": "Flesh For Fantasy",
+      "artist": "Billyidol",
+      "type": "music",
+      "duration": 271.1935,
+      "audioFileName": "ViceCityFM - Billyidol - Flesh For Fantasy.mp3"
+    },
+    {
+      "id": "vicecityfm-0032",
+      "title": "Flesh For Fantasy",
+      "artist": "Billyidol",
+      "type": "dj",
+      "duration": 2.448,
+      "audioFileName": "ViceCityFM - DJ outro - Flesh For Fantasy (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0033",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 7.44,
+      "audioFileName": "ViceCityFM - DJ line 171.mp3"
+    },
+    {
+      "id": "vicecityfm-0034",
+      "title": "Loverboy",
+      "artist": "Billyocean",
+      "type": "dj",
+      "duration": 6.912,
+      "audioFileName": "ViceCityFM - DJ intro - Loverboy (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0035",
+      "title": "Loverboy",
+      "artist": "Billyocean",
+      "type": "music",
+      "duration": 311.4935,
+      "audioFileName": "ViceCityFM - Billyocean - Loverboy.mp3"
+    },
+    {
+      "id": "vicecityfm-0036",
+      "title": "Loverboy",
+      "artist": "Billyocean",
+      "type": "dj",
+      "duration": 9,
+      "audioFileName": "ViceCityFM - DJ outro - Loverboy (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0037",
+      "title": "Dont Tell Me",
+      "artist": "Blancmange",
+      "type": "dj",
+      "duration": 8.04,
+      "audioFileName": "ViceCityFM - DJ intro - Dont Tell Me (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0038",
+      "title": "Dont Tell Me",
+      "artist": "Blancmange",
+      "type": "music",
+      "duration": 197.9535,
+      "audioFileName": "ViceCityFM - Blancmange - Dont Tell Me.mp3"
+    },
+    {
+      "id": "vicecityfm-0039",
+      "title": "Dont Tell Me",
+      "artist": "Blancmange",
+      "type": "dj",
+      "duration": 4.368,
+      "audioFileName": "ViceCityFM - DJ outro - Dont Tell Me (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0040",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 34.8735,
+      "audioFileName": "ViceCityFM - Advert 020.mp3"
+    },
+    {
+      "id": "vicecityfm-0041",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 42.3335,
+      "audioFileName": "ViceCityFM - Advert 027.mp3"
+    },
+    {
+      "id": "vicecityfm-0042",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 41.1935,
+      "audioFileName": "ViceCityFM - Advert 028.mp3"
+    },
+    {
+      "id": "vicecityfm-0043",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 22.752,
+      "audioFileName": "ViceCityFM - DJ line 172.mp3"
+    },
+    {
+      "id": "vicecityfm-0044",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.7735,
+      "audioFileName": "ViceCityFM - Jingle 5 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0045",
+      "title": "Kiss And Tell",
+      "artist": "Bryanferry",
+      "type": "music",
+      "duration": 263.1335,
+      "audioFileName": "ViceCityFM - Bryanferry - Kiss And Tell.mp3"
+    },
+    {
+      "id": "vicecityfm-0046",
+      "title": "Kiss And Tell",
+      "artist": "Bryanferry",
+      "type": "dj",
+      "duration": 2.904,
+      "audioFileName": "ViceCityFM - DJ outro - Kiss And Tell (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0047",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 9.24,
+      "audioFileName": "ViceCityFM - DJ line 173.mp3"
+    },
+    {
+      "id": "vicecityfm-0048",
+      "title": "Searching",
+      "artist": "Change",
+      "type": "dj",
+      "duration": 8.808,
+      "audioFileName": "ViceCityFM - DJ intro - Searching (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0049",
+      "title": "Searching",
+      "artist": "Change",
+      "type": "music",
+      "duration": 461.1535,
+      "audioFileName": "ViceCityFM - Change - Searching.mp3"
+    },
+    {
+      "id": "vicecityfm-0050",
+      "title": "Searching",
+      "artist": "Change",
+      "type": "dj",
+      "duration": 6.96,
+      "audioFileName": "ViceCityFM - DJ outro - Searching (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0051",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 18,
+      "audioFileName": "ViceCityFM - DJ line 177.mp3"
+    },
+    {
+      "id": "vicecityfm-0052",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.9135,
+      "audioFileName": "ViceCityFM - Jingle 6 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0053",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 8.496,
+      "audioFileName": "ViceCityFM - DJ intro 3.mp3"
+    },
+    {
+      "id": "vicecityfm-0054",
+      "title": "Working With Fire And Steel",
+      "artist": "Chinacrisis",
+      "type": "music",
+      "duration": 214.9335,
+      "audioFileName": "ViceCityFM - Chinacrisis - Working With Fire And Steel.mp3"
+    },
+    {
+      "id": "vicecityfm-0055",
+      "title": "Working With Fire And Steel",
+      "artist": "Chinacrisis",
+      "type": "dj",
+      "duration": 7.608,
+      "audioFileName": "ViceCityFM - DJ outro - Working With Fire And Steel (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0056",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 54.6335,
+      "audioFileName": "ViceCityFM - Advert 036.mp3"
+    },
+    {
+      "id": "vicecityfm-0057",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 69.4535,
+      "audioFileName": "ViceCityFM - Advert 041.mp3"
+    },
+    {
+      "id": "vicecityfm-0058",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 42.8335,
+      "audioFileName": "ViceCityFM - Advert 045.mp3"
+    },
+    {
+      "id": "vicecityfm-0059",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 15.288,
+      "audioFileName": "ViceCityFM - DJ intro 4 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0060",
+      "title": "Miss Me Blind",
+      "artist": "Cultureclub",
+      "type": "music",
+      "duration": 271.2735,
+      "audioFileName": "ViceCityFM - Cultureclub - Miss Me Blind.mp3"
+    },
+    {
+      "id": "vicecityfm-0061",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 9.912,
+      "audioFileName": "ViceCityFM - DJ line 178.mp3"
+    },
+    {
+      "id": "vicecityfm-0062",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.7335,
+      "audioFileName": "ViceCityFM - Jingle 7 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0063",
+      "title": "Name And Number",
+      "artist": "Curiositykilledthecat",
+      "type": "music",
+      "duration": 224.9335,
+      "audioFileName": "ViceCityFM - Curiositykilledthecat - Name And Number.mp3"
+    },
+    {
+      "id": "vicecityfm-0064",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 9.168,
+      "audioFileName": "ViceCityFM - DJ outro 2.mp3"
+    },
+    {
+      "id": "vicecityfm-0065",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 5.52,
+      "audioFileName": "ViceCityFM - DJ line 180.mp3"
+    },
+    {
+      "id": "vicecityfm-0066",
+      "title": "People Are People",
+      "artist": "Depechemode",
+      "type": "dj",
+      "duration": 1.8,
+      "audioFileName": "ViceCityFM - DJ intro - People Are People (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0067",
+      "title": "People Are People",
+      "artist": "Depechemode",
+      "type": "music",
+      "duration": 208.3735,
+      "audioFileName": "ViceCityFM - Depechemode - People Are People.mp3"
+    },
+    {
+      "id": "vicecityfm-0068",
+      "title": "People Are People",
+      "artist": "Depechemode",
+      "type": "dj",
+      "duration": 9.72,
+      "audioFileName": "ViceCityFM - DJ outro - People Are People (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0069",
+      "title": "She Works Hard For The Money",
+      "artist": "Donnasummer",
+      "type": "dj",
+      "duration": 9.216,
+      "audioFileName": "ViceCityFM - DJ intro - She Works Hard For The Money (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0070",
+      "title": "She Works Hard For The Money",
+      "artist": "Donnasummer",
+      "type": "music",
+      "duration": 307.8535,
+      "audioFileName": "ViceCityFM - Donnasummer - She Works Hard For The Money.mp3"
+    },
+    {
+      "id": "vicecityfm-0071",
+      "title": "She Works Hard For The Money",
+      "artist": "Donnasummer",
+      "type": "dj",
+      "duration": 6.408,
+      "audioFileName": "ViceCityFM - DJ outro - She Works Hard For The Money (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0072",
+      "title": "Coming up: advertisements",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 6.96,
+      "audioFileName": "ViceCityFM - DJ - over to the adverts 4 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0073",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 40.5935,
+      "audioFileName": "ViceCityFM - Advert 047.mp3"
+    },
+    {
+      "id": "vicecityfm-0074",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 47.2135,
+      "audioFileName": "ViceCityFM - Advert 049.mp3"
+    },
+    {
+      "id": "vicecityfm-0075",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 55.2135,
+      "audioFileName": "ViceCityFM - Advert 058.mp3"
+    },
+    {
+      "id": "vicecityfm-0076",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 9.36,
+      "audioFileName": "ViceCityFM - DJ line 182.mp3"
+    },
+    {
+      "id": "vicecityfm-0077",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.3335,
+      "audioFileName": "ViceCityFM - Jingle 8 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0078",
+      "title": "State Of Independence",
+      "artist": "Donnasummer",
+      "type": "dj",
+      "duration": 6.408,
+      "audioFileName": "ViceCityFM - DJ intro - State Of Independence (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0079",
+      "title": "State Of Independence",
+      "artist": "Donnasummer",
+      "type": "music",
+      "duration": 339.5335,
+      "audioFileName": "ViceCityFM - Donnasummer - State Of Independence.mp3"
+    },
+    {
+      "id": "vicecityfm-0080",
+      "title": "State Of Independence",
+      "artist": "Donnasummer",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "ViceCityFM - DJ outro - State Of Independence (2).mp3"
+    },
+    {
+      "id": "vicecityfm-0081",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 8.904,
+      "audioFileName": "ViceCityFM - DJ line 183.mp3"
+    },
+    {
+      "id": "vicecityfm-0082",
+      "title": "Lips Like Sugar",
+      "artist": "Echothebunnymen",
+      "type": "dj",
+      "duration": 3.36,
+      "audioFileName": "ViceCityFM - DJ intro - Lips Like Sugar (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0083",
+      "title": "Lips Like Sugar",
+      "artist": "Echothebunnymen",
+      "type": "music",
+      "duration": 279.1135,
+      "audioFileName": "ViceCityFM - Echothebunnymen - Lips Like Sugar.mp3"
+    },
+    {
+      "id": "vicecityfm-0084",
+      "title": "Lips Like Sugar",
+      "artist": "Echothebunnymen",
+      "type": "dj",
+      "duration": 5.88,
+      "audioFileName": "ViceCityFM - DJ outro - Lips Like Sugar (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0085",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.4335,
+      "audioFileName": "ViceCityFM - Jingle 9 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0086",
+      "title": "Kiss The Bride",
+      "artist": "Eltonjohn",
+      "type": "dj",
+      "duration": 12.216,
+      "audioFileName": "ViceCityFM - DJ intro - Kiss The Bride (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0087",
+      "title": "Kiss The Bride",
+      "artist": "Eltonjohn",
+      "type": "music",
+      "duration": 251.0135,
+      "audioFileName": "ViceCityFM - Eltonjohn - Kiss The Bride.mp3"
+    },
+    {
+      "id": "vicecityfm-0088",
+      "title": "Kiss The Bride",
+      "artist": "Eltonjohn",
+      "type": "dj",
+      "duration": 9.672,
+      "audioFileName": "ViceCityFM - DJ outro - Kiss The Bride (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0089",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 45.7735,
+      "audioFileName": "ViceCityFM - Advert 064.mp3"
+    },
+    {
+      "id": "vicecityfm-0090",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 42.7535,
+      "audioFileName": "ViceCityFM - Advert 065.mp3"
+    },
+    {
+      "id": "vicecityfm-0091",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 40.3935,
+      "audioFileName": "ViceCityFM - Advert 067.mp3"
+    },
+    {
+      "id": "vicecityfm-0092",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 11.16,
+      "audioFileName": "ViceCityFM - DJ line 184.mp3"
+    },
+    {
+      "id": "vicecityfm-0093",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 15.336,
+      "audioFileName": "ViceCityFM - DJ intro 5 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0094",
+      "title": "Sometimes",
+      "artist": "Erasure",
+      "type": "music",
+      "duration": 205.9335,
+      "audioFileName": "ViceCityFM - Erasure - Sometimes.mp3"
+    },
+    {
+      "id": "vicecityfm-0095",
+      "title": "Sometimes",
+      "artist": "Erasure",
+      "type": "dj",
+      "duration": 7.8,
+      "audioFileName": "ViceCityFM - DJ outro - Sometimes (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0096",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 9.072,
+      "audioFileName": "ViceCityFM - DJ line 185.mp3"
+    },
+    {
+      "id": "vicecityfm-0097",
+      "title": "A Good Heart",
+      "artist": "Feargalsharkey",
+      "type": "dj",
+      "duration": 8.16,
+      "audioFileName": "ViceCityFM - DJ intro - A Good Heart (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0098",
+      "title": "A Good Heart",
+      "artist": "Feargalsharkey",
+      "type": "music",
+      "duration": 271.2735,
+      "audioFileName": "ViceCityFM - Feargalsharkey - A Good Heart.mp3"
+    },
+    {
+      "id": "vicecityfm-0099",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 7.8,
+      "audioFileName": "ViceCityFM - DJ line 186.mp3"
+    },
+    {
+      "id": "vicecityfm-0100",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.5335,
+      "audioFileName": "ViceCityFM - Jingle 10 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0101",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 8.832,
+      "audioFileName": "ViceCityFM - DJ intro 7 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0102",
+      "title": "Good Thing",
+      "artist": "Fineyoungcannibals",
+      "type": "music",
+      "duration": 187.9935,
+      "audioFileName": "ViceCityFM - Fineyoungcannibals - Good Thing.mp3"
+    },
+    {
+      "id": "vicecityfm-0103",
+      "title": "Precious Little Diamond",
+      "artist": "Foxthefox",
+      "type": "dj",
+      "duration": 3.552,
+      "audioFileName": "ViceCityFM - DJ intro - Precious Little Diamond (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0104",
+      "title": "Precious Little Diamond",
+      "artist": "Foxthefox",
+      "type": "music",
+      "duration": 291.8335,
+      "audioFileName": "ViceCityFM - Foxthefox - Precious Little Diamond.mp3"
+    },
+    {
+      "id": "vicecityfm-0105",
+      "title": "Precious Little Diamond",
+      "artist": "Foxthefox",
+      "type": "dj",
+      "duration": 9.216,
+      "audioFileName": "ViceCityFM - DJ outro - Precious Little Diamond (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0106",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 51.4135,
+      "audioFileName": "ViceCityFM - Advert 068.mp3"
+    },
+    {
+      "id": "vicecityfm-0107",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 39.9935,
+      "audioFileName": "ViceCityFM - Advert 072.mp3"
+    },
+    {
+      "id": "vicecityfm-0108",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 37.3535,
+      "audioFileName": "ViceCityFM - Advert 073.mp3"
+    },
+    {
+      "id": "vicecityfm-0109",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 12.36,
+      "audioFileName": "ViceCityFM - DJ line 188.mp3"
+    },
+    {
+      "id": "vicecityfm-0110",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.0535,
+      "audioFileName": "ViceCityFM - Jingle 11 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0111",
+      "title": "Land Of Confusion",
+      "artist": "Genesis, Philcollins",
+      "type": "music",
+      "duration": 278.1735,
+      "audioFileName": "ViceCityFM - Genesis, Philcollins - Land Of Confusion.mp3"
+    },
+    {
+      "id": "vicecityfm-0112",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 13.776,
+      "audioFileName": "ViceCityFM - DJ line 189.mp3"
+    },
+    {
+      "id": "vicecityfm-0113",
+      "title": "Dr Beat",
+      "artist": "Gloriaestefanmiamisoundmachine",
+      "type": "dj",
+      "duration": 5.256,
+      "audioFileName": "ViceCityFM - DJ intro - Dr Beat (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0114",
+      "title": "Dr Beat",
+      "artist": "Gloriaestefanmiamisoundmachine",
+      "type": "music",
+      "duration": 246.2735,
+      "audioFileName": "ViceCityFM - Gloriaestefanmiamisoundmachine - Dr Beat.mp3"
+    },
+    {
+      "id": "vicecityfm-0115",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 12.504,
+      "audioFileName": "ViceCityFM - DJ outro 5.mp3"
+    },
+    {
+      "id": "vicecityfm-0116",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.6135,
+      "audioFileName": "ViceCityFM - Jingle 12 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0117",
+      "title": "Crime Pays",
+      "artist": "Hallandoates",
+      "type": "dj",
+      "duration": 7.344,
+      "audioFileName": "ViceCityFM - DJ intro - Crime Pays (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0118",
+      "title": "Crime Pays",
+      "artist": "Hallandoates",
+      "type": "music",
+      "duration": 246.1535,
+      "audioFileName": "ViceCityFM - Hallandoates - Crime Pays.mp3"
+    },
+    {
+      "id": "vicecityfm-0119",
+      "title": "Crime Pays",
+      "artist": "Hallandoates",
+      "type": "dj",
+      "duration": 9.96,
+      "audioFileName": "ViceCityFM - DJ outro - Crime Pays (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0120",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 46.4935,
+      "audioFileName": "ViceCityFM - Advert 076.mp3"
+    },
+    {
+      "id": "vicecityfm-0121",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 44.0135,
+      "audioFileName": "ViceCityFM - Advert 078.mp3"
+    },
+    {
+      "id": "vicecityfm-0122",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 47.2135,
+      "audioFileName": "ViceCityFM - Advert 079.mp3"
+    },
+    {
+      "id": "vicecityfm-0123",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 10.056,
+      "audioFileName": "ViceCityFM - DJ line 193.mp3"
+    },
+    {
+      "id": "vicecityfm-0124",
+      "title": "Things Can Only Get Better",
+      "artist": "Howardjones",
+      "type": "dj",
+      "duration": 10.872,
+      "audioFileName": "ViceCityFM - DJ intro - Things Can Only Get Better (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0125",
+      "title": "Things Can Only Get Better",
+      "artist": "Howardjones",
+      "type": "music",
+      "duration": 217.1735,
+      "audioFileName": "ViceCityFM - Howardjones - Things Can Only Get Better.mp3"
+    },
+    {
+      "id": "vicecityfm-0126",
+      "title": "Things Can Only Get Better",
+      "artist": "Howardjones",
+      "type": "dj",
+      "duration": 5.568,
+      "audioFileName": "ViceCityFM - DJ outro - Things Can Only Get Better (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0127",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 19.8,
+      "audioFileName": "ViceCityFM - DJ line 194.mp3"
+    },
+    {
+      "id": "vicecityfm-0128",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 13.848,
+      "audioFileName": "ViceCityFM - DJ intro 9.mp3"
+    },
+    {
+      "id": "vicecityfm-0129",
+      "title": "Whats On Your Mind",
+      "artist": "Informationsociety",
+      "type": "music",
+      "duration": 270.5335,
+      "audioFileName": "ViceCityFM - Informationsociety - Whats On Your Mind.mp3"
+    },
+    {
+      "id": "vicecityfm-0130",
+      "title": "Whats On Your Mind",
+      "artist": "Informationsociety",
+      "type": "dj",
+      "duration": 11.16,
+      "audioFileName": "ViceCityFM - DJ outro - Whats On Your Mind (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0131",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.2735,
+      "audioFileName": "ViceCityFM - Jingle 14 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0132",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 8.496,
+      "audioFileName": "ViceCityFM - DJ intro 10 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0133",
+      "title": "Who Found Who",
+      "artist": "Jellybean, Elisafiorillo",
+      "type": "music",
+      "duration": 282.5535,
+      "audioFileName": "ViceCityFM - Jellybean, Elisafiorillo - Who Found Who.mp3"
+    },
+    {
+      "id": "vicecityfm-0134",
+      "title": "Who Found Who",
+      "artist": "Jellybean, Elisafiorillo",
+      "type": "dj",
+      "duration": 2.376,
+      "audioFileName": "ViceCityFM - DJ outro - Who Found Who (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0135",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 10.8,
+      "audioFileName": "ViceCityFM - DJ line 196.mp3"
+    },
+    {
+      "id": "vicecityfm-0136",
+      "title": "We Dont Have To Take Our Clothes Off",
+      "artist": "Jermainestewart",
+      "type": "music",
+      "duration": 238.8935,
+      "audioFileName": "ViceCityFM - Jermainestewart - We Dont Have To Take Our Clothes Off.mp3"
+    },
+    {
+      "id": "vicecityfm-0137",
+      "title": "Coming up: advertisements",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 10.776,
+      "audioFileName": "ViceCityFM - DJ - over to the adverts 5 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0138",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 38.5735,
+      "audioFileName": "ViceCityFM - Advert 081.mp3"
+    },
+    {
+      "id": "vicecityfm-0139",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 54.4735,
+      "audioFileName": "ViceCityFM - Advert 082.mp3"
+    },
+    {
+      "id": "vicecityfm-0140",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 43.5735,
+      "audioFileName": "ViceCityFM - Advert 085.mp3"
+    },
+    {
+      "id": "vicecityfm-0141",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 16.656,
+      "audioFileName": "ViceCityFM - DJ talk 1 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0142",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.9935,
+      "audioFileName": "ViceCityFM - Jingle 15 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0143",
+      "title": "Steppin Out",
+      "artist": "Joejackson",
+      "type": "dj",
+      "duration": 11.28,
+      "audioFileName": "ViceCityFM - DJ intro - Steppin Out (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0144",
+      "title": "Steppin Out",
+      "artist": "Joejackson",
+      "type": "music",
+      "duration": 242.0535,
+      "audioFileName": "ViceCityFM - Joejackson - Steppin Out.mp3"
+    },
+    {
+      "id": "vicecityfm-0145",
+      "title": "Steppin Out",
+      "artist": "Joejackson",
+      "type": "dj",
+      "duration": 9.456,
+      "audioFileName": "ViceCityFM - DJ outro - Steppin Out (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0146",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 25.056,
+      "audioFileName": "ViceCityFM - DJ talk 2 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0147",
+      "title": "Shattered Dreams",
+      "artist": "Johnnyhatesjazz",
+      "type": "dj",
+      "duration": 10.344,
+      "audioFileName": "ViceCityFM - DJ intro - Shattered Dreams (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0148",
+      "title": "Shattered Dreams",
+      "artist": "Johnnyhatesjazz",
+      "type": "music",
+      "duration": 193.0335,
+      "audioFileName": "ViceCityFM - Johnnyhatesjazz - Shattered Dreams.mp3"
+    },
+    {
+      "id": "vicecityfm-0149",
+      "title": "Shattered Dreams",
+      "artist": "Johnnyhatesjazz",
+      "type": "dj",
+      "duration": 6.672,
+      "audioFileName": "ViceCityFM - DJ outro - Shattered Dreams (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0150",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 13.752,
+      "audioFileName": "ViceCityFM - DJ intro 11 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0151",
+      "title": "Another Life",
+      "artist": "Kano",
+      "type": "music",
+      "duration": 422.6135,
+      "audioFileName": "ViceCityFM - Kano - Another Life.mp3"
+    },
+    {
+      "id": "vicecityfm-0152",
+      "title": "Another Life",
+      "artist": "Kano",
+      "type": "dj",
+      "duration": 5.976,
+      "audioFileName": "ViceCityFM - DJ outro - Another Life (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0153",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 46.0335,
+      "audioFileName": "ViceCityFM - Advert 093.mp3"
+    },
+    {
+      "id": "vicecityfm-0154",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 38.0135,
+      "audioFileName": "ViceCityFM - Advert 102.mp3"
+    },
+    {
+      "id": "vicecityfm-0155",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 62.0335,
+      "audioFileName": "ViceCityFM - Advert 103.mp3"
+    },
+    {
+      "id": "vicecityfm-0156",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 22.44,
+      "audioFileName": "ViceCityFM - DJ talk 3 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0157",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.3535,
+      "audioFileName": "ViceCityFM - Jingle 16 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0158",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 16.728,
+      "audioFileName": "ViceCityFM - DJ intro 13.mp3"
+    },
+    {
+      "id": "vicecityfm-0159",
+      "title": "Im Alright",
+      "artist": "Kennyloggins",
+      "type": "music",
+      "duration": 216.0135,
+      "audioFileName": "ViceCityFM - Kennyloggins - Im Alright.mp3"
+    },
+    {
+      "id": "vicecityfm-0160",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 20.544,
+      "audioFileName": "ViceCityFM - DJ talk 4 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0161",
+      "title": "Bakerman",
+      "artist": "Laidback",
+      "type": "music",
+      "duration": 264.8735,
+      "audioFileName": "ViceCityFM - Laidback - Bakerman.mp3"
+    },
+    {
+      "id": "vicecityfm-0162",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.0335,
+      "audioFileName": "ViceCityFM - Jingle 18 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0163",
+      "title": "White Horse",
+      "artist": "Laidback",
+      "type": "dj",
+      "duration": 9.144,
+      "audioFileName": "ViceCityFM - DJ intro - White Horse (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0164",
+      "title": "White Horse",
+      "artist": "Laidback",
+      "type": "music",
+      "duration": 233.5335,
+      "audioFileName": "ViceCityFM - Laidback - White Horse.mp3"
+    },
+    {
+      "id": "vicecityfm-0165",
+      "title": "White Horse",
+      "artist": "Laidback",
+      "type": "dj",
+      "duration": 3.672,
+      "audioFileName": "ViceCityFM - DJ outro - White Horse (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0166",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 19.8,
+      "audioFileName": "ViceCityFM - DJ talk 5 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0167",
+      "title": "All Night Long",
+      "artist": "Lionelrichie",
+      "type": "dj",
+      "duration": 3.096,
+      "audioFileName": "ViceCityFM - DJ intro - All Night Long (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0168",
+      "title": "All Night Long",
+      "artist": "Lionelrichie",
+      "type": "music",
+      "duration": 369.6335,
+      "audioFileName": "ViceCityFM - Lionelrichie - All Night Long.mp3"
+    },
+    {
+      "id": "vicecityfm-0169",
+      "title": "All Night Long",
+      "artist": "Lionelrichie",
+      "type": "dj",
+      "duration": 5.544,
+      "audioFileName": "ViceCityFM - DJ outro - All Night Long (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0170",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 37.8335,
+      "audioFileName": "ViceCityFM - Advert 104.mp3"
+    },
+    {
+      "id": "vicecityfm-0171",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 31.1535,
+      "audioFileName": "ViceCityFM - Advert 107.mp3"
+    },
+    {
+      "id": "vicecityfm-0172",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 45.5535,
+      "audioFileName": "ViceCityFM - Advert 111.mp3"
+    },
+    {
+      "id": "vicecityfm-0173",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 25.728,
+      "audioFileName": "ViceCityFM - DJ talk 6 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0174",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.3335,
+      "audioFileName": "ViceCityFM - Jingle 19 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0175",
+      "title": "Dancing On The Ceiling",
+      "artist": "Lionelrichie",
+      "type": "dj",
+      "duration": 11.376,
+      "audioFileName": "ViceCityFM - DJ intro - Dancing On The Ceiling (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0176",
+      "title": "Dancing On The Ceiling",
+      "artist": "Lionelrichie",
+      "type": "music",
+      "duration": 257.5735,
+      "audioFileName": "ViceCityFM - Lionelrichie - Dancing On The Ceiling.mp3"
+    },
+    {
+      "id": "vicecityfm-0177",
+      "title": "Dancing On The Ceiling",
+      "artist": "Lionelrichie",
+      "type": "dj",
+      "duration": 9.072,
+      "audioFileName": "ViceCityFM - DJ outro - Dancing On The Ceiling (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0178",
+      "title": "Blow The House Down",
+      "artist": "Livinginabox",
+      "type": "dj",
+      "duration": 9.72,
+      "audioFileName": "ViceCityFM - DJ intro - Blow The House Down (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0179",
+      "title": "Blow The House Down",
+      "artist": "Livinginabox",
+      "type": "music",
+      "duration": 253.0135,
+      "audioFileName": "ViceCityFM - Livinginabox - Blow The House Down.mp3"
+    },
+    {
+      "id": "vicecityfm-0180",
+      "title": "Blow The House Down",
+      "artist": "Livinginabox",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "ViceCityFM - DJ outro - Blow The House Down (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0181",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 21.408,
+      "audioFileName": "ViceCityFM - DJ talk 7 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0182",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 13.728,
+      "audioFileName": "ViceCityFM - DJ intro 14.mp3"
+    },
+    {
+      "id": "vicecityfm-0183",
+      "title": "Break My Stride",
+      "artist": "Matthewwilder",
+      "type": "music",
+      "duration": 167.1335,
+      "audioFileName": "ViceCityFM - Matthewwilder - Break My Stride.mp3"
+    },
+    {
+      "id": "vicecityfm-0184",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 17.904,
+      "audioFileName": "ViceCityFM - DJ outro 6 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0185",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 29.4735,
+      "audioFileName": "ViceCityFM - Advert 112.mp3"
+    },
+    {
+      "id": "vicecityfm-0186",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 40.8535,
+      "audioFileName": "ViceCityFM - Advert 113.mp3"
+    },
+    {
+      "id": "vicecityfm-0187",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 42.0535,
+      "audioFileName": "ViceCityFM - Advert 122.mp3"
+    },
+    {
+      "id": "vicecityfm-0188",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 19.224,
+      "audioFileName": "ViceCityFM - DJ talk 8 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0189",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.9935,
+      "audioFileName": "ViceCityFM - Jingle 20 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0190",
+      "title": "Words",
+      "artist": "Missingpersons",
+      "type": "music",
+      "duration": 245.0335,
+      "audioFileName": "ViceCityFM - Missingpersons - Words.mp3"
+    },
+    {
+      "id": "vicecityfm-0191",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 37.752,
+      "audioFileName": "ViceCityFM - DJ talk 9 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0192",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 6.744,
+      "audioFileName": "ViceCityFM - DJ intro 15.mp3"
+    },
+    {
+      "id": "vicecityfm-0193",
+      "title": "When The Lights Go Out",
+      "artist": "Nakedeyes",
+      "type": "music",
+      "duration": 179.4735,
+      "audioFileName": "ViceCityFM - Nakedeyes - When The Lights Go Out.mp3"
+    },
+    {
+      "id": "vicecityfm-0194",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.7735,
+      "audioFileName": "ViceCityFM - Jingle 21 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0195",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 12.432,
+      "audioFileName": "ViceCityFM - DJ intro 16.mp3"
+    },
+    {
+      "id": "vicecityfm-0196",
+      "title": "Thieves Like Us",
+      "artist": "Neworder",
+      "type": "music",
+      "duration": 230.7735,
+      "audioFileName": "ViceCityFM - Neworder - Thieves Like Us.mp3"
+    },
+    {
+      "id": "vicecityfm-0197",
+      "title": "Thieves Like Us",
+      "artist": "Neworder",
+      "type": "dj",
+      "duration": 10.968,
+      "audioFileName": "ViceCityFM - DJ outro - Thieves Like Us (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0198",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 21.048,
+      "audioFileName": "ViceCityFM - DJ talk 10 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0199",
+      "title": "If You Leave",
+      "artist": "Orchestralmanouvresinthedark",
+      "type": "dj",
+      "duration": 6.96,
+      "audioFileName": "ViceCityFM - DJ intro - If You Leave (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0200",
+      "title": "If You Leave",
+      "artist": "Orchestralmanouvresinthedark",
+      "type": "music",
+      "duration": 258.6135,
+      "audioFileName": "ViceCityFM - Orchestralmanouvresinthedark - If You Leave.mp3"
+    },
+    {
+      "id": "vicecityfm-0201",
+      "title": "If You Leave",
+      "artist": "Orchestralmanouvresinthedark",
+      "type": "dj",
+      "duration": 3.504,
+      "audioFileName": "ViceCityFM - DJ outro - If You Leave (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0202",
+      "title": "Coming up: advertisements",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 10.8,
+      "audioFileName": "ViceCityFM - DJ - over to the adverts 7 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0203",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 55.5135,
+      "audioFileName": "ViceCityFM - Advert 126.mp3"
+    },
+    {
+      "id": "vicecityfm-0204",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 47.3935,
+      "audioFileName": "ViceCityFM - Advert 131.mp3"
+    },
+    {
+      "id": "vicecityfm-0205",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 34.9935,
+      "audioFileName": "ViceCityFM - Advert 133.mp3"
+    },
+    {
+      "id": "vicecityfm-0206",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 62.928,
+      "audioFileName": "ViceCityFM - DJ talk 11 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0207",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.5335,
+      "audioFileName": "ViceCityFM - Jingle 22 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0208",
+      "title": "Cars And Girls",
+      "artist": "Prefabsprout",
+      "type": "music",
+      "duration": 260.9335,
+      "audioFileName": "ViceCityFM - Prefabsprout - Cars And Girls.mp3"
+    },
+    {
+      "id": "vicecityfm-0209",
+      "title": "Duel Bittersweet",
+      "artist": "Propaganda",
+      "type": "dj",
+      "duration": 11.304,
+      "audioFileName": "ViceCityFM - DJ intro - Duel Bittersweet (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0210",
+      "title": "Duel Bittersweet",
+      "artist": "Propaganda",
+      "type": "music",
+      "duration": 411.8535,
+      "audioFileName": "ViceCityFM - Propaganda - Duel Bittersweet.mp3"
+    },
+    {
+      "id": "vicecityfm-0211",
+      "title": "Duel Bittersweet",
+      "artist": "Propaganda",
+      "type": "dj",
+      "duration": 3.168,
+      "audioFileName": "ViceCityFM - DJ outro - Duel Bittersweet (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0212",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 36.672,
+      "audioFileName": "ViceCityFM - DJ talk 12 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0213",
+      "title": "Heartbeat",
+      "artist": "Red7",
+      "type": "dj",
+      "duration": 7.248,
+      "audioFileName": "ViceCityFM - DJ intro - Heartbeat (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0214",
+      "title": "Heartbeat",
+      "artist": "Red7",
+      "type": "music",
+      "duration": 246.0735,
+      "audioFileName": "ViceCityFM - Red7 - Heartbeat.mp3"
+    },
+    {
+      "id": "vicecityfm-0215",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 12.6,
+      "audioFileName": "ViceCityFM - DJ outro 7 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0216",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 34.8335,
+      "audioFileName": "ViceCityFM - Advert 134.mp3"
+    },
+    {
+      "id": "vicecityfm-0217",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 24.3935,
+      "audioFileName": "ViceCityFM - Advert 143.mp3"
+    },
+    {
+      "id": "vicecityfm-0218",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 43.3135,
+      "audioFileName": "ViceCityFM - Advert 147.mp3"
+    },
+    {
+      "id": "vicecityfm-0219",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 30.96,
+      "audioFileName": "ViceCityFM - DJ talk 13 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0220",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.6735,
+      "audioFileName": "ViceCityFM - Jingle 23 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0221",
+      "title": "I Didnt Mean To Turn You On",
+      "artist": "Robertpalmer",
+      "type": "dj",
+      "duration": 11.616,
+      "audioFileName": "ViceCityFM - DJ intro - I Didnt Mean To Turn You On (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0222",
+      "title": "I Didnt Mean To Turn You On",
+      "artist": "Robertpalmer",
+      "type": "music",
+      "duration": 199.0335,
+      "audioFileName": "ViceCityFM - Robertpalmer - I Didnt Mean To Turn You On.mp3"
+    },
+    {
+      "id": "vicecityfm-0223",
+      "title": "I Didnt Mean To Turn You On",
+      "artist": "Robertpalmer",
+      "type": "dj",
+      "duration": 14.472,
+      "audioFileName": "ViceCityFM - DJ outro - I Didnt Mean To Turn You On (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0224",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 26.976,
+      "audioFileName": "ViceCityFM - DJ talk 14.mp3"
+    },
+    {
+      "id": "vicecityfm-0225",
+      "title": "Infatuation",
+      "artist": "Rodstewart",
+      "type": "dj",
+      "duration": 6.048,
+      "audioFileName": "ViceCityFM - DJ intro - Infatuation (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0226",
+      "title": "Infatuation",
+      "artist": "Rodstewart",
+      "type": "music",
+      "duration": 298.4335,
+      "audioFileName": "ViceCityFM - Rodstewart - Infatuation.mp3"
+    },
+    {
+      "id": "vicecityfm-0227",
+      "title": "Infatuation",
+      "artist": "Rodstewart",
+      "type": "dj",
+      "duration": 2.976,
+      "audioFileName": "ViceCityFM - DJ outro - Infatuation (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0228",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.2335,
+      "audioFileName": "ViceCityFM - Jingle 24 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0229",
+      "title": "Alive And Kicking",
+      "artist": "Simpleminds",
+      "type": "dj",
+      "duration": 6.672,
+      "audioFileName": "ViceCityFM - DJ intro - Alive And Kicking (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0230",
+      "title": "Alive And Kicking",
+      "artist": "Simpleminds",
+      "type": "music",
+      "duration": 317.4735,
+      "audioFileName": "ViceCityFM - Simpleminds - Alive And Kicking.mp3"
+    },
+    {
+      "id": "vicecityfm-0231",
+      "title": "Alive And Kicking",
+      "artist": "Simpleminds",
+      "type": "dj",
+      "duration": 9.144,
+      "audioFileName": "ViceCityFM - DJ outro - Alive And Kicking (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0232",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 20.76,
+      "audioFileName": "ViceCityFM - DJ talk 15 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0233",
+      "title": "Love Song",
+      "artist": "Simpleminds",
+      "type": "dj",
+      "duration": 2.472,
+      "audioFileName": "ViceCityFM - DJ intro - Love Song (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0234",
+      "title": "Love Song",
+      "artist": "Simpleminds",
+      "type": "music",
+      "duration": 294.6935,
+      "audioFileName": "ViceCityFM - Simpleminds - Love Song.mp3"
+    },
+    {
+      "id": "vicecityfm-0235",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 36.6535,
+      "audioFileName": "ViceCityFM - Advert 148.mp3"
+    },
+    {
+      "id": "vicecityfm-0236",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 56.2735,
+      "audioFileName": "ViceCityFM - Advert 149.mp3"
+    },
+    {
+      "id": "vicecityfm-0237",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 46.9735,
+      "audioFileName": "ViceCityFM - Advert 153.mp3"
+    },
+    {
+      "id": "vicecityfm-0238",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 14.64,
+      "audioFileName": "ViceCityFM - DJ talk 16 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0239",
+      "title": "Moneys Too Tight",
+      "artist": "Simplyred",
+      "type": "dj",
+      "duration": 2.448,
+      "audioFileName": "ViceCityFM - DJ intro - Moneys Too Tight (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0240",
+      "title": "Moneys Too Tight",
+      "artist": "Simplyred",
+      "type": "music",
+      "duration": 257.0335,
+      "audioFileName": "ViceCityFM - Simplyred - Moneys Too Tight.mp3"
+    },
+    {
+      "id": "vicecityfm-0241",
+      "title": "Moneys Too Tight",
+      "artist": "Simplyred",
+      "type": "dj",
+      "duration": 9.864,
+      "audioFileName": "ViceCityFM - DJ outro - Moneys Too Tight (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0242",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.9135,
+      "audioFileName": "ViceCityFM - Jingle 25 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0243",
+      "title": "Winners",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "dj",
+      "duration": 6.6,
+      "audioFileName": "ViceCityFM - DJ intro - Winners (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0244",
+      "title": "Winners",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "music",
+      "duration": 232.5535,
+      "audioFileName": "ViceCityFM - Stanleyclarke, Georgeduke - Winners.mp3"
+    },
+    {
+      "id": "vicecityfm-0245",
+      "title": "Winners",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "dj",
+      "duration": 3.12,
+      "audioFileName": "ViceCityFM - DJ outro - Winners (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0246",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 19.56,
+      "audioFileName": "ViceCityFM - DJ talk 17 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0247",
+      "title": "Valerie",
+      "artist": "Stevewinwood",
+      "type": "dj",
+      "duration": 2.088,
+      "audioFileName": "ViceCityFM - DJ intro - Valerie (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0248",
+      "title": "Valerie",
+      "artist": "Stevewinwood",
+      "type": "music",
+      "duration": 246.0335,
+      "audioFileName": "ViceCityFM - Stevewinwood - Valerie.mp3"
+    },
+    {
+      "id": "vicecityfm-0249",
+      "title": "Valerie",
+      "artist": "Stevewinwood",
+      "type": "dj",
+      "duration": 9.12,
+      "audioFileName": "ViceCityFM - DJ outro - Valerie (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0250",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 38.3135,
+      "audioFileName": "ViceCityFM - Advert 166.mp3"
+    },
+    {
+      "id": "vicecityfm-0251",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 54.9135,
+      "audioFileName": "ViceCityFM - Advert 168.mp3"
+    },
+    {
+      "id": "vicecityfm-0252",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 33.4135,
+      "audioFileName": "ViceCityFM - Advert 170.mp3"
+    },
+    {
+      "id": "vicecityfm-0253",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 27.6,
+      "audioFileName": "ViceCityFM - DJ talk 18 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0254",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.2135,
+      "audioFileName": "ViceCityFM - Jingle 26 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0255",
+      "title": "Wild Heart",
+      "artist": "Stevienicks, Fleetwoodmac",
+      "type": "dj",
+      "duration": 2.544,
+      "audioFileName": "ViceCityFM - DJ intro - Wild Heart (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0256",
+      "title": "Wild Heart",
+      "artist": "Stevienicks, Fleetwoodmac",
+      "type": "music",
+      "duration": 358.3535,
+      "audioFileName": "ViceCityFM - Stevienicks, Fleetwoodmac - Wild Heart.mp3"
+    },
+    {
+      "id": "vicecityfm-0257",
+      "title": "Wild Heart",
+      "artist": "Stevienicks, Fleetwoodmac",
+      "type": "dj",
+      "duration": 2.376,
+      "audioFileName": "ViceCityFM - DJ outro - Wild Heart (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0258",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 11.952,
+      "audioFileName": "ViceCityFM - DJ intro 17.mp3"
+    },
+    {
+      "id": "vicecityfm-0259",
+      "title": "If You Love Somebody Set Them Free",
+      "artist": "Sting, Thepolice",
+      "type": "music",
+      "duration": 247.1535,
+      "audioFileName": "ViceCityFM - Sting, Thepolice - If You Love Somebody Set Them Free.mp3"
+    },
+    {
+      "id": "vicecityfm-0260",
+      "title": "If You Love Somebody Set Them Free",
+      "artist": "Sting, Thepolice",
+      "type": "dj",
+      "duration": 6.216,
+      "audioFileName": "ViceCityFM - DJ outro - If You Love Somebody Set Them Free (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0261",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 16.848,
+      "audioFileName": "ViceCityFM - DJ talk 19 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0262",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 17.4535,
+      "audioFileName": "ViceCityFM - Jingle 27 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0263",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 12.432,
+      "audioFileName": "ViceCityFM - DJ intro 18.mp3"
+    },
+    {
+      "id": "vicecityfm-0264",
+      "title": "Talk Talk",
+      "artist": "Talktalk",
+      "type": "music",
+      "duration": 183.1935,
+      "audioFileName": "ViceCityFM - Talktalk - Talk Talk.mp3"
+    },
+    {
+      "id": "vicecityfm-0265",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 20.472,
+      "audioFileName": "ViceCityFM - DJ talk 20 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0266",
+      "title": "Head Over Heels",
+      "artist": "Tearsforfears",
+      "type": "dj",
+      "duration": 8.352,
+      "audioFileName": "ViceCityFM - DJ intro - Head Over Heels (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0267",
+      "title": "Head Over Heels",
+      "artist": "Tearsforfears",
+      "type": "music",
+      "duration": 245.3935,
+      "audioFileName": "ViceCityFM - Tearsforfears - Head Over Heels.mp3"
+    },
+    {
+      "id": "vicecityfm-0268",
+      "title": "Head Over Heels",
+      "artist": "Tearsforfears",
+      "type": "dj",
+      "duration": 18.672,
+      "audioFileName": "ViceCityFM - DJ outro - Head Over Heels (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0269",
+      "title": "Coming up: advertisements",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 4.128,
+      "audioFileName": "ViceCityFM - DJ - over to the adverts 8 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0270",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 37.8335,
+      "audioFileName": "ViceCityFM - Advert 171.mp3"
+    },
+    {
+      "id": "vicecityfm-0271",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 30.2135,
+      "audioFileName": "ViceCityFM - Advert 183.mp3"
+    },
+    {
+      "id": "vicecityfm-0272",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 33.2935,
+      "audioFileName": "ViceCityFM - Advert 188.mp3"
+    },
+    {
+      "id": "vicecityfm-0273",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 27.264,
+      "audioFileName": "ViceCityFM - DJ talk 21.mp3"
+    },
+    {
+      "id": "vicecityfm-0274",
+      "title": "You Might Think",
+      "artist": "Thecars",
+      "type": "music",
+      "duration": 180.0935,
+      "audioFileName": "ViceCityFM - Thecars - You Might Think.mp3"
+    },
+    {
+      "id": "vicecityfm-0275",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 11.04,
+      "audioFileName": "ViceCityFM - DJ outro 8.mp3"
+    },
+    {
+      "id": "vicecityfm-0276",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.5735,
+      "audioFileName": "ViceCityFM - Jingle 28 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0277",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 12.312,
+      "audioFileName": "ViceCityFM - DJ intro 22.mp3"
+    },
+    {
+      "id": "vicecityfm-0278",
+      "title": "Just Like Heaven",
+      "artist": "Thecure",
+      "type": "music",
+      "duration": 205.0135,
+      "audioFileName": "ViceCityFM - Thecure - Just Like Heaven.mp3"
+    },
+    {
+      "id": "vicecityfm-0279",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 39.168,
+      "audioFileName": "ViceCityFM - DJ talk 22.mp3"
+    },
+    {
+      "id": "vicecityfm-0280",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 14.856,
+      "audioFileName": "ViceCityFM - DJ intro 23.mp3"
+    },
+    {
+      "id": "vicecityfm-0281",
+      "title": "Passion",
+      "artist": "Theflirts",
+      "type": "music",
+      "duration": 297.3735,
+      "audioFileName": "ViceCityFM - Theflirts - Passion.mp3"
+    },
+    {
+      "id": "vicecityfm-0282",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 27.2735,
+      "audioFileName": "ViceCityFM - Advert 190.mp3"
+    },
+    {
+      "id": "vicecityfm-0283",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 32.8735,
+      "audioFileName": "ViceCityFM - Advert 191.mp3"
+    },
+    {
+      "id": "vicecityfm-0284",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 32.1135,
+      "audioFileName": "ViceCityFM - Advert 193.mp3"
+    },
+    {
+      "id": "vicecityfm-0285",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 18.96,
+      "audioFileName": "ViceCityFM - DJ talk 23.mp3"
+    },
+    {
+      "id": "vicecityfm-0286",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.7535,
+      "audioFileName": "ViceCityFM - Jingle 29 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0287",
+      "title": "Suddenly Last Summer",
+      "artist": "Themotels",
+      "type": "dj",
+      "duration": 12.768,
+      "audioFileName": "ViceCityFM - DJ intro - Suddenly Last Summer (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0288",
+      "title": "Suddenly Last Summer",
+      "artist": "Themotels",
+      "type": "music",
+      "duration": 202.1735,
+      "audioFileName": "ViceCityFM - Themotels - Suddenly Last Summer.mp3"
+    },
+    {
+      "id": "vicecityfm-0289",
+      "title": "Hot Together",
+      "artist": "Thepointersisters",
+      "type": "dj",
+      "duration": 6,
+      "audioFileName": "ViceCityFM - DJ intro - Hot Together (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0290",
+      "title": "Hot Together",
+      "artist": "Thepointersisters",
+      "type": "music",
+      "duration": 246.0135,
+      "audioFileName": "ViceCityFM - Thepointersisters - Hot Together.mp3"
+    },
+    {
+      "id": "vicecityfm-0291",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 22.488,
+      "audioFileName": "ViceCityFM - DJ outro 10.mp3"
+    },
+    {
+      "id": "vicecityfm-0292",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 29.712,
+      "audioFileName": "ViceCityFM - DJ talk 24.mp3"
+    },
+    {
+      "id": "vicecityfm-0293",
+      "title": "Neutron Dance",
+      "artist": "Thepointersisters",
+      "type": "dj",
+      "duration": 8.112,
+      "audioFileName": "ViceCityFM - DJ intro - Neutron Dance (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0294",
+      "title": "Neutron Dance",
+      "artist": "Thepointersisters",
+      "type": "music",
+      "duration": 240.7335,
+      "audioFileName": "ViceCityFM - Thepointersisters - Neutron Dance.mp3"
+    },
+    {
+      "id": "vicecityfm-0295",
+      "title": "Neutron Dance",
+      "artist": "Thepointersisters",
+      "type": "dj",
+      "duration": 6.192,
+      "audioFileName": "ViceCityFM - DJ outro - Neutron Dance (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0296",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 24.768,
+      "audioFileName": "ViceCityFM - DJ talk 25.mp3"
+    },
+    {
+      "id": "vicecityfm-0297",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.7735,
+      "audioFileName": "ViceCityFM - Jingle 30 (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0298",
+      "title": "Walking On The Moon",
+      "artist": "Thepolice, Sting",
+      "type": "music",
+      "duration": 298.5335,
+      "audioFileName": "ViceCityFM - Thepolice, Sting - Walking On The Moon.mp3"
+    },
+    {
+      "id": "vicecityfm-0299",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 45.8935,
+      "audioFileName": "ViceCityFM - Advert 200.mp3"
+    },
+    {
+      "id": "vicecityfm-0300",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 35.9935,
+      "audioFileName": "ViceCityFM - Advert 202.mp3"
+    },
+    {
+      "id": "vicecityfm-0301",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 38.3135,
+      "audioFileName": "ViceCityFM - Advert 204.mp3"
+    },
+    {
+      "id": "vicecityfm-0302",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 16.608,
+      "audioFileName": "ViceCityFM - DJ intro 25.mp3"
+    },
+    {
+      "id": "vicecityfm-0303",
+      "title": "Lucretia My Reflection",
+      "artist": "Thesistersofmercy",
+      "type": "music",
+      "duration": 270.8335,
+      "audioFileName": "ViceCityFM - Thesistersofmercy - Lucretia My Reflection.mp3"
+    },
+    {
+      "id": "vicecityfm-0304",
+      "title": "Lucretia My Reflection",
+      "artist": "Thesistersofmercy",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "ViceCityFM - DJ outro - Lucretia My Reflection (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0305",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 10.056,
+      "audioFileName": "ViceCityFM - DJ talk 26.mp3"
+    },
+    {
+      "id": "vicecityfm-0306",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 24.8735,
+      "audioFileName": "ViceCityFM - Jingle 31.mp3"
+    },
+    {
+      "id": "vicecityfm-0307",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 14.76,
+      "audioFileName": "ViceCityFM - DJ intro 27.mp3"
+    },
+    {
+      "id": "vicecityfm-0308",
+      "title": "This Is The Day",
+      "artist": "Thethe",
+      "type": "music",
+      "duration": 259.5335,
+      "audioFileName": "ViceCityFM - Thethe - This Is The Day.mp3"
+    },
+    {
+      "id": "vicecityfm-0309",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 11.352,
+      "audioFileName": "ViceCityFM - DJ talk 27.mp3"
+    },
+    {
+      "id": "vicecityfm-0310",
+      "title": "Love On Your Side",
+      "artist": "Thethompsontwins",
+      "type": "dj",
+      "duration": 10.368,
+      "audioFileName": "ViceCityFM - DJ intro - Love On Your Side (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0311",
+      "title": "Love On Your Side",
+      "artist": "Thethompsontwins",
+      "type": "music",
+      "duration": 191.5335,
+      "audioFileName": "ViceCityFM - Thethompsontwins - Love On Your Side.mp3"
+    },
+    {
+      "id": "vicecityfm-0312",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 28.7335,
+      "audioFileName": "ViceCityFM - Advert 206.mp3"
+    },
+    {
+      "id": "vicecityfm-0313",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 43.3935,
+      "audioFileName": "ViceCityFM - Advert 208.mp3"
+    },
+    {
+      "id": "vicecityfm-0314",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 38.5135,
+      "audioFileName": "ViceCityFM - Advert 209.mp3"
+    },
+    {
+      "id": "vicecityfm-0315",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 9,
+      "audioFileName": "ViceCityFM - DJ talk 28.mp3"
+    },
+    {
+      "id": "vicecityfm-0316",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 19.9735,
+      "audioFileName": "ViceCityFM - Jingle 32.mp3"
+    },
+    {
+      "id": "vicecityfm-0317",
+      "title": "Steamy Windows",
+      "artist": "Tinaturner",
+      "type": "music",
+      "duration": 228.1935,
+      "audioFileName": "ViceCityFM - Tinaturner - Steamy Windows.mp3"
+    },
+    {
+      "id": "vicecityfm-0318",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 11.52,
+      "audioFileName": "ViceCityFM - DJ outro 14.mp3"
+    },
+    {
+      "id": "vicecityfm-0319",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 22.248,
+      "audioFileName": "ViceCityFM - DJ intro 28.mp3"
+    },
+    {
+      "id": "vicecityfm-0320",
+      "title": "We Dont Need Another Hero",
+      "artist": "Tinaturner",
+      "type": "music",
+      "duration": 241.3735,
+      "audioFileName": "ViceCityFM - Tinaturner - We Dont Need Another Hero.mp3"
+    },
+    {
+      "id": "vicecityfm-0321",
+      "title": "We Dont Need Another Hero",
+      "artist": "Tinaturner",
+      "type": "dj",
+      "duration": 16.8,
+      "audioFileName": "ViceCityFM - DJ outro - We Dont Need Another Hero (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0322",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 30.888,
+      "audioFileName": "ViceCityFM - DJ talk 29.mp3"
+    },
+    {
+      "id": "vicecityfm-0323",
+      "title": "Everybody Have Fun Tonight",
+      "artist": "Wangchung",
+      "type": "dj",
+      "duration": 3.264,
+      "audioFileName": "ViceCityFM - DJ intro - Everybody Have Fun Tonight (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0324",
+      "title": "Everybody Have Fun Tonight",
+      "artist": "Wangchung",
+      "type": "music",
+      "duration": 269.3335,
+      "audioFileName": "ViceCityFM - Wangchung - Everybody Have Fun Tonight.mp3"
+    },
+    {
+      "id": "vicecityfm-0325",
+      "title": "Everybody Have Fun Tonight",
+      "artist": "Wangchung",
+      "type": "dj",
+      "duration": 8.952,
+      "audioFileName": "ViceCityFM - DJ outro - Everybody Have Fun Tonight (1).mp3"
+    },
+    {
+      "id": "vicecityfm-0326",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 14.952,
+      "audioFileName": "ViceCityFM - DJ talk 30.mp3"
+    },
+    {
+      "id": "vicecityfm-0327",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 24.3735,
+      "audioFileName": "ViceCityFM - Jingle 33.mp3"
+    },
+    {
+      "id": "vicecityfm-0328",
+      "title": "Bridge To Your Heart",
+      "artist": "Wax",
+      "type": "music",
+      "duration": 234.8135,
+      "audioFileName": "ViceCityFM - Wax - Bridge To Your Heart.mp3"
+    },
+    {
+      "id": "vicecityfm-0329",
+      "title": "Advertisement",
+      "artist": "Vice City FM",
+      "type": "advertisement",
+      "duration": 35.3935,
+      "audioFileName": "ViceCityFM - Advert 213.mp3"
+    },
+    {
+      "id": "vicecityfm-0330",
+      "title": "State Of Independence",
+      "artist": "Donnasummer",
+      "type": "dj",
+      "duration": 10.368,
+      "audioFileName": "ViceCityFM - DJ intro - State Of Independence (2).mp3"
+    },
+    {
+      "id": "vicecityfm-0331",
+      "title": "State Of Independence",
+      "artist": "Donnasummer",
+      "type": "music",
+      "duration": 339.5335,
+      "audioFileName": "ViceCityFM - Donnasummer - State Of Independence.mp3"
+    },
+    {
+      "id": "vicecityfm-0332",
+      "title": "State Of Independence",
+      "artist": "Donnasummer",
+      "type": "dj",
+      "duration": 4.872,
+      "audioFileName": "ViceCityFM - DJ outro - State Of Independence (3).mp3"
+    },
+    {
+      "id": "vicecityfm-0333",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 21.792,
+      "audioFileName": "ViceCityFM - DJ talk 31.mp3"
+    },
+    {
+      "id": "vicecityfm-0334",
+      "title": "Vice City FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 17.5735,
+      "audioFileName": "ViceCityFM - Jingle 34.mp3"
+    },
+    {
+      "id": "vicecityfm-0335",
+      "title": "Dr Beat",
+      "artist": "Gloriaestefanmiamisoundmachine",
+      "type": "dj",
+      "duration": 4.8,
+      "audioFileName": "ViceCityFM - DJ intro - Dr Beat (2).mp3"
+    },
+    {
+      "id": "vicecityfm-0336",
+      "title": "Dr Beat",
+      "artist": "Gloriaestefanmiamisoundmachine",
+      "type": "music",
+      "duration": 246.2735,
+      "audioFileName": "ViceCityFM - Gloriaestefanmiamisoundmachine - Dr Beat.mp3"
+    },
+    {
+      "id": "vicecityfm-0337",
+      "title": "DJ Segment",
+      "artist": "Vice City FM",
+      "type": "dj",
+      "duration": 20.064,
+      "audioFileName": "ViceCityFM - DJ talk 32.mp3"
+    },
+    {
+      "id": "vicecityfm-0338",
+      "title": "State Of Independence",
+      "artist": "Donnasummer",
+      "type": "dj",
+      "duration": 11.16,
+      "audioFileName": "ViceCityFM - DJ intro - State Of Independence (3).mp3"
+    },
+    {
+      "id": "vicecityfm-0339",
+      "title": "State Of Independence",
+      "artist": "Donnasummer",
+      "type": "music",
+      "duration": 339.5335,
+      "audioFileName": "ViceCityFM - Donnasummer - State Of Independence.mp3"
+    }
+  ]
+}

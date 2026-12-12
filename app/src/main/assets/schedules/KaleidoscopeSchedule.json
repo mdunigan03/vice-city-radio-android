@@ -1,0 +1,1822 @@
+{
+  "stationID": "kaleidoscope",
+  "revision": 2,
+  "segments": [
+    {
+      "id": "kaleidoscope-0001",
+      "title": "Say It R Ight",
+      "artist": "Alimqasimov, Farganaqasimova",
+      "type": "dj",
+      "duration": 17.424,
+      "audioFileName": "Kaleidoscope - DJ intro - Say It R Ight (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0003",
+      "title": "Say It R Ight",
+      "artist": "Alimqasimov, Farganaqasimova",
+      "type": "music",
+      "duration": 229.8,
+      "audioFileName": "Kaleidoscope - Alimqasimov, Farganaqasimova - Say It R Ight.mp3"
+    },
+    {
+      "id": "kaleidoscope-0004",
+      "title": "Say It R Ight",
+      "artist": "Alimqasimov, Farganaqasimova",
+      "type": "dj",
+      "duration": 6.84,
+      "audioFileName": "Kaleidoscope - DJ outro - Say It R Ight (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0005",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.416,
+      "audioFileName": "Kaleidoscope - Jingle 1.mp3"
+    },
+    {
+      "id": "kaleidoscope-0006",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.64,
+      "audioFileName": "Kaleidoscope - Jingle 2.mp3"
+    },
+    {
+      "id": "kaleidoscope-0009",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 26.424,
+      "audioFileName": "Kaleidoscope - DJ - over to the adverts 1.mp3"
+    },
+    {
+      "id": "kaleidoscope-0007",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 33.312,
+      "audioFileName": "Kaleidoscope - Advert 008.mp3"
+    },
+    {
+      "id": "kaleidoscope-0008",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 52.08,
+      "audioFileName": "Kaleidoscope - Advert 034.mp3"
+    },
+    {
+      "id": "kaleidoscope-0015",
+      "title": "Ola Auta Pou Fovamai",
+      "artist": "Alkistisprotopsalti",
+      "type": "dj",
+      "duration": 40.56,
+      "audioFileName": "Kaleidoscope - DJ intro - Ola Auta Pou Fovamai (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0017",
+      "title": "Ola Auta Pou Fovamai",
+      "artist": "Alkistisprotopsalti",
+      "type": "music",
+      "duration": 236.76,
+      "audioFileName": "Kaleidoscope - Alkistisprotopsalti - Ola Auta Pou Fovamai.mp3"
+    },
+    {
+      "id": "kaleidoscope-0018",
+      "title": "Ola Auta Pou Fovamai",
+      "artist": "Alkistisprotopsalti",
+      "type": "dj",
+      "duration": 3.36,
+      "audioFileName": "Kaleidoscope - DJ outro - Ola Auta Pou Fovamai (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0019",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.184,
+      "audioFileName": "Kaleidoscope - Jingle 3.mp3"
+    },
+    {
+      "id": "kaleidoscope-0002",
+      "title": "Say It R Ight",
+      "artist": "Alimqasimov, Farganaqasimova",
+      "type": "dj",
+      "duration": 18.216,
+      "audioFileName": "Kaleidoscope - DJ intro - Say It R Ight (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0003-intro-variant-2",
+      "title": "Say It R Ight",
+      "artist": "Alimqasimov, Farganaqasimova",
+      "type": "music",
+      "duration": 229.8,
+      "audioFileName": "Kaleidoscope - Alimqasimov, Farganaqasimova - Say It R Ight.mp3"
+    },
+    {
+      "id": "kaleidoscope-0020",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.28,
+      "audioFileName": "Kaleidoscope - Jingle 4.mp3"
+    },
+    {
+      "id": "kaleidoscope-0021",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 40.632,
+      "audioFileName": "Kaleidoscope - Advert 047.mp3"
+    },
+    {
+      "id": "kaleidoscope-0027",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "dj",
+      "duration": 29.64,
+      "audioFileName": "Kaleidoscope - DJ intro - Tvoj Svijet (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0029",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "music",
+      "duration": 206.232,
+      "audioFileName": "Kaleidoscope - Brazil - Tvoj Svijet.mp3"
+    },
+    {
+      "id": "kaleidoscope-0030",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "dj",
+      "duration": 5.52,
+      "audioFileName": "Kaleidoscope - DJ outro - Tvoj Svijet (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0031",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.28,
+      "audioFileName": "Kaleidoscope - Jingle 5.mp3"
+    },
+    {
+      "id": "kaleidoscope-0016",
+      "title": "Ola Auta Pou Fovamai",
+      "artist": "Alkistisprotopsalti",
+      "type": "dj",
+      "duration": 30.912,
+      "audioFileName": "Kaleidoscope - DJ intro - Ola Auta Pou Fovamai (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0017-intro-variant-2",
+      "title": "Ola Auta Pou Fovamai",
+      "artist": "Alkistisprotopsalti",
+      "type": "music",
+      "duration": 236.76,
+      "audioFileName": "Kaleidoscope - Alkistisprotopsalti - Ola Auta Pou Fovamai.mp3"
+    },
+    {
+      "id": "kaleidoscope-0032",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.704,
+      "audioFileName": "Kaleidoscope - Jingle 6.mp3"
+    },
+    {
+      "id": "kaleidoscope-0033",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 49.872,
+      "audioFileName": "Kaleidoscope - Advert 048.mp3"
+    },
+    {
+      "id": "kaleidoscope-0039",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 3.48,
+      "audioFileName": "Kaleidoscope - DJ intro 1.mp3"
+    },
+    {
+      "id": "kaleidoscope-0040",
+      "title": "T Materiaal",
+      "artist": "Donmelodyclub",
+      "type": "dj",
+      "duration": 27.024,
+      "audioFileName": "Kaleidoscope - DJ intro - T Materiaal (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0042",
+      "title": "T Materiaal",
+      "artist": "Donmelodyclub",
+      "type": "music",
+      "duration": 231.6,
+      "audioFileName": "Kaleidoscope - Donmelodyclub - T Materiaal.mp3"
+    },
+    {
+      "id": "kaleidoscope-0043",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.68,
+      "audioFileName": "Kaleidoscope - Jingle 7.mp3"
+    },
+    {
+      "id": "kaleidoscope-0010",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 25.776,
+      "audioFileName": "Kaleidoscope - DJ - over to the adverts 2.mp3"
+    },
+    {
+      "id": "kaleidoscope-0044",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 47.256,
+      "audioFileName": "Kaleidoscope - Advert 049.mp3"
+    },
+    {
+      "id": "kaleidoscope-0028",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "dj",
+      "duration": 23.448,
+      "audioFileName": "Kaleidoscope - DJ intro - Tvoj Svijet (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0029-intro-variant-2",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "music",
+      "duration": 206.232,
+      "audioFileName": "Kaleidoscope - Brazil - Tvoj Svijet.mp3"
+    },
+    {
+      "id": "kaleidoscope-0045",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 3.0,
+      "audioFileName": "Kaleidoscope - DJ intro 2.mp3"
+    },
+    {
+      "id": "kaleidoscope-0047",
+      "title": "Say It R Ight",
+      "artist": "Alimqasimov, Farganaqasimova",
+      "type": "dj",
+      "duration": 13.584,
+      "audioFileName": "Kaleidoscope - DJ intro 4.mp3"
+    },
+    {
+      "id": "kaleidoscope-0003-generic-intro-kaleidoscope-0047",
+      "title": "Say It R Ight",
+      "artist": "Alimqasimov, Farganaqasimova",
+      "type": "music",
+      "duration": 229.8,
+      "audioFileName": "Kaleidoscope - Alimqasimov, Farganaqasimova - Say It R Ight.mp3"
+    },
+    {
+      "id": "kaleidoscope-0048",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "dj",
+      "duration": 11.76,
+      "audioFileName": "Kaleidoscope - DJ intro 5.mp3"
+    },
+    {
+      "id": "kaleidoscope-0029-generic-intro-kaleidoscope-0048",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "music",
+      "duration": 206.232,
+      "audioFileName": "Kaleidoscope - Brazil - Tvoj Svijet.mp3"
+    },
+    {
+      "id": "kaleidoscope-0049",
+      "title": "Say It R Ight",
+      "artist": "Alimqasimov, Farganaqasimova",
+      "type": "dj",
+      "duration": 12.696,
+      "audioFileName": "Kaleidoscope - DJ intro 6.mp3"
+    },
+    {
+      "id": "kaleidoscope-0003-intro-variant-2-generic-intro-kaleidoscope-0049",
+      "title": "Say It R Ight",
+      "artist": "Alimqasimov, Farganaqasimova",
+      "type": "music",
+      "duration": 229.8,
+      "audioFileName": "Kaleidoscope - Alimqasimov, Farganaqasimova - Say It R Ight.mp3"
+    },
+    {
+      "id": "kaleidoscope-0050",
+      "title": "Al Zman Saib",
+      "artist": "Fadoul",
+      "type": "dj",
+      "duration": 31.776,
+      "audioFileName": "Kaleidoscope - DJ intro - Al Zman Saib (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0052",
+      "title": "Al Zman Saib",
+      "artist": "Fadoul",
+      "type": "music",
+      "duration": 226.992,
+      "audioFileName": "Kaleidoscope - Fadoul - Al Zman Saib.mp3"
+    },
+    {
+      "id": "kaleidoscope-0053",
+      "title": "Al Zman Saib",
+      "artist": "Fadoul",
+      "type": "dj",
+      "duration": 5.496,
+      "audioFileName": "Kaleidoscope - DJ outro - Al Zman Saib (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0054",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.336,
+      "audioFileName": "Kaleidoscope - Jingle 8.mp3"
+    },
+    {
+      "id": "kaleidoscope-0041",
+      "title": "T Materiaal",
+      "artist": "Donmelodyclub",
+      "type": "dj",
+      "duration": 21.096,
+      "audioFileName": "Kaleidoscope - DJ intro - T Materiaal (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0042-intro-variant-2",
+      "title": "T Materiaal",
+      "artist": "Donmelodyclub",
+      "type": "music",
+      "duration": 231.6,
+      "audioFileName": "Kaleidoscope - Donmelodyclub - T Materiaal.mp3"
+    },
+    {
+      "id": "kaleidoscope-0055",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.56,
+      "audioFileName": "Kaleidoscope - Jingle 9.mp3"
+    },
+    {
+      "id": "kaleidoscope-0056",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 55.248,
+      "audioFileName": "Kaleidoscope - Advert 058.mp3"
+    },
+    {
+      "id": "kaleidoscope-0057",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "dj",
+      "duration": 10.272,
+      "audioFileName": "Kaleidoscope - DJ intro 7.mp3"
+    },
+    {
+      "id": "kaleidoscope-0029-generic-intro-kaleidoscope-0057",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "music",
+      "duration": 206.232,
+      "audioFileName": "Kaleidoscope - Brazil - Tvoj Svijet.mp3"
+    },
+    {
+      "id": "kaleidoscope-0058",
+      "title": "T Materiaal",
+      "artist": "Donmelodyclub",
+      "type": "dj",
+      "duration": 13.944,
+      "audioFileName": "Kaleidoscope - DJ intro 8.mp3"
+    },
+    {
+      "id": "kaleidoscope-0042-generic-intro-kaleidoscope-0058",
+      "title": "T Materiaal",
+      "artist": "Donmelodyclub",
+      "type": "music",
+      "duration": 231.6,
+      "audioFileName": "Kaleidoscope - Donmelodyclub - T Materiaal.mp3"
+    },
+    {
+      "id": "kaleidoscope-0059",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "dj",
+      "duration": 8.304,
+      "audioFileName": "Kaleidoscope - DJ intro 9.mp3"
+    },
+    {
+      "id": "kaleidoscope-0029-intro-variant-2-generic-intro-kaleidoscope-0059",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "music",
+      "duration": 206.232,
+      "audioFileName": "Kaleidoscope - Brazil - Tvoj Svijet.mp3"
+    },
+    {
+      "id": "kaleidoscope-0060",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 5.352,
+      "audioFileName": "Kaleidoscope - DJ intro 10.mp3"
+    },
+    {
+      "id": "kaleidoscope-0061",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 3.168,
+      "audioFileName": "Kaleidoscope - DJ intro 11.mp3"
+    },
+    {
+      "id": "kaleidoscope-0062",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 3.096,
+      "audioFileName": "Kaleidoscope - DJ intro 12.mp3"
+    },
+    {
+      "id": "kaleidoscope-0063",
+      "title": "Gan Ai Gan Zuo",
+      "artist": "Georgelam",
+      "type": "dj",
+      "duration": 19.848,
+      "audioFileName": "Kaleidoscope - DJ intro - Gan Ai Gan Zuo (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0065",
+      "title": "Gan Ai Gan Zuo",
+      "artist": "Georgelam",
+      "type": "music",
+      "duration": 272.592,
+      "audioFileName": "Kaleidoscope - Georgelam - Gan Ai Gan Zuo.mp3"
+    },
+    {
+      "id": "kaleidoscope-0066",
+      "title": "Gan Ai Gan Zuo",
+      "artist": "Georgelam",
+      "type": "dj",
+      "duration": 5.112,
+      "audioFileName": "Kaleidoscope - DJ outro - Gan Ai Gan Zuo (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0067",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.784,
+      "audioFileName": "Kaleidoscope - Jingle 10.mp3"
+    },
+    {
+      "id": "kaleidoscope-0051",
+      "title": "Al Zman Saib",
+      "artist": "Fadoul",
+      "type": "dj",
+      "duration": 31.704,
+      "audioFileName": "Kaleidoscope - DJ intro - Al Zman Saib (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0052-intro-variant-2",
+      "title": "Al Zman Saib",
+      "artist": "Fadoul",
+      "type": "music",
+      "duration": 226.992,
+      "audioFileName": "Kaleidoscope - Fadoul - Al Zman Saib.mp3"
+    },
+    {
+      "id": "kaleidoscope-0068",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.776,
+      "audioFileName": "Kaleidoscope - Jingle 11.mp3"
+    },
+    {
+      "id": "kaleidoscope-0069",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 42.792,
+      "audioFileName": "Kaleidoscope - Advert 065.mp3"
+    },
+    {
+      "id": "kaleidoscope-0087",
+      "title": "Kumbia Dark",
+      "artist": "Kumbiaqueers",
+      "type": "dj",
+      "duration": 28.176,
+      "audioFileName": "Kaleidoscope - DJ intro - Kumbia Dark (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0088-intro-variant-2",
+      "title": "Kumbia Dark",
+      "artist": "Kumbiaqueers",
+      "type": "music",
+      "duration": 236.52,
+      "audioFileName": "Kaleidoscope - Kumbiaqueers - Kumbia Dark.mp3"
+    },
+    {
+      "id": "kaleidoscope-0070",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 3.384,
+      "audioFileName": "Kaleidoscope - DJ intro 13.mp3"
+    },
+    {
+      "id": "kaleidoscope-0071",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "Kaleidoscope - DJ intro 14.mp3"
+    },
+    {
+      "id": "kaleidoscope-0072",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "dj",
+      "duration": 4.536,
+      "audioFileName": "Kaleidoscope - DJ intro 15.mp3"
+    },
+    {
+      "id": "kaleidoscope-0029-intro-variant-2-generic-intro-kaleidoscope-0072",
+      "title": "Tvoj Svijet",
+      "artist": "Brazil",
+      "type": "music",
+      "duration": 206.232,
+      "audioFileName": "Kaleidoscope - Brazil - Tvoj Svijet.mp3"
+    },
+    {
+      "id": "kaleidoscope-0073",
+      "title": "Al Zman Saib",
+      "artist": "Fadoul",
+      "type": "dj",
+      "duration": 7.272,
+      "audioFileName": "Kaleidoscope - DJ intro 16.mp3"
+    },
+    {
+      "id": "kaleidoscope-0052-generic-intro-kaleidoscope-0073",
+      "title": "Al Zman Saib",
+      "artist": "Fadoul",
+      "type": "music",
+      "duration": 226.992,
+      "audioFileName": "Kaleidoscope - Fadoul - Al Zman Saib.mp3"
+    },
+    {
+      "id": "kaleidoscope-0074",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 4.176,
+      "audioFileName": "Kaleidoscope - DJ intro 17.mp3"
+    },
+    {
+      "id": "kaleidoscope-0075",
+      "title": "Lola",
+      "artist": "Heinzrudolfkunze",
+      "type": "music",
+      "duration": 201.12,
+      "audioFileName": "Kaleidoscope - Heinzrudolfkunze - Lola.mp3"
+    },
+    {
+      "id": "kaleidoscope-0076",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.192,
+      "audioFileName": "Kaleidoscope - Jingle 12.mp3"
+    },
+    {
+      "id": "kaleidoscope-0064",
+      "title": "Gan Ai Gan Zuo",
+      "artist": "Georgelam",
+      "type": "dj",
+      "duration": 33.0,
+      "audioFileName": "Kaleidoscope - DJ intro - Gan Ai Gan Zuo (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0065-intro-variant-2",
+      "title": "Gan Ai Gan Zuo",
+      "artist": "Georgelam",
+      "type": "music",
+      "duration": 272.592,
+      "audioFileName": "Kaleidoscope - Georgelam - Gan Ai Gan Zuo.mp3"
+    },
+    {
+      "id": "kaleidoscope-0077",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.08,
+      "audioFileName": "Kaleidoscope - Jingle 13.mp3"
+    },
+    {
+      "id": "kaleidoscope-0011",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 18.648,
+      "audioFileName": "Kaleidoscope - DJ - over to the adverts 3.mp3"
+    },
+    {
+      "id": "kaleidoscope-0078",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 44.04,
+      "audioFileName": "Kaleidoscope - Advert 078.mp3"
+    },
+    {
+      "id": "kaleidoscope-0079",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 47.256,
+      "audioFileName": "Kaleidoscope - Advert 079.mp3"
+    },
+    {
+      "id": "kaleidoscope-0080",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 27.36,
+      "audioFileName": "Kaleidoscope - DJ intro 18.mp3"
+    },
+    {
+      "id": "kaleidoscope-0081",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 52.656,
+      "audioFileName": "Kaleidoscope - DJ intro 19.mp3"
+    },
+    {
+      "id": "kaleidoscope-0082",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 37.68,
+      "audioFileName": "Kaleidoscope - DJ intro 20.mp3"
+    },
+    {
+      "id": "kaleidoscope-0083",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 26.232,
+      "audioFileName": "Kaleidoscope - DJ intro 21.mp3"
+    },
+    {
+      "id": "kaleidoscope-0084",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 35.88,
+      "audioFileName": "Kaleidoscope - DJ intro 22.mp3"
+    },
+    {
+      "id": "kaleidoscope-0085",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 38.544,
+      "audioFileName": "Kaleidoscope - DJ intro 23.mp3"
+    },
+    {
+      "id": "kaleidoscope-0086",
+      "title": "Kumbia Dark",
+      "artist": "Kumbiaqueers",
+      "type": "dj",
+      "duration": 30.0,
+      "audioFileName": "Kaleidoscope - DJ intro - Kumbia Dark (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0088",
+      "title": "Kumbia Dark",
+      "artist": "Kumbiaqueers",
+      "type": "music",
+      "duration": 236.52,
+      "audioFileName": "Kaleidoscope - Kumbiaqueers - Kumbia Dark.mp3"
+    },
+    {
+      "id": "kaleidoscope-0089",
+      "title": "Kumbia Dark",
+      "artist": "Kumbiaqueers",
+      "type": "dj",
+      "duration": 5.832,
+      "audioFileName": "Kaleidoscope - DJ outro - Kumbia Dark (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0090",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.448,
+      "audioFileName": "Kaleidoscope - Jingle 14.mp3"
+    },
+    {
+      "id": "kaleidoscope-0091",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 43.608,
+      "audioFileName": "Kaleidoscope - Advert 085.mp3"
+    },
+    {
+      "id": "kaleidoscope-0092",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 25.56,
+      "audioFileName": "Kaleidoscope - DJ intro 24.mp3"
+    },
+    {
+      "id": "kaleidoscope-0093",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 32.472,
+      "audioFileName": "Kaleidoscope - DJ intro 25.mp3"
+    },
+    {
+      "id": "kaleidoscope-0094",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 39.384,
+      "audioFileName": "Kaleidoscope - DJ intro 26.mp3"
+    },
+    {
+      "id": "kaleidoscope-0095",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 34.896,
+      "audioFileName": "Kaleidoscope - DJ intro 27.mp3"
+    },
+    {
+      "id": "kaleidoscope-0096",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 36.624,
+      "audioFileName": "Kaleidoscope - DJ intro 28.mp3"
+    },
+    {
+      "id": "kaleidoscope-0097",
+      "title": "Geburt Einer Nation",
+      "artist": "Laibach",
+      "type": "dj",
+      "duration": 25.56,
+      "audioFileName": "Kaleidoscope - DJ intro - Geburt Einer Nation (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0099",
+      "title": "Geburt Einer Nation",
+      "artist": "Laibach",
+      "type": "music",
+      "duration": 250.656,
+      "audioFileName": "Kaleidoscope - Laibach - Geburt Einer Nation.mp3"
+    },
+    {
+      "id": "kaleidoscope-0100",
+      "title": "Geburt Einer Nation",
+      "artist": "Laibach",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "Kaleidoscope - DJ outro - Geburt Einer Nation (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0101",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.176,
+      "audioFileName": "Kaleidoscope - Jingle 15.mp3"
+    },
+    {
+      "id": "kaleidoscope-0102",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.16,
+      "audioFileName": "Kaleidoscope - Jingle 16.mp3"
+    },
+    {
+      "id": "kaleidoscope-0103",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 31.32,
+      "audioFileName": "Kaleidoscope - Advert 108.mp3"
+    },
+    {
+      "id": "kaleidoscope-0104",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 39.792,
+      "audioFileName": "Kaleidoscope - DJ intro 29.mp3"
+    },
+    {
+      "id": "kaleidoscope-0105",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 40.44,
+      "audioFileName": "Kaleidoscope - DJ intro 30.mp3"
+    },
+    {
+      "id": "kaleidoscope-0106",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 41.256,
+      "audioFileName": "Kaleidoscope - DJ intro 31.mp3"
+    },
+    {
+      "id": "kaleidoscope-0107",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 37.176,
+      "audioFileName": "Kaleidoscope - DJ intro 32.mp3"
+    },
+    {
+      "id": "kaleidoscope-0108",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 31.32,
+      "audioFileName": "Kaleidoscope - DJ intro 33.mp3"
+    },
+    {
+      "id": "kaleidoscope-0109",
+      "title": "Sinfonia Agridulce",
+      "artist": "Mexicaninstituteofsound",
+      "type": "dj",
+      "duration": 19.848,
+      "audioFileName": "Kaleidoscope - DJ intro - Sinfonia Agridulce (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0111",
+      "title": "Sinfonia Agridulce",
+      "artist": "Mexicaninstituteofsound",
+      "type": "music",
+      "duration": 232.32,
+      "audioFileName": "Kaleidoscope - Mexicaninstituteofsound - Sinfonia Agridulce.mp3"
+    },
+    {
+      "id": "kaleidoscope-0112",
+      "title": "Sinfonia Agridulce",
+      "artist": "Mexicaninstituteofsound",
+      "type": "dj",
+      "duration": 5.04,
+      "audioFileName": "Kaleidoscope - DJ outro - Sinfonia Agridulce (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0113",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 17.304,
+      "audioFileName": "Kaleidoscope - Jingle 17.mp3"
+    },
+    {
+      "id": "kaleidoscope-0098",
+      "title": "Geburt Einer Nation",
+      "artist": "Laibach",
+      "type": "dj",
+      "duration": 31.92,
+      "audioFileName": "Kaleidoscope - DJ intro - Geburt Einer Nation (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0099-intro-variant-2",
+      "title": "Geburt Einer Nation",
+      "artist": "Laibach",
+      "type": "music",
+      "duration": 250.656,
+      "audioFileName": "Kaleidoscope - Laibach - Geburt Einer Nation.mp3"
+    },
+    {
+      "id": "kaleidoscope-0114",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.472,
+      "audioFileName": "Kaleidoscope - Jingle 18.mp3"
+    },
+    {
+      "id": "kaleidoscope-0012",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 22.344,
+      "audioFileName": "Kaleidoscope - DJ - over to the adverts 4.mp3"
+    },
+    {
+      "id": "kaleidoscope-0115",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 30.192,
+      "audioFileName": "Kaleidoscope - Advert 118.mp3"
+    },
+    {
+      "id": "kaleidoscope-0144",
+      "title": "Rokkibaby",
+      "artist": "Rolfbergstrom, Pyhimykset",
+      "type": "dj",
+      "duration": 17.928,
+      "audioFileName": "Kaleidoscope - DJ intro - Rokkibaby (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0145-intro-variant-2",
+      "title": "Rokkibaby",
+      "artist": "Rolfbergstrom, Pyhimykset",
+      "type": "music",
+      "duration": 179.304,
+      "audioFileName": "Kaleidoscope - Rolfbergstrom, Pyhimykset - Rokkibaby.mp3"
+    },
+    {
+      "id": "kaleidoscope-0116",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 33.288,
+      "audioFileName": "Kaleidoscope - DJ intro 34.mp3"
+    },
+    {
+      "id": "kaleidoscope-0118",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 8.4,
+      "audioFileName": "Kaleidoscope - DJ line 99.mp3"
+    },
+    {
+      "id": "kaleidoscope-0119",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 11.304,
+      "audioFileName": "Kaleidoscope - DJ line 100.mp3"
+    },
+    {
+      "id": "kaleidoscope-0120",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 17.04,
+      "audioFileName": "Kaleidoscope - DJ line 101.mp3"
+    },
+    {
+      "id": "kaleidoscope-0121",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 24.336,
+      "audioFileName": "Kaleidoscope - DJ line 102.mp3"
+    },
+    {
+      "id": "kaleidoscope-0122",
+      "title": "Gloria",
+      "artist": "Monacarita",
+      "type": "dj",
+      "duration": 19.752,
+      "audioFileName": "Kaleidoscope - DJ intro - Gloria (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0124",
+      "title": "Gloria",
+      "artist": "Monacarita",
+      "type": "music",
+      "duration": 231.6,
+      "audioFileName": "Kaleidoscope - Monacarita - Gloria.mp3"
+    },
+    {
+      "id": "kaleidoscope-0125",
+      "title": "Gloria",
+      "artist": "Monacarita",
+      "type": "dj",
+      "duration": 6.432,
+      "audioFileName": "Kaleidoscope - DJ outro - Gloria (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0126",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.136,
+      "audioFileName": "Kaleidoscope - Jingle 19.mp3"
+    },
+    {
+      "id": "kaleidoscope-0127",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 55.56,
+      "audioFileName": "Kaleidoscope - Advert 126.mp3"
+    },
+    {
+      "id": "kaleidoscope-0110",
+      "title": "Sinfonia Agridulce",
+      "artist": "Mexicaninstituteofsound",
+      "type": "dj",
+      "duration": 33.84,
+      "audioFileName": "Kaleidoscope - DJ intro - Sinfonia Agridulce (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0111-intro-variant-2",
+      "title": "Sinfonia Agridulce",
+      "artist": "Mexicaninstituteofsound",
+      "type": "music",
+      "duration": 232.32,
+      "audioFileName": "Kaleidoscope - Mexicaninstituteofsound - Sinfonia Agridulce.mp3"
+    },
+    {
+      "id": "kaleidoscope-0128",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 15.096,
+      "audioFileName": "Kaleidoscope - DJ line 103.mp3"
+    },
+    {
+      "id": "kaleidoscope-0129",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 24.6,
+      "audioFileName": "Kaleidoscope - DJ line 104.mp3"
+    },
+    {
+      "id": "kaleidoscope-0130",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 17.976,
+      "audioFileName": "Kaleidoscope - DJ line 105.mp3"
+    },
+    {
+      "id": "kaleidoscope-0131",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 7.32,
+      "audioFileName": "Kaleidoscope - DJ line 106.mp3"
+    },
+    {
+      "id": "kaleidoscope-0132",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 21.648,
+      "audioFileName": "Kaleidoscope - DJ line 107.mp3"
+    },
+    {
+      "id": "kaleidoscope-0046",
+      "title": "Walking In The Rain",
+      "artist": "Phuongthanh",
+      "type": "dj",
+      "duration": 10.848,
+      "audioFileName": "Kaleidoscope - DJ intro 3.mp3"
+    },
+    {
+      "id": "kaleidoscope-0133",
+      "title": "Walking In The Rain",
+      "artist": "Phuongthanh",
+      "type": "music",
+      "duration": 375.984,
+      "audioFileName": "Kaleidoscope - Phuongthanh - Walking In The Rain.mp3"
+    },
+    {
+      "id": "kaleidoscope-0134",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.088,
+      "audioFileName": "Kaleidoscope - Jingle 20.mp3"
+    },
+    {
+      "id": "kaleidoscope-0123",
+      "title": "Gloria",
+      "artist": "Monacarita",
+      "type": "dj",
+      "duration": 24.0,
+      "audioFileName": "Kaleidoscope - DJ intro - Gloria (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0124-intro-variant-2",
+      "title": "Gloria",
+      "artist": "Monacarita",
+      "type": "music",
+      "duration": 231.6,
+      "audioFileName": "Kaleidoscope - Monacarita - Gloria.mp3"
+    },
+    {
+      "id": "kaleidoscope-0135",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.344,
+      "audioFileName": "Kaleidoscope - Jingle 21.mp3"
+    },
+    {
+      "id": "kaleidoscope-0136",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 64.08,
+      "audioFileName": "Kaleidoscope - Advert 128.mp3"
+    },
+    {
+      "id": "kaleidoscope-0157",
+      "title": "Hai Capito O No",
+      "artist": "Ron",
+      "type": "dj",
+      "duration": 30.072,
+      "audioFileName": "Kaleidoscope - DJ intro - Hai Capito O No (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0158-intro-variant-2",
+      "title": "Hai Capito O No",
+      "artist": "Ron",
+      "type": "music",
+      "duration": 221.256,
+      "audioFileName": "Kaleidoscope - Ron - Hai Capito O No.mp3"
+    },
+    {
+      "id": "kaleidoscope-0137",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 11.784,
+      "audioFileName": "Kaleidoscope - DJ line 108.mp3"
+    },
+    {
+      "id": "kaleidoscope-0138",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 9.672,
+      "audioFileName": "Kaleidoscope - DJ line 109.mp3"
+    },
+    {
+      "id": "kaleidoscope-0139",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 11.136,
+      "audioFileName": "Kaleidoscope - DJ line 110.mp3"
+    },
+    {
+      "id": "kaleidoscope-0140",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 12.84,
+      "audioFileName": "Kaleidoscope - DJ line 111.mp3"
+    },
+    {
+      "id": "kaleidoscope-0141",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 11.088,
+      "audioFileName": "Kaleidoscope - DJ line 112.mp3"
+    },
+    {
+      "id": "kaleidoscope-0143",
+      "title": "Rokkibaby",
+      "artist": "Rolfbergstrom, Pyhimykset",
+      "type": "dj",
+      "duration": 36.408,
+      "audioFileName": "Kaleidoscope - DJ intro - Rokkibaby (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0145",
+      "title": "Rokkibaby",
+      "artist": "Rolfbergstrom, Pyhimykset",
+      "type": "music",
+      "duration": 179.304,
+      "audioFileName": "Kaleidoscope - Rolfbergstrom, Pyhimykset - Rokkibaby.mp3"
+    },
+    {
+      "id": "kaleidoscope-0146",
+      "title": "Rokkibaby",
+      "artist": "Rolfbergstrom, Pyhimykset",
+      "type": "dj",
+      "duration": 1.44,
+      "audioFileName": "Kaleidoscope - DJ outro - Rokkibaby (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0147",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.36,
+      "audioFileName": "Kaleidoscope - Jingle 22.mp3"
+    },
+    {
+      "id": "kaleidoscope-0148",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.024,
+      "audioFileName": "Kaleidoscope - Jingle 23.mp3"
+    },
+    {
+      "id": "kaleidoscope-0013",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 2.376,
+      "audioFileName": "Kaleidoscope - DJ - over to the adverts 5.mp3"
+    },
+    {
+      "id": "kaleidoscope-0149",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 19.32,
+      "audioFileName": "Kaleidoscope - Advert 142.mp3"
+    },
+    {
+      "id": "kaleidoscope-0150",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 42.6,
+      "audioFileName": "Kaleidoscope - Advert 150.mp3"
+    },
+    {
+      "id": "kaleidoscope-0170",
+      "title": "Danse Ta Vie",
+      "artist": "Sylvievartan",
+      "type": "dj",
+      "duration": 25.992,
+      "audioFileName": "Kaleidoscope - DJ intro - Danse Ta Vie (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0171-intro-variant-2",
+      "title": "Danse Ta Vie",
+      "artist": "Sylvievartan",
+      "type": "music",
+      "duration": 225.408,
+      "audioFileName": "Kaleidoscope - Sylvievartan - Danse Ta Vie.mp3"
+    },
+    {
+      "id": "kaleidoscope-0151",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 16.152,
+      "audioFileName": "Kaleidoscope - DJ line 114.mp3"
+    },
+    {
+      "id": "kaleidoscope-0152",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 4.488,
+      "audioFileName": "Kaleidoscope - DJ line 115.mp3"
+    },
+    {
+      "id": "kaleidoscope-0153",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 15.96,
+      "audioFileName": "Kaleidoscope - DJ line 116.mp3"
+    },
+    {
+      "id": "kaleidoscope-0154",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 15.624,
+      "audioFileName": "Kaleidoscope - DJ line 117.mp3"
+    },
+    {
+      "id": "kaleidoscope-0155",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 15.312,
+      "audioFileName": "Kaleidoscope - DJ line 118.mp3"
+    },
+    {
+      "id": "kaleidoscope-0156",
+      "title": "Hai Capito O No",
+      "artist": "Ron",
+      "type": "dj",
+      "duration": 37.416,
+      "audioFileName": "Kaleidoscope - DJ intro - Hai Capito O No (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0158",
+      "title": "Hai Capito O No",
+      "artist": "Ron",
+      "type": "music",
+      "duration": 221.256,
+      "audioFileName": "Kaleidoscope - Ron - Hai Capito O No.mp3"
+    },
+    {
+      "id": "kaleidoscope-0159",
+      "title": "Hai Capito O No",
+      "artist": "Ron",
+      "type": "dj",
+      "duration": 9.456,
+      "audioFileName": "Kaleidoscope - DJ outro - Hai Capito O No (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0160",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.992,
+      "audioFileName": "Kaleidoscope - Jingle 24.mp3"
+    },
+    {
+      "id": "kaleidoscope-0161",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.376,
+      "audioFileName": "Kaleidoscope - Jingle 25.mp3"
+    },
+    {
+      "id": "kaleidoscope-0162",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 31.272,
+      "audioFileName": "Kaleidoscope - Advert 151.mp3"
+    },
+    {
+      "id": "kaleidoscope-0181",
+      "title": "Nobel",
+      "artist": "Tourekunda",
+      "type": "dj",
+      "duration": 33.576,
+      "audioFileName": "Kaleidoscope - DJ intro - Nobel (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0182-intro-variant-2",
+      "title": "Nobel",
+      "artist": "Tourekunda",
+      "type": "music",
+      "duration": 306.72,
+      "audioFileName": "Kaleidoscope - Tourekunda - Nobel.mp3"
+    },
+    {
+      "id": "kaleidoscope-0163",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 5.928,
+      "audioFileName": "Kaleidoscope - DJ line 119.mp3"
+    },
+    {
+      "id": "kaleidoscope-0164",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 8.664,
+      "audioFileName": "Kaleidoscope - DJ line 120.mp3"
+    },
+    {
+      "id": "kaleidoscope-0165",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 10.176,
+      "audioFileName": "Kaleidoscope - DJ line 121.mp3"
+    },
+    {
+      "id": "kaleidoscope-0166",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 11.232,
+      "audioFileName": "Kaleidoscope - DJ line 122.mp3"
+    },
+    {
+      "id": "kaleidoscope-0167",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 37.128,
+      "audioFileName": "Kaleidoscope - DJ talk 1.mp3"
+    },
+    {
+      "id": "kaleidoscope-0168",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 20.16,
+      "audioFileName": "Kaleidoscope - DJ talk 2.mp3"
+    },
+    {
+      "id": "kaleidoscope-0169",
+      "title": "Danse Ta Vie",
+      "artist": "Sylvievartan",
+      "type": "dj",
+      "duration": 20.28,
+      "audioFileName": "Kaleidoscope - DJ intro - Danse Ta Vie (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0171",
+      "title": "Danse Ta Vie",
+      "artist": "Sylvievartan",
+      "type": "music",
+      "duration": 225.408,
+      "audioFileName": "Kaleidoscope - Sylvievartan - Danse Ta Vie.mp3"
+    },
+    {
+      "id": "kaleidoscope-0172",
+      "title": "Danse Ta Vie",
+      "artist": "Sylvievartan",
+      "type": "dj",
+      "duration": 9.6,
+      "audioFileName": "Kaleidoscope - DJ outro - Danse Ta Vie (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0173",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.496,
+      "audioFileName": "Kaleidoscope - Jingle 26.mp3"
+    },
+    {
+      "id": "kaleidoscope-0174",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 29.112,
+      "audioFileName": "Kaleidoscope - Advert 164.mp3"
+    },
+    {
+      "id": "kaleidoscope-0194",
+      "title": "Stupid Girl",
+      "artist": "Trevormsimpson, Hilosingers",
+      "type": "dj",
+      "duration": 34.632,
+      "audioFileName": "Kaleidoscope - DJ intro - Stupid Girl (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0195-intro-variant-2",
+      "title": "Stupid Girl",
+      "artist": "Trevormsimpson, Hilosingers",
+      "type": "music",
+      "duration": 258.072,
+      "audioFileName": "Kaleidoscope - Trevormsimpson, Hilosingers - Stupid Girl.mp3"
+    },
+    {
+      "id": "kaleidoscope-0175",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 23.448,
+      "audioFileName": "Kaleidoscope - DJ talk 3.mp3"
+    },
+    {
+      "id": "kaleidoscope-0176",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 26.232,
+      "audioFileName": "Kaleidoscope - DJ talk 4.mp3"
+    },
+    {
+      "id": "kaleidoscope-0177",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 42.744,
+      "audioFileName": "Kaleidoscope - DJ talk 5.mp3"
+    },
+    {
+      "id": "kaleidoscope-0178",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 36.456,
+      "audioFileName": "Kaleidoscope - DJ talk 6.mp3"
+    },
+    {
+      "id": "kaleidoscope-0179",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 32.544,
+      "audioFileName": "Kaleidoscope - DJ talk 7.mp3"
+    },
+    {
+      "id": "kaleidoscope-0180",
+      "title": "Nobel",
+      "artist": "Tourekunda",
+      "type": "dj",
+      "duration": 34.416,
+      "audioFileName": "Kaleidoscope - DJ intro - Nobel (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0182",
+      "title": "Nobel",
+      "artist": "Tourekunda",
+      "type": "music",
+      "duration": 306.72,
+      "audioFileName": "Kaleidoscope - Tourekunda - Nobel.mp3"
+    },
+    {
+      "id": "kaleidoscope-0183",
+      "title": "Nobel",
+      "artist": "Tourekunda",
+      "type": "dj",
+      "duration": 5.952,
+      "audioFileName": "Kaleidoscope - DJ outro - Nobel (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0184",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.768,
+      "audioFileName": "Kaleidoscope - Jingle 27.mp3"
+    },
+    {
+      "id": "kaleidoscope-0185",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.472,
+      "audioFileName": "Kaleidoscope - Jingle 28.mp3"
+    },
+    {
+      "id": "kaleidoscope-0014",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "Kaleidoscope - DJ - over to the adverts 6.mp3"
+    },
+    {
+      "id": "kaleidoscope-0186",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 28.776,
+      "audioFileName": "Kaleidoscope - Advert 206.mp3"
+    },
+    {
+      "id": "kaleidoscope-0206",
+      "title": "Les Manziel",
+      "artist": "Wimdamri",
+      "type": "dj",
+      "duration": 37.008,
+      "audioFileName": "Kaleidoscope - DJ intro - Les Manziel (2).mp3"
+    },
+    {
+      "id": "kaleidoscope-0207-intro-variant-2",
+      "title": "Les Manziel",
+      "artist": "Wimdamri",
+      "type": "music",
+      "duration": 284.136,
+      "audioFileName": "Kaleidoscope - Wimdamri - Les Manziel.mp3"
+    },
+    {
+      "id": "kaleidoscope-0187",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 37.392,
+      "audioFileName": "Kaleidoscope - DJ talk 8.mp3"
+    },
+    {
+      "id": "kaleidoscope-0188",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 23.592,
+      "audioFileName": "Kaleidoscope - DJ talk 9.mp3"
+    },
+    {
+      "id": "kaleidoscope-0189",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 37.032,
+      "audioFileName": "Kaleidoscope - DJ talk 10.mp3"
+    },
+    {
+      "id": "kaleidoscope-0190",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 32.064,
+      "audioFileName": "Kaleidoscope - DJ talk 11.mp3"
+    },
+    {
+      "id": "kaleidoscope-0191",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 35.784,
+      "audioFileName": "Kaleidoscope - DJ talk 12.mp3"
+    },
+    {
+      "id": "kaleidoscope-0192",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 40.44,
+      "audioFileName": "Kaleidoscope - DJ talk 13.mp3"
+    },
+    {
+      "id": "kaleidoscope-0193",
+      "title": "Stupid Girl",
+      "artist": "Trevormsimpson, Hilosingers",
+      "type": "dj",
+      "duration": 37.656,
+      "audioFileName": "Kaleidoscope - DJ intro - Stupid Girl (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0195",
+      "title": "Stupid Girl",
+      "artist": "Trevormsimpson, Hilosingers",
+      "type": "music",
+      "duration": 258.072,
+      "audioFileName": "Kaleidoscope - Trevormsimpson, Hilosingers - Stupid Girl.mp3"
+    },
+    {
+      "id": "kaleidoscope-0196",
+      "title": "Stupid Girl",
+      "artist": "Trevormsimpson, Hilosingers",
+      "type": "dj",
+      "duration": 5.928,
+      "audioFileName": "Kaleidoscope - DJ outro - Stupid Girl (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0197",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.888,
+      "audioFileName": "Kaleidoscope - Jingle 29.mp3"
+    },
+    {
+      "id": "kaleidoscope-0198",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 18.456,
+      "audioFileName": "Kaleidoscope - Jingle 30.mp3"
+    },
+    {
+      "id": "kaleidoscope-0199",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 43.44,
+      "audioFileName": "Kaleidoscope - Advert 208.mp3"
+    },
+    {
+      "id": "kaleidoscope-0200",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 42.264,
+      "audioFileName": "Kaleidoscope - DJ talk 14.mp3"
+    },
+    {
+      "id": "kaleidoscope-0201",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 48.072,
+      "audioFileName": "Kaleidoscope - DJ talk 15.mp3"
+    },
+    {
+      "id": "kaleidoscope-0202",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 31.368,
+      "audioFileName": "Kaleidoscope - DJ talk 16.mp3"
+    },
+    {
+      "id": "kaleidoscope-0203",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 32.736,
+      "audioFileName": "Kaleidoscope - DJ talk 17.mp3"
+    },
+    {
+      "id": "kaleidoscope-0204",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 54.048,
+      "audioFileName": "Kaleidoscope - DJ talk 18.mp3"
+    },
+    {
+      "id": "kaleidoscope-0205",
+      "title": "Les Manziel",
+      "artist": "Wimdamri",
+      "type": "dj",
+      "duration": 32.448,
+      "audioFileName": "Kaleidoscope - DJ intro - Les Manziel (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0207",
+      "title": "Les Manziel",
+      "artist": "Wimdamri",
+      "type": "music",
+      "duration": 284.136,
+      "audioFileName": "Kaleidoscope - Wimdamri - Les Manziel.mp3"
+    },
+    {
+      "id": "kaleidoscope-0208",
+      "title": "Les Manziel",
+      "artist": "Wimdamri",
+      "type": "dj",
+      "duration": 5.088,
+      "audioFileName": "Kaleidoscope - DJ outro - Les Manziel (1).mp3"
+    },
+    {
+      "id": "kaleidoscope-0209",
+      "title": "Kaleidoscope FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.912,
+      "audioFileName": "Kaleidoscope - Jingle 31.mp3"
+    },
+    {
+      "id": "kaleidoscope-0210",
+      "title": "Advertisement",
+      "artist": "Kaleidoscope FM",
+      "type": "advertisement",
+      "duration": 38.544,
+      "audioFileName": "Kaleidoscope - Advert 209.mp3"
+    },
+    {
+      "id": "kaleidoscope-0211",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 40.704,
+      "audioFileName": "Kaleidoscope - DJ talk 19.mp3"
+    },
+    {
+      "id": "kaleidoscope-0212",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 28.776,
+      "audioFileName": "Kaleidoscope - DJ talk 20.mp3"
+    },
+    {
+      "id": "kaleidoscope-0213",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 29.52,
+      "audioFileName": "Kaleidoscope - DJ talk 21.mp3"
+    },
+    {
+      "id": "kaleidoscope-0214",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 24.6,
+      "audioFileName": "Kaleidoscope - DJ talk 22.mp3"
+    },
+    {
+      "id": "kaleidoscope-0215",
+      "title": "DJ Segment",
+      "artist": "Kaleidoscope FM",
+      "type": "dj",
+      "duration": 37.488,
+      "audioFileName": "Kaleidoscope - DJ talk 23.mp3"
+    }
+  ]
+}

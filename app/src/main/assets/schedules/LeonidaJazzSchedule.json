@@ -1,0 +1,2766 @@
+{
+  "stationID": "leonidaJazz",
+  "revision": 2,
+  "segments": [
+    {
+      "id": "leonidaJazz-0001",
+      "title": "Aguia Nao Come Mosca",
+      "artist": "Azymuth",
+      "type": "dj",
+      "duration": 4.416,
+      "audioFileName": "LeonidaJazz - DJ intro - Aguia Nao Come Mosca (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0003",
+      "title": "Aguia Nao Come Mosca",
+      "artist": "Azymuth",
+      "type": "music",
+      "duration": 205.272,
+      "audioFileName": "LeonidaJazz - Azymuth - Aguia Nao Come Mosca.mp3"
+    },
+    {
+      "id": "leonidaJazz-0004",
+      "title": "Aguia Nao Come Mosca",
+      "artist": "Azymuth",
+      "type": "dj",
+      "duration": 2.808,
+      "audioFileName": "LeonidaJazz - DJ outro - Aguia Nao Come Mosca (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0005",
+      "title": "Aguia Nao Come Mosca",
+      "artist": "Azymuth",
+      "type": "dj",
+      "duration": 4.872,
+      "audioFileName": "LeonidaJazz - DJ outro - Aguia Nao Come Mosca (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0006",
+      "title": "Aguia Nao Come Mosca",
+      "artist": "Azymuth",
+      "type": "dj",
+      "duration": 6.312,
+      "audioFileName": "LeonidaJazz - DJ outro - Aguia Nao Come Mosca (4).mp3"
+    },
+    {
+      "id": "leonidaJazz-0007",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.936,
+      "audioFileName": "LeonidaJazz - Jingle 1.mp3"
+    },
+    {
+      "id": "leonidaJazz-0009",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 4.872,
+      "audioFileName": "LeonidaJazz - DJ - over to the adverts 1.mp3"
+    },
+    {
+      "id": "leonidaJazz-0008",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 56.832,
+      "audioFileName": "LeonidaJazz - Advert 007.mp3"
+    },
+    {
+      "id": "leonidaJazz-0021",
+      "title": "Crosswind",
+      "artist": "Billycobham",
+      "type": "dj",
+      "duration": 5.208,
+      "audioFileName": "LeonidaJazz - DJ intro - Crosswind (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0022-intro-variant-2",
+      "title": "Crosswind",
+      "artist": "Billycobham",
+      "type": "music",
+      "duration": 219.744,
+      "audioFileName": "LeonidaJazz - Billycobham - Crosswind.mp3"
+    },
+    {
+      "id": "leonidaJazz-0013",
+      "title": "Blowin Smoke",
+      "artist": "Badbadnotgood, Randybrecker",
+      "type": "music",
+      "duration": 235.2,
+      "audioFileName": "LeonidaJazz - Badbadnotgood, Randybrecker - Blowin Smoke.mp3"
+    },
+    {
+      "id": "leonidaJazz-0014",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.208,
+      "audioFileName": "LeonidaJazz - Jingle 2.mp3"
+    },
+    {
+      "id": "leonidaJazz-0015",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 41.664,
+      "audioFileName": "LeonidaJazz - Advert 018.mp3"
+    },
+    {
+      "id": "leonidaJazz-0019",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 7.848,
+      "audioFileName": "LeonidaJazz - DJ intro 1.mp3"
+    },
+    {
+      "id": "leonidaJazz-0020",
+      "title": "Crosswind",
+      "artist": "Billycobham",
+      "type": "dj",
+      "duration": 4.632,
+      "audioFileName": "LeonidaJazz - DJ intro - Crosswind (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0022",
+      "title": "Crosswind",
+      "artist": "Billycobham",
+      "type": "music",
+      "duration": 219.744,
+      "audioFileName": "LeonidaJazz - Billycobham - Crosswind.mp3"
+    },
+    {
+      "id": "leonidaJazz-0023",
+      "title": "Crosswind",
+      "artist": "Billycobham",
+      "type": "dj",
+      "duration": 5.016,
+      "audioFileName": "LeonidaJazz - DJ outro - Crosswind (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0024",
+      "title": "Crosswind",
+      "artist": "Billycobham",
+      "type": "dj",
+      "duration": 7.416,
+      "audioFileName": "LeonidaJazz - DJ outro - Crosswind (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0025",
+      "title": "Crosswind",
+      "artist": "Billycobham",
+      "type": "dj",
+      "duration": 2.208,
+      "audioFileName": "LeonidaJazz - DJ outro - Crosswind (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0026",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 3.984,
+      "audioFileName": "LeonidaJazz - DJ intro 2 (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0027",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 5.736,
+      "audioFileName": "LeonidaJazz - DJ intro 3 (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0028",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 11.928,
+      "audioFileName": "LeonidaJazz - DJ intro 3.mp3"
+    },
+    {
+      "id": "leonidaJazz-0029",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 11.76,
+      "audioFileName": "LeonidaJazz - DJ intro 4.mp3"
+    },
+    {
+      "id": "leonidaJazz-0030",
+      "title": "Nightcrawler",
+      "artist": "Bobjames",
+      "type": "dj",
+      "duration": 3.336,
+      "audioFileName": "LeonidaJazz - DJ intro - Nightcrawler (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0032",
+      "title": "Nightcrawler",
+      "artist": "Bobjames",
+      "type": "music",
+      "duration": 340.488,
+      "audioFileName": "LeonidaJazz - Bobjames - Nightcrawler.mp3"
+    },
+    {
+      "id": "leonidaJazz-0033",
+      "title": "Nightcrawler",
+      "artist": "Bobjames",
+      "type": "dj",
+      "duration": 5.664,
+      "audioFileName": "LeonidaJazz - DJ outro - Nightcrawler (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0034",
+      "title": "Nightcrawler",
+      "artist": "Bobjames",
+      "type": "dj",
+      "duration": 2.64,
+      "audioFileName": "LeonidaJazz - DJ outro - Nightcrawler (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0035",
+      "title": "Nightcrawler",
+      "artist": "Bobjames",
+      "type": "dj",
+      "duration": 2.832,
+      "audioFileName": "LeonidaJazz - DJ outro - Nightcrawler (4).mp3"
+    },
+    {
+      "id": "leonidaJazz-0036",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.48,
+      "audioFileName": "LeonidaJazz - Jingle 3.mp3"
+    },
+    {
+      "id": "leonidaJazz-0037",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 41.232,
+      "audioFileName": "LeonidaJazz - Advert 028.mp3"
+    },
+    {
+      "id": "leonidaJazz-0002",
+      "title": "Aguia Nao Come Mosca",
+      "artist": "Azymuth",
+      "type": "dj",
+      "duration": 6.192,
+      "audioFileName": "LeonidaJazz - DJ intro - Aguia Nao Come Mosca (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0003-intro-variant-2",
+      "title": "Aguia Nao Come Mosca",
+      "artist": "Azymuth",
+      "type": "music",
+      "duration": 205.272,
+      "audioFileName": "LeonidaJazz - Azymuth - Aguia Nao Come Mosca.mp3"
+    },
+    {
+      "id": "leonidaJazz-0038",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 6.48,
+      "audioFileName": "LeonidaJazz - DJ intro 5 (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0039",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 10.752,
+      "audioFileName": "LeonidaJazz - DJ intro 7.mp3"
+    },
+    {
+      "id": "leonidaJazz-0040",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 3.504,
+      "audioFileName": "LeonidaJazz - DJ intro 8 (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0041",
+      "title": "Maputo",
+      "artist": "Bobjames, Davidsanborn",
+      "type": "dj",
+      "duration": 10.608,
+      "audioFileName": "LeonidaJazz - DJ intro - Maputo (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0044",
+      "title": "Maputo",
+      "artist": "Bobjames, Davidsanborn",
+      "type": "music",
+      "duration": 357.888,
+      "audioFileName": "LeonidaJazz - Bobjames, Davidsanborn - Maputo.mp3"
+    },
+    {
+      "id": "leonidaJazz-0045",
+      "title": "Maputo",
+      "artist": "Bobjames, Davidsanborn",
+      "type": "dj",
+      "duration": 6.048,
+      "audioFileName": "LeonidaJazz - DJ outro - Maputo (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0046",
+      "title": "Maputo",
+      "artist": "Bobjames, Davidsanborn",
+      "type": "dj",
+      "duration": 21.672,
+      "audioFileName": "LeonidaJazz - DJ outro - Maputo (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0047",
+      "title": "Maputo",
+      "artist": "Bobjames, Davidsanborn",
+      "type": "dj",
+      "duration": 3.216,
+      "audioFileName": "LeonidaJazz - DJ outro - Maputo (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0048",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 12.36,
+      "audioFileName": "LeonidaJazz - DJ intro 8.mp3"
+    },
+    {
+      "id": "leonidaJazz-0049",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 4.848,
+      "audioFileName": "LeonidaJazz - DJ intro 9 (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0050",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 11.592,
+      "audioFileName": "LeonidaJazz - DJ intro 9.mp3"
+    },
+    {
+      "id": "leonidaJazz-0051",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "LeonidaJazz - DJ intro 10 (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0052",
+      "title": "Time Limit",
+      "artist": "Casiopea",
+      "type": "dj",
+      "duration": 7.8,
+      "audioFileName": "LeonidaJazz - DJ intro - Time Limit (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0055",
+      "title": "Time Limit",
+      "artist": "Casiopea",
+      "type": "music",
+      "duration": 185.88,
+      "audioFileName": "LeonidaJazz - Casiopea - Time Limit.mp3"
+    },
+    {
+      "id": "leonidaJazz-0056",
+      "title": "Time Limit",
+      "artist": "Casiopea",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "LeonidaJazz - DJ outro - Time Limit (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0057",
+      "title": "Time Limit",
+      "artist": "Casiopea",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "LeonidaJazz - DJ outro - Time Limit (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0058",
+      "title": "Time Limit",
+      "artist": "Casiopea",
+      "type": "dj",
+      "duration": 3.816,
+      "audioFileName": "LeonidaJazz - DJ outro - Time Limit (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0059",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.592,
+      "audioFileName": "LeonidaJazz - Jingle 4.mp3"
+    },
+    {
+      "id": "leonidaJazz-0060",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 54.912,
+      "audioFileName": "LeonidaJazz - Advert 031.mp3"
+    },
+    {
+      "id": "leonidaJazz-0031",
+      "title": "Nightcrawler",
+      "artist": "Bobjames",
+      "type": "dj",
+      "duration": 5.208,
+      "audioFileName": "LeonidaJazz - DJ intro - Nightcrawler (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0032-intro-variant-2",
+      "title": "Nightcrawler",
+      "artist": "Bobjames",
+      "type": "music",
+      "duration": 340.488,
+      "audioFileName": "LeonidaJazz - Bobjames - Nightcrawler.mp3"
+    },
+    {
+      "id": "leonidaJazz-0061",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 8.184,
+      "audioFileName": "LeonidaJazz - DJ intro 10.mp3"
+    },
+    {
+      "id": "leonidaJazz-0062",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 10.968,
+      "audioFileName": "LeonidaJazz - DJ intro 11.mp3"
+    },
+    {
+      "id": "leonidaJazz-0063",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 12.84,
+      "audioFileName": "LeonidaJazz - DJ intro 12.mp3"
+    },
+    {
+      "id": "leonidaJazz-0064",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 14.88,
+      "audioFileName": "LeonidaJazz - DJ intro 13.mp3"
+    },
+    {
+      "id": "leonidaJazz-0065",
+      "title": "Friends And Strangers",
+      "artist": "Davegrusin",
+      "type": "dj",
+      "duration": 4.632,
+      "audioFileName": "LeonidaJazz - DJ intro - Friends And Strangers (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0067",
+      "title": "Friends And Strangers",
+      "artist": "Davegrusin",
+      "type": "music",
+      "duration": 308.904,
+      "audioFileName": "LeonidaJazz - Davegrusin - Friends And Strangers.mp3"
+    },
+    {
+      "id": "leonidaJazz-0068",
+      "title": "Friends And Strangers",
+      "artist": "Davegrusin",
+      "type": "dj",
+      "duration": 4.584,
+      "audioFileName": "LeonidaJazz - DJ outro - Friends And Strangers (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0069",
+      "title": "Friends And Strangers",
+      "artist": "Davegrusin",
+      "type": "dj",
+      "duration": 3.696,
+      "audioFileName": "LeonidaJazz - DJ outro - Friends And Strangers (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0070",
+      "title": "Friends And Strangers",
+      "artist": "Davegrusin",
+      "type": "dj",
+      "duration": 2.616,
+      "audioFileName": "LeonidaJazz - DJ outro - Friends And Strangers (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0071",
+      "title": "Friends And Strangers",
+      "artist": "Davegrusin",
+      "type": "dj",
+      "duration": 3.048,
+      "audioFileName": "LeonidaJazz - DJ outro - Friends And Strangers (4).mp3"
+    },
+    {
+      "id": "leonidaJazz-0072",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 33.456,
+      "audioFileName": "LeonidaJazz - Advert 042.mp3"
+    },
+    {
+      "id": "leonidaJazz-0042",
+      "title": "Maputo",
+      "artist": "Bobjames, Davidsanborn",
+      "type": "dj",
+      "duration": 6.816,
+      "audioFileName": "LeonidaJazz - DJ intro - Maputo (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0044-intro-variant-2",
+      "title": "Maputo",
+      "artist": "Bobjames, Davidsanborn",
+      "type": "music",
+      "duration": 357.888,
+      "audioFileName": "LeonidaJazz - Bobjames, Davidsanborn - Maputo.mp3"
+    },
+    {
+      "id": "leonidaJazz-0073",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 15.72,
+      "audioFileName": "LeonidaJazz - DJ intro 15.mp3"
+    },
+    {
+      "id": "leonidaJazz-0074",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 17.28,
+      "audioFileName": "LeonidaJazz - DJ intro 16.mp3"
+    },
+    {
+      "id": "leonidaJazz-0075",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 10.176,
+      "audioFileName": "LeonidaJazz - DJ intro 17.mp3"
+    },
+    {
+      "id": "leonidaJazz-0076",
+      "title": "Modaji",
+      "artist": "Davegrusin",
+      "type": "dj",
+      "duration": 7.872,
+      "audioFileName": "LeonidaJazz - DJ intro - Modaji (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0078",
+      "title": "Modaji",
+      "artist": "Davegrusin",
+      "type": "music",
+      "duration": 365.52,
+      "audioFileName": "LeonidaJazz - Davegrusin - Modaji.mp3"
+    },
+    {
+      "id": "leonidaJazz-0079",
+      "title": "Modaji",
+      "artist": "Davegrusin",
+      "type": "dj",
+      "duration": 3.744,
+      "audioFileName": "LeonidaJazz - DJ outro - Modaji (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0080",
+      "title": "Modaji",
+      "artist": "Davegrusin",
+      "type": "dj",
+      "duration": 3.72,
+      "audioFileName": "LeonidaJazz - DJ outro - Modaji (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0081",
+      "title": "Modaji",
+      "artist": "Davegrusin",
+      "type": "dj",
+      "duration": 2.64,
+      "audioFileName": "LeonidaJazz - DJ outro - Modaji (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0082",
+      "title": "Modaji",
+      "artist": "Davegrusin",
+      "type": "dj",
+      "duration": 4.296,
+      "audioFileName": "LeonidaJazz - DJ outro - Modaji (4).mp3"
+    },
+    {
+      "id": "leonidaJazz-0083",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.248,
+      "audioFileName": "LeonidaJazz - Jingle 5.mp3"
+    },
+    {
+      "id": "leonidaJazz-0053",
+      "title": "Time Limit",
+      "artist": "Casiopea",
+      "type": "dj",
+      "duration": 3.576,
+      "audioFileName": "LeonidaJazz - DJ intro - Time Limit (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0055-intro-variant-2",
+      "title": "Time Limit",
+      "artist": "Casiopea",
+      "type": "music",
+      "duration": 185.88,
+      "audioFileName": "LeonidaJazz - Casiopea - Time Limit.mp3"
+    },
+    {
+      "id": "leonidaJazz-0084",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 13.824,
+      "audioFileName": "LeonidaJazz - DJ intro 18.mp3"
+    },
+    {
+      "id": "leonidaJazz-0085",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 12.552,
+      "audioFileName": "LeonidaJazz - DJ intro 19.mp3"
+    },
+    {
+      "id": "leonidaJazz-0086",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 4.704,
+      "audioFileName": "LeonidaJazz - DJ intro 21.mp3"
+    },
+    {
+      "id": "leonidaJazz-0087",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 9.552,
+      "audioFileName": "LeonidaJazz - DJ intro 22.mp3"
+    },
+    {
+      "id": "leonidaJazz-0088",
+      "title": "Breaking Point",
+      "artist": "Davidsanborn",
+      "type": "dj",
+      "duration": 32.232,
+      "audioFileName": "LeonidaJazz - DJ intro - Breaking Point (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0092",
+      "title": "Breaking Point",
+      "artist": "Davidsanborn",
+      "type": "music",
+      "duration": 250.56,
+      "audioFileName": "LeonidaJazz - Davidsanborn - Breaking Point.mp3"
+    },
+    {
+      "id": "leonidaJazz-0093",
+      "title": "Breaking Point",
+      "artist": "Davidsanborn",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "LeonidaJazz - DJ outro - Breaking Point (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0094",
+      "title": "Breaking Point",
+      "artist": "Davidsanborn",
+      "type": "dj",
+      "duration": 9.168,
+      "audioFileName": "LeonidaJazz - DJ outro - Breaking Point (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0095",
+      "title": "Breaking Point",
+      "artist": "Davidsanborn",
+      "type": "dj",
+      "duration": 2.616,
+      "audioFileName": "LeonidaJazz - DJ outro - Breaking Point (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0096",
+      "title": "Breaking Point",
+      "artist": "Davidsanborn",
+      "type": "dj",
+      "duration": 4.104,
+      "audioFileName": "LeonidaJazz - DJ outro - Breaking Point (4).mp3"
+    },
+    {
+      "id": "leonidaJazz-0097",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.984,
+      "audioFileName": "LeonidaJazz - Jingle 6.mp3"
+    },
+    {
+      "id": "leonidaJazz-0010",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 3.624,
+      "audioFileName": "LeonidaJazz - DJ - over to the adverts 4.mp3"
+    },
+    {
+      "id": "leonidaJazz-0098",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 27.864,
+      "audioFileName": "LeonidaJazz - Advert 050.mp3"
+    },
+    {
+      "id": "leonidaJazz-0066",
+      "title": "Friends And Strangers",
+      "artist": "Davegrusin",
+      "type": "dj",
+      "duration": 6.528,
+      "audioFileName": "LeonidaJazz - DJ intro - Friends And Strangers (4).mp3"
+    },
+    {
+      "id": "leonidaJazz-0067-intro-variant-2",
+      "title": "Friends And Strangers",
+      "artist": "Davegrusin",
+      "type": "music",
+      "duration": 308.904,
+      "audioFileName": "LeonidaJazz - Davegrusin - Friends And Strangers.mp3"
+    },
+    {
+      "id": "leonidaJazz-0099",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 21.912,
+      "audioFileName": "LeonidaJazz - DJ intro 23.mp3"
+    },
+    {
+      "id": "leonidaJazz-0100",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 10.104,
+      "audioFileName": "LeonidaJazz - DJ intro 25.mp3"
+    },
+    {
+      "id": "leonidaJazz-0101",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 13.632,
+      "audioFileName": "LeonidaJazz - DJ intro 26.mp3"
+    },
+    {
+      "id": "leonidaJazz-0102",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 11.28,
+      "audioFileName": "LeonidaJazz - DJ intro 28.mp3"
+    },
+    {
+      "id": "leonidaJazz-0103",
+      "title": "Whatup",
+      "artist": "Domi, Jdbeck",
+      "type": "dj",
+      "duration": 4.848,
+      "audioFileName": "LeonidaJazz - DJ intro - Whatup (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0104",
+      "title": "Whatup",
+      "artist": "Domi, Jdbeck",
+      "type": "music",
+      "duration": 132.48,
+      "audioFileName": "LeonidaJazz - Domi, Jdbeck - Whatup.mp3"
+    },
+    {
+      "id": "leonidaJazz-0105",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 10.176,
+      "audioFileName": "LeonidaJazz - DJ intro 29.mp3"
+    },
+    {
+      "id": "leonidaJazz-0106",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 2.952,
+      "audioFileName": "LeonidaJazz - DJ intro 30.mp3"
+    },
+    {
+      "id": "leonidaJazz-0107",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 1.224,
+      "audioFileName": "LeonidaJazz - DJ intro 35.mp3"
+    },
+    {
+      "id": "leonidaJazz-0108",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 1.416,
+      "audioFileName": "LeonidaJazz - DJ intro 36.mp3"
+    },
+    {
+      "id": "leonidaJazz-0109",
+      "title": "Valdez In The Country",
+      "artist": "Donnyhathaway",
+      "type": "dj",
+      "duration": 14.664,
+      "audioFileName": "LeonidaJazz - DJ intro - Valdez In The Country (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0112",
+      "title": "Valdez In The Country",
+      "artist": "Donnyhathaway",
+      "type": "music",
+      "duration": 192.6,
+      "audioFileName": "LeonidaJazz - Donnyhathaway - Valdez In The Country.mp3"
+    },
+    {
+      "id": "leonidaJazz-0113",
+      "title": "Valdez In The Country",
+      "artist": "Donnyhathaway",
+      "type": "dj",
+      "duration": 5.52,
+      "audioFileName": "LeonidaJazz - DJ outro - Valdez In The Country (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0114",
+      "title": "Valdez In The Country",
+      "artist": "Donnyhathaway",
+      "type": "dj",
+      "duration": 3.048,
+      "audioFileName": "LeonidaJazz - DJ outro - Valdez In The Country (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0115",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.44,
+      "audioFileName": "LeonidaJazz - Jingle 7.mp3"
+    },
+    {
+      "id": "leonidaJazz-0116",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 42.792,
+      "audioFileName": "LeonidaJazz - Advert 065.mp3"
+    },
+    {
+      "id": "leonidaJazz-0077",
+      "title": "Modaji",
+      "artist": "Davegrusin",
+      "type": "dj",
+      "duration": 3.6,
+      "audioFileName": "LeonidaJazz - DJ intro - Modaji (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0078-intro-variant-2",
+      "title": "Modaji",
+      "artist": "Davegrusin",
+      "type": "music",
+      "duration": 365.52,
+      "audioFileName": "LeonidaJazz - Davegrusin - Modaji.mp3"
+    },
+    {
+      "id": "leonidaJazz-0117",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 2.808,
+      "audioFileName": "LeonidaJazz - DJ intro 37.mp3"
+    },
+    {
+      "id": "leonidaJazz-0118",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 1.992,
+      "audioFileName": "LeonidaJazz - DJ intro 38.mp3"
+    },
+    {
+      "id": "leonidaJazz-0119",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 2.04,
+      "audioFileName": "LeonidaJazz - DJ intro 39.mp3"
+    },
+    {
+      "id": "leonidaJazz-0120",
+      "title": "Mr Groove",
+      "artist": "Eugegroove",
+      "type": "music",
+      "duration": 292.776,
+      "audioFileName": "LeonidaJazz - Eugegroove - Mr Groove.mp3"
+    },
+    {
+      "id": "leonidaJazz-0121",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 54.504,
+      "audioFileName": "LeonidaJazz - Advert 082.mp3"
+    },
+    {
+      "id": "leonidaJazz-0089",
+      "title": "Breaking Point",
+      "artist": "Davidsanborn",
+      "type": "dj",
+      "duration": 15.552,
+      "audioFileName": "LeonidaJazz - DJ intro - Breaking Point (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0092-intro-variant-2",
+      "title": "Breaking Point",
+      "artist": "Davidsanborn",
+      "type": "music",
+      "duration": 250.56,
+      "audioFileName": "LeonidaJazz - Davidsanborn - Breaking Point.mp3"
+    },
+    {
+      "id": "leonidaJazz-0122",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 1.728,
+      "audioFileName": "LeonidaJazz - DJ intro 40.mp3"
+    },
+    {
+      "id": "leonidaJazz-0125",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 7.128,
+      "audioFileName": "LeonidaJazz - DJ line 258.mp3"
+    },
+    {
+      "id": "leonidaJazz-0126",
+      "title": "Fuse One Silk",
+      "artist": "Fuseone",
+      "type": "dj",
+      "duration": 10.488,
+      "audioFileName": "LeonidaJazz - DJ intro - Fuse One Silk (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0127",
+      "title": "Fuse One Silk",
+      "artist": "Fuseone",
+      "type": "music",
+      "duration": 402.36,
+      "audioFileName": "LeonidaJazz - Fuseone - Fuse One Silk.mp3"
+    },
+    {
+      "id": "leonidaJazz-0128",
+      "title": "Fuse One Silk",
+      "artist": "Fuseone",
+      "type": "dj",
+      "duration": 3.384,
+      "audioFileName": "LeonidaJazz - DJ outro - Fuse One Silk (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0129",
+      "title": "Fuse One Silk",
+      "artist": "Fuseone",
+      "type": "dj",
+      "duration": 3.552,
+      "audioFileName": "LeonidaJazz - DJ outro - Fuse One Silk (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0130",
+      "title": "Fuse One Silk",
+      "artist": "Fuseone",
+      "type": "dj",
+      "duration": 3.48,
+      "audioFileName": "LeonidaJazz - DJ outro - Fuse One Silk (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0131",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.536,
+      "audioFileName": "LeonidaJazz - Jingle 8.mp3"
+    },
+    {
+      "id": "leonidaJazz-0110",
+      "title": "Valdez In The Country",
+      "artist": "Donnyhathaway",
+      "type": "dj",
+      "duration": 6.744,
+      "audioFileName": "LeonidaJazz - DJ intro - Valdez In The Country (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0112-intro-variant-2",
+      "title": "Valdez In The Country",
+      "artist": "Donnyhathaway",
+      "type": "music",
+      "duration": 192.6,
+      "audioFileName": "LeonidaJazz - Donnyhathaway - Valdez In The Country.mp3"
+    },
+    {
+      "id": "leonidaJazz-0132",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 3.48,
+      "audioFileName": "LeonidaJazz - DJ line 260.mp3"
+    },
+    {
+      "id": "leonidaJazz-0133",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 3.408,
+      "audioFileName": "LeonidaJazz - DJ line 261.mp3"
+    },
+    {
+      "id": "leonidaJazz-0134",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 7.8,
+      "audioFileName": "LeonidaJazz - DJ line 262.mp3"
+    },
+    {
+      "id": "leonidaJazz-0135",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 2.4,
+      "audioFileName": "LeonidaJazz - DJ line 263.mp3"
+    },
+    {
+      "id": "leonidaJazz-0136",
+      "title": "Mister Magic",
+      "artist": "Groverwashingtonjr",
+      "type": "dj",
+      "duration": 62.376,
+      "audioFileName": "LeonidaJazz - DJ intro - Mister Magic (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0140",
+      "title": "Mister Magic",
+      "artist": "Groverwashingtonjr",
+      "type": "music",
+      "duration": 411.864,
+      "audioFileName": "LeonidaJazz - Groverwashingtonjr - Mister Magic.mp3"
+    },
+    {
+      "id": "leonidaJazz-0141",
+      "title": "Mister Magic",
+      "artist": "Groverwashingtonjr",
+      "type": "dj",
+      "duration": 6.192,
+      "audioFileName": "LeonidaJazz - DJ outro - Mister Magic (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0142",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 52.392,
+      "audioFileName": "LeonidaJazz - Advert 083.mp3"
+    },
+    {
+      "id": "leonidaJazz-0185",
+      "title": "Mysery",
+      "artist": "Milesdavis",
+      "type": "dj",
+      "duration": 14.712,
+      "audioFileName": "LeonidaJazz - DJ intro - Mysery (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0186-intro-variant-2",
+      "title": "Mysery",
+      "artist": "Milesdavis",
+      "type": "music",
+      "duration": 232.56,
+      "audioFileName": "LeonidaJazz - Milesdavis - Mysery.mp3"
+    },
+    {
+      "id": "leonidaJazz-0143",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 5.136,
+      "audioFileName": "LeonidaJazz - DJ line 264.mp3"
+    },
+    {
+      "id": "leonidaJazz-0144",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "LeonidaJazz - DJ line 265.mp3"
+    },
+    {
+      "id": "leonidaJazz-0145",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 9.888,
+      "audioFileName": "LeonidaJazz - DJ line 266.mp3"
+    },
+    {
+      "id": "leonidaJazz-0146",
+      "title": "Rotation",
+      "artist": "Herbalpert",
+      "type": "dj",
+      "duration": 38.88,
+      "audioFileName": "LeonidaJazz - DJ intro - Rotation (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0148",
+      "title": "Rotation",
+      "artist": "Herbalpert",
+      "type": "music",
+      "duration": 276.12,
+      "audioFileName": "LeonidaJazz - Herbalpert - Rotation.mp3"
+    },
+    {
+      "id": "leonidaJazz-0149",
+      "title": "Rotation",
+      "artist": "Herbalpert",
+      "type": "dj",
+      "duration": 3.36,
+      "audioFileName": "LeonidaJazz - DJ outro - Rotation (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0150",
+      "title": "Rotation",
+      "artist": "Herbalpert",
+      "type": "dj",
+      "duration": 11.16,
+      "audioFileName": "LeonidaJazz - DJ outro - Rotation (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0151",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 21.168,
+      "audioFileName": "LeonidaJazz - Jingle 9.mp3"
+    },
+    {
+      "id": "leonidaJazz-0137",
+      "title": "Mister Magic",
+      "artist": "Groverwashingtonjr",
+      "type": "dj",
+      "duration": 5.304,
+      "audioFileName": "LeonidaJazz - DJ intro - Mister Magic (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0140-intro-variant-2",
+      "title": "Mister Magic",
+      "artist": "Groverwashingtonjr",
+      "type": "music",
+      "duration": 411.864,
+      "audioFileName": "LeonidaJazz - Groverwashingtonjr - Mister Magic.mp3"
+    },
+    {
+      "id": "leonidaJazz-0152",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 11.064,
+      "audioFileName": "LeonidaJazz - DJ line 267.mp3"
+    },
+    {
+      "id": "leonidaJazz-0153",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 4.968,
+      "audioFileName": "LeonidaJazz - DJ line 268.mp3"
+    },
+    {
+      "id": "leonidaJazz-0154",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 6.504,
+      "audioFileName": "LeonidaJazz - DJ line 269.mp3"
+    },
+    {
+      "id": "leonidaJazz-0155",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 7.68,
+      "audioFileName": "LeonidaJazz - DJ line 270.mp3"
+    },
+    {
+      "id": "leonidaJazz-0156",
+      "title": "Hotel Alphonso",
+      "artist": "Joearmonjones",
+      "type": "dj",
+      "duration": 3.6,
+      "audioFileName": "LeonidaJazz - DJ intro - Hotel Alphonso (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0157",
+      "title": "Hotel Alphonso",
+      "artist": "Joearmonjones",
+      "type": "music",
+      "duration": 296.28,
+      "audioFileName": "LeonidaJazz - Joearmonjones - Hotel Alphonso.mp3"
+    },
+    {
+      "id": "leonidaJazz-0158",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.048,
+      "audioFileName": "LeonidaJazz - Jingle 10.mp3"
+    },
+    {
+      "id": "leonidaJazz-0159",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 33.96,
+      "audioFileName": "LeonidaJazz - Advert 088.mp3"
+    },
+    {
+      "id": "leonidaJazz-0147",
+      "title": "Rotation",
+      "artist": "Herbalpert",
+      "type": "dj",
+      "duration": 4.032,
+      "audioFileName": "LeonidaJazz - DJ intro - Rotation (4).mp3"
+    },
+    {
+      "id": "leonidaJazz-0148-intro-variant-2",
+      "title": "Rotation",
+      "artist": "Herbalpert",
+      "type": "music",
+      "duration": 276.12,
+      "audioFileName": "LeonidaJazz - Herbalpert - Rotation.mp3"
+    },
+    {
+      "id": "leonidaJazz-0160",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 7.056,
+      "audioFileName": "LeonidaJazz - DJ line 271.mp3"
+    },
+    {
+      "id": "leonidaJazz-0161",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 8.184,
+      "audioFileName": "LeonidaJazz - DJ line 272.mp3"
+    },
+    {
+      "id": "leonidaJazz-0162",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 3.312,
+      "audioFileName": "LeonidaJazz - DJ line 274.mp3"
+    },
+    {
+      "id": "leonidaJazz-0163",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 8.448,
+      "audioFileName": "LeonidaJazz - DJ line 276.mp3"
+    },
+    {
+      "id": "leonidaJazz-0164",
+      "title": "Stro Kyat",
+      "artist": "Kaiditatham, Stroelliot",
+      "type": "dj",
+      "duration": 5.928,
+      "audioFileName": "LeonidaJazz - DJ intro - Stro Kyat (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0165",
+      "title": "Stro Kyat",
+      "artist": "Kaiditatham, Stroelliot",
+      "type": "music",
+      "duration": 301.488,
+      "audioFileName": "LeonidaJazz - Kaiditatham, Stroelliot - Stro Kyat.mp3"
+    },
+    {
+      "id": "leonidaJazz-0166",
+      "title": "Stro Kyat",
+      "artist": "Kaiditatham, Stroelliot",
+      "type": "dj",
+      "duration": 5.376,
+      "audioFileName": "LeonidaJazz - DJ outro - Stro Kyat (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0011",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 4.704,
+      "audioFileName": "LeonidaJazz - DJ - over to the adverts 5.mp3"
+    },
+    {
+      "id": "leonidaJazz-0167",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 33.888,
+      "audioFileName": "LeonidaJazz - Advert 098.mp3"
+    },
+    {
+      "id": "leonidaJazz-0202",
+      "title": "Whip",
+      "artist": "Mosesyoofeetrio",
+      "type": "dj",
+      "duration": 6.648,
+      "audioFileName": "LeonidaJazz - DJ intro - Whip (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0203-intro-variant-2",
+      "title": "Whip",
+      "artist": "Mosesyoofeetrio",
+      "type": "music",
+      "duration": 92.184,
+      "audioFileName": "LeonidaJazz - Mosesyoofeetrio - Whip.mp3"
+    },
+    {
+      "id": "leonidaJazz-0168",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 4.968,
+      "audioFileName": "LeonidaJazz - DJ line 277.mp3"
+    },
+    {
+      "id": "leonidaJazz-0169",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 7.008,
+      "audioFileName": "LeonidaJazz - DJ line 278.mp3"
+    },
+    {
+      "id": "leonidaJazz-0170",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 6.528,
+      "audioFileName": "LeonidaJazz - DJ line 279.mp3"
+    },
+    {
+      "id": "leonidaJazz-0171",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 8.856,
+      "audioFileName": "LeonidaJazz - DJ line 280.mp3"
+    },
+    {
+      "id": "leonidaJazz-0172",
+      "title": "Tojono",
+      "artist": "Kokoroko",
+      "type": "dj",
+      "duration": 7.128,
+      "audioFileName": "LeonidaJazz - DJ intro - Tojono (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0173",
+      "title": "Tojono",
+      "artist": "Kokoroko",
+      "type": "music",
+      "duration": 231.888,
+      "audioFileName": "LeonidaJazz - Kokoroko - Tojono.mp3"
+    },
+    {
+      "id": "leonidaJazz-0174",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.648,
+      "audioFileName": "LeonidaJazz - Jingle 11.mp3"
+    },
+    {
+      "id": "leonidaJazz-0212",
+      "title": "Betcha Dont Know",
+      "artist": "Najee",
+      "type": "dj",
+      "duration": 6.24,
+      "audioFileName": "LeonidaJazz - DJ intro - Betcha Dont Know (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0213-intro-variant-2",
+      "title": "Betcha Dont Know",
+      "artist": "Najee",
+      "type": "music",
+      "duration": 298.152,
+      "audioFileName": "LeonidaJazz - Najee - Betcha Dont Know.mp3"
+    },
+    {
+      "id": "leonidaJazz-0175",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 4.944,
+      "audioFileName": "LeonidaJazz - DJ line 285.mp3"
+    },
+    {
+      "id": "leonidaJazz-0176",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 3.624,
+      "audioFileName": "LeonidaJazz - DJ line 286.mp3"
+    },
+    {
+      "id": "leonidaJazz-0177",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 5.376,
+      "audioFileName": "LeonidaJazz - DJ line 288.mp3"
+    },
+    {
+      "id": "leonidaJazz-0178",
+      "title": "Power",
+      "artist": "Marcusmiller",
+      "type": "music",
+      "duration": 268.104,
+      "audioFileName": "LeonidaJazz - Marcusmiller - Power.mp3"
+    },
+    {
+      "id": "leonidaJazz-0179",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 37.872,
+      "audioFileName": "LeonidaJazz - Advert 104.mp3"
+    },
+    {
+      "id": "leonidaJazz-0221",
+      "title": "Humpty Dumpty",
+      "artist": "Placebo",
+      "type": "dj",
+      "duration": 10.2,
+      "audioFileName": "LeonidaJazz - DJ intro - Humpty Dumpty (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0222-intro-variant-2",
+      "title": "Humpty Dumpty",
+      "artist": "Placebo",
+      "type": "music",
+      "duration": 147.12,
+      "audioFileName": "LeonidaJazz - Placebo - Humpty Dumpty.mp3"
+    },
+    {
+      "id": "leonidaJazz-0180",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 6.0,
+      "audioFileName": "LeonidaJazz - DJ line 290.mp3"
+    },
+    {
+      "id": "leonidaJazz-0181",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 3.624,
+      "audioFileName": "LeonidaJazz - DJ line 291.mp3"
+    },
+    {
+      "id": "leonidaJazz-0182",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 8.04,
+      "audioFileName": "LeonidaJazz - DJ line 293.mp3"
+    },
+    {
+      "id": "leonidaJazz-0183",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 7.632,
+      "audioFileName": "LeonidaJazz - DJ line 294.mp3"
+    },
+    {
+      "id": "leonidaJazz-0184",
+      "title": "Mysery",
+      "artist": "Milesdavis",
+      "type": "dj",
+      "duration": 21.024,
+      "audioFileName": "LeonidaJazz - DJ intro - Mysery (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0186",
+      "title": "Mysery",
+      "artist": "Milesdavis",
+      "type": "music",
+      "duration": 232.56,
+      "audioFileName": "LeonidaJazz - Milesdavis - Mysery.mp3"
+    },
+    {
+      "id": "leonidaJazz-0187",
+      "title": "Mysery",
+      "artist": "Milesdavis",
+      "type": "dj",
+      "duration": 5.232,
+      "audioFileName": "LeonidaJazz - DJ outro - Mysery (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0188",
+      "title": "Mysery",
+      "artist": "Milesdavis",
+      "type": "dj",
+      "duration": 3.072,
+      "audioFileName": "LeonidaJazz - DJ outro - Mysery (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0189",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.64,
+      "audioFileName": "LeonidaJazz - Jingle 12.mp3"
+    },
+    {
+      "id": "leonidaJazz-0231",
+      "title": "Sorceress",
+      "artist": "Returntoforever",
+      "type": "dj",
+      "duration": 7.392,
+      "audioFileName": "LeonidaJazz - DJ intro - Sorceress (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0232-intro-variant-2",
+      "title": "Sorceress",
+      "artist": "Returntoforever",
+      "type": "music",
+      "duration": 366.648,
+      "audioFileName": "LeonidaJazz - Returntoforever - Sorceress.mp3"
+    },
+    {
+      "id": "leonidaJazz-0139",
+      "title": "Mister Magic",
+      "artist": "Groverwashingtonjr",
+      "type": "dj",
+      "duration": 8.664,
+      "audioFileName": "LeonidaJazz - DJ intro - Mister Magic (5).mp3"
+    },
+    {
+      "id": "leonidaJazz-0140-intro-variant-4",
+      "title": "Mister Magic",
+      "artist": "Groverwashingtonjr",
+      "type": "music",
+      "duration": 411.864,
+      "audioFileName": "LeonidaJazz - Groverwashingtonjr - Mister Magic.mp3"
+    },
+    {
+      "id": "leonidaJazz-0190",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 6.768,
+      "audioFileName": "LeonidaJazz - DJ line 295.mp3"
+    },
+    {
+      "id": "leonidaJazz-0191",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "LeonidaJazz - DJ line 296.mp3"
+    },
+    {
+      "id": "leonidaJazz-0192",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 17.088,
+      "audioFileName": "LeonidaJazz - DJ line 297.mp3"
+    },
+    {
+      "id": "leonidaJazz-0193",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 6.312,
+      "audioFileName": "LeonidaJazz - DJ line 298.mp3"
+    },
+    {
+      "id": "leonidaJazz-0194",
+      "title": "Rye Lane Shuffle",
+      "artist": "Mosesboyd",
+      "type": "dj",
+      "duration": 4.944,
+      "audioFileName": "LeonidaJazz - DJ intro - Rye Lane Shuffle (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0195",
+      "title": "Rye Lane Shuffle",
+      "artist": "Mosesboyd",
+      "type": "music",
+      "duration": 255.504,
+      "audioFileName": "LeonidaJazz - Mosesboyd - Rye Lane Shuffle.mp3"
+    },
+    {
+      "id": "leonidaJazz-0196",
+      "title": "Rye Lane Shuffle",
+      "artist": "Mosesboyd",
+      "type": "dj",
+      "duration": 9.36,
+      "audioFileName": "LeonidaJazz - DJ outro - Rye Lane Shuffle (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0197",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 30.12,
+      "audioFileName": "LeonidaJazz - Advert 105.mp3"
+    },
+    {
+      "id": "leonidaJazz-0240",
+      "title": "Always There",
+      "artist": "Ronnielaws",
+      "type": "dj",
+      "duration": 12.072,
+      "audioFileName": "LeonidaJazz - DJ intro - Always There (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0241-intro-variant-2",
+      "title": "Always There",
+      "artist": "Ronnielaws",
+      "type": "music",
+      "duration": 273.72,
+      "audioFileName": "LeonidaJazz - Ronnielaws - Always There.mp3"
+    },
+    {
+      "id": "leonidaJazz-0054",
+      "title": "Time Limit",
+      "artist": "Casiopea",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "LeonidaJazz - DJ intro - Time Limit (4).mp3"
+    },
+    {
+      "id": "leonidaJazz-0055-intro-variant-3",
+      "title": "Time Limit",
+      "artist": "Casiopea",
+      "type": "music",
+      "duration": 185.88,
+      "audioFileName": "LeonidaJazz - Casiopea - Time Limit.mp3"
+    },
+    {
+      "id": "leonidaJazz-0198",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 15.216,
+      "audioFileName": "LeonidaJazz - DJ line 299.mp3"
+    },
+    {
+      "id": "leonidaJazz-0199",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 8.808,
+      "audioFileName": "LeonidaJazz - DJ line 300.mp3"
+    },
+    {
+      "id": "leonidaJazz-0200",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 4.992,
+      "audioFileName": "LeonidaJazz - DJ outro 1.mp3"
+    },
+    {
+      "id": "leonidaJazz-0201",
+      "title": "Whip",
+      "artist": "Mosesyoofeetrio",
+      "type": "dj",
+      "duration": 9.36,
+      "audioFileName": "LeonidaJazz - DJ intro - Whip (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0203",
+      "title": "Whip",
+      "artist": "Mosesyoofeetrio",
+      "type": "music",
+      "duration": 92.184,
+      "audioFileName": "LeonidaJazz - Mosesyoofeetrio - Whip.mp3"
+    },
+    {
+      "id": "leonidaJazz-0204",
+      "title": "Whip",
+      "artist": "Mosesyoofeetrio",
+      "type": "dj",
+      "duration": 5.352,
+      "audioFileName": "LeonidaJazz - DJ outro - Whip (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0205",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.344,
+      "audioFileName": "LeonidaJazz - Jingle 13.mp3"
+    },
+    {
+      "id": "leonidaJazz-0206",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 45.6,
+      "audioFileName": "LeonidaJazz - Advert 111.mp3"
+    },
+    {
+      "id": "leonidaJazz-0207",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 6.24,
+      "audioFileName": "LeonidaJazz - DJ outro 3.mp3"
+    },
+    {
+      "id": "leonidaJazz-0208",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 3.888,
+      "audioFileName": "LeonidaJazz - DJ outro 4 (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0209",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 9.072,
+      "audioFileName": "LeonidaJazz - DJ outro 4.mp3"
+    },
+    {
+      "id": "leonidaJazz-0210",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "LeonidaJazz - DJ outro 5 (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0211",
+      "title": "Betcha Dont Know",
+      "artist": "Najee",
+      "type": "dj",
+      "duration": 6.768,
+      "audioFileName": "LeonidaJazz - DJ intro - Betcha Dont Know (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0213",
+      "title": "Betcha Dont Know",
+      "artist": "Najee",
+      "type": "music",
+      "duration": 298.152,
+      "audioFileName": "LeonidaJazz - Najee - Betcha Dont Know.mp3"
+    },
+    {
+      "id": "leonidaJazz-0214",
+      "title": "Betcha Dont Know",
+      "artist": "Najee",
+      "type": "dj",
+      "duration": 3.792,
+      "audioFileName": "LeonidaJazz - DJ outro - Betcha Dont Know (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0215",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 17.064,
+      "audioFileName": "LeonidaJazz - Jingle 14.mp3"
+    },
+    {
+      "id": "leonidaJazz-0216",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 4.512,
+      "audioFileName": "LeonidaJazz - DJ outro 6 (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0217",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 5.976,
+      "audioFileName": "LeonidaJazz - DJ outro 6.mp3"
+    },
+    {
+      "id": "leonidaJazz-0218",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 9.888,
+      "audioFileName": "LeonidaJazz - DJ outro 7.mp3"
+    },
+    {
+      "id": "leonidaJazz-0219",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 5.568,
+      "audioFileName": "LeonidaJazz - DJ outro 8 (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0220",
+      "title": "Humpty Dumpty",
+      "artist": "Placebo",
+      "type": "dj",
+      "duration": 13.056,
+      "audioFileName": "LeonidaJazz - DJ intro - Humpty Dumpty (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0222",
+      "title": "Humpty Dumpty",
+      "artist": "Placebo",
+      "type": "music",
+      "duration": 147.12,
+      "audioFileName": "LeonidaJazz - Placebo - Humpty Dumpty.mp3"
+    },
+    {
+      "id": "leonidaJazz-0223",
+      "title": "Humpty Dumpty",
+      "artist": "Placebo",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "LeonidaJazz - DJ outro - Humpty Dumpty (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0224",
+      "title": "Humpty Dumpty",
+      "artist": "Placebo",
+      "type": "dj",
+      "duration": 4.152,
+      "audioFileName": "LeonidaJazz - DJ outro - Humpty Dumpty (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0225",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 26.952,
+      "audioFileName": "LeonidaJazz - Advert 141.mp3"
+    },
+    {
+      "id": "leonidaJazz-0226",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 5.232,
+      "audioFileName": "LeonidaJazz - DJ outro 8.mp3"
+    },
+    {
+      "id": "leonidaJazz-0227",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 5.88,
+      "audioFileName": "LeonidaJazz - DJ outro 10.mp3"
+    },
+    {
+      "id": "leonidaJazz-0228",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 8.592,
+      "audioFileName": "LeonidaJazz - DJ outro 11.mp3"
+    },
+    {
+      "id": "leonidaJazz-0229",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 2.472,
+      "audioFileName": "LeonidaJazz - DJ outro 12.mp3"
+    },
+    {
+      "id": "leonidaJazz-0230",
+      "title": "Sorceress",
+      "artist": "Returntoforever",
+      "type": "dj",
+      "duration": 10.368,
+      "audioFileName": "LeonidaJazz - DJ intro - Sorceress (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0232",
+      "title": "Sorceress",
+      "artist": "Returntoforever",
+      "type": "music",
+      "duration": 366.648,
+      "audioFileName": "LeonidaJazz - Returntoforever - Sorceress.mp3"
+    },
+    {
+      "id": "leonidaJazz-0233",
+      "title": "Sorceress",
+      "artist": "Returntoforever",
+      "type": "dj",
+      "duration": 2.976,
+      "audioFileName": "LeonidaJazz - DJ outro - Sorceress (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0234",
+      "title": "Sorceress",
+      "artist": "Returntoforever",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "LeonidaJazz - DJ outro - Sorceress (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0235",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.576,
+      "audioFileName": "LeonidaJazz - Jingle 15.mp3"
+    },
+    {
+      "id": "leonidaJazz-0236",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 8.112,
+      "audioFileName": "LeonidaJazz - DJ outro 13.mp3"
+    },
+    {
+      "id": "leonidaJazz-0237",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "LeonidaJazz - DJ outro 14.mp3"
+    },
+    {
+      "id": "leonidaJazz-0238",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 2.16,
+      "audioFileName": "LeonidaJazz - DJ outro 15.mp3"
+    },
+    {
+      "id": "leonidaJazz-0239",
+      "title": "Always There",
+      "artist": "Ronnielaws",
+      "type": "dj",
+      "duration": 9.864,
+      "audioFileName": "LeonidaJazz - DJ intro - Always There (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0241",
+      "title": "Always There",
+      "artist": "Ronnielaws",
+      "type": "music",
+      "duration": 273.72,
+      "audioFileName": "LeonidaJazz - Ronnielaws - Always There.mp3"
+    },
+    {
+      "id": "leonidaJazz-0242",
+      "title": "Always There",
+      "artist": "Ronnielaws",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "LeonidaJazz - DJ outro - Always There (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0243",
+      "title": "Always There",
+      "artist": "Ronnielaws",
+      "type": "dj",
+      "duration": 3.0,
+      "audioFileName": "LeonidaJazz - DJ outro - Always There (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0012",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 5.76,
+      "audioFileName": "LeonidaJazz - DJ - over to the adverts 7.mp3"
+    },
+    {
+      "id": "leonidaJazz-0244",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 31.56,
+      "audioFileName": "LeonidaJazz - Advert 152.mp3"
+    },
+    {
+      "id": "leonidaJazz-0245",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 1.992,
+      "audioFileName": "LeonidaJazz - DJ outro 18.mp3"
+    },
+    {
+      "id": "leonidaJazz-0246",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 2.28,
+      "audioFileName": "LeonidaJazz - DJ outro 19.mp3"
+    },
+    {
+      "id": "leonidaJazz-0247",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 1.92,
+      "audioFileName": "LeonidaJazz - DJ outro 20.mp3"
+    },
+    {
+      "id": "leonidaJazz-0248",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 3.408,
+      "audioFileName": "LeonidaJazz - DJ outro 21.mp3"
+    },
+    {
+      "id": "leonidaJazz-0249",
+      "title": "School Days",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "LeonidaJazz - DJ intro - School Days (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0251",
+      "title": "School Days",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "music",
+      "duration": 459.36,
+      "audioFileName": "LeonidaJazz - Stanleyclarke, Georgeduke - School Days.mp3"
+    },
+    {
+      "id": "leonidaJazz-0252",
+      "title": "School Days",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "dj",
+      "duration": 2.4,
+      "audioFileName": "LeonidaJazz - DJ outro - School Days (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0253",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.36,
+      "audioFileName": "LeonidaJazz - Jingle 16.mp3"
+    },
+    {
+      "id": "leonidaJazz-0254",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 38.904,
+      "audioFileName": "LeonidaJazz - Advert 163.mp3"
+    },
+    {
+      "id": "leonidaJazz-0255",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 5.112,
+      "audioFileName": "LeonidaJazz - DJ outro 22.mp3"
+    },
+    {
+      "id": "leonidaJazz-0256",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 3.048,
+      "audioFileName": "LeonidaJazz - DJ outro 23.mp3"
+    },
+    {
+      "id": "leonidaJazz-0257",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 3.24,
+      "audioFileName": "LeonidaJazz - DJ outro 24.mp3"
+    },
+    {
+      "id": "leonidaJazz-0259",
+      "title": "Wild Dog",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "dj",
+      "duration": 15.432,
+      "audioFileName": "LeonidaJazz - DJ intro - Wild Dog (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0261",
+      "title": "Wild Dog",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "music",
+      "duration": 210.288,
+      "audioFileName": "LeonidaJazz - Stanleyclarke, Georgeduke - Wild Dog.mp3"
+    },
+    {
+      "id": "leonidaJazz-0262",
+      "title": "Wild Dog",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "dj",
+      "duration": 3.624,
+      "audioFileName": "LeonidaJazz - DJ outro - Wild Dog (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0263",
+      "title": "Wild Dog",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "dj",
+      "duration": 4.8,
+      "audioFileName": "LeonidaJazz - DJ outro - Wild Dog (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0264",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 18.24,
+      "audioFileName": "LeonidaJazz - DJ talk 1.mp3"
+    },
+    {
+      "id": "leonidaJazz-0265",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 25.536,
+      "audioFileName": "LeonidaJazz - DJ talk 2.mp3"
+    },
+    {
+      "id": "leonidaJazz-0266",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 27.936,
+      "audioFileName": "LeonidaJazz - DJ talk 3.mp3"
+    },
+    {
+      "id": "leonidaJazz-0267",
+      "title": "Overtown Lights",
+      "artist": "Stanleyclarke, Yussefdayes, Robertglasper",
+      "type": "music",
+      "duration": 295.8,
+      "audioFileName": "LeonidaJazz - Stanleyclarke, Yussefdayes, Robertglasper - Overtown Lights.mp3"
+    },
+    {
+      "id": "leonidaJazz-0268",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.824,
+      "audioFileName": "LeonidaJazz - Jingle 17.mp3"
+    },
+    {
+      "id": "leonidaJazz-0269",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 32.16,
+      "audioFileName": "LeonidaJazz - Advert 193.mp3"
+    },
+    {
+      "id": "leonidaJazz-0250",
+      "title": "School Days",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "dj",
+      "duration": 13.152,
+      "audioFileName": "LeonidaJazz - DJ intro - School Days (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0251-intro-variant-2",
+      "title": "School Days",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "music",
+      "duration": 459.36,
+      "audioFileName": "LeonidaJazz - Stanleyclarke, Georgeduke - School Days.mp3"
+    },
+    {
+      "id": "leonidaJazz-0090",
+      "title": "Breaking Point",
+      "artist": "Davidsanborn",
+      "type": "dj",
+      "duration": 4.8,
+      "audioFileName": "LeonidaJazz - DJ intro - Breaking Point (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0092-intro-variant-3",
+      "title": "Breaking Point",
+      "artist": "Davidsanborn",
+      "type": "music",
+      "duration": 250.56,
+      "audioFileName": "LeonidaJazz - Davidsanborn - Breaking Point.mp3"
+    },
+    {
+      "id": "leonidaJazz-0270",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 17.4,
+      "audioFileName": "LeonidaJazz - DJ talk 4.mp3"
+    },
+    {
+      "id": "leonidaJazz-0271",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 22.68,
+      "audioFileName": "LeonidaJazz - DJ talk 5.mp3"
+    },
+    {
+      "id": "leonidaJazz-0272",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 21.48,
+      "audioFileName": "LeonidaJazz - DJ talk 6.mp3"
+    },
+    {
+      "id": "leonidaJazz-0273",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 18.0,
+      "audioFileName": "LeonidaJazz - DJ talk 7.mp3"
+    },
+    {
+      "id": "leonidaJazz-0274",
+      "title": "Funky Sea Funky Dew",
+      "artist": "Thebreckerbrothers",
+      "type": "music",
+      "duration": 300.528,
+      "audioFileName": "LeonidaJazz - Thebreckerbrothers - Funky Sea Funky Dew.mp3"
+    },
+    {
+      "id": "leonidaJazz-0275",
+      "title": "Funky Sea Funky Dew",
+      "artist": "Thebreckerbrothers",
+      "type": "dj",
+      "duration": 18.984,
+      "audioFileName": "LeonidaJazz - DJ outro - Funky Sea Funky Dew (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0276",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.6,
+      "audioFileName": "LeonidaJazz - Jingle 18.mp3"
+    },
+    {
+      "id": "leonidaJazz-0260",
+      "title": "Wild Dog",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "dj",
+      "duration": 6.12,
+      "audioFileName": "LeonidaJazz - DJ intro - Wild Dog (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0261-intro-variant-2",
+      "title": "Wild Dog",
+      "artist": "Stanleyclarke, Georgeduke",
+      "type": "music",
+      "duration": 210.288,
+      "audioFileName": "LeonidaJazz - Stanleyclarke, Georgeduke - Wild Dog.mp3"
+    },
+    {
+      "id": "leonidaJazz-0111",
+      "title": "Valdez In The Country",
+      "artist": "Donnyhathaway",
+      "type": "dj",
+      "duration": 9.072,
+      "audioFileName": "LeonidaJazz - DJ intro - Valdez In The Country (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0112-intro-variant-3",
+      "title": "Valdez In The Country",
+      "artist": "Donnyhathaway",
+      "type": "music",
+      "duration": 192.6,
+      "audioFileName": "LeonidaJazz - Donnyhathaway - Valdez In The Country.mp3"
+    },
+    {
+      "id": "leonidaJazz-0277",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 19.464,
+      "audioFileName": "LeonidaJazz - DJ talk 8.mp3"
+    },
+    {
+      "id": "leonidaJazz-0278",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 27.36,
+      "audioFileName": "LeonidaJazz - DJ talk 9.mp3"
+    },
+    {
+      "id": "leonidaJazz-0279",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 22.008,
+      "audioFileName": "LeonidaJazz - DJ talk 10.mp3"
+    },
+    {
+      "id": "leonidaJazz-0280",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 27.216,
+      "audioFileName": "LeonidaJazz - DJ talk 11.mp3"
+    },
+    {
+      "id": "leonidaJazz-0281",
+      "title": "Scrunch",
+      "artist": "Thebreckerbrothers",
+      "type": "dj",
+      "duration": 29.64,
+      "audioFileName": "LeonidaJazz - DJ intro - Scrunch (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0284",
+      "title": "Scrunch",
+      "artist": "Thebreckerbrothers",
+      "type": "music",
+      "duration": 254.04,
+      "audioFileName": "LeonidaJazz - Thebreckerbrothers - Scrunch.mp3"
+    },
+    {
+      "id": "leonidaJazz-0285",
+      "title": "Scrunch",
+      "artist": "Thebreckerbrothers",
+      "type": "dj",
+      "duration": 6.696,
+      "audioFileName": "LeonidaJazz - DJ outro - Scrunch (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0286",
+      "title": "Scrunch",
+      "artist": "Thebreckerbrothers",
+      "type": "dj",
+      "duration": 2.28,
+      "audioFileName": "LeonidaJazz - DJ outro - Scrunch (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0287",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 47.496,
+      "audioFileName": "LeonidaJazz - Advert 195.mp3"
+    },
+    {
+      "id": "leonidaJazz-0124",
+      "title": "Forever More",
+      "artist": "Tom Browne",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "LeonidaJazz - DJ intro - Forever More (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0319-intro-variant-2",
+      "title": "Forever More",
+      "artist": "Tom Browne",
+      "type": "music",
+      "duration": 184.5735,
+      "audioFileName": "LeonidaJazz - Tom Browne – Forever More.mp3"
+    },
+    {
+      "id": "leonidaJazz-0138",
+      "title": "Mister Magic",
+      "artist": "Groverwashingtonjr",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "LeonidaJazz - DJ intro - Mister Magic (4).mp3"
+    },
+    {
+      "id": "leonidaJazz-0140-intro-variant-3",
+      "title": "Mister Magic",
+      "artist": "Groverwashingtonjr",
+      "type": "music",
+      "duration": 411.864,
+      "audioFileName": "LeonidaJazz - Groverwashingtonjr - Mister Magic.mp3"
+    },
+    {
+      "id": "leonidaJazz-0288",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 22.872,
+      "audioFileName": "LeonidaJazz - DJ talk 12.mp3"
+    },
+    {
+      "id": "leonidaJazz-0289",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 28.68,
+      "audioFileName": "LeonidaJazz - DJ talk 13.mp3"
+    },
+    {
+      "id": "leonidaJazz-0290",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 20.16,
+      "audioFileName": "LeonidaJazz - DJ talk 14.mp3"
+    },
+    {
+      "id": "leonidaJazz-0291",
+      "title": "DJ Segment",
+      "artist": "Leonida Jazz Radio",
+      "type": "dj",
+      "duration": 18.48,
+      "audioFileName": "LeonidaJazz - DJ talk 15.mp3"
+    },
+    {
+      "id": "leonidaJazz-0292",
+      "title": "On My Way",
+      "artist": "Thekountcarrtoons",
+      "type": "dj",
+      "duration": 6.144,
+      "audioFileName": "LeonidaJazz - DJ intro - On My Way (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0293",
+      "title": "On My Way",
+      "artist": "Thekountcarrtoons",
+      "type": "music",
+      "duration": 158.544,
+      "audioFileName": "LeonidaJazz - Thekountcarrtoons - On My Way.mp3"
+    },
+    {
+      "id": "leonidaJazz-0294",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.136,
+      "audioFileName": "LeonidaJazz - Jingle 19.mp3"
+    },
+    {
+      "id": "leonidaJazz-0295",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 35.976,
+      "audioFileName": "LeonidaJazz - Advert 205.mp3"
+    },
+    {
+      "id": "leonidaJazz-0282",
+      "title": "Scrunch",
+      "artist": "Thebreckerbrothers",
+      "type": "dj",
+      "duration": 13.392,
+      "audioFileName": "LeonidaJazz - DJ intro - Scrunch (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0284-intro-variant-2",
+      "title": "Scrunch",
+      "artist": "Thebreckerbrothers",
+      "type": "music",
+      "duration": 254.04,
+      "audioFileName": "LeonidaJazz - Thebreckerbrothers - Scrunch.mp3"
+    },
+    {
+      "id": "leonidaJazz-0091",
+      "title": "Breaking Point",
+      "artist": "Davidsanborn",
+      "type": "dj",
+      "duration": 5.016,
+      "audioFileName": "LeonidaJazz - DJ intro - Breaking Point (4).mp3"
+    },
+    {
+      "id": "leonidaJazz-0092-intro-variant-4",
+      "title": "Breaking Point",
+      "artist": "Davidsanborn",
+      "type": "music",
+      "duration": 250.56,
+      "audioFileName": "LeonidaJazz - Davidsanborn - Breaking Point.mp3"
+    },
+    {
+      "id": "leonidaJazz-0296",
+      "title": "Music bed 1",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 43.704,
+      "audioFileName": "LeonidaJazz - Music bed 1.mp3"
+    },
+    {
+      "id": "leonidaJazz-0297",
+      "title": "Music bed 2",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 108.744,
+      "audioFileName": "LeonidaJazz - Music bed 2.mp3"
+    },
+    {
+      "id": "leonidaJazz-0298",
+      "title": "Music bed 3",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 72.528,
+      "audioFileName": "LeonidaJazz - Music bed 3.mp3"
+    },
+    {
+      "id": "leonidaJazz-0299",
+      "title": "Fleer Ultra",
+      "artist": "Thundercat",
+      "type": "music",
+      "duration": 135.096,
+      "audioFileName": "LeonidaJazz - Thundercat - Fleer Ultra.mp3"
+    },
+    {
+      "id": "leonidaJazz-0300",
+      "title": "Music bed 4",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 85.416,
+      "audioFileName": "LeonidaJazz - Music bed 4.mp3"
+    },
+    {
+      "id": "leonidaJazz-0301",
+      "title": "Music bed 5",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 34.368,
+      "audioFileName": "LeonidaJazz - Music bed 5.mp3"
+    },
+    {
+      "id": "leonidaJazz-0302",
+      "title": "Music bed 6",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 42.72,
+      "audioFileName": "LeonidaJazz - Music bed 6.mp3"
+    },
+    {
+      "id": "leonidaJazz-0303",
+      "title": "Show link 1",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 10.512,
+      "audioFileName": "LeonidaJazz - Show link 1.mp3"
+    },
+    {
+      "id": "leonidaJazz-0304",
+      "title": "Sicily Box",
+      "artist": "Venna, Yussefdayes, Marcobernardis, Roccopalladino",
+      "type": "dj",
+      "duration": 11.784,
+      "audioFileName": "LeonidaJazz - DJ intro - Sicily Box (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0305",
+      "title": "Sicily Box",
+      "artist": "Venna, Yussefdayes, Marcobernardis, Roccopalladino",
+      "type": "music",
+      "duration": 236.544,
+      "audioFileName": "LeonidaJazz - Venna, Yussefdayes, Marcobernardis, Roccopalladino - Sicily Box.mp3"
+    },
+    {
+      "id": "leonidaJazz-0306",
+      "title": "Sicily Box",
+      "artist": "Venna, Yussefdayes, Marcobernardis, Roccopalladino",
+      "type": "dj",
+      "duration": 5.784,
+      "audioFileName": "LeonidaJazz - DJ outro - Sicily Box (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0307",
+      "title": "Sicily Box",
+      "artist": "Venna, Yussefdayes, Marcobernardis, Roccopalladino",
+      "type": "dj",
+      "duration": 10.32,
+      "audioFileName": "LeonidaJazz - DJ outro - Sicily Box (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0308",
+      "title": "Leonida Jazz Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.4,
+      "audioFileName": "LeonidaJazz - Jingle 20.mp3"
+    },
+    {
+      "id": "leonidaJazz-0309",
+      "title": "Advertisement",
+      "artist": "Leonida Jazz Radio",
+      "type": "advertisement",
+      "duration": 28.776,
+      "audioFileName": "LeonidaJazz - Advert 206.mp3"
+    },
+    {
+      "id": "leonidaJazz-0043",
+      "title": "Maputo",
+      "artist": "Bobjames, Davidsanborn",
+      "type": "dj",
+      "duration": 6.096,
+      "audioFileName": "LeonidaJazz - DJ intro - Maputo (3).mp3"
+    },
+    {
+      "id": "leonidaJazz-0044-intro-variant-3",
+      "title": "Maputo",
+      "artist": "Bobjames, Davidsanborn",
+      "type": "music",
+      "duration": 357.888,
+      "audioFileName": "LeonidaJazz - Bobjames, Davidsanborn - Maputo.mp3"
+    },
+    {
+      "id": "leonidaJazz-0283",
+      "title": "Scrunch",
+      "artist": "Thebreckerbrothers",
+      "type": "dj",
+      "duration": 4.632,
+      "audioFileName": "LeonidaJazz - DJ intro - Scrunch (4).mp3"
+    },
+    {
+      "id": "leonidaJazz-0284-intro-variant-3",
+      "title": "Scrunch",
+      "artist": "Thebreckerbrothers",
+      "type": "music",
+      "duration": 254.04,
+      "audioFileName": "LeonidaJazz - Thebreckerbrothers - Scrunch.mp3"
+    },
+    {
+      "id": "leonidaJazz-0310",
+      "title": "Show link 2",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 20.472,
+      "audioFileName": "LeonidaJazz - Show link 2.mp3"
+    },
+    {
+      "id": "leonidaJazz-0311",
+      "title": "Show link 3",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 17.304,
+      "audioFileName": "LeonidaJazz - Show link 3.mp3"
+    },
+    {
+      "id": "leonidaJazz-0312",
+      "title": "Show link 4",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 10.848,
+      "audioFileName": "LeonidaJazz - Show link 4.mp3"
+    },
+    {
+      "id": "leonidaJazz-0313",
+      "title": "Show link 5",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 12.888,
+      "audioFileName": "LeonidaJazz - Show link 5.mp3"
+    },
+    {
+      "id": "leonidaJazz-0314",
+      "title": "Birdland",
+      "artist": "Weatherreport",
+      "type": "music",
+      "duration": 355.56,
+      "audioFileName": "LeonidaJazz - Weatherreport - Birdland.mp3"
+    },
+    {
+      "id": "leonidaJazz-0315",
+      "title": "Birdland",
+      "artist": "Weatherreport",
+      "type": "dj",
+      "duration": 6.6,
+      "audioFileName": "LeonidaJazz - DJ outro - Birdland (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0316",
+      "title": "Birdland",
+      "artist": "Weatherreport",
+      "type": "dj",
+      "duration": 3.624,
+      "audioFileName": "LeonidaJazz - DJ outro - Birdland (2).mp3"
+    },
+    {
+      "id": "leonidaJazz-0317",
+      "title": "Show link 6",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 16.416,
+      "audioFileName": "LeonidaJazz - Show link 6.mp3"
+    },
+    {
+      "id": "leonidaJazz-0318",
+      "title": "Show link 7",
+      "artist": "Leonida Jazz Radio",
+      "type": "other",
+      "duration": 27.72,
+      "audioFileName": "LeonidaJazz - Show link 7.mp3"
+    },
+    {
+      "id": "leonidaJazz-0123",
+      "title": "Forever More",
+      "artist": "Tom Browne",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "LeonidaJazz - DJ intro - Forever More (1).mp3"
+    },
+    {
+      "id": "leonidaJazz-0319",
+      "title": "Forever More",
+      "artist": "Tom Browne",
+      "type": "music",
+      "duration": 184.5735,
+      "audioFileName": "LeonidaJazz - Tom Browne – Forever More.mp3"
+    },
+    {
+      "id": "leonidaJazz-0258",
+      "title": "Forever More",
+      "artist": "Tom Browne",
+      "type": "dj",
+      "duration": 2.64,
+      "audioFileName": "LeonidaJazz - DJ outro - Forever More (1).mp3"
+    }
+  ]
+}

@@ -1,0 +1,1990 @@
+{
+  "stationID": "backcountry",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "backcountry-0001",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.16,
+      "audioFileName": "BackCountry - Jingle 1.mp3"
+    },
+    {
+      "id": "backcountry-0002",
+      "title": "Need A Little Time Off",
+      "artist": "David Allan Coe",
+      "type": "dj",
+      "duration": 12.36,
+      "audioFileName": "BackCountry - DJ intro - Need A Little Time Off (1).mp3"
+    },
+    {
+      "id": "backcountry-0003",
+      "title": "Need A Little Time Off",
+      "artist": "David Allan Coe",
+      "type": "music",
+      "duration": 171.504,
+      "audioFileName": "BackCountry - Davidallancoe - Need A Little Time Off.mp3"
+    },
+    {
+      "id": "backcountry-0004",
+      "title": "Need A Little Time Off",
+      "artist": "David Allan Coe",
+      "type": "dj",
+      "duration": 9.024,
+      "audioFileName": "BackCountry - DJ outro - Need A Little Time Off (1).mp3"
+    },
+    {
+      "id": "backcountry-0005",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 9.456,
+      "audioFileName": "BackCountry - DJ line 117.mp3"
+    },
+    {
+      "id": "backcountry-0008",
+      "title": "Music Bed",
+      "artist": "Back Country Radio",
+      "type": "other",
+      "duration": 37.008,
+      "audioFileName": "BackCountry - Music bed 8.mp3"
+    },
+    {
+      "id": "backcountry-0009",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 19.848,
+      "audioFileName": "BackCountry - Talk 4.mp3"
+    },
+    {
+      "id": "backcountry-0010",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.52,
+      "audioFileName": "BackCountry - Jingle 2.mp3"
+    },
+    {
+      "id": "backcountry-0011",
+      "title": "You Can Have Her",
+      "artist": "George Jones, Johnny Paycheck",
+      "type": "dj",
+      "duration": 17.328,
+      "audioFileName": "BackCountry - DJ intro - You Can Have Her (1).mp3"
+    },
+    {
+      "id": "backcountry-0012",
+      "title": "You Can Have Her",
+      "artist": "George Jones, Johnny Paycheck",
+      "type": "music",
+      "duration": 181.56,
+      "audioFileName": "BackCountry - Georgejones, Johnnypaycheck - You Can Have Her.mp3"
+    },
+    {
+      "id": "backcountry-0013",
+      "title": "You Can Have Her",
+      "artist": "George Jones, Johnny Paycheck",
+      "type": "dj",
+      "duration": 12.48,
+      "audioFileName": "BackCountry - DJ outro - You Can Have Her (1).mp3"
+    },
+    {
+      "id": "backcountry-0014",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 12.48,
+      "audioFileName": "BackCountry - DJ line 118.mp3"
+    },
+    {
+      "id": "backcountry-0018",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 2.64,
+      "audioFileName": "BackCountry - DJ intro 20.mp3"
+    },
+    {
+      "id": "backcountry-0019",
+      "title": "Commercial Break",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 5.208,
+      "audioFileName": "BackCountry - DJ - over to the adverts 2.mp3"
+    },
+    {
+      "id": "backcountry-0020",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 35.064,
+      "audioFileName": "BackCountry - Advert 006.mp3"
+    },
+    {
+      "id": "backcountry-0021",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 27.36,
+      "audioFileName": "BackCountry - Advert 011.mp3"
+    },
+    {
+      "id": "backcountry-0022",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 37.824,
+      "audioFileName": "BackCountry - Advert 021.mp3"
+    },
+    {
+      "id": "backcountry-0023",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 70.248,
+      "audioFileName": "BackCountry - Advert 022.mp3"
+    },
+    {
+      "id": "backcountry-0093",
+      "title": "Need A Little Time Off",
+      "artist": "David Allan Coe",
+      "type": "dj",
+      "duration": 7.344,
+      "audioFileName": "BackCountry - DJ intro - Need A Little Time Off (2).mp3"
+    },
+    {
+      "id": "backcountry-0003-intro-variant-2",
+      "title": "Need A Little Time Off",
+      "artist": "David Allan Coe",
+      "type": "music",
+      "duration": 171.504,
+      "audioFileName": "BackCountry - Davidallancoe - Need A Little Time Off.mp3"
+    },
+    {
+      "id": "backcountry-0024",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.264,
+      "audioFileName": "BackCountry - Jingle 3.mp3"
+    },
+    {
+      "id": "backcountry-0025",
+      "title": "The Fireman",
+      "artist": "George Strait",
+      "type": "dj",
+      "duration": 6.312,
+      "audioFileName": "BackCountry - DJ intro - The Fireman (1).mp3"
+    },
+    {
+      "id": "backcountry-0026",
+      "title": "The Fireman",
+      "artist": "George Strait",
+      "type": "music",
+      "duration": 150.12,
+      "audioFileName": "BackCountry - Georgestrait - The Fireman.mp3"
+    },
+    {
+      "id": "backcountry-0027",
+      "title": "The Fireman",
+      "artist": "George Strait",
+      "type": "dj",
+      "duration": 3.24,
+      "audioFileName": "BackCountry - DJ outro - The Fireman (1).mp3"
+    },
+    {
+      "id": "backcountry-0028",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 5.352,
+      "audioFileName": "BackCountry - DJ line 119.mp3"
+    },
+    {
+      "id": "backcountry-0029",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 11.904,
+      "audioFileName": "BackCountry - DJ intro 1.mp3"
+    },
+    {
+      "id": "backcountry-0030",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 8.472,
+      "audioFileName": "BackCountry - DJ outro 6.mp3"
+    },
+    {
+      "id": "backcountry-0031",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 2.544,
+      "audioFileName": "BackCountry - DJ outro 13.mp3"
+    },
+    {
+      "id": "backcountry-0032",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 2.16,
+      "audioFileName": "BackCountry - DJ outro 23.mp3"
+    },
+    {
+      "id": "backcountry-0033",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.184,
+      "audioFileName": "BackCountry - Jingle 6.mp3"
+    },
+    {
+      "id": "backcountry-0034",
+      "title": "Rhinestone Cowboy",
+      "artist": "Glen Campbell",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "BackCountry - DJ intro - Rhinestone Cowboy (1).mp3"
+    },
+    {
+      "id": "backcountry-0035",
+      "title": "Rhinestone Cowboy",
+      "artist": "Glen Campbell",
+      "type": "music",
+      "duration": 178.632,
+      "audioFileName": "BackCountry - Glencampbell - Rhinestone Cowboy.mp3"
+    },
+    {
+      "id": "backcountry-0036",
+      "title": "Rhinestone Cowboy",
+      "artist": "Glen Campbell",
+      "type": "dj",
+      "duration": 4.368,
+      "audioFileName": "BackCountry - DJ outro - Rhinestone Cowboy (1).mp3"
+    },
+    {
+      "id": "backcountry-0037",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 5.04,
+      "audioFileName": "BackCountry - DJ line 120.mp3"
+    },
+    {
+      "id": "backcountry-0038",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 10.56,
+      "audioFileName": "BackCountry - DJ outro 1.mp3"
+    },
+    {
+      "id": "backcountry-0039",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 12.36,
+      "audioFileName": "BackCountry - DJ talk 16.mp3"
+    },
+    {
+      "id": "backcountry-0040",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 11.4,
+      "audioFileName": "BackCountry - DJ talk 22.mp3"
+    },
+    {
+      "id": "backcountry-0041",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 23.424,
+      "audioFileName": "BackCountry - Talk 5.mp3"
+    },
+    {
+      "id": "backcountry-0042",
+      "title": "Commercial Break",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 4.824,
+      "audioFileName": "BackCountry - DJ - over to the adverts 3.mp3"
+    },
+    {
+      "id": "backcountry-0043",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 65.472,
+      "audioFileName": "BackCountry - Advert 029.mp3"
+    },
+    {
+      "id": "backcountry-0044",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 25.872,
+      "audioFileName": "BackCountry - Advert 044.mp3"
+    },
+    {
+      "id": "backcountry-0045",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 38.424,
+      "audioFileName": "BackCountry - Advert 046.mp3"
+    },
+    {
+      "id": "backcountry-0046",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 35.28,
+      "audioFileName": "BackCountry - Advert 051.mp3"
+    },
+    {
+      "id": "backcountry-0047",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.784,
+      "audioFileName": "BackCountry - Jingle 8.mp3"
+    },
+    {
+      "id": "backcountry-0048",
+      "title": "A Country Boy Can Survive",
+      "artist": "Hank Williams Jr.",
+      "type": "dj",
+      "duration": 5.208,
+      "audioFileName": "BackCountry - DJ intro - A Country Boy Can Survive (1).mp3"
+    },
+    {
+      "id": "backcountry-0049",
+      "title": "A Country Boy Can Survive",
+      "artist": "Hank Williams Jr.",
+      "type": "music",
+      "duration": 252.456,
+      "audioFileName": "BackCountry - Hankwilliamsjr - A Country Boy Can Survive.mp3"
+    },
+    {
+      "id": "backcountry-0050",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 9.888,
+      "audioFileName": "BackCountry - DJ line 121.mp3"
+    },
+    {
+      "id": "backcountry-0051",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 15.768,
+      "audioFileName": "BackCountry - DJ talk 13.mp3"
+    },
+    {
+      "id": "backcountry-0053",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 2.52,
+      "audioFileName": "BackCountry - DJ intro 12.mp3"
+    },
+    {
+      "id": "backcountry-0054",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "BackCountry - DJ intro 21.mp3"
+    },
+    {
+      "id": "backcountry-0055",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.832,
+      "audioFileName": "BackCountry - Jingle 9.mp3"
+    },
+    {
+      "id": "backcountry-0056",
+      "title": "I've Been Down",
+      "artist": "Hank Williams Jr.",
+      "type": "dj",
+      "duration": 9.072,
+      "audioFileName": "BackCountry - DJ intro - Ive Been Down (1).mp3"
+    },
+    {
+      "id": "backcountry-0057",
+      "title": "I've Been Down",
+      "artist": "Hank Williams Jr.",
+      "type": "music",
+      "duration": 217.848,
+      "audioFileName": "BackCountry - Hankwilliamsjr - Ive Been Down.mp3"
+    },
+    {
+      "id": "backcountry-0058",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 10.68,
+      "audioFileName": "BackCountry - DJ line 122.mp3"
+    },
+    {
+      "id": "backcountry-0060",
+      "title": "Music Bed",
+      "artist": "Back Country Radio",
+      "type": "other",
+      "duration": 30.552,
+      "audioFileName": "BackCountry - Music bed 4.mp3"
+    },
+    {
+      "id": "backcountry-0061",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 3.048,
+      "audioFileName": "BackCountry - DJ outro 15.mp3"
+    },
+    {
+      "id": "backcountry-0062",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 2.856,
+      "audioFileName": "BackCountry - DJ outro 24.mp3"
+    },
+    {
+      "id": "backcountry-0063",
+      "title": "Commercial Break",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 6.528,
+      "audioFileName": "BackCountry - DJ - over to the adverts 7.mp3"
+    },
+    {
+      "id": "backcountry-0064",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 26.568,
+      "audioFileName": "BackCountry - Advert 053.mp3"
+    },
+    {
+      "id": "backcountry-0065",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 45.816,
+      "audioFileName": "BackCountry - Advert 064.mp3"
+    },
+    {
+      "id": "backcountry-0066",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 40.44,
+      "audioFileName": "BackCountry - Advert 067.mp3"
+    },
+    {
+      "id": "backcountry-0067",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 51.456,
+      "audioFileName": "BackCountry - Advert 068.mp3"
+    },
+    {
+      "id": "backcountry-0068",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.48,
+      "audioFileName": "BackCountry - Jingle 10.mp3"
+    },
+    {
+      "id": "backcountry-0069",
+      "title": "The Conversation",
+      "artist": "Hank Williams Jr., Waylon Jennings",
+      "type": "dj",
+      "duration": 5.712,
+      "audioFileName": "BackCountry - DJ intro - The Conversation (1).mp3"
+    },
+    {
+      "id": "backcountry-0070",
+      "title": "The Conversation",
+      "artist": "Hank Williams Jr., Waylon Jennings",
+      "type": "music",
+      "duration": 224.736,
+      "audioFileName": "BackCountry - Hankwilliamsjr, Waylonjennings - The Conversation.mp3"
+    },
+    {
+      "id": "backcountry-0071",
+      "title": "The Conversation",
+      "artist": "Hank Williams Jr., Waylon Jennings",
+      "type": "dj",
+      "duration": 4.368,
+      "audioFileName": "BackCountry - DJ outro - The Conversation (1).mp3"
+    },
+    {
+      "id": "backcountry-0072",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 6.72,
+      "audioFileName": "BackCountry - DJ line 123.mp3"
+    },
+    {
+      "id": "backcountry-0073",
+      "title": "Music Bed",
+      "artist": "Back Country Radio",
+      "type": "other",
+      "duration": 28.536,
+      "audioFileName": "BackCountry - Music bed 1.mp3"
+    },
+    {
+      "id": "backcountry-0074",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.248,
+      "audioFileName": "BackCountry - Jingle 31.mp3"
+    },
+    {
+      "id": "backcountry-0075",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 13.2,
+      "audioFileName": "BackCountry - DJ talk 23.mp3"
+    },
+    {
+      "id": "backcountry-0076",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 24.336,
+      "audioFileName": "BackCountry - Talk 6.mp3"
+    },
+    {
+      "id": "backcountry-0077",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.784,
+      "audioFileName": "BackCountry - Jingle 11.mp3"
+    },
+    {
+      "id": "backcountry-0089",
+      "title": "Is There Any Way",
+      "artist": "Jessi Colter",
+      "type": "dj",
+      "duration": 11.52,
+      "audioFileName": "BackCountry - DJ intro - Is There Any Way (1).mp3"
+    },
+    {
+      "id": "backcountry-0090-intro-variant-2",
+      "title": "Is There Any Way",
+      "artist": "Jessi Colter",
+      "type": "music",
+      "duration": 157.656,
+      "audioFileName": "BackCountry - Jessicolter - Is There Any Way.mp3"
+    },
+    {
+      "id": "backcountry-0007",
+      "title": "When You're Hot, You're Hot",
+      "artist": "Jerry Reed",
+      "type": "dj",
+      "duration": 5.952,
+      "audioFileName": "BackCountry - DJ intro - When Youre Hot (1).mp3"
+    },
+    {
+      "id": "backcountry-0078",
+      "title": "When You're Hot, You're Hot",
+      "artist": "Jerry Reed",
+      "type": "music",
+      "duration": 132.264,
+      "audioFileName": "BackCountry - Jerryreed - When Youre Hot.mp3"
+    },
+    {
+      "id": "backcountry-0102",
+      "title": "When You're Hot, You're Hot",
+      "artist": "Jerry Reed",
+      "type": "dj",
+      "duration": 5.04,
+      "audioFileName": "BackCountry - DJ outro - When Youre Hot (1).mp3"
+    },
+    {
+      "id": "backcountry-0079",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 6.192,
+      "audioFileName": "BackCountry - DJ line 127.mp3"
+    },
+    {
+      "id": "backcountry-0080",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.384,
+      "audioFileName": "BackCountry - Jingle 28.mp3"
+    },
+    {
+      "id": "backcountry-0083",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 3.48,
+      "audioFileName": "BackCountry - DJ intro 22.mp3"
+    },
+    {
+      "id": "backcountry-0084",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 55.008,
+      "audioFileName": "BackCountry - Advert 074.mp3"
+    },
+    {
+      "id": "backcountry-0085",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 47.256,
+      "audioFileName": "BackCountry - Advert 079.mp3"
+    },
+    {
+      "id": "backcountry-0086",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 38.616,
+      "audioFileName": "BackCountry - Advert 081.mp3"
+    },
+    {
+      "id": "backcountry-0087",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 38.448,
+      "audioFileName": "BackCountry - Advert 087.mp3"
+    },
+    {
+      "id": "backcountry-0088",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.52,
+      "audioFileName": "BackCountry - Jingle 12.mp3"
+    },
+    {
+      "id": "backcountry-0006",
+      "title": "Is There Any Way",
+      "artist": "Jessi Colter",
+      "type": "dj",
+      "duration": 7.152,
+      "audioFileName": "BackCountry - DJ intro - Is There Any Way (2).mp3"
+    },
+    {
+      "id": "backcountry-0090",
+      "title": "Is There Any Way",
+      "artist": "Jessi Colter",
+      "type": "music",
+      "duration": 157.656,
+      "audioFileName": "BackCountry - Jessicolter - Is There Any Way.mp3"
+    },
+    {
+      "id": "backcountry-0091",
+      "title": "Is There Any Way",
+      "artist": "Jessi Colter",
+      "type": "dj",
+      "duration": 6.84,
+      "audioFileName": "BackCountry - DJ outro - Is There Any Way (1).mp3"
+    },
+    {
+      "id": "backcountry-0092",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 11.52,
+      "audioFileName": "BackCountry - DJ line 128.mp3"
+    },
+    {
+      "id": "backcountry-0094",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 13.2,
+      "audioFileName": "BackCountry - DJ outro 7.mp3"
+    },
+    {
+      "id": "backcountry-0095",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 3.888,
+      "audioFileName": "BackCountry - DJ outro 16.mp3"
+    },
+    {
+      "id": "backcountry-0096",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 2.736,
+      "audioFileName": "BackCountry - DJ outro 25.mp3"
+    },
+    {
+      "id": "backcountry-0097",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.44,
+      "audioFileName": "BackCountry - Jingle 13.mp3"
+    },
+    {
+      "id": "backcountry-0098",
+      "title": "Pickup Man",
+      "artist": "Joe Diffie",
+      "type": "dj",
+      "duration": 6.672,
+      "audioFileName": "BackCountry - DJ intro - Pickup Man (1).mp3"
+    },
+    {
+      "id": "backcountry-0099",
+      "title": "Pickup Man",
+      "artist": "Joe Diffie",
+      "type": "music",
+      "duration": 204.408,
+      "audioFileName": "BackCountry - Joediffie - Pickup Man.mp3"
+    },
+    {
+      "id": "backcountry-0100",
+      "title": "Pickup Man",
+      "artist": "Joe Diffie",
+      "type": "dj",
+      "duration": 7.44,
+      "audioFileName": "BackCountry - DJ outro - Pickup Man (1).mp3"
+    },
+    {
+      "id": "backcountry-0101",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 9.696,
+      "audioFileName": "BackCountry - DJ line 130.mp3"
+    },
+    {
+      "id": "backcountry-0103",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 23.112,
+      "audioFileName": "BackCountry - DJ talk 17.mp3"
+    },
+    {
+      "id": "backcountry-0104",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 17.064,
+      "audioFileName": "BackCountry - DJ talk 24.mp3"
+    },
+    {
+      "id": "backcountry-0105",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 16.536,
+      "audioFileName": "BackCountry - Talk 7.mp3"
+    },
+    {
+      "id": "backcountry-0106",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 33.96,
+      "audioFileName": "BackCountry - Advert 088.mp3"
+    },
+    {
+      "id": "backcountry-0107",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 28.968,
+      "audioFileName": "BackCountry - Advert 096.mp3"
+    },
+    {
+      "id": "backcountry-0108",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 29.136,
+      "audioFileName": "BackCountry - Advert 099.mp3"
+    },
+    {
+      "id": "backcountry-0109",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 62.808,
+      "audioFileName": "BackCountry - Advert 100.mp3"
+    },
+    {
+      "id": "backcountry-0110",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.704,
+      "audioFileName": "BackCountry - Jingle 14.mp3"
+    },
+    {
+      "id": "backcountry-0111",
+      "title": "Someone To Give My Love To",
+      "artist": "Johnny Paycheck",
+      "type": "dj",
+      "duration": 5.568,
+      "audioFileName": "BackCountry - DJ intro - Someone To Give My Love To (1).mp3"
+    },
+    {
+      "id": "backcountry-0112",
+      "title": "Someone To Give My Love To",
+      "artist": "Johnny Paycheck",
+      "type": "music",
+      "duration": 168.936,
+      "audioFileName": "BackCountry - Johnnypaycheck - Someone To Give My Love To.mp3"
+    },
+    {
+      "id": "backcountry-0113",
+      "title": "Someone To Give My Love To",
+      "artist": "Johnny Paycheck",
+      "type": "dj",
+      "duration": 5.904,
+      "audioFileName": "BackCountry - DJ outro - Someone To Give My Love To (1).mp3"
+    },
+    {
+      "id": "backcountry-0114",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 4.152,
+      "audioFileName": "BackCountry - DJ line 131.mp3"
+    },
+    {
+      "id": "backcountry-0115",
+      "title": "Need A Little Time Off",
+      "artist": "David Allan Coe",
+      "type": "dj",
+      "duration": 6.6,
+      "audioFileName": "BackCountry - DJ intro 2.mp3"
+    },
+    {
+      "id": "backcountry-0003-generic-intro-backcountry-0115",
+      "title": "Need A Little Time Off",
+      "artist": "David Allan Coe",
+      "type": "music",
+      "duration": 171.504,
+      "audioFileName": "BackCountry - Davidallancoe - Need A Little Time Off.mp3"
+    },
+    {
+      "id": "backcountry-0117",
+      "title": "The Fireman",
+      "artist": "George Strait",
+      "type": "dj",
+      "duration": 3.504,
+      "audioFileName": "BackCountry - DJ intro 15.mp3"
+    },
+    {
+      "id": "backcountry-0026-generic-intro-backcountry-0117",
+      "title": "The Fireman",
+      "artist": "George Strait",
+      "type": "music",
+      "duration": 150.12,
+      "audioFileName": "BackCountry - Georgestrait - The Fireman.mp3"
+    },
+    {
+      "id": "backcountry-0118",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 6.672,
+      "audioFileName": "BackCountry - DJ intro 23.mp3"
+    },
+    {
+      "id": "backcountry-0119",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.048,
+      "audioFileName": "BackCountry - Jingle 15.mp3"
+    },
+    {
+      "id": "backcountry-0016",
+      "title": "Don't Come Home A-Drinkin'",
+      "artist": "Loretta Lynn",
+      "type": "dj",
+      "duration": 8.952,
+      "audioFileName": "BackCountry - DJ intro 4.mp3"
+    },
+    {
+      "id": "backcountry-0120",
+      "title": "Don't Come Home A-Drinkin'",
+      "artist": "Loretta Lynn",
+      "type": "music",
+      "duration": 126.048,
+      "audioFileName": "BackCountry - Lorettalynn - Dnt Cm Hm A Drnkn.mp3"
+    },
+    {
+      "id": "backcountry-0015",
+      "title": "Don't Come Home A-Drinkin'",
+      "artist": "Loretta Lynn",
+      "type": "dj",
+      "duration": 4.752,
+      "audioFileName": "BackCountry - DJ outro - Dnt Cm Hm A Drnkn (1).mp3"
+    },
+    {
+      "id": "backcountry-0121",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 9.456,
+      "audioFileName": "BackCountry - DJ line 132.mp3"
+    },
+    {
+      "id": "backcountry-0122",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 10.2,
+      "audioFileName": "BackCountry - DJ outro 3.mp3"
+    },
+    {
+      "id": "backcountry-0123",
+      "title": "Music Bed",
+      "artist": "Back Country Radio",
+      "type": "other",
+      "duration": 51.696,
+      "audioFileName": "BackCountry - Music bed 5.mp3"
+    },
+    {
+      "id": "backcountry-0124",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 2.04,
+      "audioFileName": "BackCountry - DJ outro 17.mp3"
+    },
+    {
+      "id": "backcountry-0125",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 23.4,
+      "audioFileName": "BackCountry - Talk 8.mp3"
+    },
+    {
+      "id": "backcountry-0126",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 65.88,
+      "audioFileName": "BackCountry - Advert 101.mp3"
+    },
+    {
+      "id": "backcountry-0127",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 38.04,
+      "audioFileName": "BackCountry - Advert 102.mp3"
+    },
+    {
+      "id": "backcountry-0128",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 42.072,
+      "audioFileName": "BackCountry - Advert 106.mp3"
+    },
+    {
+      "id": "backcountry-0129",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 31.2,
+      "audioFileName": "BackCountry - Advert 107.mp3"
+    },
+    {
+      "id": "backcountry-0130",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.776,
+      "audioFileName": "BackCountry - Jingle 16.mp3"
+    },
+    {
+      "id": "backcountry-0017",
+      "title": "Louisiana Saturday Night",
+      "artist": "Mel McDaniel",
+      "type": "dj",
+      "duration": 4.656,
+      "audioFileName": "BackCountry - DJ intro 11.mp3"
+    },
+    {
+      "id": "backcountry-0131",
+      "title": "Louisiana Saturday Night",
+      "artist": "Mel McDaniel",
+      "type": "music",
+      "duration": 130.824,
+      "audioFileName": "BackCountry - Melmcdaniel - Louisiana Saturday Night.mp3"
+    },
+    {
+      "id": "backcountry-0132",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 16.2,
+      "audioFileName": "BackCountry - DJ talk 1.mp3"
+    },
+    {
+      "id": "backcountry-0133",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 16.632,
+      "audioFileName": "BackCountry - DJ talk 14.mp3"
+    },
+    {
+      "id": "backcountry-0134",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.976,
+      "audioFileName": "BackCountry - Jingle 32.mp3"
+    },
+    {
+      "id": "backcountry-0135",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 13.968,
+      "audioFileName": "BackCountry - DJ talk 25.mp3"
+    },
+    {
+      "id": "backcountry-0136",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 8.88,
+      "audioFileName": "BackCountry - DJ intro 25.mp3"
+    },
+    {
+      "id": "backcountry-0137",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.896,
+      "audioFileName": "BackCountry - Jingle 17.mp3"
+    },
+    {
+      "id": "backcountry-0138",
+      "title": "Stop The World And Let Me Off",
+      "artist": "Merle Haggard",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "BackCountry - DJ intro - Stop The World And Let Me Off (1).mp3"
+    },
+    {
+      "id": "backcountry-0139",
+      "title": "Stop The World And Let Me Off",
+      "artist": "Merle Haggard",
+      "type": "music",
+      "duration": 192.888,
+      "audioFileName": "BackCountry - Merlehaggard - Stop The World And Let Me Off.mp3"
+    },
+    {
+      "id": "backcountry-0140",
+      "title": "Stop The World And Let Me Off",
+      "artist": "Merle Haggard",
+      "type": "dj",
+      "duration": 3.504,
+      "audioFileName": "BackCountry - DJ outro - Stop The World And Let Me Off (1).mp3"
+    },
+    {
+      "id": "backcountry-0141",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 17.424,
+      "audioFileName": "BackCountry - DJ talk 2.mp3"
+    },
+    {
+      "id": "backcountry-0143",
+      "title": "Need A Little Time Off",
+      "artist": "David Allan Coe",
+      "type": "dj",
+      "duration": 11.04,
+      "audioFileName": "BackCountry - DJ intro 6.mp3"
+    },
+    {
+      "id": "backcountry-0003-intro-variant-2-generic-intro-backcountry-0143",
+      "title": "Need A Little Time Off",
+      "artist": "David Allan Coe",
+      "type": "music",
+      "duration": 171.504,
+      "audioFileName": "BackCountry - Davidallancoe - Need A Little Time Off.mp3"
+    },
+    {
+      "id": "backcountry-0144",
+      "title": "A Country Boy Can Survive",
+      "artist": "Hank Williams Jr.",
+      "type": "dj",
+      "duration": 3.6,
+      "audioFileName": "BackCountry - DJ intro 16.mp3"
+    },
+    {
+      "id": "backcountry-0049-generic-intro-backcountry-0144",
+      "title": "A Country Boy Can Survive",
+      "artist": "Hank Williams Jr.",
+      "type": "music",
+      "duration": 252.456,
+      "audioFileName": "BackCountry - Hankwilliamsjr - A Country Boy Can Survive.mp3"
+    },
+    {
+      "id": "backcountry-0145",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 29.304,
+      "audioFileName": "BackCountry - Talk 9.mp3"
+    },
+    {
+      "id": "backcountry-0146",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 40.224,
+      "audioFileName": "BackCountry - Advert 117.mp3"
+    },
+    {
+      "id": "backcountry-0147",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 37.032,
+      "audioFileName": "BackCountry - Advert 125.mp3"
+    },
+    {
+      "id": "backcountry-0148",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 55.56,
+      "audioFileName": "BackCountry - Advert 126.mp3"
+    },
+    {
+      "id": "backcountry-0149",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 64.08,
+      "audioFileName": "BackCountry - Advert 128.mp3"
+    },
+    {
+      "id": "backcountry-0150",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.712,
+      "audioFileName": "BackCountry - Jingle 18.mp3"
+    },
+    {
+      "id": "backcountry-0151",
+      "title": "Tennessee Flat Top Box",
+      "artist": "Rosanne Cash",
+      "type": "dj",
+      "duration": 6.672,
+      "audioFileName": "BackCountry - DJ intro - Tennessee Flat Top Box (1).mp3"
+    },
+    {
+      "id": "backcountry-0152",
+      "title": "Tennessee Flat Top Box",
+      "artist": "Rosanne Cash",
+      "type": "music",
+      "duration": 181.632,
+      "audioFileName": "BackCountry - Rosannecash - Tennessee Flat Top Box.mp3"
+    },
+    {
+      "id": "backcountry-0153",
+      "title": "Tennessee Flat Top Box",
+      "artist": "Rosanne Cash",
+      "type": "dj",
+      "duration": 5.328,
+      "audioFileName": "BackCountry - DJ outro - Tennessee Flat Top Box (1).mp3"
+    },
+    {
+      "id": "backcountry-0154",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 13.728,
+      "audioFileName": "BackCountry - DJ talk 3.mp3"
+    },
+    {
+      "id": "backcountry-0155",
+      "title": "Music Bed",
+      "artist": "Back Country Radio",
+      "type": "other",
+      "duration": 39.192,
+      "audioFileName": "BackCountry - Music bed 2.mp3"
+    },
+    {
+      "id": "backcountry-0156",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 7.608,
+      "audioFileName": "BackCountry - DJ outro 8.mp3"
+    },
+    {
+      "id": "backcountry-0157",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 1.656,
+      "audioFileName": "BackCountry - DJ outro 18.mp3"
+    },
+    {
+      "id": "backcountry-0158",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.2,
+      "audioFileName": "BackCountry - Jingle 19.mp3"
+    },
+    {
+      "id": "backcountry-0159",
+      "title": "Talkin' to Myself Again",
+      "artist": "Tammy Wynette",
+      "type": "dj",
+      "duration": 4.8,
+      "audioFileName": "BackCountry - DJ intro - Talkin To Myself Again (1).mp3"
+    },
+    {
+      "id": "backcountry-0160",
+      "title": "Talkin' to Myself Again",
+      "artist": "Tammy Wynette",
+      "type": "music",
+      "duration": 199.656,
+      "audioFileName": "BackCountry - Tammywynette - Talkin To Myself Again.mp3"
+    },
+    {
+      "id": "backcountry-0161",
+      "title": "Talkin' to Myself Again",
+      "artist": "Tammy Wynette",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "BackCountry - DJ outro - Talkin To Myself Again (1).mp3"
+    },
+    {
+      "id": "backcountry-0162",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 15.024,
+      "audioFileName": "BackCountry - DJ talk 4.mp3"
+    },
+    {
+      "id": "backcountry-0163",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.944,
+      "audioFileName": "BackCountry - Jingle 29.mp3"
+    },
+    {
+      "id": "backcountry-0164",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 15.552,
+      "audioFileName": "BackCountry - DJ talk 18.mp3"
+    },
+    {
+      "id": "backcountry-0175",
+      "title": "Tennessee Flat Top Box",
+      "artist": "Rosanne Cash",
+      "type": "dj",
+      "duration": 3.144,
+      "audioFileName": "BackCountry - DJ intro - Tennessee Flat Top Box (2).mp3"
+    },
+    {
+      "id": "backcountry-0152-intro-variant-2",
+      "title": "Tennessee Flat Top Box",
+      "artist": "Rosanne Cash",
+      "type": "music",
+      "duration": 181.632,
+      "audioFileName": "BackCountry - Rosannecash - Tennessee Flat Top Box.mp3"
+    },
+    {
+      "id": "backcountry-0165",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 31.416,
+      "audioFileName": "BackCountry - Talk 1.mp3"
+    },
+    {
+      "id": "backcountry-0166",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 43.392,
+      "audioFileName": "BackCountry - Advert 130.mp3"
+    },
+    {
+      "id": "backcountry-0167",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 47.424,
+      "audioFileName": "BackCountry - Advert 131.mp3"
+    },
+    {
+      "id": "backcountry-0168",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 28.272,
+      "audioFileName": "BackCountry - Advert 144.mp3"
+    },
+    {
+      "id": "backcountry-0169",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 52.44,
+      "audioFileName": "BackCountry - Advert 146.mp3"
+    },
+    {
+      "id": "backcountry-0170",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.808,
+      "audioFileName": "BackCountry - Jingle 20.mp3"
+    },
+    {
+      "id": "backcountry-0171",
+      "title": "Let Your Love Flow",
+      "artist": "The Bellamy Brothers",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "BackCountry - DJ intro - Let Your Love Flow (1).mp3"
+    },
+    {
+      "id": "backcountry-0172",
+      "title": "Let Your Love Flow",
+      "artist": "The Bellamy Brothers",
+      "type": "music",
+      "duration": 188.064,
+      "audioFileName": "BackCountry - Thebellamybrothers - Let Your Love Flow.mp3"
+    },
+    {
+      "id": "backcountry-0173",
+      "title": "Let Your Love Flow",
+      "artist": "The Bellamy Brothers",
+      "type": "dj",
+      "duration": 3.768,
+      "audioFileName": "BackCountry - DJ outro - Let Your Love Flow (1).mp3"
+    },
+    {
+      "id": "backcountry-0174",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 15.168,
+      "audioFileName": "BackCountry - DJ talk 5.mp3"
+    },
+    {
+      "id": "backcountry-0176",
+      "title": "Music Bed",
+      "artist": "Back Country Radio",
+      "type": "other",
+      "duration": 57.912,
+      "audioFileName": "BackCountry - Music bed 6.mp3"
+    },
+    {
+      "id": "backcountry-0177",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 3.0,
+      "audioFileName": "BackCountry - DJ intro 17.mp3"
+    },
+    {
+      "id": "backcountry-0178",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.408,
+      "audioFileName": "BackCountry - Jingle 21.mp3"
+    },
+    {
+      "id": "backcountry-0179",
+      "title": "Love Is Alive",
+      "artist": "The Judds",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "BackCountry - DJ intro - Love Is Alive (1).mp3"
+    },
+    {
+      "id": "backcountry-0180",
+      "title": "Love Is Alive",
+      "artist": "The Judds",
+      "type": "music",
+      "duration": 224.112,
+      "audioFileName": "BackCountry - Thejudds - Love Is Alive.mp3"
+    },
+    {
+      "id": "backcountry-0181",
+      "title": "Love Is Alive",
+      "artist": "The Judds",
+      "type": "dj",
+      "duration": 5.736,
+      "audioFileName": "BackCountry - DJ outro - Love Is Alive (1).mp3"
+    },
+    {
+      "id": "backcountry-0182",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 16.68,
+      "audioFileName": "BackCountry - DJ talk 6.mp3"
+    },
+    {
+      "id": "backcountry-0184",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 11.28,
+      "audioFileName": "BackCountry - DJ intro 7.mp3"
+    },
+    {
+      "id": "backcountry-0185",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 2.64,
+      "audioFileName": "BackCountry - DJ outro 20.mp3"
+    },
+    {
+      "id": "backcountry-0186",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 36.696,
+      "audioFileName": "BackCountry - Advert 148.mp3"
+    },
+    {
+      "id": "backcountry-0187",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 32.616,
+      "audioFileName": "BackCountry - Advert 154.mp3"
+    },
+    {
+      "id": "backcountry-0188",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 38.52,
+      "audioFileName": "BackCountry - Advert 157.mp3"
+    },
+    {
+      "id": "backcountry-0189",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 33.456,
+      "audioFileName": "BackCountry - Advert 170.mp3"
+    },
+    {
+      "id": "backcountry-0190",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.6,
+      "audioFileName": "BackCountry - Jingle 22.mp3"
+    },
+    {
+      "id": "backcountry-0191",
+      "title": "Walk Softly On This Heart",
+      "artist": "The Kentucky Headhunters",
+      "type": "dj",
+      "duration": 4.968,
+      "audioFileName": "BackCountry - DJ intro - Walk Softly On This Heart (1).mp3"
+    },
+    {
+      "id": "backcountry-0192",
+      "title": "Walk Softly On This Heart",
+      "artist": "The Kentucky Headhunters",
+      "type": "music",
+      "duration": 215.376,
+      "audioFileName": "BackCountry - Thekentuckyheadhunters - Walk Softly On This Heart.mp3"
+    },
+    {
+      "id": "backcountry-0193",
+      "title": "Walk Softly On This Heart",
+      "artist": "The Kentucky Headhunters",
+      "type": "dj",
+      "duration": 3.984,
+      "audioFileName": "BackCountry - DJ outro - Walk Softly On This Heart (1).mp3"
+    },
+    {
+      "id": "backcountry-0194",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 8.808,
+      "audioFileName": "BackCountry - DJ talk 7.mp3"
+    },
+    {
+      "id": "backcountry-0195",
+      "title": "Rhinestone Cowboy",
+      "artist": "Glen Campbell",
+      "type": "dj",
+      "duration": 9.216,
+      "audioFileName": "BackCountry - DJ intro 3.mp3"
+    },
+    {
+      "id": "backcountry-0035-generic-intro-backcountry-0195",
+      "title": "Rhinestone Cowboy",
+      "artist": "Glen Campbell",
+      "type": "music",
+      "duration": 178.632,
+      "audioFileName": "BackCountry - Glencampbell - Rhinestone Cowboy.mp3"
+    },
+    {
+      "id": "backcountry-0196",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 8.664,
+      "audioFileName": "BackCountry - DJ outro 10.mp3"
+    },
+    {
+      "id": "backcountry-0197",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 31.344,
+      "audioFileName": "BackCountry - Talk 2.mp3"
+    },
+    {
+      "id": "backcountry-0198",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.448,
+      "audioFileName": "BackCountry - Jingle 23.mp3"
+    },
+    {
+      "id": "backcountry-0081",
+      "title": "Polk Salad Annie",
+      "artist": "Tony Joe White",
+      "type": "dj",
+      "duration": 5.904,
+      "audioFileName": "BackCountry - DJ intro 5.mp3"
+    },
+    {
+      "id": "backcountry-0199",
+      "title": "Polk Salad Annie",
+      "artist": "Tony Joe White",
+      "type": "music",
+      "duration": 216.552,
+      "audioFileName": "BackCountry - Tonyjoewhite - Polk Salad Annie.mp3"
+    },
+    {
+      "id": "backcountry-0200",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 13.32,
+      "audioFileName": "BackCountry - DJ talk 8.mp3"
+    },
+    {
+      "id": "backcountry-0201",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 10.152,
+      "audioFileName": "BackCountry - DJ outro 4.mp3"
+    },
+    {
+      "id": "backcountry-0202",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 12.72,
+      "audioFileName": "BackCountry - DJ talk 19.mp3"
+    },
+    {
+      "id": "backcountry-0203",
+      "title": "A Country Boy Can Survive",
+      "artist": "Hank Williams Jr.",
+      "type": "dj",
+      "duration": 2.784,
+      "audioFileName": "BackCountry - DJ intro 18.mp3"
+    },
+    {
+      "id": "backcountry-0049-generic-intro-backcountry-0203",
+      "title": "A Country Boy Can Survive",
+      "artist": "Hank Williams Jr.",
+      "type": "music",
+      "duration": 252.456,
+      "audioFileName": "BackCountry - Hankwilliamsjr - A Country Boy Can Survive.mp3"
+    },
+    {
+      "id": "backcountry-0204",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 47.592,
+      "audioFileName": "BackCountry - Advert 175.mp3"
+    },
+    {
+      "id": "backcountry-0205",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 35.52,
+      "audioFileName": "BackCountry - Advert 178.mp3"
+    },
+    {
+      "id": "backcountry-0206",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 39.384,
+      "audioFileName": "BackCountry - Advert 182.mp3"
+    },
+    {
+      "id": "backcountry-0207",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 32.904,
+      "audioFileName": "BackCountry - Advert 191.mp3"
+    },
+    {
+      "id": "backcountry-0208",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.824,
+      "audioFileName": "BackCountry - Jingle 24.mp3"
+    },
+    {
+      "id": "backcountry-0209",
+      "title": "Gold Dust Woman",
+      "artist": "Waylon Jennings",
+      "type": "dj",
+      "duration": 6.192,
+      "audioFileName": "BackCountry - DJ intro - Gold Dust Woman (1).mp3"
+    },
+    {
+      "id": "backcountry-0210",
+      "title": "Gold Dust Woman",
+      "artist": "Waylon Jennings",
+      "type": "music",
+      "duration": 225.336,
+      "audioFileName": "BackCountry - Waylonjennings - Gold Dust Woman.mp3"
+    },
+    {
+      "id": "backcountry-0211",
+      "title": "Gold Dust Woman",
+      "artist": "Waylon Jennings",
+      "type": "dj",
+      "duration": 3.84,
+      "audioFileName": "BackCountry - DJ outro - Gold Dust Woman (1).mp3"
+    },
+    {
+      "id": "backcountry-0212",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 9.408,
+      "audioFileName": "BackCountry - DJ talk 9.mp3"
+    },
+    {
+      "id": "backcountry-0213",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 11.136,
+      "audioFileName": "BackCountry - DJ talk 15.mp3"
+    },
+    {
+      "id": "backcountry-0214",
+      "title": "Music Bed",
+      "artist": "Back Country Radio",
+      "type": "other",
+      "duration": 52.128,
+      "audioFileName": "BackCountry - Music bed 7.mp3"
+    },
+    {
+      "id": "backcountry-0215",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 3.312,
+      "audioFileName": "BackCountry - DJ outro 21.mp3"
+    },
+    {
+      "id": "backcountry-0216",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.88,
+      "audioFileName": "BackCountry - Jingle 25.mp3"
+    },
+    {
+      "id": "backcountry-0217",
+      "title": "Thanks To The Cathouse",
+      "artist": "Waylon Jennings",
+      "type": "dj",
+      "duration": 8.424,
+      "audioFileName": "BackCountry - DJ intro - Thanks To The Cathouse (1).mp3"
+    },
+    {
+      "id": "backcountry-0218",
+      "title": "Thanks To The Cathouse",
+      "artist": "Waylon Jennings",
+      "type": "music",
+      "duration": 160.344,
+      "audioFileName": "BackCountry - Waylonjennings - Thanks To The Cathouse.mp3"
+    },
+    {
+      "id": "backcountry-0219",
+      "title": "Thanks To The Cathouse",
+      "artist": "Waylon Jennings",
+      "type": "dj",
+      "duration": 9.192,
+      "audioFileName": "BackCountry - DJ outro - Thanks To The Cathouse (1).mp3"
+    },
+    {
+      "id": "backcountry-0220",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 13.872,
+      "audioFileName": "BackCountry - DJ talk 10.mp3"
+    },
+    {
+      "id": "backcountry-0222",
+      "title": "I've Been Down",
+      "artist": "Hank Williams Jr.",
+      "type": "dj",
+      "duration": 15.0,
+      "audioFileName": "BackCountry - DJ intro 8.mp3"
+    },
+    {
+      "id": "backcountry-0057-generic-intro-backcountry-0222",
+      "title": "I've Been Down",
+      "artist": "Hank Williams Jr.",
+      "type": "music",
+      "duration": 217.848,
+      "audioFileName": "BackCountry - Hankwilliamsjr - Ive Been Down.mp3"
+    },
+    {
+      "id": "backcountry-0223",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 23.904,
+      "audioFileName": "BackCountry - Talk 3.mp3"
+    },
+    {
+      "id": "backcountry-0224",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 47.496,
+      "audioFileName": "BackCountry - Advert 195.mp3"
+    },
+    {
+      "id": "backcountry-0225",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 36.024,
+      "audioFileName": "BackCountry - Advert 202.mp3"
+    },
+    {
+      "id": "backcountry-0226",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 38.352,
+      "audioFileName": "BackCountry - Advert 204.mp3"
+    },
+    {
+      "id": "backcountry-0227",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.04,
+      "audioFileName": "BackCountry - Jingle 26.mp3"
+    },
+    {
+      "id": "backcountry-0228",
+      "title": "Waymore's Blues",
+      "artist": "Waylon Jennings",
+      "type": "dj",
+      "duration": 5.448,
+      "audioFileName": "BackCountry - DJ intro - Waymores Blues (1).mp3"
+    },
+    {
+      "id": "backcountry-0229",
+      "title": "Waymore's Blues",
+      "artist": "Waylon Jennings",
+      "type": "music",
+      "duration": 155.712,
+      "audioFileName": "BackCountry - Waylonjennings - Waymores Blues.mp3"
+    },
+    {
+      "id": "backcountry-0230",
+      "title": "Waymore's Blues",
+      "artist": "Waylon Jennings",
+      "type": "dj",
+      "duration": 4.32,
+      "audioFileName": "BackCountry - DJ outro - Waymores Blues (1).mp3"
+    },
+    {
+      "id": "backcountry-0231",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 16.08,
+      "audioFileName": "BackCountry - DJ talk 11.mp3"
+    },
+    {
+      "id": "backcountry-0232",
+      "title": "Music Bed",
+      "artist": "Back Country Radio",
+      "type": "other",
+      "duration": 30.552,
+      "audioFileName": "BackCountry - Music bed 3.mp3"
+    },
+    {
+      "id": "backcountry-0233",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 7.944,
+      "audioFileName": "BackCountry - DJ outro 12.mp3"
+    },
+    {
+      "id": "backcountry-0234",
+      "title": "The Conversation",
+      "artist": "Hank Williams Jr., Waylon Jennings",
+      "type": "dj",
+      "duration": 3.576,
+      "audioFileName": "BackCountry - DJ intro 19.mp3"
+    },
+    {
+      "id": "backcountry-0070-generic-intro-backcountry-0234",
+      "title": "The Conversation",
+      "artist": "Hank Williams Jr., Waylon Jennings",
+      "type": "music",
+      "duration": 224.736,
+      "audioFileName": "BackCountry - Hankwilliamsjr, Waylonjennings - The Conversation.mp3"
+    },
+    {
+      "id": "backcountry-0235",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.44,
+      "audioFileName": "BackCountry - Jingle 27.mp3"
+    },
+    {
+      "id": "backcountry-0082",
+      "title": "Just To Satisfy You",
+      "artist": "Waylon Jennings, Willie Nelson",
+      "type": "dj",
+      "duration": 2.784,
+      "audioFileName": "BackCountry - DJ intro 14.mp3"
+    },
+    {
+      "id": "backcountry-0236",
+      "title": "Just To Satisfy You",
+      "artist": "Waylon Jennings, Willie Nelson",
+      "type": "music",
+      "duration": 161.496,
+      "audioFileName": "BackCountry - Waylonjennings, Willienelson - Just To Satisfy You.mp3"
+    },
+    {
+      "id": "backcountry-0237",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 11.184,
+      "audioFileName": "BackCountry - DJ talk 12.mp3"
+    },
+    {
+      "id": "backcountry-0238",
+      "title": "Back Country Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.024,
+      "audioFileName": "BackCountry - Jingle 30.mp3"
+    },
+    {
+      "id": "backcountry-0239",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "talk",
+      "duration": 13.44,
+      "audioFileName": "BackCountry - DJ talk 20.mp3"
+    },
+    {
+      "id": "backcountry-0240",
+      "title": "DJ Segment",
+      "artist": "Back Country Radio",
+      "type": "dj",
+      "duration": 2.928,
+      "audioFileName": "BackCountry - DJ outro 22.mp3"
+    },
+    {
+      "id": "backcountry-0241",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 28.776,
+      "audioFileName": "BackCountry - Advert 206.mp3"
+    },
+    {
+      "id": "backcountry-0242",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 43.44,
+      "audioFileName": "BackCountry - Advert 208.mp3"
+    },
+    {
+      "id": "backcountry-0243",
+      "title": "Advertisement",
+      "artist": "Back Country Radio",
+      "type": "advertisement",
+      "duration": 41.184,
+      "audioFileName": "BackCountry - Advert 214.mp3"
+    }
+  ]
+}

@@ -1,0 +1,1102 @@
+{
+  "stationID": "wktt",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "wktt-0131",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 40.4535,
+      "audioFileName": "WKTT - Talk 51.mp3"
+    },
+    {
+      "id": "wktt-0001",
+      "title": "Hit the Bricks - Episode 1, Part 1",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 273.3935,
+      "audioFileName": "WKTT - Hit the Bricks - episode 1, part 1.mp3"
+    },
+    {
+      "id": "wktt-0002",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 35.0335,
+      "audioFileName": "WKTT - Advert 006.mp3"
+    },
+    {
+      "id": "wktt-0003",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 27.3335,
+      "audioFileName": "WKTT - Advert 011.mp3"
+    },
+    {
+      "id": "wktt-0004",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 35.2335,
+      "audioFileName": "WKTT - Advert 015.mp3"
+    },
+    {
+      "id": "wktt-0120",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 16.1935,
+      "audioFileName": "WKTT - Talk 48.mp3"
+    },
+    {
+      "id": "wktt-0005",
+      "title": "Hit the Bricks - Episode 1, Part 2",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 319.6535,
+      "audioFileName": "WKTT - Hit the Bricks - episode 1, part 2.mp3"
+    },
+    {
+      "id": "wktt-0136",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 17.6335,
+      "audioFileName": "WKTT - Talk 53.mp3"
+    },
+    {
+      "id": "wktt-0006",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 40.7135,
+      "audioFileName": "WKTT - Advert 017.mp3"
+    },
+    {
+      "id": "wktt-0007",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 37.7935,
+      "audioFileName": "WKTT - Advert 021.mp3"
+    },
+    {
+      "id": "wktt-0008",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 70.2135,
+      "audioFileName": "WKTT - Advert 022.mp3"
+    },
+    {
+      "id": "wktt-0009",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 16.2535,
+      "audioFileName": "WKTT - Talk 17.mp3"
+    },
+    {
+      "id": "wktt-0010",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 51.2135,
+      "audioFileName": "WKTT - Advert 024.mp3"
+    },
+    {
+      "id": "wktt-0011",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 42.3335,
+      "audioFileName": "WKTT - Advert 027.mp3"
+    },
+    {
+      "id": "wktt-0012",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 46.3735,
+      "audioFileName": "WKTT - Advert 030.mp3"
+    },
+    {
+      "id": "wktt-0013",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 9.9535,
+      "audioFileName": "WKTT - Talk 18.mp3"
+    },
+    {
+      "id": "wktt-0014",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 14.4535,
+      "audioFileName": "WKTT - Talk 19.mp3"
+    },
+    {
+      "id": "wktt-0015",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 54.5135,
+      "audioFileName": "WKTT - Advert 043.mp3"
+    },
+    {
+      "id": "wktt-0016",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 42.8335,
+      "audioFileName": "WKTT - Advert 045.mp3"
+    },
+    {
+      "id": "wktt-0017",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 38.3935,
+      "audioFileName": "WKTT - Advert 046.mp3"
+    },
+    {
+      "id": "wktt-0018",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 12.8335,
+      "audioFileName": "WKTT - Talk 20.mp3"
+    },
+    {
+      "id": "wktt-0019",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 14.6735,
+      "audioFileName": "WKTT - Talk 21.mp3"
+    },
+    {
+      "id": "wktt-0062",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 17.5735,
+      "audioFileName": "WKTT - Talk 30.mp3"
+    },
+    {
+      "id": "wktt-0020",
+      "title": "The Richard Bastion Show - Episode 1, Part 1",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 95.5335,
+      "audioFileName": "WKTT - The Richard Bastion Show - episode 1, part 1.mp3"
+    },
+    {
+      "id": "wktt-0021",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 40.5935,
+      "audioFileName": "WKTT - Advert 047.mp3"
+    },
+    {
+      "id": "wktt-0022",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 49.8335,
+      "audioFileName": "WKTT - Advert 048.mp3"
+    },
+    {
+      "id": "wktt-0023",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 35.2335,
+      "audioFileName": "WKTT - Advert 051.mp3"
+    },
+    {
+      "id": "wktt-0024",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 13.7735,
+      "audioFileName": "WKTT - Talk 22.mp3"
+    },
+    {
+      "id": "wktt-0025",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 12.8935,
+      "audioFileName": "WKTT - Talk 23.mp3"
+    },
+    {
+      "id": "wktt-0026",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 12.6735,
+      "audioFileName": "WKTT - Talk 24.mp3"
+    },
+    {
+      "id": "wktt-0027",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 26.5335,
+      "audioFileName": "WKTT - Advert 053.mp3"
+    },
+    {
+      "id": "wktt-0028",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 45.7735,
+      "audioFileName": "WKTT - Advert 064.mp3"
+    },
+    {
+      "id": "wktt-0029",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 42.7535,
+      "audioFileName": "WKTT - Advert 065.mp3"
+    },
+    {
+      "id": "wktt-0030",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 14.1735,
+      "audioFileName": "WKTT - Talk 25.mp3"
+    },
+    {
+      "id": "wktt-0031",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 17.1335,
+      "audioFileName": "WKTT - Talk 26.mp3"
+    },
+    {
+      "id": "wktt-0032",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 14.4135,
+      "audioFileName": "WKTT - Talk 27.mp3"
+    },
+    {
+      "id": "wktt-0096",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 8.4735,
+      "audioFileName": "WKTT - Talk 43.mp3"
+    },
+    {
+      "id": "wktt-0033",
+      "title": "The Richard Bastion Show - Episode 1, Part 4",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 129.9935,
+      "audioFileName": "WKTT - The Richard Bastion Show - episode 1, part 4.mp3"
+    },
+    {
+      "id": "wktt-0034",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 40.3935,
+      "audioFileName": "WKTT - Advert 067.mp3"
+    },
+    {
+      "id": "wktt-0035",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 51.4135,
+      "audioFileName": "WKTT - Advert 068.mp3"
+    },
+    {
+      "id": "wktt-0036",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 52.0935,
+      "audioFileName": "WKTT - Advert 071.mp3"
+    },
+    {
+      "id": "wktt-0113",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 9.5135,
+      "audioFileName": "WKTT - Talk 44.mp3"
+    },
+    {
+      "id": "wktt-0037",
+      "title": "The Richard Bastion Show - Episode 1, Part 5",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 203.6135,
+      "audioFileName": "WKTT - The Richard Bastion Show - episode 1, part 5.mp3"
+    },
+    {
+      "id": "wktt-0038",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 37.3535,
+      "audioFileName": "WKTT - Advert 073.mp3"
+    },
+    {
+      "id": "wktt-0039",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 54.9735,
+      "audioFileName": "WKTT - Advert 074.mp3"
+    },
+    {
+      "id": "wktt-0040",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 36.9335,
+      "audioFileName": "WKTT - Advert 077.mp3"
+    },
+    {
+      "id": "wktt-0114",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 9.0135,
+      "audioFileName": "WKTT - Talk 45.mp3"
+    },
+    {
+      "id": "wktt-0041",
+      "title": "The Richard Bastion Show - Episode 1, Part 6",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 249.1535,
+      "audioFileName": "WKTT - The Richard Bastion Show - episode 1, part 6.mp3"
+    },
+    {
+      "id": "wktt-0042",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 47.2135,
+      "audioFileName": "WKTT - Advert 079.mp3"
+    },
+    {
+      "id": "wktt-0043",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 58.0335,
+      "audioFileName": "WKTT - Advert 080.mp3"
+    },
+    {
+      "id": "wktt-0044",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 38.5735,
+      "audioFileName": "WKTT - Advert 081.mp3"
+    },
+    {
+      "id": "wktt-0115",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 18.5135,
+      "audioFileName": "WKTT - Talk 46.mp3"
+    },
+    {
+      "id": "wktt-0045",
+      "title": "The Richard Bastion Show - Episode 1, Part 7",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 115.0735,
+      "audioFileName": "WKTT - The Richard Bastion Show - episode 1, part 7.mp3"
+    },
+    {
+      "id": "wktt-0046",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 38.4135,
+      "audioFileName": "WKTT - Advert 087.mp3"
+    },
+    {
+      "id": "wktt-0047",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 33.9135,
+      "audioFileName": "WKTT - Advert 088.mp3"
+    },
+    {
+      "id": "wktt-0048",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 28.9335,
+      "audioFileName": "WKTT - Advert 096.mp3"
+    },
+    {
+      "id": "wktt-0119",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 15.7135,
+      "audioFileName": "WKTT - Talk 47.mp3"
+    },
+    {
+      "id": "wktt-0049",
+      "title": "The Richard Bastion Show - Episode 1, Part 8",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 148.4335,
+      "audioFileName": "WKTT - The Richard Bastion Show - episode 1, part 8.mp3"
+    },
+    {
+      "id": "wktt-0050",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 30.4935,
+      "audioFileName": "WKTT - Advert 097.mp3"
+    },
+    {
+      "id": "wktt-0051",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 33.8535,
+      "audioFileName": "WKTT - Advert 098.mp3"
+    },
+    {
+      "id": "wktt-0052",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 29.0935,
+      "audioFileName": "WKTT - Advert 099.mp3"
+    },
+    {
+      "id": "wktt-0074",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 14.1135,
+      "audioFileName": "WKTT - Talk 34.mp3"
+    },
+    {
+      "id": "wktt-0053",
+      "title": "The Richard Bastion Show - Episode 1, Part 9",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 102.9135,
+      "audioFileName": "WKTT - The Richard Bastion Show - episode 1, part 9.mp3"
+    },
+    {
+      "id": "wktt-0054",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 62.7735,
+      "audioFileName": "WKTT - Advert 100.mp3"
+    },
+    {
+      "id": "wktt-0055",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 65.8335,
+      "audioFileName": "WKTT - Advert 101.mp3"
+    },
+    {
+      "id": "wktt-0056",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 38.0135,
+      "audioFileName": "WKTT - Advert 102.mp3"
+    },
+    {
+      "id": "wktt-0057",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 17.0535,
+      "audioFileName": "WKTT - Talk 28.mp3"
+    },
+    {
+      "id": "wktt-0058",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 14.4735,
+      "audioFileName": "WKTT - Talk 29.mp3"
+    },
+    {
+      "id": "wktt-0059",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 42.0335,
+      "audioFileName": "WKTT - Advert 106.mp3"
+    },
+    {
+      "id": "wktt-0060",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 31.1535,
+      "audioFileName": "WKTT - Advert 107.mp3"
+    },
+    {
+      "id": "wktt-0061",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 29.4735,
+      "audioFileName": "WKTT - Advert 112.mp3"
+    },
+    {
+      "id": "wktt-0132",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 33.9535,
+      "audioFileName": "WKTT - Talk 52.mp3"
+    },
+    {
+      "id": "wktt-0065",
+      "title": "Hit the Bricks - Episode 2, Part 1",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 399.0735,
+      "audioFileName": "WKTT - Hit the Bricks - episode 2, part 1.mp3"
+    },
+    {
+      "id": "wktt-0066",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 40.8535,
+      "audioFileName": "WKTT - Advert 113.mp3"
+    },
+    {
+      "id": "wktt-0067",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 40.1935,
+      "audioFileName": "WKTT - Advert 117.mp3"
+    },
+    {
+      "id": "wktt-0068",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 45.2535,
+      "audioFileName": "WKTT - Advert 121.mp3"
+    },
+    {
+      "id": "wktt-0121",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 12.2735,
+      "audioFileName": "WKTT - Talk 49.mp3"
+    },
+    {
+      "id": "wktt-0069",
+      "title": "Hit the Bricks - Episode 2, Part 2",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 695.8535,
+      "audioFileName": "WKTT - Hit the Bricks - episode 2, part 2.mp3"
+    },
+    {
+      "id": "wktt-0137",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 15.9735,
+      "audioFileName": "WKTT - Talk 54.mp3"
+    },
+    {
+      "id": "wktt-0070",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 42.0535,
+      "audioFileName": "WKTT - Advert 122.mp3"
+    },
+    {
+      "id": "wktt-0071",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 36.9935,
+      "audioFileName": "WKTT - Advert 125.mp3"
+    },
+    {
+      "id": "wktt-0072",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 64.0535,
+      "audioFileName": "WKTT - Advert 128.mp3"
+    },
+    {
+      "id": "wktt-0009-ad-separator-1",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 16.2535,
+      "audioFileName": "WKTT - Talk 17.mp3"
+    },
+    {
+      "id": "wktt-0075",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 43.3535,
+      "audioFileName": "WKTT - Advert 130.mp3"
+    },
+    {
+      "id": "wktt-0076",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 47.3935,
+      "audioFileName": "WKTT - Advert 131.mp3"
+    },
+    {
+      "id": "wktt-0077",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 34.9935,
+      "audioFileName": "WKTT - Advert 133.mp3"
+    },
+    {
+      "id": "wktt-0009-ad-separator-2",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 16.2535,
+      "audioFileName": "WKTT - Talk 17.mp3"
+    },
+    {
+      "id": "wktt-0080",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 34.8335,
+      "audioFileName": "WKTT - Advert 134.mp3"
+    },
+    {
+      "id": "wktt-0081",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 26.6935,
+      "audioFileName": "WKTT - Advert 140.mp3"
+    },
+    {
+      "id": "wktt-0082",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 19.2735,
+      "audioFileName": "WKTT - Advert 142.mp3"
+    },
+    {
+      "id": "wktt-0063",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 11.3135,
+      "audioFileName": "WKTT - Talk 31.mp3"
+    },
+    {
+      "id": "wktt-0085",
+      "title": "The Richard Bastion Show - Episode 2, Part 1",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 84.1135,
+      "audioFileName": "WKTT - The Richard Bastion Show - episode 2, part 1.mp3"
+    },
+    {
+      "id": "wktt-0086",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 28.2335,
+      "audioFileName": "WKTT - Advert 144.mp3"
+    },
+    {
+      "id": "wktt-0087",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 52.4135,
+      "audioFileName": "WKTT - Advert 146.mp3"
+    },
+    {
+      "id": "wktt-0088",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 56.2735,
+      "audioFileName": "WKTT - Advert 149.mp3"
+    },
+    {
+      "id": "wktt-0009-ad-separator-3",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 16.2535,
+      "audioFileName": "WKTT - Talk 17.mp3"
+    },
+    {
+      "id": "wktt-0091",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 42.5535,
+      "audioFileName": "WKTT - Advert 150.mp3"
+    },
+    {
+      "id": "wktt-0092",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 46.9735,
+      "audioFileName": "WKTT - Advert 153.mp3"
+    },
+    {
+      "id": "wktt-0093",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 32.5735,
+      "audioFileName": "WKTT - Advert 154.mp3"
+    },
+    {
+      "id": "wktt-0078",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 17.2335,
+      "audioFileName": "WKTT - Talk 35.mp3"
+    },
+    {
+      "id": "wktt-0097",
+      "title": "The Richard Bastion Show - Episode 2, Part 4",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 136.0135,
+      "audioFileName": "WKTT - The Richard Bastion Show - episode 2, part 4.mp3"
+    },
+    {
+      "id": "wktt-0098",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 65.4535,
+      "audioFileName": "WKTT - Advert 156.mp3"
+    },
+    {
+      "id": "wktt-0099",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 38.4735,
+      "audioFileName": "WKTT - Advert 157.mp3"
+    },
+    {
+      "id": "wktt-0100",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 22.4935,
+      "audioFileName": "WKTT - Advert 161.mp3"
+    },
+    {
+      "id": "wktt-0079",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 16.6335,
+      "audioFileName": "WKTT - Talk 36.mp3"
+    },
+    {
+      "id": "wktt-0101",
+      "title": "The Richard Bastion Show - Episode 2, Part 5",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 605.9135,
+      "audioFileName": "WKTT - The Richard Bastion Show - episode 2, part 5.mp3"
+    },
+    {
+      "id": "wktt-0102",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 54.9135,
+      "audioFileName": "WKTT - Advert 168.mp3"
+    },
+    {
+      "id": "wktt-0103",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 33.4135,
+      "audioFileName": "WKTT - Advert 170.mp3"
+    },
+    {
+      "id": "wktt-0104",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 46.7535,
+      "audioFileName": "WKTT - Advert 174.mp3"
+    },
+    {
+      "id": "wktt-0083",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 10.0935,
+      "audioFileName": "WKTT - Talk 37.mp3"
+    },
+    {
+      "id": "wktt-0105",
+      "title": "The Richard Bastion Show - Episode 2, Part 6",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 117.3335,
+      "audioFileName": "WKTT - The Richard Bastion Show - episode 2, part 6.mp3"
+    },
+    {
+      "id": "wktt-0106",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 47.5535,
+      "audioFileName": "WKTT - Advert 175.mp3"
+    },
+    {
+      "id": "wktt-0107",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 44.9135,
+      "audioFileName": "WKTT - Advert 180.mp3"
+    },
+    {
+      "id": "wktt-0108",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 39.3535,
+      "audioFileName": "WKTT - Advert 182.mp3"
+    },
+    {
+      "id": "wktt-0084",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 11.5135,
+      "audioFileName": "WKTT - Talk 38.mp3"
+    },
+    {
+      "id": "wktt-0109",
+      "title": "The Richard Bastion Show - Episode 2, Part 7",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 73.0535,
+      "audioFileName": "WKTT - The Richard Bastion Show - episode 2, part 7.mp3"
+    },
+    {
+      "id": "wktt-0110",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 30.2135,
+      "audioFileName": "WKTT - Advert 183.mp3"
+    },
+    {
+      "id": "wktt-0111",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 52.6535,
+      "audioFileName": "WKTT - Advert 184.mp3"
+    },
+    {
+      "id": "wktt-0112",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 33.5335,
+      "audioFileName": "WKTT - Advert 187.mp3"
+    },
+    {
+      "id": "wktt-0009-ad-separator-4",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 16.2535,
+      "audioFileName": "WKTT - Talk 17.mp3"
+    },
+    {
+      "id": "wktt-0116",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 27.2735,
+      "audioFileName": "WKTT - Advert 190.mp3"
+    },
+    {
+      "id": "wktt-0117",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 32.8735,
+      "audioFileName": "WKTT - Advert 191.mp3"
+    },
+    {
+      "id": "wktt-0118",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 47.4535,
+      "audioFileName": "WKTT - Advert 195.mp3"
+    },
+    {
+      "id": "wktt-0064",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 17.5135,
+      "audioFileName": "WKTT - Talk 32.mp3"
+    },
+    {
+      "id": "wktt-0122",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 317.6935,
+      "audioFileName": "WKTT - Talk 56.mp3"
+    },
+    {
+      "id": "wktt-0123",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 45.8935,
+      "audioFileName": "WKTT - Advert 200.mp3"
+    },
+    {
+      "id": "wktt-0124",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 54.0135,
+      "audioFileName": "WKTT - Advert 201.mp3"
+    },
+    {
+      "id": "wktt-0125",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 35.9935,
+      "audioFileName": "WKTT - Advert 202.mp3"
+    },
+    {
+      "id": "wktt-0073",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 19.7735,
+      "audioFileName": "WKTT - Talk 33.mp3"
+    },
+    {
+      "id": "wktt-0126",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 233.4335,
+      "audioFileName": "WKTT - Talk 57.mp3"
+    },
+    {
+      "id": "wktt-0127",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 38.3135,
+      "audioFileName": "WKTT - Advert 204.mp3"
+    },
+    {
+      "id": "wktt-0128",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 35.9335,
+      "audioFileName": "WKTT - Advert 205.mp3"
+    },
+    {
+      "id": "wktt-0129",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 28.7335,
+      "audioFileName": "WKTT - Advert 206.mp3"
+    },
+    {
+      "id": "wktt-0009-ad-separator-5",
+      "title": "Talk Segment",
+      "artist": "WKTT",
+      "type": "talk",
+      "duration": 16.2535,
+      "audioFileName": "WKTT - Talk 17.mp3"
+    },
+    {
+      "id": "wktt-0133",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 38.5135,
+      "audioFileName": "WKTT - Advert 209.mp3"
+    },
+    {
+      "id": "wktt-0134",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 35.3935,
+      "audioFileName": "WKTT - Advert 213.mp3"
+    },
+    {
+      "id": "wktt-0135",
+      "title": "Advertisement",
+      "artist": "WKTT",
+      "type": "advertisement",
+      "duration": 41.1535,
+      "audioFileName": "WKTT - Advert 214.mp3"
+    }
+  ]
+}

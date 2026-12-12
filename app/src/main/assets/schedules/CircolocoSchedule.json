@@ -1,0 +1,2110 @@
+{
+  "stationID": "circoloco",
+  "revision": 2,
+  "segments": [
+    {
+      "id": "circoloco-0001",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 4.128,
+      "audioFileName": "Circoloco - Jingle 1.mp3"
+    },
+    {
+      "id": "circoloco-0092",
+      "title": "Last Night",
+      "artist": "Carlita, Bakar",
+      "type": "dj",
+      "duration": 1.848,
+      "audioFileName": "Circoloco - DJ intro - Last Night (2).mp3"
+    },
+    {
+      "id": "circoloco-0094-intro-variant-2",
+      "title": "Last Night",
+      "artist": "Carlita, Bakar",
+      "type": "music",
+      "duration": 196.632,
+      "audioFileName": "Circoloco - Carlita, Bakar - Last Night.mp3"
+    },
+    {
+      "id": "circoloco-0002",
+      "title": "Rockmi",
+      "artist": "Mapache",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "Circoloco - DJ intro - Rockmi (1).mp3"
+    },
+    {
+      "id": "circoloco-0003",
+      "title": "Rockmi",
+      "artist": "Mapache",
+      "type": "music",
+      "duration": 196.608,
+      "audioFileName": "Circoloco - Mapache - Rockmi.mp3"
+    },
+    {
+      "id": "circoloco-0004",
+      "title": "Rockmi",
+      "artist": "Mapache",
+      "type": "dj",
+      "duration": 8.88,
+      "audioFileName": "Circoloco - DJ outro - Rockmi (1).mp3"
+    },
+    {
+      "id": "circoloco-0005",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 4.56,
+      "audioFileName": "Circoloco - Jingle 2.mp3"
+    },
+    {
+      "id": "circoloco-0007",
+      "title": "News Update",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 6.264,
+      "audioFileName": "Circoloco - DJ - over to the adverts 3.mp3"
+    },
+    {
+      "id": "circoloco-0006",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 37.272,
+      "audioFileName": "Circoloco - Advert 001.mp3"
+    },
+    {
+      "id": "circoloco-0008",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 10.344,
+      "audioFileName": "Circoloco - DJ intro 3.mp3"
+    },
+    {
+      "id": "circoloco-0009",
+      "title": "Music Bed",
+      "artist": "CircoLoco Records Radio",
+      "type": "other",
+      "duration": 41.232,
+      "audioFileName": "Circoloco - Music bed 1.mp3"
+    },
+    {
+      "id": "circoloco-0010",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 3.672,
+      "audioFileName": "Circoloco - Jingle 3.mp3"
+    },
+    {
+      "id": "circoloco-0011",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 33.144,
+      "audioFileName": "Circoloco - Advert 009.mp3"
+    },
+    {
+      "id": "circoloco-0013",
+      "title": "Positive",
+      "artist": "Jamback",
+      "type": "dj",
+      "duration": 6.888,
+      "audioFileName": "Circoloco - DJ intro - Positive (1).mp3"
+    },
+    {
+      "id": "circoloco-0014",
+      "title": "Positive",
+      "artist": "Jamback",
+      "type": "music",
+      "duration": 167.76,
+      "audioFileName": "Circoloco - Jamback - Positive.mp3"
+    },
+    {
+      "id": "circoloco-0015",
+      "title": "Positive",
+      "artist": "Jamback",
+      "type": "dj",
+      "duration": 8.784,
+      "audioFileName": "Circoloco - DJ outro - Positive (1).mp3"
+    },
+    {
+      "id": "circoloco-0016",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 14.256,
+      "audioFileName": "Circoloco - DJ intro 5.mp3"
+    },
+    {
+      "id": "circoloco-0017",
+      "title": "Music Bed",
+      "artist": "CircoLoco Records Radio",
+      "type": "other",
+      "duration": 14.856,
+      "audioFileName": "Circoloco - Music bed 2.mp3"
+    },
+    {
+      "id": "circoloco-0018",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.392,
+      "audioFileName": "Circoloco - Jingle 9.mp3"
+    },
+    {
+      "id": "circoloco-0019",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 54.36,
+      "audioFileName": "Circoloco - Advert 014.mp3"
+    },
+    {
+      "id": "circoloco-0021",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 11.592,
+      "audioFileName": "Circoloco - DJ intro 6.mp3"
+    },
+    {
+      "id": "circoloco-0022",
+      "title": "Music Bed",
+      "artist": "CircoLoco Records Radio",
+      "type": "other",
+      "duration": 28.32,
+      "audioFileName": "Circoloco - Music bed 3.mp3"
+    },
+    {
+      "id": "circoloco-0023",
+      "title": "We On This Ride",
+      "artist": "Chrisstassy",
+      "type": "music",
+      "duration": 223.176,
+      "audioFileName": "Circoloco - Chrisstassy - We On This Ride.mp3"
+    },
+    {
+      "id": "circoloco-0024",
+      "title": "We On This Ride",
+      "artist": "Chrisstassy",
+      "type": "dj",
+      "duration": 4.752,
+      "audioFileName": "Circoloco - DJ outro - We On This Ride (1).mp3"
+    },
+    {
+      "id": "circoloco-0025",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.48,
+      "audioFileName": "Circoloco - Jingle 11.mp3"
+    },
+    {
+      "id": "circoloco-0026",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 30.24,
+      "audioFileName": "Circoloco - Advert 019.mp3"
+    },
+    {
+      "id": "circoloco-0028",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 17.328,
+      "audioFileName": "Circoloco - DJ intro 7.mp3"
+    },
+    {
+      "id": "circoloco-0029",
+      "title": "Music Bed",
+      "artist": "CircoLoco Records Radio",
+      "type": "other",
+      "duration": 30.072,
+      "audioFileName": "Circoloco - Music bed 4.mp3"
+    },
+    {
+      "id": "circoloco-0030",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.552,
+      "audioFileName": "Circoloco - Jingle 12.mp3"
+    },
+    {
+      "id": "circoloco-0031",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 34.92,
+      "audioFileName": "Circoloco - Advert 020.mp3"
+    },
+    {
+      "id": "circoloco-0032",
+      "title": "Silver Lines",
+      "artist": "Anotr, Emilywarren",
+      "type": "music",
+      "duration": 198.624,
+      "audioFileName": "Circoloco - Anotr, Emilywarren - Silver Lines.mp3"
+    },
+    {
+      "id": "circoloco-0034",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 8.472,
+      "audioFileName": "Circoloco - DJ intro 9.mp3"
+    },
+    {
+      "id": "circoloco-0035",
+      "title": "Music Bed",
+      "artist": "CircoLoco Records Radio",
+      "type": "other",
+      "duration": 30.552,
+      "audioFileName": "Circoloco - Music bed 5.mp3"
+    },
+    {
+      "id": "circoloco-0036",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.16,
+      "audioFileName": "Circoloco - Jingle 13.mp3"
+    },
+    {
+      "id": "circoloco-0037",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 29.52,
+      "audioFileName": "Circoloco - Advert 039.mp3"
+    },
+    {
+      "id": "circoloco-0039",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 12.72,
+      "audioFileName": "Circoloco - DJ intro 10.mp3"
+    },
+    {
+      "id": "circoloco-0040",
+      "title": "Music Bed",
+      "artist": "CircoLoco Records Radio",
+      "type": "other",
+      "duration": 58.272,
+      "audioFileName": "Circoloco - Music bed 6.mp3"
+    },
+    {
+      "id": "circoloco-0041",
+      "title": "Bootlicker",
+      "artist": "Sethtroxler",
+      "type": "music",
+      "duration": 205.896,
+      "audioFileName": "Circoloco - Sethtroxler - Bootlicker.mp3"
+    },
+    {
+      "id": "circoloco-0042",
+      "title": "Bootlicker",
+      "artist": "Sethtroxler",
+      "type": "dj",
+      "duration": 9.0,
+      "audioFileName": "Circoloco - DJ outro - Bootlicker (1).mp3"
+    },
+    {
+      "id": "circoloco-0043",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.688,
+      "audioFileName": "Circoloco - Jingle 14.mp3"
+    },
+    {
+      "id": "circoloco-0044",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 42.864,
+      "audioFileName": "Circoloco - Advert 045.mp3"
+    },
+    {
+      "id": "circoloco-0046",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 21.384,
+      "audioFileName": "Circoloco - DJ intro 11.mp3"
+    },
+    {
+      "id": "circoloco-0047",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.728,
+      "audioFileName": "Circoloco - Jingle 15.mp3"
+    },
+    {
+      "id": "circoloco-0048",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 40.632,
+      "audioFileName": "Circoloco - Advert 047.mp3"
+    },
+    {
+      "id": "circoloco-0050",
+      "title": "I Feel Love",
+      "artist": "Chloecaillet, Myd",
+      "type": "music",
+      "duration": 363.48,
+      "audioFileName": "Circoloco - Chloecaillet, Myd - I Feel Love.mp3"
+    },
+    {
+      "id": "circoloco-0051",
+      "title": "I Feel Love",
+      "artist": "Chloecaillet, Myd",
+      "type": "dj",
+      "duration": 3.648,
+      "audioFileName": "Circoloco - DJ outro - I Feel Love (1).mp3"
+    },
+    {
+      "id": "circoloco-0052",
+      "title": "I Feel Love",
+      "artist": "Chloecaillet, Myd",
+      "type": "dj",
+      "duration": 2.784,
+      "audioFileName": "Circoloco - DJ outro - I Feel Love (2).mp3"
+    },
+    {
+      "id": "circoloco-0053",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 7.68,
+      "audioFileName": "Circoloco - DJ intro 12.mp3"
+    },
+    {
+      "id": "circoloco-0054",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.024,
+      "audioFileName": "Circoloco - Jingle 16.mp3"
+    },
+    {
+      "id": "circoloco-0012",
+      "title": "News Update",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 6.6,
+      "audioFileName": "Circoloco - DJ - over to the adverts 4.mp3"
+    },
+    {
+      "id": "circoloco-0055",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 27.864,
+      "audioFileName": "Circoloco - Advert 050.mp3"
+    },
+    {
+      "id": "circoloco-0057",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 10.008,
+      "audioFileName": "Circoloco - DJ intro 13.mp3"
+    },
+    {
+      "id": "circoloco-0058",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.152,
+      "audioFileName": "Circoloco - Jingle 18.mp3"
+    },
+    {
+      "id": "circoloco-0059",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 35.664,
+      "audioFileName": "Circoloco - Advert 054.mp3"
+    },
+    {
+      "id": "circoloco-0060",
+      "title": "Cee See Mee",
+      "artist": "Pional",
+      "type": "dj",
+      "duration": 9.744,
+      "audioFileName": "Circoloco - DJ intro - Cee See Mee (1).mp3"
+    },
+    {
+      "id": "circoloco-0061",
+      "title": "Cee See Mee",
+      "artist": "Pional",
+      "type": "music",
+      "duration": 219.36,
+      "audioFileName": "Circoloco - Pional - Cee See Mee.mp3"
+    },
+    {
+      "id": "circoloco-0062",
+      "title": "Cee See Mee",
+      "artist": "Pional",
+      "type": "dj",
+      "duration": 6.528,
+      "audioFileName": "Circoloco - DJ outro - Cee See Mee (1).mp3"
+    },
+    {
+      "id": "circoloco-0064",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 14.976,
+      "audioFileName": "Circoloco - DJ intro 14.mp3"
+    },
+    {
+      "id": "circoloco-0065",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.728,
+      "audioFileName": "Circoloco - Jingle 19.mp3"
+    },
+    {
+      "id": "circoloco-0066",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 29.904,
+      "audioFileName": "Circoloco - Advert 060.mp3"
+    },
+    {
+      "id": "circoloco-0068",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 16.392,
+      "audioFileName": "Circoloco - DJ intro 17.mp3"
+    },
+    {
+      "id": "circoloco-0069",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.456,
+      "audioFileName": "Circoloco - Jingle 20.mp3"
+    },
+    {
+      "id": "circoloco-0070",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 41.352,
+      "audioFileName": "Circoloco - Advert 061.mp3"
+    },
+    {
+      "id": "circoloco-0071",
+      "title": "Deep N Sexy",
+      "artist": "Rossi, Demi",
+      "type": "dj",
+      "duration": 14.784,
+      "audioFileName": "Circoloco - DJ intro - Deep N Sexy (1).mp3"
+    },
+    {
+      "id": "circoloco-0072",
+      "title": "Deep N Sexy",
+      "artist": "Rossi, Demi",
+      "type": "music",
+      "duration": 219.936,
+      "audioFileName": "Circoloco - Rossi, Demi - Deep N Sexy.mp3"
+    },
+    {
+      "id": "circoloco-0073",
+      "title": "Deep N Sexy",
+      "artist": "Rossi, Demi",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "Circoloco - DJ outro - Deep N Sexy (1).mp3"
+    },
+    {
+      "id": "circoloco-0075",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 19.272,
+      "audioFileName": "Circoloco - DJ intro 19.mp3"
+    },
+    {
+      "id": "circoloco-0076",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.688,
+      "audioFileName": "Circoloco - Jingle 21.mp3"
+    },
+    {
+      "id": "circoloco-0077",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 42.792,
+      "audioFileName": "Circoloco - Advert 065.mp3"
+    },
+    {
+      "id": "circoloco-0079",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 18.696,
+      "audioFileName": "Circoloco - DJ intro 20.mp3"
+    },
+    {
+      "id": "circoloco-0080",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.4,
+      "audioFileName": "Circoloco - Jingle 22.mp3"
+    },
+    {
+      "id": "circoloco-0081",
+      "title": "The Attention Deficit Track",
+      "artist": "Skream, Jackmaster",
+      "type": "dj",
+      "duration": 17.424,
+      "audioFileName": "Circoloco - DJ intro - The Attention Deficit Track (1).mp3"
+    },
+    {
+      "id": "circoloco-0082",
+      "title": "The Attention Deficit Track",
+      "artist": "Skream, Jackmaster",
+      "type": "music",
+      "duration": 228.696,
+      "audioFileName": "Circoloco - Skream, Jackmaster - The Attention Deficit Track.mp3"
+    },
+    {
+      "id": "circoloco-0083",
+      "title": "The Attention Deficit Track",
+      "artist": "Skream, Jackmaster",
+      "type": "dj",
+      "duration": 11.472,
+      "audioFileName": "Circoloco - DJ outro - The Attention Deficit Track (1).mp3"
+    },
+    {
+      "id": "circoloco-0084",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 37.68,
+      "audioFileName": "Circoloco - Advert 069.mp3"
+    },
+    {
+      "id": "circoloco-0085",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 8.664,
+      "audioFileName": "Circoloco - DJ line 124.mp3"
+    },
+    {
+      "id": "circoloco-0086",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 15.864,
+      "audioFileName": "Circoloco - DJ intro 21.mp3"
+    },
+    {
+      "id": "circoloco-0087",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.992,
+      "audioFileName": "Circoloco - Jingle 23.mp3"
+    },
+    {
+      "id": "circoloco-0088",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 40.032,
+      "audioFileName": "Circoloco - Advert 072.mp3"
+    },
+    {
+      "id": "circoloco-0089",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 12.312,
+      "audioFileName": "Circoloco - DJ line 126.mp3"
+    },
+    {
+      "id": "circoloco-0090",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 12.504,
+      "audioFileName": "Circoloco - DJ intro 22.mp3"
+    },
+    {
+      "id": "circoloco-0091",
+      "title": "Last Night",
+      "artist": "Carlita, Bakar",
+      "type": "dj",
+      "duration": 7.968,
+      "audioFileName": "Circoloco - DJ intro - Last Night (1).mp3"
+    },
+    {
+      "id": "circoloco-0094",
+      "title": "Last Night",
+      "artist": "Carlita, Bakar",
+      "type": "music",
+      "duration": 196.632,
+      "audioFileName": "Circoloco - Carlita, Bakar - Last Night.mp3"
+    },
+    {
+      "id": "circoloco-0095",
+      "title": "Last Night",
+      "artist": "Carlita, Bakar",
+      "type": "dj",
+      "duration": 7.248,
+      "audioFileName": "Circoloco - DJ outro - Last Night (1).mp3"
+    },
+    {
+      "id": "circoloco-0096",
+      "title": "Last Night",
+      "artist": "Carlita, Bakar",
+      "type": "dj",
+      "duration": 1.728,
+      "audioFileName": "Circoloco - DJ outro - Last Night (2).mp3"
+    },
+    {
+      "id": "circoloco-0097",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.488,
+      "audioFileName": "Circoloco - Jingle 24.mp3"
+    },
+    {
+      "id": "circoloco-0098",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 36.96,
+      "audioFileName": "Circoloco - Advert 077.mp3"
+    },
+    {
+      "id": "circoloco-0099",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 13.512,
+      "audioFileName": "Circoloco - DJ line 127.mp3"
+    },
+    {
+      "id": "circoloco-0100",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 11.112,
+      "audioFileName": "Circoloco - DJ intro 24.mp3"
+    },
+    {
+      "id": "circoloco-0101",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.96,
+      "audioFileName": "Circoloco - Jingle 25.mp3"
+    },
+    {
+      "id": "circoloco-0102",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 58.08,
+      "audioFileName": "Circoloco - Advert 080.mp3"
+    },
+    {
+      "id": "circoloco-0103",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 9.528,
+      "audioFileName": "Circoloco - DJ line 130.mp3"
+    },
+    {
+      "id": "circoloco-0104",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 12.312,
+      "audioFileName": "Circoloco - DJ intro 28.mp3"
+    },
+    {
+      "id": "circoloco-0105",
+      "title": "Addicted",
+      "artist": "Larrylatenight",
+      "type": "music",
+      "duration": 219.936,
+      "audioFileName": "Circoloco - Larrylatenight - Addicted.mp3"
+    },
+    {
+      "id": "circoloco-0106",
+      "title": "Addicted",
+      "artist": "Larrylatenight",
+      "type": "dj",
+      "duration": 9.744,
+      "audioFileName": "Circoloco - DJ outro - Addicted (1).mp3"
+    },
+    {
+      "id": "circoloco-0107",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.176,
+      "audioFileName": "Circoloco - Jingle 26.mp3"
+    },
+    {
+      "id": "circoloco-0020",
+      "title": "News Update",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 4.2,
+      "audioFileName": "Circoloco - DJ - over to the adverts 5.mp3"
+    },
+    {
+      "id": "circoloco-0108",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 38.616,
+      "audioFileName": "Circoloco - Advert 081.mp3"
+    },
+    {
+      "id": "circoloco-0109",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 8.04,
+      "audioFileName": "Circoloco - DJ line 131.mp3"
+    },
+    {
+      "id": "circoloco-0110",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 11.28,
+      "audioFileName": "Circoloco - DJ intro 29.mp3"
+    },
+    {
+      "id": "circoloco-0111",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.816,
+      "audioFileName": "Circoloco - Jingle 28.mp3"
+    },
+    {
+      "id": "circoloco-0112",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 31.704,
+      "audioFileName": "Circoloco - Advert 092.mp3"
+    },
+    {
+      "id": "circoloco-0113",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 7.296,
+      "audioFileName": "Circoloco - DJ line 132.mp3"
+    },
+    {
+      "id": "circoloco-0114",
+      "title": "Coming Back To Life",
+      "artist": "Alineumber, Maximedb, Andrebaum",
+      "type": "music",
+      "duration": 230.376,
+      "audioFileName": "Circoloco - Alineumber, Maximedb, Andrebaum - Coming Back To Life.mp3"
+    },
+    {
+      "id": "circoloco-0115",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 12.792,
+      "audioFileName": "Circoloco - DJ intro 30.mp3"
+    },
+    {
+      "id": "circoloco-0116",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.6,
+      "audioFileName": "Circoloco - Jingle 30.mp3"
+    },
+    {
+      "id": "circoloco-0117",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 30.12,
+      "audioFileName": "Circoloco - Advert 105.mp3"
+    },
+    {
+      "id": "circoloco-0118",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 9.96,
+      "audioFileName": "Circoloco - DJ line 133.mp3"
+    },
+    {
+      "id": "circoloco-0119",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 7.272,
+      "audioFileName": "Circoloco - DJ outro 1.mp3"
+    },
+    {
+      "id": "circoloco-0120",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.112,
+      "audioFileName": "Circoloco - Jingle 32.mp3"
+    },
+    {
+      "id": "circoloco-0121",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 33.096,
+      "audioFileName": "Circoloco - Advert 110.mp3"
+    },
+    {
+      "id": "circoloco-0122",
+      "title": "Dont Break My Heart",
+      "artist": "Jimijules",
+      "type": "music",
+      "duration": 243.6,
+      "audioFileName": "Circoloco - Jimijules - Dont Break My Heart.mp3"
+    },
+    {
+      "id": "circoloco-0123",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 9.408,
+      "audioFileName": "Circoloco - DJ line 134.mp3"
+    },
+    {
+      "id": "circoloco-0124",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 9.264,
+      "audioFileName": "Circoloco - DJ outro 2.mp3"
+    },
+    {
+      "id": "circoloco-0125",
+      "title": "CircoLoco Records Radio",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.808,
+      "audioFileName": "Circoloco - Jingle 34.mp3"
+    },
+    {
+      "id": "circoloco-0126",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 38.496,
+      "audioFileName": "Circoloco - Advert 119.mp3"
+    },
+    {
+      "id": "circoloco-0127",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 16.272,
+      "audioFileName": "Circoloco - DJ line 135.mp3"
+    },
+    {
+      "id": "circoloco-0128",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 8.856,
+      "audioFileName": "Circoloco - DJ outro 3.mp3"
+    },
+    {
+      "id": "circoloco-0129",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 45.288,
+      "audioFileName": "Circoloco - Advert 121.mp3"
+    },
+    {
+      "id": "circoloco-0130",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 13.56,
+      "audioFileName": "Circoloco - DJ line 136.mp3"
+    },
+    {
+      "id": "circoloco-0131",
+      "title": "Home Now",
+      "artist": "Alineumber, Krol, Tillmanostendarp",
+      "type": "dj",
+      "duration": 7.752,
+      "audioFileName": "Circoloco - DJ intro - Home Now (1).mp3"
+    },
+    {
+      "id": "circoloco-0132",
+      "title": "Home Now",
+      "artist": "Alineumber, Krol, Tillmanostendarp",
+      "type": "music",
+      "duration": 215.832,
+      "audioFileName": "Circoloco - Alineumber, Krol, Tillmanostendarp - Home Now.mp3"
+    },
+    {
+      "id": "circoloco-0133",
+      "title": "Home Now",
+      "artist": "Alineumber, Krol, Tillmanostendarp",
+      "type": "dj",
+      "duration": 4.752,
+      "audioFileName": "Circoloco - DJ outro - Home Now (1).mp3"
+    },
+    {
+      "id": "circoloco-0134",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 10.416,
+      "audioFileName": "Circoloco - DJ outro 4.mp3"
+    },
+    {
+      "id": "circoloco-0135",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 42.096,
+      "audioFileName": "Circoloco - Advert 122.mp3"
+    },
+    {
+      "id": "circoloco-0136",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 10.032,
+      "audioFileName": "Circoloco - DJ line 137.mp3"
+    },
+    {
+      "id": "circoloco-0137",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 8.616,
+      "audioFileName": "Circoloco - DJ outro 5.mp3"
+    },
+    {
+      "id": "circoloco-0138",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 51.744,
+      "audioFileName": "Circoloco - Advert 127.mp3"
+    },
+    {
+      "id": "circoloco-0139",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 9.84,
+      "audioFileName": "Circoloco - DJ line 138.mp3"
+    },
+    {
+      "id": "circoloco-0140",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 12.096,
+      "audioFileName": "Circoloco - DJ outro 6.mp3"
+    },
+    {
+      "id": "circoloco-0141",
+      "title": "The Church Remix",
+      "artist": "Rampa, Djlag, Palmstrax",
+      "type": "dj",
+      "duration": 9.768,
+      "audioFileName": "Circoloco - DJ intro - The Church Remix (1).mp3"
+    },
+    {
+      "id": "circoloco-0143",
+      "title": "The Church Remix",
+      "artist": "Rampa, Djlag, Palmstrax",
+      "type": "music",
+      "duration": 212.808,
+      "audioFileName": "Circoloco - Rampa, Djlag, Palmstrax - The Church Remix.mp3"
+    },
+    {
+      "id": "circoloco-0144",
+      "title": "The Church Remix",
+      "artist": "Rampa, Djlag, Palmstrax",
+      "type": "dj",
+      "duration": 8.688,
+      "audioFileName": "Circoloco - DJ outro - The Church Remix (1).mp3"
+    },
+    {
+      "id": "circoloco-0145",
+      "title": "The Church Remix",
+      "artist": "Rampa, Djlag, Palmstrax",
+      "type": "dj",
+      "duration": 9.336,
+      "audioFileName": "Circoloco - DJ outro - The Church Remix (2).mp3"
+    },
+    {
+      "id": "circoloco-0146",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 29.304,
+      "audioFileName": "Circoloco - Advert 129.mp3"
+    },
+    {
+      "id": "circoloco-0147",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 13.8,
+      "audioFileName": "Circoloco - DJ line 139.mp3"
+    },
+    {
+      "id": "circoloco-0148",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 12.36,
+      "audioFileName": "Circoloco - DJ outro 7.mp3"
+    },
+    {
+      "id": "circoloco-0027",
+      "title": "News Update",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 5.688,
+      "audioFileName": "Circoloco - DJ - over to the adverts 7.mp3"
+    },
+    {
+      "id": "circoloco-0149",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 29.712,
+      "audioFileName": "Circoloco - Advert 162.mp3"
+    },
+    {
+      "id": "circoloco-0150",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 10.128,
+      "audioFileName": "Circoloco - DJ line 140.mp3"
+    },
+    {
+      "id": "circoloco-0151",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 15.408,
+      "audioFileName": "Circoloco - DJ outro 9.mp3"
+    },
+    {
+      "id": "circoloco-0152",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 29.112,
+      "audioFileName": "Circoloco - Advert 164.mp3"
+    },
+    {
+      "id": "circoloco-0153",
+      "title": "Mystery Of Raw",
+      "artist": "Michaelbibi, Kettama, Wutangclan",
+      "type": "music",
+      "duration": 230.544,
+      "audioFileName": "Circoloco - Michaelbibi, Kettama, Wutangclan - Mystery Of Raw.mp3"
+    },
+    {
+      "id": "circoloco-0154",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 12.432,
+      "audioFileName": "Circoloco - DJ line 142.mp3"
+    },
+    {
+      "id": "circoloco-0155",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 12.576,
+      "audioFileName": "Circoloco - DJ outro 10.mp3"
+    },
+    {
+      "id": "circoloco-0156",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 34.248,
+      "audioFileName": "Circoloco - Advert 165.mp3"
+    },
+    {
+      "id": "circoloco-0157",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 16.728,
+      "audioFileName": "Circoloco - DJ line 143.mp3"
+    },
+    {
+      "id": "circoloco-0158",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 14.784,
+      "audioFileName": "Circoloco - DJ outro 11.mp3"
+    },
+    {
+      "id": "circoloco-0159",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 41.112,
+      "audioFileName": "Circoloco - Advert 167.mp3"
+    },
+    {
+      "id": "circoloco-0160",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 8.904,
+      "audioFileName": "Circoloco - DJ line 145.mp3"
+    },
+    {
+      "id": "circoloco-0161",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 6.24,
+      "audioFileName": "Circoloco - DJ outro 12.mp3"
+    },
+    {
+      "id": "circoloco-0162",
+      "title": "Let It Go",
+      "artist": "Mindagainst",
+      "type": "dj",
+      "duration": 3.36,
+      "audioFileName": "Circoloco - DJ intro - Let It Go (1).mp3"
+    },
+    {
+      "id": "circoloco-0163",
+      "title": "Let It Go",
+      "artist": "Mindagainst",
+      "type": "music",
+      "duration": 212.52,
+      "audioFileName": "Circoloco - Mindagainst - Let It Go.mp3"
+    },
+    {
+      "id": "circoloco-0164",
+      "title": "Let It Go",
+      "artist": "Mindagainst",
+      "type": "dj",
+      "duration": 5.232,
+      "audioFileName": "Circoloco - DJ outro - Let It Go (1).mp3"
+    },
+    {
+      "id": "circoloco-0165",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 20.784,
+      "audioFileName": "Circoloco - Advert 172.mp3"
+    },
+    {
+      "id": "circoloco-0142",
+      "title": "The Church Remix",
+      "artist": "Rampa, Djlag, Palmstrax",
+      "type": "dj",
+      "duration": 5.232,
+      "audioFileName": "Circoloco - DJ intro - The Church Remix (2).mp3"
+    },
+    {
+      "id": "circoloco-0143-intro-variant-2",
+      "title": "The Church Remix",
+      "artist": "Rampa, Djlag, Palmstrax",
+      "type": "music",
+      "duration": 212.808,
+      "audioFileName": "Circoloco - Rampa, Djlag, Palmstrax - The Church Remix.mp3"
+    },
+    {
+      "id": "circoloco-0166",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 8.832,
+      "audioFileName": "Circoloco - DJ line 146.mp3"
+    },
+    {
+      "id": "circoloco-0167",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 12.936,
+      "audioFileName": "Circoloco - DJ outro 13.mp3"
+    },
+    {
+      "id": "circoloco-0168",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 46.8,
+      "audioFileName": "Circoloco - Advert 174.mp3"
+    },
+    {
+      "id": "circoloco-0169",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 13.512,
+      "audioFileName": "Circoloco - DJ line 147.mp3"
+    },
+    {
+      "id": "circoloco-0170",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "dj",
+      "duration": 14.76,
+      "audioFileName": "Circoloco - DJ outro 15.mp3"
+    },
+    {
+      "id": "circoloco-0171",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 36.672,
+      "audioFileName": "Circoloco - Advert 176.mp3"
+    },
+    {
+      "id": "circoloco-0172",
+      "title": "Rhythm Of The Night",
+      "artist": "Michaelbibi",
+      "type": "music",
+      "duration": 218.136,
+      "audioFileName": "Circoloco - Michaelbibi - Rhythm Of The Night.mp3"
+    },
+    {
+      "id": "circoloco-0173",
+      "title": "Rhythm Of The Night",
+      "artist": "Michaelbibi",
+      "type": "dj",
+      "duration": 4.32,
+      "audioFileName": "Circoloco - DJ outro - Rhythm Of The Night (1).mp3"
+    },
+    {
+      "id": "circoloco-0174",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 11.16,
+      "audioFileName": "Circoloco - DJ line 148.mp3"
+    },
+    {
+      "id": "circoloco-0175",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 35.52,
+      "audioFileName": "Circoloco - Advert 178.mp3"
+    },
+    {
+      "id": "circoloco-0176",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 12.12,
+      "audioFileName": "Circoloco - DJ line 149.mp3"
+    },
+    {
+      "id": "circoloco-0177",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 35.424,
+      "audioFileName": "Circoloco - Advert 179.mp3"
+    },
+    {
+      "id": "circoloco-0178",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 10.656,
+      "audioFileName": "Circoloco - DJ line 150.mp3"
+    },
+    {
+      "id": "circoloco-0033",
+      "title": "News Update",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 3.912,
+      "audioFileName": "Circoloco - DJ - over to the adverts 10.mp3"
+    },
+    {
+      "id": "circoloco-0179",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 44.952,
+      "audioFileName": "Circoloco - Advert 180.mp3"
+    },
+    {
+      "id": "circoloco-0180",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 14.136,
+      "audioFileName": "Circoloco - DJ line 152.mp3"
+    },
+    {
+      "id": "circoloco-0181",
+      "title": "Body Rock",
+      "artist": "Pawsa, Fasteddie",
+      "type": "dj",
+      "duration": 7.248,
+      "audioFileName": "Circoloco - DJ intro - Body Rock (1).mp3"
+    },
+    {
+      "id": "circoloco-0182",
+      "title": "Body Rock",
+      "artist": "Pawsa, Fasteddie",
+      "type": "music",
+      "duration": 161.64,
+      "audioFileName": "Circoloco - Pawsa, Fasteddie - Body Rock.mp3"
+    },
+    {
+      "id": "circoloco-0183",
+      "title": "Body Rock",
+      "artist": "Pawsa, Fasteddie",
+      "type": "dj",
+      "duration": 5.184,
+      "audioFileName": "Circoloco - DJ outro - Body Rock (1).mp3"
+    },
+    {
+      "id": "circoloco-0184",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 41.4,
+      "audioFileName": "Circoloco - Advert 181.mp3"
+    },
+    {
+      "id": "circoloco-0185",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 16.2,
+      "audioFileName": "Circoloco - DJ line 154.mp3"
+    },
+    {
+      "id": "circoloco-0186",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 52.68,
+      "audioFileName": "Circoloco - Advert 184.mp3"
+    },
+    {
+      "id": "circoloco-0187",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 11.088,
+      "audioFileName": "Circoloco - DJ line 156.mp3"
+    },
+    {
+      "id": "circoloco-0188",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 33.696,
+      "audioFileName": "Circoloco - Advert 185.mp3"
+    },
+    {
+      "id": "circoloco-0189",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 8.928,
+      "audioFileName": "Circoloco - DJ line 157.mp3"
+    },
+    {
+      "id": "circoloco-0190",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 33.576,
+      "audioFileName": "Circoloco - Advert 187.mp3"
+    },
+    {
+      "id": "circoloco-0191",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 8.328,
+      "audioFileName": "Circoloco - DJ line 158.mp3"
+    },
+    {
+      "id": "circoloco-0192",
+      "title": "Baby",
+      "artist": "Prospa & Murda Beatz",
+      "type": "dj",
+      "duration": 12.672,
+      "audioFileName": "Circoloco - DJ intro - Baby (2).mp3"
+    },
+    {
+      "id": "circoloco-0193",
+      "title": "Baby",
+      "artist": "Prospa & Murda Beatz",
+      "type": "music",
+      "duration": 193.632,
+      "audioFileName": "Circoloco - Prospa & Murda Beatz – Baby.mp3"
+    },
+    {
+      "id": "circoloco-0194",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 7.68,
+      "audioFileName": "Circoloco - Advert 198.mp3"
+    },
+    {
+      "id": "circoloco-0195",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 9.672,
+      "audioFileName": "Circoloco - DJ line 159.mp3"
+    },
+    {
+      "id": "circoloco-0196",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 28.728,
+      "audioFileName": "Circoloco - Advert 203.mp3"
+    },
+    {
+      "id": "circoloco-0197",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 6.24,
+      "audioFileName": "Circoloco - DJ line 160.mp3"
+    },
+    {
+      "id": "circoloco-0198",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 42.888,
+      "audioFileName": "Circoloco - Advert 210.mp3"
+    },
+    {
+      "id": "circoloco-0199",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 6.6,
+      "audioFileName": "Circoloco - DJ line 161.mp3"
+    },
+    {
+      "id": "circoloco-0200",
+      "title": "Advertisement",
+      "artist": "CircoLoco Records Radio",
+      "type": "advertisement",
+      "duration": 31.92,
+      "audioFileName": "Circoloco - Advert 211.mp3"
+    },
+    {
+      "id": "circoloco-0201",
+      "title": "Never Look Back",
+      "artist": "Djtennis, Tomike",
+      "type": "dj",
+      "duration": 12.888,
+      "audioFileName": "Circoloco - DJ intro - Never Look Back (1).mp3"
+    },
+    {
+      "id": "circoloco-0202",
+      "title": "Never Look Back",
+      "artist": "Djtennis, Tomike",
+      "type": "music",
+      "duration": 190.728,
+      "audioFileName": "Circoloco - Djtennis, Tomike - Never Look Back.mp3"
+    },
+    {
+      "id": "circoloco-0203",
+      "title": "Never Look Back",
+      "artist": "Djtennis, Tomike",
+      "type": "dj",
+      "duration": 3.0,
+      "audioFileName": "Circoloco - DJ outro - Never Look Back (1).mp3"
+    },
+    {
+      "id": "circoloco-0204",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 11.616,
+      "audioFileName": "Circoloco - DJ line 162.mp3"
+    },
+    {
+      "id": "circoloco-0205",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 9.12,
+      "audioFileName": "Circoloco - DJ line 163.mp3"
+    },
+    {
+      "id": "circoloco-0206",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 8.688,
+      "audioFileName": "Circoloco - DJ line 164.mp3"
+    },
+    {
+      "id": "circoloco-0207",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 15.768,
+      "audioFileName": "Circoloco - DJ line 165.mp3"
+    },
+    {
+      "id": "circoloco-0208",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 9.984,
+      "audioFileName": "Circoloco - DJ line 166.mp3"
+    },
+    {
+      "id": "circoloco-0209",
+      "title": "DJ Segment",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 10.224,
+      "audioFileName": "Circoloco - DJ line 167.mp3"
+    },
+    {
+      "id": "circoloco-0210",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 4.92,
+      "audioFileName": "Circoloco - DJ talk 1.mp3"
+    },
+    {
+      "id": "circoloco-0211",
+      "title": "Clown",
+      "artist": "Theghostbusters",
+      "type": "dj",
+      "duration": 6.504,
+      "audioFileName": "Circoloco - DJ intro - Clown (1).mp3"
+    },
+    {
+      "id": "circoloco-0212",
+      "title": "Clown",
+      "artist": "Theghostbusters",
+      "type": "music",
+      "duration": 194.064,
+      "audioFileName": "Circoloco - Theghostbusters - Clown.mp3"
+    },
+    {
+      "id": "circoloco-0213",
+      "title": "Clown",
+      "artist": "Theghostbusters",
+      "type": "dj",
+      "duration": 4.344,
+      "audioFileName": "Circoloco - DJ outro - Clown (1).mp3"
+    },
+    {
+      "id": "circoloco-0214",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 4.68,
+      "audioFileName": "Circoloco - DJ talk 2.mp3"
+    },
+    {
+      "id": "circoloco-0215",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 3.288,
+      "audioFileName": "Circoloco - DJ talk 3.mp3"
+    },
+    {
+      "id": "circoloco-0216",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 4.08,
+      "audioFileName": "Circoloco - DJ talk 4.mp3"
+    },
+    {
+      "id": "circoloco-0217",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 3.936,
+      "audioFileName": "Circoloco - DJ talk 5.mp3"
+    },
+    {
+      "id": "circoloco-0218",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 3.024,
+      "audioFileName": "Circoloco - DJ talk 6.mp3"
+    },
+    {
+      "id": "circoloco-0219",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 4.2,
+      "audioFileName": "Circoloco - DJ talk 7.mp3"
+    },
+    {
+      "id": "circoloco-0220",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 4.272,
+      "audioFileName": "Circoloco - DJ talk 8.mp3"
+    },
+    {
+      "id": "circoloco-0221",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 3.696,
+      "audioFileName": "Circoloco - DJ talk 9.mp3"
+    },
+    {
+      "id": "circoloco-0222",
+      "title": "This Rhythm",
+      "artist": "Prospa, Rahh",
+      "type": "dj",
+      "duration": 9.504,
+      "audioFileName": "Circoloco - DJ intro - This Rhythm (1).mp3"
+    },
+    {
+      "id": "circoloco-0223",
+      "title": "This Rhythm",
+      "artist": "Prospa, Rahh",
+      "type": "music",
+      "duration": 190.56,
+      "audioFileName": "Circoloco - Prospa, Rahh - This Rhythm.mp3"
+    },
+    {
+      "id": "circoloco-0224",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 3.408,
+      "audioFileName": "Circoloco - DJ talk 10.mp3"
+    },
+    {
+      "id": "circoloco-0225",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 3.36,
+      "audioFileName": "Circoloco - DJ talk 11.mp3"
+    },
+    {
+      "id": "circoloco-0226",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 20.28,
+      "audioFileName": "Circoloco - DJ talk 12.mp3"
+    },
+    {
+      "id": "circoloco-0093",
+      "title": "Last Night",
+      "artist": "Carlita, Bakar",
+      "type": "dj",
+      "duration": 1.92,
+      "audioFileName": "Circoloco - DJ intro - Last Night (3).mp3"
+    },
+    {
+      "id": "circoloco-0094-intro-variant-3",
+      "title": "Last Night",
+      "artist": "Carlita, Bakar",
+      "type": "music",
+      "duration": 196.632,
+      "audioFileName": "Circoloco - Carlita, Bakar - Last Night.mp3"
+    },
+    {
+      "id": "circoloco-0227",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 15.264,
+      "audioFileName": "Circoloco - DJ talk 13.mp3"
+    },
+    {
+      "id": "circoloco-0228",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 28.944,
+      "audioFileName": "Circoloco - DJ talk 14.mp3"
+    },
+    {
+      "id": "circoloco-0229",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 28.08,
+      "audioFileName": "Circoloco - DJ talk 15.mp3"
+    },
+    {
+      "id": "circoloco-0230",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 29.52,
+      "audioFileName": "Circoloco - DJ talk 16.mp3"
+    },
+    {
+      "id": "circoloco-0231",
+      "title": "Floral",
+      "artist": "Skream",
+      "type": "music",
+      "duration": 280.632,
+      "audioFileName": "Circoloco - Skream - Floral.mp3"
+    },
+    {
+      "id": "circoloco-0232",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 19.992,
+      "audioFileName": "Circoloco - DJ talk 17.mp3"
+    },
+    {
+      "id": "circoloco-0233",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 16.488,
+      "audioFileName": "Circoloco - DJ talk 18.mp3"
+    },
+    {
+      "id": "circoloco-0234",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 23.52,
+      "audioFileName": "Circoloco - DJ talk 19.mp3"
+    },
+    {
+      "id": "circoloco-0235",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 17.544,
+      "audioFileName": "Circoloco - DJ talk 20.mp3"
+    },
+    {
+      "id": "circoloco-0236",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 19.488,
+      "audioFileName": "Circoloco - DJ talk 21.mp3"
+    },
+    {
+      "id": "circoloco-0237",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 20.88,
+      "audioFileName": "Circoloco - DJ talk 22.mp3"
+    },
+    {
+      "id": "circoloco-0238",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 25.08,
+      "audioFileName": "Circoloco - DJ talk 23.mp3"
+    },
+    {
+      "id": "circoloco-0239",
+      "title": "Collect The Commas",
+      "artist": "Pawsa",
+      "type": "dj",
+      "duration": 9.192,
+      "audioFileName": "Circoloco - DJ intro - Collect The Commas (1).mp3"
+    },
+    {
+      "id": "circoloco-0240",
+      "title": "Collect The Commas",
+      "artist": "Pawsa",
+      "type": "music",
+      "duration": 221.76,
+      "audioFileName": "Circoloco - Pawsa - Collect The Commas.mp3"
+    },
+    {
+      "id": "circoloco-0241",
+      "title": "Collect The Commas",
+      "artist": "Pawsa",
+      "type": "dj",
+      "duration": 7.056,
+      "audioFileName": "Circoloco - DJ outro - Collect The Commas (1).mp3"
+    },
+    {
+      "id": "circoloco-0242",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 37.512,
+      "audioFileName": "Circoloco - DJ talk 24.mp3"
+    },
+    {
+      "id": "circoloco-0243",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 28.176,
+      "audioFileName": "Circoloco - DJ talk 25.mp3"
+    },
+    {
+      "id": "circoloco-0244",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 20.112,
+      "audioFileName": "Circoloco - DJ talk 26.mp3"
+    },
+    {
+      "id": "circoloco-0245",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 16.44,
+      "audioFileName": "Circoloco - DJ talk 29.mp3"
+    },
+    {
+      "id": "circoloco-0246",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 25.512,
+      "audioFileName": "Circoloco - DJ talk 30.mp3"
+    },
+    {
+      "id": "circoloco-0247",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 22.368,
+      "audioFileName": "Circoloco - DJ talk 31.mp3"
+    },
+    {
+      "id": "circoloco-0248",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 20.376,
+      "audioFileName": "Circoloco - DJ talk 32.mp3"
+    },
+    {
+      "id": "circoloco-0249",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 22.968,
+      "audioFileName": "Circoloco - DJ talk 33.mp3"
+    },
+    {
+      "id": "circoloco-0250",
+      "title": "Turbo Rosso",
+      "artist": "Jimijules",
+      "type": "music",
+      "duration": 214.32,
+      "audioFileName": "Circoloco - Jimijules - Turbo Rosso.mp3"
+    },
+    {
+      "id": "circoloco-0251",
+      "title": "Turbo Rosso",
+      "artist": "Jimijules",
+      "type": "dj",
+      "duration": 19.92,
+      "audioFileName": "Circoloco - DJ outro - Turbo Rosso (1).mp3"
+    },
+    {
+      "id": "circoloco-0252",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 16.176,
+      "audioFileName": "Circoloco - DJ talk 34.mp3"
+    },
+    {
+      "id": "circoloco-0253",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 21.696,
+      "audioFileName": "Circoloco - DJ talk 35.mp3"
+    },
+    {
+      "id": "circoloco-0254",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 13.584,
+      "audioFileName": "Circoloco - DJ talk 36.mp3"
+    },
+    {
+      "id": "circoloco-0255",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 21.384,
+      "audioFileName": "Circoloco - DJ talk 37.mp3"
+    },
+    {
+      "id": "circoloco-0256",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 23.064,
+      "audioFileName": "Circoloco - DJ talk 38.mp3"
+    },
+    {
+      "id": "circoloco-0257",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 25.08,
+      "audioFileName": "Circoloco - DJ talk 39.mp3"
+    },
+    {
+      "id": "circoloco-0258",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 23.712,
+      "audioFileName": "Circoloco - DJ talk 40.mp3"
+    },
+    {
+      "id": "circoloco-0259",
+      "title": "Bickering Max Dean Remix",
+      "artist": "Blacklounge, Maxdean",
+      "type": "dj",
+      "duration": 7.56,
+      "audioFileName": "Circoloco - DJ intro - Bickering Max Dean Remix (1).mp3"
+    },
+    {
+      "id": "circoloco-0260",
+      "title": "Bickering Max Dean Remix",
+      "artist": "Blacklounge, Maxdean",
+      "type": "music",
+      "duration": 211.32,
+      "audioFileName": "Circoloco - Blacklounge, Maxdean - Bickering Max Dean Remix.mp3"
+    },
+    {
+      "id": "circoloco-0261",
+      "title": "Bickering Max Dean Remix",
+      "artist": "Blacklounge, Maxdean",
+      "type": "dj",
+      "duration": 7.2,
+      "audioFileName": "Circoloco - DJ outro - Bickering Max Dean Remix (1).mp3"
+    },
+    {
+      "id": "circoloco-0262",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 9.816,
+      "audioFileName": "Circoloco - DJ talk 41.mp3"
+    },
+    {
+      "id": "circoloco-0263",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 19.2,
+      "audioFileName": "Circoloco - DJ talk 42.mp3"
+    },
+    {
+      "id": "circoloco-0264",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 17.928,
+      "audioFileName": "Circoloco - DJ talk 43.mp3"
+    },
+    {
+      "id": "circoloco-0265",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 13.584,
+      "audioFileName": "Circoloco - DJ talk 44.mp3"
+    },
+    {
+      "id": "circoloco-0266",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 14.856,
+      "audioFileName": "Circoloco - DJ talk 45.mp3"
+    },
+    {
+      "id": "circoloco-0267",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 9.144,
+      "audioFileName": "Circoloco - DJ talk 46.mp3"
+    },
+    {
+      "id": "circoloco-0268",
+      "title": "DJ Talk",
+      "artist": "CircoLoco Records Radio",
+      "type": "talk",
+      "duration": 1.56,
+      "audioFileName": "Circoloco - DJ talk 47.mp3"
+    }
+  ]
+}

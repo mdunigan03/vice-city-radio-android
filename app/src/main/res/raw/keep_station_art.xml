@@ -1,0 +1,2 @@
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/afrobank,@drawable/backcountry,@drawable/circoloco,@drawable/cocoteo,@drawable/dirtysouthclassics,@drawable/emotion983,@drawable/flashfm,@drawable/glorianablues,@drawable/honeyfm,@drawable/kaleidoscope,@drawable/leonidajazz,@drawable/radiolaola,@drawable/radioonu,@drawable/stockyard,@drawable/symphonyfm,@drawable/thechamber,@drawable/thewipe,@drawable/vcrr,@drawable/vicecityfm,@drawable/vrock,@drawable/wktt,@drawable/worldwidefm" />

@@ -1,0 +1,2142 @@
+{
+  "stationID": "cocoteo",
+  "revision": 2,
+  "segments": [
+    {
+      "id": "cocoteo-0001",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.04,
+      "audioFileName": "Cocoteo - Jingle 1.mp3"
+    },
+    {
+      "id": "cocoteo-0002",
+      "title": "Nuestra Cancion",
+      "artist": "Elviscrespo",
+      "type": "dj",
+      "duration": 6.84,
+      "audioFileName": "Cocoteo - DJ intro - Nuestra Cancion (1).mp3"
+    },
+    {
+      "id": "cocoteo-0003",
+      "title": "Nuestra Cancion",
+      "artist": "Elviscrespo",
+      "type": "music",
+      "duration": 207.96,
+      "audioFileName": "Cocoteo - Elviscrespo - Nuestra Cancion.mp3"
+    },
+    {
+      "id": "cocoteo-0004",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.408,
+      "audioFileName": "Cocoteo - Jingle 2.mp3"
+    },
+    {
+      "id": "cocoteo-0006",
+      "title": "News Update",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 6.36,
+      "audioFileName": "Cocoteo - DJ - over to the adverts 1.mp3"
+    },
+    {
+      "id": "cocoteo-0005",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 37.272,
+      "audioFileName": "Cocoteo - Advert 001.mp3"
+    },
+    {
+      "id": "cocoteo-0007",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 10.512,
+      "audioFileName": "Cocoteo - DJ intro 1.mp3"
+    },
+    {
+      "id": "cocoteo-0008",
+      "title": "Music Bed",
+      "artist": "Cocoteo FM",
+      "type": "other",
+      "duration": 28.872,
+      "audioFileName": "Cocoteo - Music bed 1.mp3"
+    },
+    {
+      "id": "cocoteo-0009",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.48,
+      "audioFileName": "Cocoteo - Jingle 3.mp3"
+    },
+    {
+      "id": "cocoteo-0010",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 26.88,
+      "audioFileName": "Cocoteo - Advert 002.mp3"
+    },
+    {
+      "id": "cocoteo-0011",
+      "title": "Suave Mix Blass Remix",
+      "artist": "Calle13",
+      "type": "dj",
+      "duration": 8.28,
+      "audioFileName": "Cocoteo - DJ intro - Suave Mix Blass Remix (1).mp3"
+    },
+    {
+      "id": "cocoteo-0012",
+      "title": "Suave Mix Blass Remix",
+      "artist": "Calle13",
+      "type": "music",
+      "duration": 200.4,
+      "audioFileName": "Cocoteo - Calle13 - Suave Mix Blass Remix.mp3"
+    },
+    {
+      "id": "cocoteo-0013",
+      "title": "Suave Mix Blass Remix",
+      "artist": "Calle13",
+      "type": "dj",
+      "duration": 9.984,
+      "audioFileName": "Cocoteo - DJ outro - Suave Mix Blass Remix (1).mp3"
+    },
+    {
+      "id": "cocoteo-0015",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 11.832,
+      "audioFileName": "Cocoteo - DJ intro 4.mp3"
+    },
+    {
+      "id": "cocoteo-0016",
+      "title": "Music Bed",
+      "artist": "Cocoteo FM",
+      "type": "other",
+      "duration": 28.872,
+      "audioFileName": "Cocoteo - Music bed 2.mp3"
+    },
+    {
+      "id": "cocoteo-0017",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.488,
+      "audioFileName": "Cocoteo - Jingle 4.mp3"
+    },
+    {
+      "id": "cocoteo-0018",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 38.88,
+      "audioFileName": "Cocoteo - Advert 003.mp3"
+    },
+    {
+      "id": "cocoteo-0021",
+      "title": "Malvada",
+      "artist": "Bbtrickz",
+      "type": "dj",
+      "duration": 12.336,
+      "audioFileName": "Cocoteo - DJ intro - Malvada (1).mp3"
+    },
+    {
+      "id": "cocoteo-0022",
+      "title": "Malvada",
+      "artist": "Bbtrickz",
+      "type": "music",
+      "duration": 114.6,
+      "audioFileName": "Cocoteo - Bbtrickz - Malvada.mp3"
+    },
+    {
+      "id": "cocoteo-0023",
+      "title": "Malvada",
+      "artist": "Bbtrickz",
+      "type": "dj",
+      "duration": 9.312,
+      "audioFileName": "Cocoteo - DJ outro - Malvada (1).mp3"
+    },
+    {
+      "id": "cocoteo-0024",
+      "title": "Music Bed",
+      "artist": "Cocoteo FM",
+      "type": "other",
+      "duration": 38.472,
+      "audioFileName": "Cocoteo - Music bed 3.mp3"
+    },
+    {
+      "id": "cocoteo-0025",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.888,
+      "audioFileName": "Cocoteo - Jingle 5.mp3"
+    },
+    {
+      "id": "cocoteo-0026",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 52.896,
+      "audioFileName": "Cocoteo - Advert 004.mp3"
+    },
+    {
+      "id": "cocoteo-0028",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 12.144,
+      "audioFileName": "Cocoteo - DJ intro 6.mp3"
+    },
+    {
+      "id": "cocoteo-0029",
+      "title": "Music Bed",
+      "artist": "Cocoteo FM",
+      "type": "other",
+      "duration": 49.32,
+      "audioFileName": "Cocoteo - Music bed 4.mp3"
+    },
+    {
+      "id": "cocoteo-0030",
+      "title": "Si Es Trucho Es Trucho",
+      "artist": "Axelrulay, Farruko, Elalfa",
+      "type": "dj",
+      "duration": 12.864,
+      "audioFileName": "Cocoteo - DJ intro - Si Es Trucho Es Trucho (1).mp3"
+    },
+    {
+      "id": "cocoteo-0031",
+      "title": "Si Es Trucho Es Trucho",
+      "artist": "Axelrulay, Farruko, Elalfa",
+      "type": "music",
+      "duration": 212.808,
+      "audioFileName": "Cocoteo - Axelrulay, Farruko, Elalfa - Si Es Trucho Es Trucho.mp3"
+    },
+    {
+      "id": "cocoteo-0032",
+      "title": "Si Es Trucho Es Trucho",
+      "artist": "Axelrulay, Farruko, Elalfa",
+      "type": "dj",
+      "duration": 13.176,
+      "audioFileName": "Cocoteo - DJ outro - Si Es Trucho Es Trucho (1).mp3"
+    },
+    {
+      "id": "cocoteo-0033",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.92,
+      "audioFileName": "Cocoteo - Jingle 6.mp3"
+    },
+    {
+      "id": "cocoteo-0034",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 55.32,
+      "audioFileName": "Cocoteo - Advert 005.mp3"
+    },
+    {
+      "id": "cocoteo-0036",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 6.72,
+      "audioFileName": "Cocoteo - DJ intro 7.mp3"
+    },
+    {
+      "id": "cocoteo-0037",
+      "title": "Music Bed",
+      "artist": "Cocoteo FM",
+      "type": "other",
+      "duration": 45.432,
+      "audioFileName": "Cocoteo - Music bed 5.mp3"
+    },
+    {
+      "id": "cocoteo-0038",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.824,
+      "audioFileName": "Cocoteo - Jingle 7.mp3"
+    },
+    {
+      "id": "cocoteo-0039",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 38.232,
+      "audioFileName": "Cocoteo - Advert 010.mp3"
+    },
+    {
+      "id": "cocoteo-0040",
+      "title": "Candy",
+      "artist": "Rosalia",
+      "type": "dj",
+      "duration": 7.512,
+      "audioFileName": "Cocoteo - DJ intro - Candy (1).mp3"
+    },
+    {
+      "id": "cocoteo-0041",
+      "title": "Candy",
+      "artist": "Rosalia",
+      "type": "music",
+      "duration": 182.76,
+      "audioFileName": "Cocoteo - Rosalia - Candy.mp3"
+    },
+    {
+      "id": "cocoteo-0042",
+      "title": "Candy",
+      "artist": "Rosalia",
+      "type": "dj",
+      "duration": 5.52,
+      "audioFileName": "Cocoteo - DJ outro - Candy (1).mp3"
+    },
+    {
+      "id": "cocoteo-0044",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 7.56,
+      "audioFileName": "Cocoteo - DJ intro 8.mp3"
+    },
+    {
+      "id": "cocoteo-0045",
+      "title": "Music Bed",
+      "artist": "Cocoteo FM",
+      "type": "other",
+      "duration": 105.912,
+      "audioFileName": "Cocoteo - Music bed 6.mp3"
+    },
+    {
+      "id": "cocoteo-0046",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.72,
+      "audioFileName": "Cocoteo - Jingle 8.mp3"
+    },
+    {
+      "id": "cocoteo-0047",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 29.016,
+      "audioFileName": "Cocoteo - Advert 013.mp3"
+    },
+    {
+      "id": "cocoteo-0049",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 8.136,
+      "audioFileName": "Cocoteo - DJ intro 9.mp3"
+    },
+    {
+      "id": "cocoteo-0050",
+      "title": "Mojabi Ghost",
+      "artist": "Badbunny, Tainy",
+      "type": "music",
+      "duration": 225.84,
+      "audioFileName": "Cocoteo - Badbunny, Tainy - Mojabi Ghost.mp3"
+    },
+    {
+      "id": "cocoteo-0051",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.664,
+      "audioFileName": "Cocoteo - Jingle 9.mp3"
+    },
+    {
+      "id": "cocoteo-0052",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 30.936,
+      "audioFileName": "Cocoteo - Advert 016.mp3"
+    },
+    {
+      "id": "cocoteo-0054",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 7.128,
+      "audioFileName": "Cocoteo - DJ intro 10.mp3"
+    },
+    {
+      "id": "cocoteo-0055",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.288,
+      "audioFileName": "Cocoteo - Jingle 10.mp3"
+    },
+    {
+      "id": "cocoteo-0056",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 30.24,
+      "audioFileName": "Cocoteo - Advert 019.mp3"
+    },
+    {
+      "id": "cocoteo-0057",
+      "title": "La Pari",
+      "artist": "Mjnebreda",
+      "type": "dj",
+      "duration": 8.568,
+      "audioFileName": "Cocoteo - DJ intro - La Pari (1).mp3"
+    },
+    {
+      "id": "cocoteo-0058",
+      "title": "La Pari",
+      "artist": "Mjnebreda",
+      "type": "music",
+      "duration": 157.896,
+      "audioFileName": "Cocoteo - Mjnebreda - La Pari.mp3"
+    },
+    {
+      "id": "cocoteo-0061",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.688,
+      "audioFileName": "Cocoteo - Jingle 12.mp3"
+    },
+    {
+      "id": "cocoteo-0062",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 34.92,
+      "audioFileName": "Cocoteo - Advert 020.mp3"
+    },
+    {
+      "id": "cocoteo-0064",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 9.336,
+      "audioFileName": "Cocoteo - DJ intro 12.mp3"
+    },
+    {
+      "id": "cocoteo-0065",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.24,
+      "audioFileName": "Cocoteo - Jingle 13.mp3"
+    },
+    {
+      "id": "cocoteo-0066",
+      "title": "Mariposas En El Estomago",
+      "artist": "Rainao, Ellaberintodelcoco",
+      "type": "dj",
+      "duration": 10.992,
+      "audioFileName": "Cocoteo - DJ intro - Mariposas En El Estomago (1).mp3"
+    },
+    {
+      "id": "cocoteo-0067",
+      "title": "Mariposas En El Estomago",
+      "artist": "Rainao, Ellaberintodelcoco",
+      "type": "music",
+      "duration": 217.68,
+      "audioFileName": "Cocoteo - Rainao, Ellaberintodelcoco - Mariposas En El Estomago.mp3"
+    },
+    {
+      "id": "cocoteo-0068",
+      "title": "Mariposas En El Estomago",
+      "artist": "Rainao, Ellaberintodelcoco",
+      "type": "dj",
+      "duration": 13.032,
+      "audioFileName": "Cocoteo - DJ outro - Mariposas En El Estomago (1).mp3"
+    },
+    {
+      "id": "cocoteo-0069",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 41.232,
+      "audioFileName": "Cocoteo - Advert 028.mp3"
+    },
+    {
+      "id": "cocoteo-0071",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 9.84,
+      "audioFileName": "Cocoteo - DJ intro 13.mp3"
+    },
+    {
+      "id": "cocoteo-0072",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.336,
+      "audioFileName": "Cocoteo - Jingle 14.mp3"
+    },
+    {
+      "id": "cocoteo-0014",
+      "title": "News Update",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 8.4,
+      "audioFileName": "Cocoteo - DJ - over to the adverts 2.mp3"
+    },
+    {
+      "id": "cocoteo-0073",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 33.744,
+      "audioFileName": "Cocoteo - Advert 032.mp3"
+    },
+    {
+      "id": "cocoteo-0075",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 11.784,
+      "audioFileName": "Cocoteo - DJ intro 14.mp3"
+    },
+    {
+      "id": "cocoteo-0076",
+      "title": "Celos",
+      "artist": "Tokischa, Bulin47",
+      "type": "dj",
+      "duration": 14.016,
+      "audioFileName": "Cocoteo - DJ intro - Celos (1).mp3"
+    },
+    {
+      "id": "cocoteo-0077",
+      "title": "Celos",
+      "artist": "Tokischa, Bulin47",
+      "type": "music",
+      "duration": 151.08,
+      "audioFileName": "Cocoteo - Tokischa, Bulin47 - Celos.mp3"
+    },
+    {
+      "id": "cocoteo-0078",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.848,
+      "audioFileName": "Cocoteo - Jingle 15.mp3"
+    },
+    {
+      "id": "cocoteo-0079",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 38.28,
+      "audioFileName": "Cocoteo - Advert 033.mp3"
+    },
+    {
+      "id": "cocoteo-0081",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 8.328,
+      "audioFileName": "Cocoteo - DJ intro 15.mp3"
+    },
+    {
+      "id": "cocoteo-0082",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.144,
+      "audioFileName": "Cocoteo - Jingle 17.mp3"
+    },
+    {
+      "id": "cocoteo-0083",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 64.392,
+      "audioFileName": "Cocoteo - Advert 038.mp3"
+    },
+    {
+      "id": "cocoteo-0084",
+      "title": "Otra Noche En Miami",
+      "artist": "Badbunny",
+      "type": "dj",
+      "duration": 5.304,
+      "audioFileName": "Cocoteo - DJ intro - Otra Noche En Miami (1).mp3"
+    },
+    {
+      "id": "cocoteo-0085",
+      "title": "Otra Noche En Miami",
+      "artist": "Badbunny",
+      "type": "music",
+      "duration": 220.752,
+      "audioFileName": "Cocoteo - Badbunny - Otra Noche En Miami.mp3"
+    },
+    {
+      "id": "cocoteo-0086",
+      "title": "Otra Noche En Miami",
+      "artist": "Badbunny",
+      "type": "dj",
+      "duration": 7.272,
+      "audioFileName": "Cocoteo - DJ outro - Otra Noche En Miami (1).mp3"
+    },
+    {
+      "id": "cocoteo-0088",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 9.0,
+      "audioFileName": "Cocoteo - DJ intro 16.mp3"
+    },
+    {
+      "id": "cocoteo-0089",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.312,
+      "audioFileName": "Cocoteo - Jingle 18.mp3"
+    },
+    {
+      "id": "cocoteo-0090",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 29.52,
+      "audioFileName": "Cocoteo - Advert 040.mp3"
+    },
+    {
+      "id": "cocoteo-0091",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 13.944,
+      "audioFileName": "Cocoteo - DJ line 110.mp3"
+    },
+    {
+      "id": "cocoteo-0092",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 6.408,
+      "audioFileName": "Cocoteo - DJ intro 17.mp3"
+    },
+    {
+      "id": "cocoteo-0093",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.4,
+      "audioFileName": "Cocoteo - Jingle 19.mp3"
+    },
+    {
+      "id": "cocoteo-0094",
+      "title": "La Mama De La Mama",
+      "artist": "Elalfa, Elcherryscom, Cj",
+      "type": "dj",
+      "duration": 8.928,
+      "audioFileName": "Cocoteo - DJ intro - La Mama De La Mama (1).mp3"
+    },
+    {
+      "id": "cocoteo-0095",
+      "title": "La Mama De La Mama",
+      "artist": "Elalfa, Elcherryscom, Cj",
+      "type": "music",
+      "duration": 212.568,
+      "audioFileName": "Cocoteo - Elalfa, Elcherryscom, Cj - La Mama De La Mama.mp3"
+    },
+    {
+      "id": "cocoteo-0096",
+      "title": "La Mama De La Mama",
+      "artist": "Elalfa, Elcherryscom, Cj",
+      "type": "dj",
+      "duration": 9.816,
+      "audioFileName": "Cocoteo - DJ outro - La Mama De La Mama (1).mp3"
+    },
+    {
+      "id": "cocoteo-0097",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 69.48,
+      "audioFileName": "Cocoteo - Advert 041.mp3"
+    },
+    {
+      "id": "cocoteo-0098",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 10.8,
+      "audioFileName": "Cocoteo - DJ line 111.mp3"
+    },
+    {
+      "id": "cocoteo-0099",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 9.888,
+      "audioFileName": "Cocoteo - DJ intro 18.mp3"
+    },
+    {
+      "id": "cocoteo-0100",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.8,
+      "audioFileName": "Cocoteo - Jingle 20.mp3"
+    },
+    {
+      "id": "cocoteo-0101",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 27.864,
+      "audioFileName": "Cocoteo - Advert 050.mp3"
+    },
+    {
+      "id": "cocoteo-0102",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 7.632,
+      "audioFileName": "Cocoteo - DJ line 112.mp3"
+    },
+    {
+      "id": "cocoteo-0103",
+      "title": "Sandunguea",
+      "artist": "Arca",
+      "type": "dj",
+      "duration": 11.52,
+      "audioFileName": "Cocoteo - DJ intro - Sandunguea (1).mp3"
+    },
+    {
+      "id": "cocoteo-0104",
+      "title": "Sandunguea",
+      "artist": "Arca",
+      "type": "music",
+      "duration": 162.096,
+      "audioFileName": "Cocoteo - Arca - Sandunguea.mp3"
+    },
+    {
+      "id": "cocoteo-0105",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 17.4,
+      "audioFileName": "Cocoteo - DJ outro 1.mp3"
+    },
+    {
+      "id": "cocoteo-0106",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.176,
+      "audioFileName": "Cocoteo - Jingle 21.mp3"
+    },
+    {
+      "id": "cocoteo-0107",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 37.824,
+      "audioFileName": "Cocoteo - Advert 052.mp3"
+    },
+    {
+      "id": "cocoteo-0108",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 11.04,
+      "audioFileName": "Cocoteo - DJ line 113.mp3"
+    },
+    {
+      "id": "cocoteo-0109",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 9.264,
+      "audioFileName": "Cocoteo - DJ outro 2.mp3"
+    },
+    {
+      "id": "cocoteo-0110",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.656,
+      "audioFileName": "Cocoteo - Jingle 23.mp3"
+    },
+    {
+      "id": "cocoteo-0111",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 42.96,
+      "audioFileName": "Cocoteo - Advert 055.mp3"
+    },
+    {
+      "id": "cocoteo-0112",
+      "title": "Se Me Nota",
+      "artist": "Chimbala, Omega, Bone",
+      "type": "dj",
+      "duration": 9.888,
+      "audioFileName": "Cocoteo - DJ intro - Se Me Nota (1).mp3"
+    },
+    {
+      "id": "cocoteo-0113",
+      "title": "Se Me Nota",
+      "artist": "Chimbala, Omega, Bone",
+      "type": "music",
+      "duration": 167.064,
+      "audioFileName": "Cocoteo - Chimbala, Omega, Bone - Se Me Nota.mp3"
+    },
+    {
+      "id": "cocoteo-0114",
+      "title": "Se Me Nota",
+      "artist": "Chimbala, Omega, Bone",
+      "type": "dj",
+      "duration": 13.8,
+      "audioFileName": "Cocoteo - DJ outro - Se Me Nota (1).mp3"
+    },
+    {
+      "id": "cocoteo-0115",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 8.832,
+      "audioFileName": "Cocoteo - DJ line 114.mp3"
+    },
+    {
+      "id": "cocoteo-0116",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 14.784,
+      "audioFileName": "Cocoteo - DJ outro 3.mp3"
+    },
+    {
+      "id": "cocoteo-0117",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.72,
+      "audioFileName": "Cocoteo - Jingle 24.mp3"
+    },
+    {
+      "id": "cocoteo-0118",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 39.96,
+      "audioFileName": "Cocoteo - Advert 057.mp3"
+    },
+    {
+      "id": "cocoteo-0119",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 11.856,
+      "audioFileName": "Cocoteo - DJ line 115.mp3"
+    },
+    {
+      "id": "cocoteo-0120",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 17.64,
+      "audioFileName": "Cocoteo - DJ outro 4.mp3"
+    },
+    {
+      "id": "cocoteo-0121",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.4,
+      "audioFileName": "Cocoteo - Jingle 25.mp3"
+    },
+    {
+      "id": "cocoteo-0122",
+      "title": "Amanece",
+      "artist": "Anuelaa, Haze",
+      "type": "dj",
+      "duration": 8.328,
+      "audioFileName": "Cocoteo - DJ intro - Amanece (1).mp3"
+    },
+    {
+      "id": "cocoteo-0123",
+      "title": "Amanece",
+      "artist": "Anuelaa, Haze",
+      "type": "music",
+      "duration": 187.296,
+      "audioFileName": "Cocoteo - Anuelaa, Haze - Amanece.mp3"
+    },
+    {
+      "id": "cocoteo-0124",
+      "title": "Amanece",
+      "artist": "Anuelaa, Haze",
+      "type": "dj",
+      "duration": 8.4,
+      "audioFileName": "Cocoteo - DJ outro - Amanece (1).mp3"
+    },
+    {
+      "id": "cocoteo-0125",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 36.024,
+      "audioFileName": "Cocoteo - Advert 059.mp3"
+    },
+    {
+      "id": "cocoteo-0126",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 11.784,
+      "audioFileName": "Cocoteo - DJ line 117.mp3"
+    },
+    {
+      "id": "cocoteo-0127",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 11.76,
+      "audioFileName": "Cocoteo - DJ outro 9.mp3"
+    },
+    {
+      "id": "cocoteo-0128",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.24,
+      "audioFileName": "Cocoteo - Jingle 27.mp3"
+    },
+    {
+      "id": "cocoteo-0129",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 44.712,
+      "audioFileName": "Cocoteo - Advert 062.mp3"
+    },
+    {
+      "id": "cocoteo-0130",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 15.744,
+      "audioFileName": "Cocoteo - DJ line 118.mp3"
+    },
+    {
+      "id": "cocoteo-0131",
+      "title": "Macacoa",
+      "artist": "Rauwalejandro",
+      "type": "dj",
+      "duration": 8.784,
+      "audioFileName": "Cocoteo - DJ intro - Macacoa (1).mp3"
+    },
+    {
+      "id": "cocoteo-0132",
+      "title": "Macacoa",
+      "artist": "Rauwalejandro",
+      "type": "music",
+      "duration": 171.072,
+      "audioFileName": "Cocoteo - Rauwalejandro - Macacoa.mp3"
+    },
+    {
+      "id": "cocoteo-0133",
+      "title": "Macacoa",
+      "artist": "Rauwalejandro",
+      "type": "dj",
+      "duration": 7.32,
+      "audioFileName": "Cocoteo - DJ outro - Macacoa (1).mp3"
+    },
+    {
+      "id": "cocoteo-0134",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 14.64,
+      "audioFileName": "Cocoteo - DJ outro 11.mp3"
+    },
+    {
+      "id": "cocoteo-0135",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.76,
+      "audioFileName": "Cocoteo - Jingle 29.mp3"
+    },
+    {
+      "id": "cocoteo-0019",
+      "title": "News Update",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 7.752,
+      "audioFileName": "Cocoteo - DJ - over to the adverts 3.mp3"
+    },
+    {
+      "id": "cocoteo-0136",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 40.68,
+      "audioFileName": "Cocoteo - Advert 063.mp3"
+    },
+    {
+      "id": "cocoteo-0137",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 7.152,
+      "audioFileName": "Cocoteo - DJ line 119.mp3"
+    },
+    {
+      "id": "cocoteo-0138",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 10.776,
+      "audioFileName": "Cocoteo - DJ outro 12.mp3"
+    },
+    {
+      "id": "cocoteo-0139",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.856,
+      "audioFileName": "Cocoteo - Jingle 30.mp3"
+    },
+    {
+      "id": "cocoteo-0140",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 42.792,
+      "audioFileName": "Cocoteo - Advert 065.mp3"
+    },
+    {
+      "id": "cocoteo-0141",
+      "title": "Chorrito Pa Las Animas",
+      "artist": "Feid",
+      "type": "dj",
+      "duration": 3.24,
+      "audioFileName": "Cocoteo - DJ intro - Chorrito Pa Las Animas (1).mp3"
+    },
+    {
+      "id": "cocoteo-0142",
+      "title": "Chorrito Pa Las Animas",
+      "artist": "Feid",
+      "type": "music",
+      "duration": 154.56,
+      "audioFileName": "Cocoteo - Feid - Chorrito Pa Las Animas.mp3"
+    },
+    {
+      "id": "cocoteo-0143",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 10.968,
+      "audioFileName": "Cocoteo - DJ line 120.mp3"
+    },
+    {
+      "id": "cocoteo-0144",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 8.496,
+      "audioFileName": "Cocoteo - DJ outro 13.mp3"
+    },
+    {
+      "id": "cocoteo-0145",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.544,
+      "audioFileName": "Cocoteo - Jingle 31.mp3"
+    },
+    {
+      "id": "cocoteo-0146",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 43.56,
+      "audioFileName": "Cocoteo - Advert 066.mp3"
+    },
+    {
+      "id": "cocoteo-0147",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 6.12,
+      "audioFileName": "Cocoteo - DJ line 121.mp3"
+    },
+    {
+      "id": "cocoteo-0148",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 9.624,
+      "audioFileName": "Cocoteo - DJ outro 14.mp3"
+    },
+    {
+      "id": "cocoteo-0149",
+      "title": "Cocoteo FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.96,
+      "audioFileName": "Cocoteo - Jingle 33.mp3"
+    },
+    {
+      "id": "cocoteo-0020",
+      "title": "Suzuki",
+      "artist": "Fuerzaregida",
+      "type": "dj",
+      "duration": 14.328,
+      "audioFileName": "Cocoteo - DJ intro 5.mp3"
+    },
+    {
+      "id": "cocoteo-0150",
+      "title": "Suzuki",
+      "artist": "Fuerzaregida",
+      "type": "music",
+      "duration": 95.856,
+      "audioFileName": "Cocoteo - Fuerzaregida - Suzuki.mp3"
+    },
+    {
+      "id": "cocoteo-0151",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 37.68,
+      "audioFileName": "Cocoteo - Advert 069.mp3"
+    },
+    {
+      "id": "cocoteo-0152",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 8.16,
+      "audioFileName": "Cocoteo - DJ line 122.mp3"
+    },
+    {
+      "id": "cocoteo-0153",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 17.112,
+      "audioFileName": "Cocoteo - DJ outro 15.mp3"
+    },
+    {
+      "id": "cocoteo-0154",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 40.08,
+      "audioFileName": "Cocoteo - Advert 070.mp3"
+    },
+    {
+      "id": "cocoteo-0155",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 8.16,
+      "audioFileName": "Cocoteo - DJ line 123.mp3"
+    },
+    {
+      "id": "cocoteo-0156",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 8.976,
+      "audioFileName": "Cocoteo - DJ outro 17.mp3"
+    },
+    {
+      "id": "cocoteo-0157",
+      "title": "Canalla",
+      "artist": "Romeosantos, Elchavaldelabachata",
+      "type": "dj",
+      "duration": 14.184,
+      "audioFileName": "Cocoteo - DJ intro - Canalla (1).mp3"
+    },
+    {
+      "id": "cocoteo-0158",
+      "title": "Canalla",
+      "artist": "Romeosantos, Elchavaldelabachata",
+      "type": "music",
+      "duration": 224.4,
+      "audioFileName": "Cocoteo - Romeosantos, Elchavaldelabachata - Canalla.mp3"
+    },
+    {
+      "id": "cocoteo-0159",
+      "title": "Canalla",
+      "artist": "Romeosantos, Elchavaldelabachata",
+      "type": "dj",
+      "duration": 7.344,
+      "audioFileName": "Cocoteo - DJ outro - Canalla (1).mp3"
+    },
+    {
+      "id": "cocoteo-0160",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 40.032,
+      "audioFileName": "Cocoteo - Advert 072.mp3"
+    },
+    {
+      "id": "cocoteo-0161",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 14.4,
+      "audioFileName": "Cocoteo - DJ line 124.mp3"
+    },
+    {
+      "id": "cocoteo-0162",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 11.112,
+      "audioFileName": "Cocoteo - DJ outro 20.mp3"
+    },
+    {
+      "id": "cocoteo-0163",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 49.584,
+      "audioFileName": "Cocoteo - Advert 075.mp3"
+    },
+    {
+      "id": "cocoteo-0164",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 13.032,
+      "audioFileName": "Cocoteo - DJ line 125.mp3"
+    },
+    {
+      "id": "cocoteo-0165",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 14.544,
+      "audioFileName": "Cocoteo - DJ outro 23.mp3"
+    },
+    {
+      "id": "cocoteo-0166",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 46.536,
+      "audioFileName": "Cocoteo - Advert 076.mp3"
+    },
+    {
+      "id": "cocoteo-0060",
+      "title": "Largate",
+      "artist": "Kaliuchis, Heladonegro",
+      "type": "dj",
+      "duration": 13.896,
+      "audioFileName": "Cocoteo - DJ intro 11.mp3"
+    },
+    {
+      "id": "cocoteo-0167",
+      "title": "Largate",
+      "artist": "Kaliuchis, Heladonegro",
+      "type": "music",
+      "duration": 196.32,
+      "audioFileName": "Cocoteo - Kaliuchis, Heladonegro - Largate.mp3"
+    },
+    {
+      "id": "cocoteo-0168",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 16.056,
+      "audioFileName": "Cocoteo - DJ line 127.mp3"
+    },
+    {
+      "id": "cocoteo-0169",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "dj",
+      "duration": 11.4,
+      "audioFileName": "Cocoteo - DJ outro 25.mp3"
+    },
+    {
+      "id": "cocoteo-0170",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 61.176,
+      "audioFileName": "Cocoteo - Advert 084.mp3"
+    },
+    {
+      "id": "cocoteo-0171",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 18.84,
+      "audioFileName": "Cocoteo - DJ line 128.mp3"
+    },
+    {
+      "id": "cocoteo-0172",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 43.896,
+      "audioFileName": "Cocoteo - Advert 089.mp3"
+    },
+    {
+      "id": "cocoteo-0173",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 14.52,
+      "audioFileName": "Cocoteo - DJ line 129.mp3"
+    },
+    {
+      "id": "cocoteo-0174",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 36.888,
+      "audioFileName": "Cocoteo - Advert 090.mp3"
+    },
+    {
+      "id": "cocoteo-0175",
+      "title": "Pepas",
+      "artist": "Farruko",
+      "type": "dj",
+      "duration": 11.4,
+      "audioFileName": "Cocoteo - DJ intro - Pepas (1).mp3"
+    },
+    {
+      "id": "cocoteo-0176",
+      "title": "Pepas",
+      "artist": "Farruko",
+      "type": "music",
+      "duration": 282.456,
+      "audioFileName": "Cocoteo - Farruko - Pepas.mp3"
+    },
+    {
+      "id": "cocoteo-0177",
+      "title": "Pepas",
+      "artist": "Farruko",
+      "type": "dj",
+      "duration": 10.44,
+      "audioFileName": "Cocoteo - DJ outro - Pepas (1).mp3"
+    },
+    {
+      "id": "cocoteo-0178",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 7.248,
+      "audioFileName": "Cocoteo - DJ line 130.mp3"
+    },
+    {
+      "id": "cocoteo-0179",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 31.32,
+      "audioFileName": "Cocoteo - Advert 108.mp3"
+    },
+    {
+      "id": "cocoteo-0180",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 10.536,
+      "audioFileName": "Cocoteo - DJ line 132.mp3"
+    },
+    {
+      "id": "cocoteo-0027",
+      "title": "News Update",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 7.872,
+      "audioFileName": "Cocoteo - DJ - over to the adverts 4.mp3"
+    },
+    {
+      "id": "cocoteo-0181",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 50.112,
+      "audioFileName": "Cocoteo - Advert 109.mp3"
+    },
+    {
+      "id": "cocoteo-0182",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 7.848,
+      "audioFileName": "Cocoteo - DJ line 133.mp3"
+    },
+    {
+      "id": "cocoteo-0183",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 33.096,
+      "audioFileName": "Cocoteo - Advert 110.mp3"
+    },
+    {
+      "id": "cocoteo-0184",
+      "title": "Besito",
+      "artist": "Judeline",
+      "type": "music",
+      "duration": 176.064,
+      "audioFileName": "Cocoteo - Judeline - Besito.mp3"
+    },
+    {
+      "id": "cocoteo-0185",
+      "title": "Besito",
+      "artist": "Judeline",
+      "type": "dj",
+      "duration": 2.712,
+      "audioFileName": "Cocoteo - DJ outro - Besito (1).mp3"
+    },
+    {
+      "id": "cocoteo-0186",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 10.992,
+      "audioFileName": "Cocoteo - DJ line 134.mp3"
+    },
+    {
+      "id": "cocoteo-0187",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 50.136,
+      "audioFileName": "Cocoteo - Advert 115.mp3"
+    },
+    {
+      "id": "cocoteo-0188",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 7.896,
+      "audioFileName": "Cocoteo - DJ line 135.mp3"
+    },
+    {
+      "id": "cocoteo-0189",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 47.952,
+      "audioFileName": "Cocoteo - Advert 123.mp3"
+    },
+    {
+      "id": "cocoteo-0190",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 11.64,
+      "audioFileName": "Cocoteo - DJ line 136.mp3"
+    },
+    {
+      "id": "cocoteo-0191",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 51.744,
+      "audioFileName": "Cocoteo - Advert 127.mp3"
+    },
+    {
+      "id": "cocoteo-0192",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 12.168,
+      "audioFileName": "Cocoteo - DJ line 137.mp3"
+    },
+    {
+      "id": "cocoteo-0193",
+      "title": "Girl",
+      "artist": "Myketowers",
+      "type": "dj",
+      "duration": 10.056,
+      "audioFileName": "Cocoteo - DJ intro - Girl (1).mp3"
+    },
+    {
+      "id": "cocoteo-0194",
+      "title": "Girl",
+      "artist": "Myketowers",
+      "type": "music",
+      "duration": 180.528,
+      "audioFileName": "Cocoteo - Myketowers - Girl.mp3"
+    },
+    {
+      "id": "cocoteo-0195",
+      "title": "Girl",
+      "artist": "Myketowers",
+      "type": "dj",
+      "duration": 9.864,
+      "audioFileName": "Cocoteo - DJ outro - Girl (1).mp3"
+    },
+    {
+      "id": "cocoteo-0196",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 29.304,
+      "audioFileName": "Cocoteo - Advert 129.mp3"
+    },
+    {
+      "id": "cocoteo-0197",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 8.184,
+      "audioFileName": "Cocoteo - DJ line 139.mp3"
+    },
+    {
+      "id": "cocoteo-0198",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 25.584,
+      "audioFileName": "Cocoteo - Advert 132.mp3"
+    },
+    {
+      "id": "cocoteo-0199",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 22.728,
+      "audioFileName": "Cocoteo - DJ line 140.mp3"
+    },
+    {
+      "id": "cocoteo-0200",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 38.232,
+      "audioFileName": "Cocoteo - Advert 135.mp3"
+    },
+    {
+      "id": "cocoteo-0201",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 11.712,
+      "audioFileName": "Cocoteo - DJ line 141.mp3"
+    },
+    {
+      "id": "cocoteo-0202",
+      "title": "El Makinon",
+      "artist": "Karolg, Mariahangeliq",
+      "type": "dj",
+      "duration": 5.376,
+      "audioFileName": "Cocoteo - DJ intro - El Makinon (1).mp3"
+    },
+    {
+      "id": "cocoteo-0203",
+      "title": "El Makinon",
+      "artist": "Karolg, Mariahangeliq",
+      "type": "music",
+      "duration": 189.48,
+      "audioFileName": "Cocoteo - Karolg, Mariahangeliq - El Makinon.mp3"
+    },
+    {
+      "id": "cocoteo-0204",
+      "title": "El Makinon",
+      "artist": "Karolg, Mariahangeliq",
+      "type": "dj",
+      "duration": 10.416,
+      "audioFileName": "Cocoteo - DJ outro - El Makinon (1).mp3"
+    },
+    {
+      "id": "cocoteo-0205",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 38.376,
+      "audioFileName": "Cocoteo - Advert 136.mp3"
+    },
+    {
+      "id": "cocoteo-0206",
+      "title": "DJ Segment",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 15.528,
+      "audioFileName": "Cocoteo - DJ line 144.mp3"
+    },
+    {
+      "id": "cocoteo-0207",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 26.736,
+      "audioFileName": "Cocoteo - Advert 140.mp3"
+    },
+    {
+      "id": "cocoteo-0208",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 26.184,
+      "audioFileName": "Cocoteo - DJ talk 1.mp3"
+    },
+    {
+      "id": "cocoteo-0209",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 53.832,
+      "audioFileName": "Cocoteo - Advert 145.mp3"
+    },
+    {
+      "id": "cocoteo-0210",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 16.632,
+      "audioFileName": "Cocoteo - DJ talk 2.mp3"
+    },
+    {
+      "id": "cocoteo-0035",
+      "title": "News Update",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 6.456,
+      "audioFileName": "Cocoteo - DJ - over to the adverts 5.mp3"
+    },
+    {
+      "id": "cocoteo-0211",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 31.272,
+      "audioFileName": "Cocoteo - Advert 151.mp3"
+    },
+    {
+      "id": "cocoteo-0212",
+      "title": "Dumbai",
+      "artist": "Ca7riel, Pacoamoroso",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "Cocoteo - DJ intro - Dumbai (1).mp3"
+    },
+    {
+      "id": "cocoteo-0213",
+      "title": "Dumbai",
+      "artist": "Ca7riel, Pacoamoroso",
+      "type": "music",
+      "duration": 148.08,
+      "audioFileName": "Cocoteo - Ca7riel, Pacoamoroso - Dumbai.mp3"
+    },
+    {
+      "id": "cocoteo-0214",
+      "title": "Dumbai",
+      "artist": "Ca7riel, Pacoamoroso",
+      "type": "dj",
+      "duration": 11.256,
+      "audioFileName": "Cocoteo - DJ outro - Dumbai (1).mp3"
+    },
+    {
+      "id": "cocoteo-0215",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 15.12,
+      "audioFileName": "Cocoteo - DJ talk 3.mp3"
+    },
+    {
+      "id": "cocoteo-0216",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 31.56,
+      "audioFileName": "Cocoteo - Advert 152.mp3"
+    },
+    {
+      "id": "cocoteo-0217",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 20.904,
+      "audioFileName": "Cocoteo - DJ talk 4.mp3"
+    },
+    {
+      "id": "cocoteo-0218",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 20.04,
+      "audioFileName": "Cocoteo - Advert 158.mp3"
+    },
+    {
+      "id": "cocoteo-0219",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 21.552,
+      "audioFileName": "Cocoteo - DJ talk 5.mp3"
+    },
+    {
+      "id": "cocoteo-0220",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 62.16,
+      "audioFileName": "Cocoteo - Advert 159.mp3"
+    },
+    {
+      "id": "cocoteo-0221",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 29.16,
+      "audioFileName": "Cocoteo - DJ talk 6.mp3"
+    },
+    {
+      "id": "cocoteo-0222",
+      "title": "Ni Le Cabe",
+      "artist": "Youngmiko",
+      "type": "music",
+      "duration": 178.608,
+      "audioFileName": "Cocoteo - Youngmiko - Ni Le Cabe.mp3"
+    },
+    {
+      "id": "cocoteo-0223",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 22.536,
+      "audioFileName": "Cocoteo - Advert 161.mp3"
+    },
+    {
+      "id": "cocoteo-0224",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 18.72,
+      "audioFileName": "Cocoteo - DJ talk 7.mp3"
+    },
+    {
+      "id": "cocoteo-0225",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 29.112,
+      "audioFileName": "Cocoteo - Advert 164.mp3"
+    },
+    {
+      "id": "cocoteo-0226",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 32.016,
+      "audioFileName": "Cocoteo - DJ talk 8.mp3"
+    },
+    {
+      "id": "cocoteo-0227",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 34.248,
+      "audioFileName": "Cocoteo - Advert 165.mp3"
+    },
+    {
+      "id": "cocoteo-0228",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 30.384,
+      "audioFileName": "Cocoteo - DJ talk 9.mp3"
+    },
+    {
+      "id": "cocoteo-0229",
+      "title": "Hecho Para Ti",
+      "artist": "Latinmafia, Omarapollo",
+      "type": "dj",
+      "duration": 10.68,
+      "audioFileName": "Cocoteo - DJ intro - Hecho Para Ti (1).mp3"
+    },
+    {
+      "id": "cocoteo-0230",
+      "title": "Hecho Para Ti",
+      "artist": "Latinmafia, Omarapollo",
+      "type": "music",
+      "duration": 144.648,
+      "audioFileName": "Cocoteo - Latinmafia, Omarapollo - Hecho Para Ti.mp3"
+    },
+    {
+      "id": "cocoteo-0231",
+      "title": "Hecho Para Ti",
+      "artist": "Latinmafia, Omarapollo",
+      "type": "dj",
+      "duration": 10.68,
+      "audioFileName": "Cocoteo - DJ outro - Hecho Para Ti (1).mp3"
+    },
+    {
+      "id": "cocoteo-0232",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 20.784,
+      "audioFileName": "Cocoteo - Advert 172.mp3"
+    },
+    {
+      "id": "cocoteo-0233",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 9.048,
+      "audioFileName": "Cocoteo - DJ talk 10.mp3"
+    },
+    {
+      "id": "cocoteo-0234",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 51.144,
+      "audioFileName": "Cocoteo - Advert 173.mp3"
+    },
+    {
+      "id": "cocoteo-0235",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 13.92,
+      "audioFileName": "Cocoteo - DJ talk 11.mp3"
+    },
+    {
+      "id": "cocoteo-0236",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 46.8,
+      "audioFileName": "Cocoteo - Advert 174.mp3"
+    },
+    {
+      "id": "cocoteo-0237",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 13.896,
+      "audioFileName": "Cocoteo - DJ talk 12.mp3"
+    },
+    {
+      "id": "cocoteo-0238",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 42.816,
+      "audioFileName": "Cocoteo - Advert 177.mp3"
+    },
+    {
+      "id": "cocoteo-0239",
+      "title": "Sin Dormir",
+      "artist": "Slowjamz",
+      "type": "dj",
+      "duration": 9.96,
+      "audioFileName": "Cocoteo - DJ intro - Sin Dormir (1).mp3"
+    },
+    {
+      "id": "cocoteo-0240",
+      "title": "Sin Dormir",
+      "artist": "Slowjamz",
+      "type": "music",
+      "duration": 195.912,
+      "audioFileName": "Cocoteo - Slowjamz - Sin Dormir.mp3"
+    },
+    {
+      "id": "cocoteo-0241",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 10.68,
+      "audioFileName": "Cocoteo - DJ talk 13.mp3"
+    },
+    {
+      "id": "cocoteo-0043",
+      "title": "News Update",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 10.272,
+      "audioFileName": "Cocoteo - DJ - over to the adverts 7.mp3"
+    },
+    {
+      "id": "cocoteo-0242",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 35.424,
+      "audioFileName": "Cocoteo - Advert 179.mp3"
+    },
+    {
+      "id": "cocoteo-0243",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 16.44,
+      "audioFileName": "Cocoteo - DJ talk 14.mp3"
+    },
+    {
+      "id": "cocoteo-0244",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 44.952,
+      "audioFileName": "Cocoteo - Advert 180.mp3"
+    },
+    {
+      "id": "cocoteo-0245",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 10.416,
+      "audioFileName": "Cocoteo - DJ talk 15.mp3"
+    },
+    {
+      "id": "cocoteo-0246",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 41.4,
+      "audioFileName": "Cocoteo - Advert 181.mp3"
+    },
+    {
+      "id": "cocoteo-0247",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 14.592,
+      "audioFileName": "Cocoteo - DJ talk 16.mp3"
+    },
+    {
+      "id": "cocoteo-0248",
+      "title": "X",
+      "artist": "Jhayco",
+      "type": "dj",
+      "duration": 9.888,
+      "audioFileName": "Cocoteo - DJ intro - X (1).mp3"
+    },
+    {
+      "id": "cocoteo-0249",
+      "title": "X",
+      "artist": "Jhayco",
+      "type": "music",
+      "duration": 190.896,
+      "audioFileName": "Cocoteo - Jhayco - X.mp3"
+    },
+    {
+      "id": "cocoteo-0250",
+      "title": "X",
+      "artist": "Jhayco",
+      "type": "dj",
+      "duration": 6.744,
+      "audioFileName": "Cocoteo - DJ outro - X (1).mp3"
+    },
+    {
+      "id": "cocoteo-0251",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 52.68,
+      "audioFileName": "Cocoteo - Advert 184.mp3"
+    },
+    {
+      "id": "cocoteo-0252",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 19.056,
+      "audioFileName": "Cocoteo - DJ talk 17.mp3"
+    },
+    {
+      "id": "cocoteo-0253",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 33.696,
+      "audioFileName": "Cocoteo - Advert 185.mp3"
+    },
+    {
+      "id": "cocoteo-0254",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 12.312,
+      "audioFileName": "Cocoteo - DJ talk 18.mp3"
+    },
+    {
+      "id": "cocoteo-0255",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 43.8,
+      "audioFileName": "Cocoteo - Advert 189.mp3"
+    },
+    {
+      "id": "cocoteo-0256",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 18.96,
+      "audioFileName": "Cocoteo - DJ talk 19.mp3"
+    },
+    {
+      "id": "cocoteo-0257",
+      "title": "Intocable",
+      "artist": "Donomar",
+      "type": "dj",
+      "duration": 11.784,
+      "audioFileName": "Cocoteo - DJ intro - Intocable (1).mp3"
+    },
+    {
+      "id": "cocoteo-0258",
+      "title": "Intocable",
+      "artist": "Donomar",
+      "type": "music",
+      "duration": 168.84,
+      "audioFileName": "Cocoteo - Donomar - Intocable.mp3"
+    },
+    {
+      "id": "cocoteo-0259",
+      "title": "Intocable",
+      "artist": "Donomar",
+      "type": "dj",
+      "duration": 7.896,
+      "audioFileName": "Cocoteo - DJ outro - Intocable (1).mp3"
+    },
+    {
+      "id": "cocoteo-0260",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 27.312,
+      "audioFileName": "Cocoteo - Advert 190.mp3"
+    },
+    {
+      "id": "cocoteo-0261",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 11.496,
+      "audioFileName": "Cocoteo - DJ talk 20.mp3"
+    },
+    {
+      "id": "cocoteo-0262",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 32.16,
+      "audioFileName": "Cocoteo - Advert 193.mp3"
+    },
+    {
+      "id": "cocoteo-0263",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 11.664,
+      "audioFileName": "Cocoteo - DJ talk 21.mp3"
+    },
+    {
+      "id": "cocoteo-0264",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 38.736,
+      "audioFileName": "Cocoteo - Advert 196.mp3"
+    },
+    {
+      "id": "cocoteo-0265",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 10.728,
+      "audioFileName": "Cocoteo - DJ talk 22.mp3"
+    },
+    {
+      "id": "cocoteo-0266",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 28.728,
+      "audioFileName": "Cocoteo - Advert 203.mp3"
+    },
+    {
+      "id": "cocoteo-0267",
+      "title": "Eoo",
+      "artist": "Badbunny",
+      "type": "dj",
+      "duration": 6.96,
+      "audioFileName": "Cocoteo - DJ intro - Eoo (1).mp3"
+    },
+    {
+      "id": "cocoteo-0268",
+      "title": "Eoo",
+      "artist": "Badbunny",
+      "type": "music",
+      "duration": 204.36,
+      "audioFileName": "Cocoteo - Badbunny - Eoo.mp3"
+    },
+    {
+      "id": "cocoteo-0269",
+      "title": "Eoo",
+      "artist": "Badbunny",
+      "type": "dj",
+      "duration": 7.2,
+      "audioFileName": "Cocoteo - DJ outro - Eoo (1).mp3"
+    },
+    {
+      "id": "cocoteo-0270",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 10.992,
+      "audioFileName": "Cocoteo - DJ talk 23.mp3"
+    },
+    {
+      "id": "cocoteo-0271",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 49.32,
+      "audioFileName": "Cocoteo - Advert 207.mp3"
+    },
+    {
+      "id": "cocoteo-0272",
+      "title": "DJ Talk",
+      "artist": "Cocoteo FM",
+      "type": "talk",
+      "duration": 11.424,
+      "audioFileName": "Cocoteo - DJ talk 24.mp3"
+    },
+    {
+      "id": "cocoteo-0273",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 43.44,
+      "audioFileName": "Cocoteo - Advert 208.mp3"
+    },
+    {
+      "id": "cocoteo-0274",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 31.92,
+      "audioFileName": "Cocoteo - Advert 211.mp3"
+    },
+    {
+      "id": "cocoteo-0275",
+      "title": "Advertisement",
+      "artist": "Cocoteo FM",
+      "type": "advertisement",
+      "duration": 35.64,
+      "audioFileName": "Cocoteo - Advert 212.mp3"
+    }
+  ]
+}

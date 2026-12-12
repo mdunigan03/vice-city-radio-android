@@ -1,0 +1,2406 @@
+{
+  "stationID": "vRock",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "vRock-0001",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.3535,
+      "audioFileName": "VRock - Jingle 1 (1).mp3"
+    },
+    {
+      "id": "vRock-0002",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 15,
+      "audioFileName": "VRock - DJ intro 1 (1).mp3"
+    },
+    {
+      "id": "vRock-0003",
+      "title": "Rockin' into the Night",
+      "artist": "38 Special",
+      "type": "music",
+      "duration": 216.6535,
+      "audioFileName": "VRock - 38 Special – Rockin' into the Night.mp3"
+    },
+    {
+      "id": "vRock-0102",
+      "title": "Rockin' into the Night",
+      "artist": "38 Special",
+      "type": "dj",
+      "duration": 12.672,
+      "audioFileName": "VRock - DJ line 181.mp3"
+    },
+    {
+      "id": "vRock-0004",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 10.464,
+      "audioFileName": "VRock - DJ outro 1 (1).mp3"
+    },
+    {
+      "id": "vRock-0005",
+      "title": "Coming up: advertisements",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "VRock - DJ - over to the adverts 1 (1).mp3"
+    },
+    {
+      "id": "vRock-0006",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 35.0335,
+      "audioFileName": "VRock - Advert 006.mp3"
+    },
+    {
+      "id": "vRock-0007",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 56.7935,
+      "audioFileName": "VRock - Advert 007.mp3"
+    },
+    {
+      "id": "vRock-0008",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 27.3335,
+      "audioFileName": "VRock - Advert 011.mp3"
+    },
+    {
+      "id": "vRock-0009",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 5.904,
+      "audioFileName": "VRock - DJ line 155.mp3"
+    },
+    {
+      "id": "vRock-0010",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.6335,
+      "audioFileName": "VRock - Jingle 2 (1).mp3"
+    },
+    {
+      "id": "vRock-0011",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 17.28,
+      "audioFileName": "VRock - DJ intro 2 (1).mp3"
+    },
+    {
+      "id": "vRock-0012",
+      "title": "Sin City",
+      "artist": "Ac_dc",
+      "type": "music",
+      "duration": 279.9935,
+      "audioFileName": "VRock - Ac_dc - Sin City.mp3"
+    },
+    {
+      "id": "vRock-0013",
+      "title": "Sin City",
+      "artist": "Ac_dc",
+      "type": "dj",
+      "duration": 12.12,
+      "audioFileName": "VRock - DJ outro - Sin City (1).mp3"
+    },
+    {
+      "id": "vRock-0014",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 5.424,
+      "audioFileName": "VRock - DJ line 157.mp3"
+    },
+    {
+      "id": "vRock-0015",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 7.92,
+      "audioFileName": "VRock - DJ intro 3.mp3"
+    },
+    {
+      "id": "vRock-0016",
+      "title": "Livin On The Edge",
+      "artist": "Aerosmith",
+      "type": "music",
+      "duration": 262.8335,
+      "audioFileName": "VRock - Aerosmith - Livin On The Edge.mp3"
+    },
+    {
+      "id": "vRock-0017",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 6.504,
+      "audioFileName": "VRock - DJ line 160.mp3"
+    },
+    {
+      "id": "vRock-0018",
+      "title": "Roller",
+      "artist": "Aprilwine",
+      "type": "music",
+      "duration": 257.0335,
+      "audioFileName": "VRock - Aprilwine - Roller.mp3"
+    },
+    {
+      "id": "vRock-0019",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 54.3135,
+      "audioFileName": "VRock - Advert 014.mp3"
+    },
+    {
+      "id": "vRock-0020",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 35.2335,
+      "audioFileName": "VRock - Advert 015.mp3"
+    },
+    {
+      "id": "vRock-0021",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 37.7935,
+      "audioFileName": "VRock - Advert 021.mp3"
+    },
+    {
+      "id": "vRock-0022",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.6735,
+      "audioFileName": "VRock - Jingle 3 (1).mp3"
+    },
+    {
+      "id": "vRock-0023",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 18.264,
+      "audioFileName": "VRock - DJ intro 4 (1).mp3"
+    },
+    {
+      "id": "vRock-0024",
+      "title": "Rock N Roll Fantasy",
+      "artist": "Badcompany",
+      "type": "music",
+      "duration": 192.1935,
+      "audioFileName": "VRock - Badcompany - Rock N Roll Fantasy.mp3"
+    },
+    {
+      "id": "vRock-0025",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 7.512,
+      "audioFileName": "VRock - DJ line 161.mp3"
+    },
+    {
+      "id": "vRock-0026",
+      "title": "Everybody Wants You",
+      "artist": "Billysquier",
+      "type": "dj",
+      "duration": 16.92,
+      "audioFileName": "VRock - DJ intro - Everybody Wants You (1).mp3"
+    },
+    {
+      "id": "vRock-0027",
+      "title": "Everybody Wants You",
+      "artist": "Billysquier",
+      "type": "music",
+      "duration": 208.8135,
+      "audioFileName": "VRock - Billysquier - Everybody Wants You.mp3"
+    },
+    {
+      "id": "vRock-0028",
+      "title": "Everybody Wants You",
+      "artist": "Billysquier",
+      "type": "dj",
+      "duration": 8.4,
+      "audioFileName": "VRock - DJ outro - Everybody Wants You (1).mp3"
+    },
+    {
+      "id": "vRock-0029",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 8.448,
+      "audioFileName": "VRock - DJ line 162.mp3"
+    },
+    {
+      "id": "vRock-0030",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 15.12,
+      "audioFileName": "VRock - DJ intro 5 (1).mp3"
+    },
+    {
+      "id": "vRock-0031",
+      "title": "Shooting Shark",
+      "artist": "Blueoystercult",
+      "type": "music",
+      "duration": 407.8735,
+      "audioFileName": "VRock - Blueoystercult - Shooting Shark.mp3"
+    },
+    {
+      "id": "vRock-0032",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 8.976,
+      "audioFileName": "VRock - DJ line 163.mp3"
+    },
+    {
+      "id": "vRock-0033",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.2135,
+      "audioFileName": "VRock - Jingle 4 (1).mp3"
+    },
+    {
+      "id": "vRock-0034",
+      "title": "Shakedown",
+      "artist": "Bobseger",
+      "type": "dj",
+      "duration": 11.256,
+      "audioFileName": "VRock - DJ intro - Shakedown (1).mp3"
+    },
+    {
+      "id": "vRock-0035",
+      "title": "Shakedown",
+      "artist": "Bobseger",
+      "type": "music",
+      "duration": 223.5535,
+      "audioFileName": "VRock - Bobseger - Shakedown.mp3"
+    },
+    {
+      "id": "vRock-0036",
+      "title": "Shakedown",
+      "artist": "Bobseger",
+      "type": "dj",
+      "duration": 8.64,
+      "audioFileName": "VRock - DJ outro - Shakedown (1).mp3"
+    },
+    {
+      "id": "vRock-0037",
+      "title": "Coming up: advertisements",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 6.384,
+      "audioFileName": "VRock - DJ - over to the adverts 2 (1).mp3"
+    },
+    {
+      "id": "vRock-0038",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 70.2135,
+      "audioFileName": "VRock - Advert 022.mp3"
+    },
+    {
+      "id": "vRock-0039",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 54.8735,
+      "audioFileName": "VRock - Advert 031.mp3"
+    },
+    {
+      "id": "vRock-0040",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 54.5135,
+      "audioFileName": "VRock - Advert 043.mp3"
+    },
+    {
+      "id": "vRock-0041",
+      "title": "Runaway",
+      "artist": "Bonjovi",
+      "type": "dj",
+      "duration": 13.152,
+      "audioFileName": "VRock - DJ intro - Runaway (1).mp3"
+    },
+    {
+      "id": "vRock-0042",
+      "title": "Runaway",
+      "artist": "Bonjovi",
+      "type": "music",
+      "duration": 223.4535,
+      "audioFileName": "VRock - Bonjovi - Runaway.mp3"
+    },
+    {
+      "id": "vRock-0043",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 9.24,
+      "audioFileName": "VRock - DJ line 164.mp3"
+    },
+    {
+      "id": "vRock-0044",
+      "title": "Ride Like The Wind",
+      "artist": "Christophercross",
+      "type": "dj",
+      "duration": 12,
+      "audioFileName": "VRock - DJ intro - Ride Like The Wind (1).mp3"
+    },
+    {
+      "id": "vRock-0045",
+      "title": "Ride Like The Wind",
+      "artist": "Christophercross",
+      "type": "music",
+      "duration": 252.0335,
+      "audioFileName": "VRock - Christophercross - Ride Like The Wind.mp3"
+    },
+    {
+      "id": "vRock-0046",
+      "title": "Ride Like The Wind",
+      "artist": "Christophercross",
+      "type": "dj",
+      "duration": 12.096,
+      "audioFileName": "VRock - DJ outro - Ride Like The Wind (1).mp3"
+    },
+    {
+      "id": "vRock-0047",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 7.464,
+      "audioFileName": "VRock - DJ line 165.mp3"
+    },
+    {
+      "id": "vRock-0048",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.1135,
+      "audioFileName": "VRock - Jingle 5 (1).mp3"
+    },
+    {
+      "id": "vRock-0049",
+      "title": "Just Like Paradise",
+      "artist": "Davidleeroth, Vanhalen",
+      "type": "dj",
+      "duration": 16.968,
+      "audioFileName": "VRock - DJ intro - Just Like Paradise (1).mp3"
+    },
+    {
+      "id": "vRock-0050",
+      "title": "Just Like Paradise",
+      "artist": "Davidleeroth, Vanhalen",
+      "type": "music",
+      "duration": 243.7335,
+      "audioFileName": "VRock - Davidleeroth, Vanhalen - Just Like Paradise.mp3"
+    },
+    {
+      "id": "vRock-0051",
+      "title": "Just Like Paradise",
+      "artist": "Davidleeroth, Vanhalen",
+      "type": "dj",
+      "duration": 11.064,
+      "audioFileName": "VRock - DJ outro - Just Like Paradise (1).mp3"
+    },
+    {
+      "id": "vRock-0052",
+      "title": "Comin Under Fire",
+      "artist": "Defleppard",
+      "type": "music",
+      "duration": 249.1535,
+      "audioFileName": "VRock - Defleppard - Comin Under Fire.mp3"
+    },
+    {
+      "id": "vRock-0053",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 42.8335,
+      "audioFileName": "VRock - Advert 045.mp3"
+    },
+    {
+      "id": "vRock-0054",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 35.2335,
+      "audioFileName": "VRock - Advert 051.mp3"
+    },
+    {
+      "id": "vRock-0055",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 26.5335,
+      "audioFileName": "VRock - Advert 053.mp3"
+    },
+    {
+      "id": "vRock-0056",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 6.336,
+      "audioFileName": "VRock - DJ line 168.mp3"
+    },
+    {
+      "id": "vRock-0057",
+      "title": "Pour Some Sugar On Me",
+      "artist": "Defleppard",
+      "type": "dj",
+      "duration": 17.232,
+      "audioFileName": "VRock - DJ intro - Pour Some Sugar On Me (1).mp3"
+    },
+    {
+      "id": "vRock-0058",
+      "title": "Pour Some Sugar On Me",
+      "artist": "Defleppard",
+      "type": "music",
+      "duration": 265.5935,
+      "audioFileName": "VRock - Defleppard - Pour Some Sugar On Me.mp3"
+    },
+    {
+      "id": "vRock-0059",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 13.32,
+      "audioFileName": "VRock - DJ outro 2.mp3"
+    },
+    {
+      "id": "vRock-0060",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 6.576,
+      "audioFileName": "VRock - DJ line 169.mp3"
+    },
+    {
+      "id": "vRock-0061",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.2935,
+      "audioFileName": "VRock - Jingle 6 (1).mp3"
+    },
+    {
+      "id": "vRock-0062",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 13.296,
+      "audioFileName": "VRock - DJ intro 6 (1).mp3"
+    },
+    {
+      "id": "vRock-0063",
+      "title": "Money For Nothing",
+      "artist": "Direstraits",
+      "type": "music",
+      "duration": 213.4735,
+      "audioFileName": "VRock - Direstraits - Money For Nothing.mp3"
+    },
+    {
+      "id": "vRock-0064",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 15.408,
+      "audioFileName": "VRock - DJ line 171.mp3"
+    },
+    {
+      "id": "vRock-0065",
+      "title": "Take Me Home Tonight",
+      "artist": "Eddiemoney",
+      "type": "dj",
+      "duration": 18.816,
+      "audioFileName": "VRock - DJ intro - Take Me Home Tonight (1).mp3"
+    },
+    {
+      "id": "vRock-0066",
+      "title": "Take Me Home Tonight",
+      "artist": "Eddiemoney",
+      "type": "music",
+      "duration": 200.5335,
+      "audioFileName": "VRock - Eddiemoney - Take Me Home Tonight.mp3"
+    },
+    {
+      "id": "vRock-0067",
+      "title": "Take Me Home Tonight",
+      "artist": "Eddiemoney",
+      "type": "dj",
+      "duration": 10.656,
+      "audioFileName": "VRock - DJ outro - Take Me Home Tonight (1).mp3"
+    },
+    {
+      "id": "vRock-0068",
+      "title": "Bad Love",
+      "artist": "Ericclapton",
+      "type": "dj",
+      "duration": 18.984,
+      "audioFileName": "VRock - DJ intro - Bad Love (1).mp3"
+    },
+    {
+      "id": "vRock-0069",
+      "title": "Bad Love",
+      "artist": "Ericclapton",
+      "type": "music",
+      "duration": 271.8535,
+      "audioFileName": "VRock - Ericclapton - Bad Love.mp3"
+    },
+    {
+      "id": "vRock-0070",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 45.7735,
+      "audioFileName": "VRock - Advert 064.mp3"
+    },
+    {
+      "id": "vRock-0071",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 40.3935,
+      "audioFileName": "VRock - Advert 067.mp3"
+    },
+    {
+      "id": "vRock-0072",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 51.4135,
+      "audioFileName": "VRock - Advert 068.mp3"
+    },
+    {
+      "id": "vRock-0073",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 11.472,
+      "audioFileName": "VRock - DJ line 173.mp3"
+    },
+    {
+      "id": "vRock-0074",
+      "title": "Cocaine",
+      "artist": "Ericclapton",
+      "type": "dj",
+      "duration": 20.544,
+      "audioFileName": "VRock - DJ intro - Cocaine (1).mp3"
+    },
+    {
+      "id": "vRock-0075",
+      "title": "Cocaine",
+      "artist": "Ericclapton",
+      "type": "music",
+      "duration": 202.4535,
+      "audioFileName": "VRock - Ericclapton - Cocaine.mp3"
+    },
+    {
+      "id": "vRock-0076",
+      "title": "Cocaine",
+      "artist": "Ericclapton",
+      "type": "dj",
+      "duration": 8.232,
+      "audioFileName": "VRock - DJ outro - Cocaine (1).mp3"
+    },
+    {
+      "id": "vRock-0077",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 4.368,
+      "audioFileName": "VRock - DJ line 177.mp3"
+    },
+    {
+      "id": "vRock-0078",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.6935,
+      "audioFileName": "VRock - Jingle 7 (1).mp3"
+    },
+    {
+      "id": "vRock-0079",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 10.752,
+      "audioFileName": "VRock - DJ intro 7 (1).mp3"
+    },
+    {
+      "id": "vRock-0080",
+      "title": "Big Love",
+      "artist": "Fleetwoodmac, Stevienicks, Lindsaybuckingham",
+      "type": "music",
+      "duration": 212.5535,
+      "audioFileName": "VRock - Fleetwoodmac, Stevienicks, Lindsaybuckingham - Big Love.mp3"
+    },
+    {
+      "id": "vRock-0081",
+      "title": "Urgent",
+      "artist": "Foreigner",
+      "type": "dj",
+      "duration": 19.68,
+      "audioFileName": "VRock - DJ intro - Urgent (1).mp3"
+    },
+    {
+      "id": "vRock-0082",
+      "title": "Urgent",
+      "artist": "Foreigner",
+      "type": "music",
+      "duration": 255.8535,
+      "audioFileName": "VRock - Foreigner - Urgent.mp3"
+    },
+    {
+      "id": "vRock-0083",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 6.48,
+      "audioFileName": "VRock - DJ line 178.mp3"
+    },
+    {
+      "id": "vRock-0084",
+      "title": "Get It Right Next Time",
+      "artist": "Gerryrafferty",
+      "type": "dj",
+      "duration": 12,
+      "audioFileName": "VRock - DJ intro - Get It Right Next Time (1).mp3"
+    },
+    {
+      "id": "vRock-0085",
+      "title": "Get It Right Next Time",
+      "artist": "Gerryrafferty",
+      "type": "music",
+      "duration": 254.2735,
+      "audioFileName": "VRock - Gerryrafferty - Get It Right Next Time.mp3"
+    },
+    {
+      "id": "vRock-0086",
+      "title": "Get It Right Next Time",
+      "artist": "Gerryrafferty",
+      "type": "dj",
+      "duration": 9.096,
+      "audioFileName": "VRock - DJ outro - Get It Right Next Time (1).mp3"
+    },
+    {
+      "id": "vRock-0087",
+      "title": "Coming up: advertisements",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 12.768,
+      "audioFileName": "VRock - DJ - over to the adverts 4 (1).mp3"
+    },
+    {
+      "id": "vRock-0088",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 52.0935,
+      "audioFileName": "VRock - Advert 071.mp3"
+    },
+    {
+      "id": "vRock-0089",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 37.3535,
+      "audioFileName": "VRock - Advert 073.mp3"
+    },
+    {
+      "id": "vRock-0090",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 36.9335,
+      "audioFileName": "VRock - Advert 077.mp3"
+    },
+    {
+      "id": "vRock-0091",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 15.6,
+      "audioFileName": "VRock - DJ line 179.mp3"
+    },
+    {
+      "id": "vRock-0092",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.2335,
+      "audioFileName": "VRock - Jingle 8 (1).mp3"
+    },
+    {
+      "id": "vRock-0093",
+      "title": "Right Down The Line",
+      "artist": "Gerryrafferty",
+      "type": "dj",
+      "duration": 16.224,
+      "audioFileName": "VRock - DJ intro - Right Down The Line (1).mp3"
+    },
+    {
+      "id": "vRock-0094",
+      "title": "Right Down The Line",
+      "artist": "Gerryrafferty",
+      "type": "music",
+      "duration": 254.1935,
+      "audioFileName": "VRock - Gerryrafferty - Right Down The Line.mp3"
+    },
+    {
+      "id": "vRock-0095",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 8.832,
+      "audioFileName": "VRock - DJ line 180.mp3"
+    },
+    {
+      "id": "vRock-0096",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 18.12,
+      "audioFileName": "VRock - DJ intro 10 (1).mp3"
+    },
+    {
+      "id": "vRock-0097",
+      "title": "Black Cars",
+      "artist": "Ginovannelli",
+      "type": "music",
+      "duration": 183.6935,
+      "audioFileName": "VRock - Ginovannelli - Black Cars.mp3"
+    },
+    {
+      "id": "vRock-0098",
+      "title": "Black Cars",
+      "artist": "Ginovannelli",
+      "type": "dj",
+      "duration": 9.912,
+      "audioFileName": "VRock - DJ outro - Black Cars (1).mp3"
+    },
+    {
+      "id": "vRock-0099",
+      "title": "Jump Into The Fire",
+      "artist": "Harrynilsson",
+      "type": "dj",
+      "duration": 9.672,
+      "audioFileName": "VRock - DJ intro - Jump Into The Fire (1).mp3"
+    },
+    {
+      "id": "vRock-0100",
+      "title": "Jump Into The Fire",
+      "artist": "Harrynilsson",
+      "type": "music",
+      "duration": 304.9135,
+      "audioFileName": "VRock - Harrynilsson - Jump Into The Fire.mp3"
+    },
+    {
+      "id": "vRock-0101",
+      "title": "Jump Into The Fire",
+      "artist": "Harrynilsson",
+      "type": "dj",
+      "duration": 12.312,
+      "audioFileName": "VRock - DJ outro - Jump Into The Fire (1).mp3"
+    },
+    {
+      "id": "vRock-0103",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.6135,
+      "audioFileName": "VRock - Jingle 9 (1).mp3"
+    },
+    {
+      "id": "vRock-0104",
+      "title": "I Want A New Drug",
+      "artist": "Hueylewisthenews",
+      "type": "music",
+      "duration": 265.9735,
+      "audioFileName": "VRock - Hueylewisthenews - I Want A New Drug.mp3"
+    },
+    {
+      "id": "vRock-0105",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 47.2135,
+      "audioFileName": "VRock - Advert 079.mp3"
+    },
+    {
+      "id": "vRock-0106",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 58.0335,
+      "audioFileName": "VRock - Advert 080.mp3"
+    },
+    {
+      "id": "vRock-0107",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 38.5735,
+      "audioFileName": "VRock - Advert 081.mp3"
+    },
+    {
+      "id": "vRock-0108",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 7.248,
+      "audioFileName": "VRock - DJ line 183.mp3"
+    },
+    {
+      "id": "vRock-0109",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 16.056,
+      "audioFileName": "VRock - DJ intro 12.mp3"
+    },
+    {
+      "id": "vRock-0110",
+      "title": "Had A Dad",
+      "artist": "Janesaddiction",
+      "type": "music",
+      "duration": 226.1335,
+      "audioFileName": "VRock - Janesaddiction - Had A Dad.mp3"
+    },
+    {
+      "id": "vRock-0111",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 6.84,
+      "audioFileName": "VRock - DJ outro 3 (1).mp3"
+    },
+    {
+      "id": "vRock-0112",
+      "title": "Thunder Island",
+      "artist": "Jayferguson",
+      "type": "dj",
+      "duration": 17.928,
+      "audioFileName": "VRock - DJ intro - Thunder Island (1).mp3"
+    },
+    {
+      "id": "vRock-0113",
+      "title": "Thunder Island",
+      "artist": "Jayferguson",
+      "type": "music",
+      "duration": 219.6135,
+      "audioFileName": "VRock - Jayferguson - Thunder Island.mp3"
+    },
+    {
+      "id": "vRock-0114",
+      "title": "Thunder Island",
+      "artist": "Jayferguson",
+      "type": "dj",
+      "duration": 14.784,
+      "audioFileName": "VRock - DJ outro - Thunder Island (1).mp3"
+    },
+    {
+      "id": "vRock-0115",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 7.92,
+      "audioFileName": "VRock - DJ line 185.mp3"
+    },
+    {
+      "id": "vRock-0116",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.7735,
+      "audioFileName": "VRock - Jingle 10 (1).mp3"
+    },
+    {
+      "id": "vRock-0117",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 15.456,
+      "audioFileName": "VRock - DJ intro 13.mp3"
+    },
+    {
+      "id": "vRock-0118",
+      "title": "Find Your Way Back",
+      "artist": "Jeffersonstarship",
+      "type": "music",
+      "duration": 237.2935,
+      "audioFileName": "VRock - Jeffersonstarship - Find Your Way Back.mp3"
+    },
+    {
+      "id": "vRock-0119",
+      "title": "Find Your Way Back",
+      "artist": "Jeffersonstarship",
+      "type": "dj",
+      "duration": 8.112,
+      "audioFileName": "VRock - DJ outro - Find Your Way Back (1).mp3"
+    },
+    {
+      "id": "vRock-0120",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 8.568,
+      "audioFileName": "VRock - DJ line 186.mp3"
+    },
+    {
+      "id": "vRock-0121",
+      "title": "Jack And Diane",
+      "artist": "Johnmellencamp",
+      "type": "music",
+      "duration": 239.8535,
+      "audioFileName": "VRock - Johnmellencamp - Jack And Diane.mp3"
+    },
+    {
+      "id": "vRock-0122",
+      "title": "Jack And Diane",
+      "artist": "Johnmellencamp",
+      "type": "dj",
+      "duration": 10.056,
+      "audioFileName": "VRock - DJ outro - Jack And Diane (1).mp3"
+    },
+    {
+      "id": "vRock-0123",
+      "title": "Coming up: advertisements",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 3.432,
+      "audioFileName": "VRock - DJ - over to the adverts 5 (1).mp3"
+    },
+    {
+      "id": "vRock-0124",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 38.4135,
+      "audioFileName": "VRock - Advert 087.mp3"
+    },
+    {
+      "id": "vRock-0125",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 28.9335,
+      "audioFileName": "VRock - Advert 096.mp3"
+    },
+    {
+      "id": "vRock-0126",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 29.0935,
+      "audioFileName": "VRock - Advert 099.mp3"
+    },
+    {
+      "id": "vRock-0127",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 8.04,
+      "audioFileName": "VRock - DJ line 189.mp3"
+    },
+    {
+      "id": "vRock-0128",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 19.584,
+      "audioFileName": "VRock - DJ intro 14.mp3"
+    },
+    {
+      "id": "vRock-0129",
+      "title": "Naughty Naughty",
+      "artist": "Johnparr",
+      "type": "music",
+      "duration": 204.6735,
+      "audioFileName": "VRock - Johnparr - Naughty Naughty.mp3"
+    },
+    {
+      "id": "vRock-0130",
+      "title": "Naughty Naughty",
+      "artist": "Johnparr",
+      "type": "dj",
+      "duration": 8.424,
+      "audioFileName": "VRock - DJ outro - Naughty Naughty (1).mp3"
+    },
+    {
+      "id": "vRock-0131",
+      "title": "Heart To Heart",
+      "artist": "Kennyloggins",
+      "type": "dj",
+      "duration": 9.12,
+      "audioFileName": "VRock - DJ intro - Heart To Heart (1).mp3"
+    },
+    {
+      "id": "vRock-0132",
+      "title": "Heart To Heart",
+      "artist": "Kennyloggins",
+      "type": "music",
+      "duration": 314.2135,
+      "audioFileName": "VRock - Kennyloggins - Heart To Heart.mp3"
+    },
+    {
+      "id": "vRock-0133",
+      "title": "Heart To Heart",
+      "artist": "Kennyloggins",
+      "type": "dj",
+      "duration": 6.024,
+      "audioFileName": "VRock - DJ outro - Heart To Heart (1).mp3"
+    },
+    {
+      "id": "vRock-0134",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 9.6,
+      "audioFileName": "VRock - DJ line 190.mp3"
+    },
+    {
+      "id": "vRock-0135",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.0735,
+      "audioFileName": "VRock - Jingle 11 (1).mp3"
+    },
+    {
+      "id": "vRock-0136",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 17.328,
+      "audioFileName": "VRock - DJ intro 15.mp3"
+    },
+    {
+      "id": "vRock-0137",
+      "title": "Sure Know Something",
+      "artist": "Kiss",
+      "type": "music",
+      "duration": 223.3935,
+      "audioFileName": "VRock - Kiss - Sure Know Something.mp3"
+    },
+    {
+      "id": "vRock-0138",
+      "title": "Sure Know Something",
+      "artist": "Kiss",
+      "type": "dj",
+      "duration": 4.128,
+      "audioFileName": "VRock - DJ outro - Sure Know Something (1).mp3"
+    },
+    {
+      "id": "vRock-0139",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 13.104,
+      "audioFileName": "VRock - DJ talk 1 (1).mp3"
+    },
+    {
+      "id": "vRock-0140",
+      "title": "Go Insane",
+      "artist": "Lindseybuckingham",
+      "type": "dj",
+      "duration": 15.168,
+      "audioFileName": "VRock - DJ intro - Go Insane (1).mp3"
+    },
+    {
+      "id": "vRock-0141",
+      "title": "Go Insane",
+      "artist": "Lindseybuckingham",
+      "type": "music",
+      "duration": 165.1735,
+      "audioFileName": "VRock - Lindseybuckingham - Go Insane.mp3"
+    },
+    {
+      "id": "vRock-0142",
+      "title": "Go Insane",
+      "artist": "Lindseybuckingham",
+      "type": "dj",
+      "duration": 11.112,
+      "audioFileName": "VRock - DJ outro - Go Insane (1).mp3"
+    },
+    {
+      "id": "vRock-0143",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 62.7735,
+      "audioFileName": "VRock - Advert 100.mp3"
+    },
+    {
+      "id": "vRock-0144",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 65.8335,
+      "audioFileName": "VRock - Advert 101.mp3"
+    },
+    {
+      "id": "vRock-0145",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 37.8335,
+      "audioFileName": "VRock - Advert 104.mp3"
+    },
+    {
+      "id": "vRock-0146",
+      "title": "Lovin Every Minute Of It",
+      "artist": "Loverboy",
+      "type": "dj",
+      "duration": 19.296,
+      "audioFileName": "VRock - DJ intro - Lovin Every Minute Of It (1).mp3"
+    },
+    {
+      "id": "vRock-0147",
+      "title": "Lovin Every Minute Of It",
+      "artist": "Loverboy",
+      "type": "music",
+      "duration": 206.3735,
+      "audioFileName": "VRock - Loverboy - Lovin Every Minute Of It.mp3"
+    },
+    {
+      "id": "vRock-0148",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 16.752,
+      "audioFileName": "VRock - DJ talk 2 (1).mp3"
+    },
+    {
+      "id": "vRock-0149",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.2535,
+      "audioFileName": "VRock - Jingle 12 (1).mp3"
+    },
+    {
+      "id": "vRock-0150",
+      "title": "I Gotta Try",
+      "artist": "Michaelmcdonald",
+      "type": "dj",
+      "duration": 20.136,
+      "audioFileName": "VRock - DJ intro - I Gotta Try (1).mp3"
+    },
+    {
+      "id": "vRock-0151",
+      "title": "I Gotta Try",
+      "artist": "Michaelmcdonald",
+      "type": "music",
+      "duration": 210.1335,
+      "audioFileName": "VRock - Michaelmcdonald - I Gotta Try.mp3"
+    },
+    {
+      "id": "vRock-0152",
+      "title": "I Gotta Try",
+      "artist": "Michaelmcdonald",
+      "type": "dj",
+      "duration": 8.856,
+      "audioFileName": "VRock - DJ outro - I Gotta Try (1).mp3"
+    },
+    {
+      "id": "vRock-0153",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 12,
+      "audioFileName": "VRock - DJ talk 3 (1).mp3"
+    },
+    {
+      "id": "vRock-0154",
+      "title": "Dr Feelgood",
+      "artist": "Motleycrue",
+      "type": "dj",
+      "duration": 13.32,
+      "audioFileName": "VRock - DJ intro - Dr Feelgood (1).mp3"
+    },
+    {
+      "id": "vRock-0155",
+      "title": "Dr Feelgood",
+      "artist": "Motleycrue",
+      "type": "music",
+      "duration": 270.2135,
+      "audioFileName": "VRock - Motleycrue - Dr Feelgood.mp3"
+    },
+    {
+      "id": "vRock-0156",
+      "title": "Dr Feelgood",
+      "artist": "Motleycrue",
+      "type": "dj",
+      "duration": 11.304,
+      "audioFileName": "VRock - DJ outro - Dr Feelgood (1).mp3"
+    },
+    {
+      "id": "vRock-0157",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 14.88,
+      "audioFileName": "VRock - DJ talk 4 (1).mp3"
+    },
+    {
+      "id": "vRock-0158",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 22.944,
+      "audioFileName": "VRock - DJ intro 16.mp3"
+    },
+    {
+      "id": "vRock-0159",
+      "title": "Let My Love Open The Door",
+      "artist": "Petetownshend",
+      "type": "music",
+      "duration": 147.4735,
+      "audioFileName": "VRock - Petetownshend - Let My Love Open The Door.mp3"
+    },
+    {
+      "id": "vRock-0160",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 40.8535,
+      "audioFileName": "VRock - Advert 113.mp3"
+    },
+    {
+      "id": "vRock-0161",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 40.1935,
+      "audioFileName": "VRock - Advert 117.mp3"
+    },
+    {
+      "id": "vRock-0162",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 36.6935,
+      "audioFileName": "VRock - Advert 124.mp3"
+    },
+    {
+      "id": "vRock-0163",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.5135,
+      "audioFileName": "VRock - Jingle 13 (1).mp3"
+    },
+    {
+      "id": "vRock-0164",
+      "title": "Nothin But A Good Time",
+      "artist": "Poison",
+      "type": "dj",
+      "duration": 8.472,
+      "audioFileName": "VRock - DJ intro - Nothin But A Good Time (1).mp3"
+    },
+    {
+      "id": "vRock-0165",
+      "title": "Nothin But A Good Time",
+      "artist": "Poison",
+      "type": "music",
+      "duration": 223.0535,
+      "audioFileName": "VRock - Poison - Nothin But A Good Time.mp3"
+    },
+    {
+      "id": "vRock-0166",
+      "title": "Nothin But A Good Time",
+      "artist": "Poison",
+      "type": "dj",
+      "duration": 5.232,
+      "audioFileName": "VRock - DJ outro - Nothin But A Good Time (1).mp3"
+    },
+    {
+      "id": "vRock-0167",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 12.432,
+      "audioFileName": "VRock - DJ talk 5 (1).mp3"
+    },
+    {
+      "id": "vRock-0168",
+      "title": "Hammer To Fall",
+      "artist": "Queen",
+      "type": "music",
+      "duration": 252.7135,
+      "audioFileName": "VRock - Queen - Hammer To Fall.mp3"
+    },
+    {
+      "id": "vRock-0169",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 17.328,
+      "audioFileName": "VRock - DJ talk 6 (1).mp3"
+    },
+    {
+      "id": "vRock-0170",
+      "title": "Lunatic Fringe",
+      "artist": "Redrider",
+      "type": "dj",
+      "duration": 16.632,
+      "audioFileName": "VRock - DJ intro - Lunatic Fringe (1).mp3"
+    },
+    {
+      "id": "vRock-0171",
+      "title": "Lunatic Fringe",
+      "artist": "Redrider",
+      "type": "music",
+      "duration": 211.1735,
+      "audioFileName": "VRock - Redrider - Lunatic Fringe.mp3"
+    },
+    {
+      "id": "vRock-0172",
+      "title": "Lunatic Fringe",
+      "artist": "Redrider",
+      "type": "dj",
+      "duration": 6.6,
+      "audioFileName": "VRock - DJ outro - Lunatic Fringe (1).mp3"
+    },
+    {
+      "id": "vRock-0173",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 20.808,
+      "audioFileName": "VRock - DJ talk 7 (1).mp3"
+    },
+    {
+      "id": "vRock-0174",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.7335,
+      "audioFileName": "VRock - Jingle 14 (1).mp3"
+    },
+    {
+      "id": "vRock-0175",
+      "title": "Take It On The Run",
+      "artist": "Reospeedwagon",
+      "type": "dj",
+      "duration": 8.112,
+      "audioFileName": "VRock - DJ intro - Take It On The Run (1).mp3"
+    },
+    {
+      "id": "vRock-0176",
+      "title": "Take It On The Run",
+      "artist": "Reospeedwagon",
+      "type": "music",
+      "duration": 235.4935,
+      "audioFileName": "VRock - Reospeedwagon - Take It On The Run.mp3"
+    },
+    {
+      "id": "vRock-0177",
+      "title": "Take It On The Run",
+      "artist": "Reospeedwagon",
+      "type": "dj",
+      "duration": 9.024,
+      "audioFileName": "VRock - DJ outro - Take It On The Run (1).mp3"
+    },
+    {
+      "id": "vRock-0178",
+      "title": "Coming up: advertisements",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 11.688,
+      "audioFileName": "VRock - DJ - over to the adverts 6.mp3"
+    },
+    {
+      "id": "vRock-0179",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 64.0535,
+      "audioFileName": "VRock - Advert 128.mp3"
+    },
+    {
+      "id": "vRock-0180",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 43.3535,
+      "audioFileName": "VRock - Advert 130.mp3"
+    },
+    {
+      "id": "vRock-0181",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 47.3935,
+      "audioFileName": "VRock - Advert 131.mp3"
+    },
+    {
+      "id": "vRock-0182",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 17.52,
+      "audioFileName": "VRock - DJ intro 18.mp3"
+    },
+    {
+      "id": "vRock-0183",
+      "title": "Love The One Youre With",
+      "artist": "Stephenstills",
+      "type": "music",
+      "duration": 178.7135,
+      "audioFileName": "VRock - Stephenstills - Love The One Youre With.mp3"
+    },
+    {
+      "id": "vRock-0184",
+      "title": "Love The One Youre With",
+      "artist": "Stephenstills",
+      "type": "dj",
+      "duration": 11.856,
+      "audioFileName": "VRock - DJ outro - Love The One Youre With (1).mp3"
+    },
+    {
+      "id": "vRock-0185",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 14.712,
+      "audioFileName": "VRock - DJ talk 8 (1).mp3"
+    },
+    {
+      "id": "vRock-0186",
+      "title": "Stranger",
+      "artist": "Stephenstills",
+      "type": "dj",
+      "duration": 9.72,
+      "audioFileName": "VRock - DJ intro - Stranger (1).mp3"
+    },
+    {
+      "id": "vRock-0187",
+      "title": "Stranger",
+      "artist": "Stephenstills",
+      "type": "music",
+      "duration": 171.0935,
+      "audioFileName": "VRock - Stephenstills - Stranger.mp3"
+    },
+    {
+      "id": "vRock-0188",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 15.96,
+      "audioFileName": "VRock - DJ talk 9 (1).mp3"
+    },
+    {
+      "id": "vRock-0189",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.5735,
+      "audioFileName": "VRock - Jingle 15 (1).mp3"
+    },
+    {
+      "id": "vRock-0190",
+      "title": "Take The Money And Run",
+      "artist": "Stevemillerband",
+      "type": "dj",
+      "duration": 16.608,
+      "audioFileName": "VRock - DJ intro - Take The Money And Run (1).mp3"
+    },
+    {
+      "id": "vRock-0191",
+      "title": "Take The Money And Run",
+      "artist": "Stevemillerband",
+      "type": "music",
+      "duration": 157.9935,
+      "audioFileName": "VRock - Stevemillerband - Take The Money And Run.mp3"
+    },
+    {
+      "id": "vRock-0192",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "VRock - DJ intro 19.mp3"
+    },
+    {
+      "id": "vRock-0193",
+      "title": "Freedom Overspill",
+      "artist": "Stevewinwood",
+      "type": "music",
+      "duration": 314.8535,
+      "audioFileName": "VRock - Stevewinwood - Freedom Overspill.mp3"
+    },
+    {
+      "id": "vRock-0194",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 34.9935,
+      "audioFileName": "VRock - Advert 133.mp3"
+    },
+    {
+      "id": "vRock-0195",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 24.3935,
+      "audioFileName": "VRock - Advert 143.mp3"
+    },
+    {
+      "id": "vRock-0196",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 52.4135,
+      "audioFileName": "VRock - Advert 146.mp3"
+    },
+    {
+      "id": "vRock-0197",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 11.64,
+      "audioFileName": "VRock - DJ talk 11 (1).mp3"
+    },
+    {
+      "id": "vRock-0198",
+      "title": "Rooms On Fire",
+      "artist": "Stevienicks, Fleetwoodmac",
+      "type": "music",
+      "duration": 262.8135,
+      "audioFileName": "VRock - Stevienicks, Fleetwoodmac - Rooms On Fire.mp3"
+    },
+    {
+      "id": "vRock-0199",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 9.288,
+      "audioFileName": "VRock - DJ outro 4.mp3"
+    },
+    {
+      "id": "vRock-0200",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 10.488,
+      "audioFileName": "VRock - DJ talk 12 (1).mp3"
+    },
+    {
+      "id": "vRock-0201",
+      "title": "Too Much Time On My Hands",
+      "artist": "Styx",
+      "type": "dj",
+      "duration": 15.312,
+      "audioFileName": "VRock - DJ intro - Too Much Time On My Hands (1).mp3"
+    },
+    {
+      "id": "vRock-0202",
+      "title": "Too Much Time On My Hands",
+      "artist": "Styx",
+      "type": "music",
+      "duration": 250.9135,
+      "audioFileName": "VRock - Styx - Too Much Time On My Hands.mp3"
+    },
+    {
+      "id": "vRock-0203",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 50.3335,
+      "audioFileName": "VRock - Talk 1.mp3"
+    },
+    {
+      "id": "vRock-0204",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.4135,
+      "audioFileName": "VRock - Jingle 16 (1).mp3"
+    },
+    {
+      "id": "vRock-0205",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 4.656,
+      "audioFileName": "VRock - DJ intro 20.mp3"
+    },
+    {
+      "id": "vRock-0206",
+      "title": "Rock The Casbah",
+      "artist": "Theclash",
+      "type": "music",
+      "duration": 210.1535,
+      "audioFileName": "VRock - Theclash - Rock The Casbah.mp3"
+    },
+    {
+      "id": "vRock-0207",
+      "title": "Takin It To The Streets",
+      "artist": "Thedoobiebrothers",
+      "type": "dj",
+      "duration": 15.984,
+      "audioFileName": "VRock - DJ intro - Takin It To The Streets (1).mp3"
+    },
+    {
+      "id": "vRock-0208",
+      "title": "Takin It To The Streets",
+      "artist": "Thedoobiebrothers",
+      "type": "music",
+      "duration": 216.4135,
+      "audioFileName": "VRock - Thedoobiebrothers - Takin It To The Streets.mp3"
+    },
+    {
+      "id": "vRock-0209",
+      "title": "Coming up: advertisements",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 4.8,
+      "audioFileName": "VRock - DJ - over to the adverts 7 (1).mp3"
+    },
+    {
+      "id": "vRock-0210",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 46.9735,
+      "audioFileName": "VRock - Advert 153.mp3"
+    },
+    {
+      "id": "vRock-0211",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 32.5735,
+      "audioFileName": "VRock - Advert 154.mp3"
+    },
+    {
+      "id": "vRock-0212",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 38.4735,
+      "audioFileName": "VRock - Advert 157.mp3"
+    },
+    {
+      "id": "vRock-0213",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 59.9135,
+      "audioFileName": "VRock - Talk 2.mp3"
+    },
+    {
+      "id": "vRock-0214",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "VRock - DJ intro 21.mp3"
+    },
+    {
+      "id": "vRock-0215",
+      "title": "Living On A Thin Line",
+      "artist": "Thekinks",
+      "type": "music",
+      "duration": 239.8135,
+      "audioFileName": "VRock - Thekinks - Living On A Thin Line.mp3"
+    },
+    {
+      "id": "vRock-0216",
+      "title": "Living On A Thin Line",
+      "artist": "Thekinks",
+      "type": "dj",
+      "duration": 7.128,
+      "audioFileName": "VRock - DJ outro - Living On A Thin Line (1).mp3"
+    },
+    {
+      "id": "vRock-0217",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 51.1135,
+      "audioFileName": "VRock - Talk 3.mp3"
+    },
+    {
+      "id": "vRock-0218",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.8135,
+      "audioFileName": "VRock - Jingle 17 (1).mp3"
+    },
+    {
+      "id": "vRock-0219",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 4.128,
+      "audioFileName": "VRock - DJ intro 23.mp3"
+    },
+    {
+      "id": "vRock-0220",
+      "title": "Driven To Tears",
+      "artist": "Thepolice, Sting",
+      "type": "music",
+      "duration": 197.9135,
+      "audioFileName": "VRock - Thepolice, Sting - Driven To Tears.mp3"
+    },
+    {
+      "id": "vRock-0221",
+      "title": "Emotional Rescue",
+      "artist": "Therollingstones",
+      "type": "music",
+      "duration": 306.2535,
+      "audioFileName": "VRock - Therollingstones - Emotional Rescue.mp3"
+    },
+    {
+      "id": "vRock-0222",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 53.7535,
+      "audioFileName": "VRock - Talk 4.mp3"
+    },
+    {
+      "id": "vRock-0223",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 3.48,
+      "audioFileName": "VRock - DJ intro 24.mp3"
+    },
+    {
+      "id": "vRock-0224",
+      "title": "Talking In Your Sleep",
+      "artist": "Theromantics",
+      "type": "music",
+      "duration": 216.3335,
+      "audioFileName": "VRock - Theromantics - Talking In Your Sleep.mp3"
+    },
+    {
+      "id": "vRock-0225",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 38.8735,
+      "audioFileName": "VRock - Advert 163.mp3"
+    },
+    {
+      "id": "vRock-0226",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 54.9135,
+      "audioFileName": "VRock - Advert 168.mp3"
+    },
+    {
+      "id": "vRock-0227",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 42.8135,
+      "audioFileName": "VRock - Advert 169.mp3"
+    },
+    {
+      "id": "vRock-0228",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 45.5535,
+      "audioFileName": "VRock - Talk 5.mp3"
+    },
+    {
+      "id": "vRock-0229",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.4935,
+      "audioFileName": "VRock - Jingle 18 (1).mp3"
+    },
+    {
+      "id": "vRock-0230",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 4.488,
+      "audioFileName": "VRock - DJ intro 25.mp3"
+    },
+    {
+      "id": "vRock-0231",
+      "title": "Bargain",
+      "artist": "Thewho",
+      "type": "music",
+      "duration": 313.0335,
+      "audioFileName": "VRock - Thewho - Bargain.mp3"
+    },
+    {
+      "id": "vRock-0232",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 10.872,
+      "audioFileName": "VRock - DJ outro 7 (1).mp3"
+    },
+    {
+      "id": "vRock-0233",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 58.6535,
+      "audioFileName": "VRock - Talk 6.mp3"
+    },
+    {
+      "id": "vRock-0234",
+      "title": "Better Be Good To Me",
+      "artist": "Tinaturner",
+      "type": "music",
+      "duration": 206.5535,
+      "audioFileName": "VRock - Tinaturner - Better Be Good To Me.mp3"
+    },
+    {
+      "id": "vRock-0235",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 6.84,
+      "audioFileName": "VRock - DJ intro 27.mp3"
+    },
+    {
+      "id": "vRock-0236",
+      "title": "I Saw The Light",
+      "artist": "Toddrundgren",
+      "type": "music",
+      "duration": 168.6535,
+      "audioFileName": "VRock - Toddrundgren - I Saw The Light.mp3"
+    },
+    {
+      "id": "vRock-0237",
+      "title": "I Saw The Light",
+      "artist": "Toddrundgren",
+      "type": "dj",
+      "duration": 11.208,
+      "audioFileName": "VRock - DJ outro - I Saw The Light (1).mp3"
+    },
+    {
+      "id": "vRock-0238",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 52.5335,
+      "audioFileName": "VRock - Talk 7.mp3"
+    },
+    {
+      "id": "vRock-0239",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.8135,
+      "audioFileName": "VRock - Jingle 19 (1).mp3"
+    },
+    {
+      "id": "vRock-0240",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 8.952,
+      "audioFileName": "VRock - DJ intro 28.mp3"
+    },
+    {
+      "id": "vRock-0241",
+      "title": "Between Two Worlds",
+      "artist": "Tompetty, Theheartbreakers",
+      "type": "music",
+      "duration": 278.7135,
+      "audioFileName": "VRock - Tompetty, Theheartbreakers - Between Two Worlds.mp3"
+    },
+    {
+      "id": "vRock-0242",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 33.4135,
+      "audioFileName": "VRock - Advert 170.mp3"
+    },
+    {
+      "id": "vRock-0243",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 47.5535,
+      "audioFileName": "VRock - Advert 175.mp3"
+    },
+    {
+      "id": "vRock-0244",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 30.2135,
+      "audioFileName": "VRock - Advert 183.mp3"
+    },
+    {
+      "id": "vRock-0245",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 56.2535,
+      "audioFileName": "VRock - Talk 8.mp3"
+    },
+    {
+      "id": "vRock-0246",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 6.24,
+      "audioFileName": "VRock - DJ intro 29.mp3"
+    },
+    {
+      "id": "vRock-0247",
+      "title": "Dogs On The Run",
+      "artist": "Tompetty, Theheartbreakers",
+      "type": "music",
+      "duration": 204.5935,
+      "audioFileName": "VRock - Tompetty, Theheartbreakers - Dogs On The Run.mp3"
+    },
+    {
+      "id": "vRock-0248",
+      "title": "Love Is A Long Road",
+      "artist": "Tompetty, Theheartbreakers",
+      "type": "music",
+      "duration": 240.1335,
+      "audioFileName": "VRock - Tompetty, Theheartbreakers - Love Is A Long Road.mp3"
+    },
+    {
+      "id": "vRock-0249",
+      "title": "Love Is A Long Road",
+      "artist": "Tompetty, Theheartbreakers",
+      "type": "dj",
+      "duration": 20.472,
+      "audioFileName": "VRock - DJ outro - Love Is A Long Road (1).mp3"
+    },
+    {
+      "id": "vRock-0250",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 45.3135,
+      "audioFileName": "VRock - Talk 9.mp3"
+    },
+    {
+      "id": "vRock-0251",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 3.72,
+      "audioFileName": "VRock - DJ intro 30.mp3"
+    },
+    {
+      "id": "vRock-0252",
+      "title": "The Damage Youve Done",
+      "artist": "Tompetty, Theheartbreakers",
+      "type": "music",
+      "duration": 216.8135,
+      "audioFileName": "VRock - Tompetty, Theheartbreakers - The Damage Youve Done.mp3"
+    },
+    {
+      "id": "vRock-0253",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 43.3135,
+      "audioFileName": "VRock - Talk 10.mp3"
+    },
+    {
+      "id": "vRock-0254",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.4935,
+      "audioFileName": "VRock - Jingle 20 (1).mp3"
+    },
+    {
+      "id": "vRock-0255",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 8.184,
+      "audioFileName": "VRock - DJ intro 32.mp3"
+    },
+    {
+      "id": "vRock-0256",
+      "title": "The Wild One Forever",
+      "artist": "Tompetty, Theheartbreakers",
+      "type": "music",
+      "duration": 167.6935,
+      "audioFileName": "VRock - Tompetty, Theheartbreakers - The Wild One Forever.mp3"
+    },
+    {
+      "id": "vRock-0257",
+      "title": "Coming up: advertisements",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 6,
+      "audioFileName": "VRock - DJ - over to the adverts 8 (1).mp3"
+    },
+    {
+      "id": "vRock-0258",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 33.5335,
+      "audioFileName": "VRock - Advert 187.mp3"
+    },
+    {
+      "id": "vRock-0259",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 32.8735,
+      "audioFileName": "VRock - Advert 191.mp3"
+    },
+    {
+      "id": "vRock-0260",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 47.4535,
+      "audioFileName": "VRock - Advert 195.mp3"
+    },
+    {
+      "id": "vRock-0261",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 41.2335,
+      "audioFileName": "VRock - Talk 11.mp3"
+    },
+    {
+      "id": "vRock-0262",
+      "title": "Wildflowers",
+      "artist": "Tompetty, Theheartbreakers",
+      "type": "music",
+      "duration": 185.6735,
+      "audioFileName": "VRock - Tompetty, Theheartbreakers - Wildflowers.mp3"
+    },
+    {
+      "id": "vRock-0263",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 8.04,
+      "audioFileName": "VRock - DJ intro 33.mp3"
+    },
+    {
+      "id": "vRock-0264",
+      "title": "You Wreck Me",
+      "artist": "Tompetty, Theheartbreakers",
+      "type": "music",
+      "duration": 195.2335,
+      "audioFileName": "VRock - Tompetty, Theheartbreakers - You Wreck Me.mp3"
+    },
+    {
+      "id": "vRock-0265",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 5.424,
+      "audioFileName": "VRock - DJ outro 10.mp3"
+    },
+    {
+      "id": "vRock-0266",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 49.5935,
+      "audioFileName": "VRock - Talk 12.mp3"
+    },
+    {
+      "id": "vRock-0267",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.8135,
+      "audioFileName": "VRock - Jingle 21 (1).mp3"
+    },
+    {
+      "id": "vRock-0268",
+      "title": "Georgy Porgy",
+      "artist": "Toto",
+      "type": "dj",
+      "duration": 10.32,
+      "audioFileName": "VRock - DJ intro - Georgy Porgy (1).mp3"
+    },
+    {
+      "id": "vRock-0269",
+      "title": "Georgy Porgy",
+      "artist": "Toto",
+      "type": "music",
+      "duration": 237.1335,
+      "audioFileName": "VRock - Toto - Georgy Porgy.mp3"
+    },
+    {
+      "id": "vRock-0270",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 50.2335,
+      "audioFileName": "VRock - Talk 13.mp3"
+    },
+    {
+      "id": "vRock-0271",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 8.712,
+      "audioFileName": "VRock - DJ intro 34.mp3"
+    },
+    {
+      "id": "vRock-0272",
+      "title": "The Unforgettable Fire",
+      "artist": "U2",
+      "type": "music",
+      "duration": 245.3735,
+      "audioFileName": "VRock - U2 - The Unforgettable Fire.mp3"
+    },
+    {
+      "id": "vRock-0273",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 45.8935,
+      "audioFileName": "VRock - Advert 200.mp3"
+    },
+    {
+      "id": "vRock-0274",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 54.0135,
+      "audioFileName": "VRock - Advert 201.mp3"
+    },
+    {
+      "id": "vRock-0275",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 35.9935,
+      "audioFileName": "VRock - Advert 202.mp3"
+    },
+    {
+      "id": "vRock-0276",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 9.36,
+      "audioFileName": "VRock - DJ intro 38.mp3"
+    },
+    {
+      "id": "vRock-0277",
+      "title": "Panama",
+      "artist": "Vanhalen, Davidleeroth",
+      "type": "music",
+      "duration": 211.0735,
+      "audioFileName": "VRock - Vanhalen, Davidleeroth - Panama.mp3"
+    },
+    {
+      "id": "vRock-0278",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 68.0535,
+      "audioFileName": "VRock - Talk 14.mp3"
+    },
+    {
+      "id": "vRock-0279",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.8735,
+      "audioFileName": "VRock - Jingle 22 (1).mp3"
+    },
+    {
+      "id": "vRock-0280",
+      "title": "Cherry Pie",
+      "artist": "Warrant",
+      "type": "music",
+      "duration": 190.5935,
+      "audioFileName": "VRock - Warrant - Cherry Pie.mp3"
+    },
+    {
+      "id": "vRock-0281",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 53.1135,
+      "audioFileName": "VRock - Talk 15.mp3"
+    },
+    {
+      "id": "vRock-0282",
+      "title": "Lawyers Guns And Money",
+      "artist": "Warrenzevon",
+      "type": "dj",
+      "duration": 11.184,
+      "audioFileName": "VRock - DJ intro - Lawyers Guns And Money (1).mp3"
+    },
+    {
+      "id": "vRock-0283",
+      "title": "Lawyers Guns And Money",
+      "artist": "Warrenzevon",
+      "type": "music",
+      "duration": 182.2735,
+      "audioFileName": "VRock - Warrenzevon - Lawyers Guns And Money.mp3"
+    },
+    {
+      "id": "vRock-0284",
+      "title": "Lawyers Guns And Money",
+      "artist": "Warrenzevon",
+      "type": "dj",
+      "duration": 13.056,
+      "audioFileName": "VRock - DJ outro - Lawyers Guns And Money (1).mp3"
+    },
+    {
+      "id": "vRock-0285",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 49.8735,
+      "audioFileName": "VRock - Talk 16.mp3"
+    },
+    {
+      "id": "vRock-0286",
+      "title": "Give Me All Your Love",
+      "artist": "Whitesnake",
+      "type": "dj",
+      "duration": 15.888,
+      "audioFileName": "VRock - DJ intro - Give Me All Your Love (1).mp3"
+    },
+    {
+      "id": "vRock-0287",
+      "title": "Give Me All Your Love",
+      "artist": "Whitesnake",
+      "type": "music",
+      "duration": 206.0735,
+      "audioFileName": "VRock - Whitesnake - Give Me All Your Love.mp3"
+    },
+    {
+      "id": "vRock-0288",
+      "title": "Give Me All Your Love",
+      "artist": "Whitesnake",
+      "type": "dj",
+      "duration": 7.8,
+      "audioFileName": "VRock - DJ outro - Give Me All Your Love (1).mp3"
+    },
+    {
+      "id": "vRock-0289",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 35.9335,
+      "audioFileName": "VRock - Advert 205.mp3"
+    },
+    {
+      "id": "vRock-0290",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 28.7335,
+      "audioFileName": "VRock - Advert 206.mp3"
+    },
+    {
+      "id": "vRock-0291",
+      "title": "Advertisement",
+      "artist": "V-Rock",
+      "type": "advertisement",
+      "duration": 38.5135,
+      "audioFileName": "VRock - Advert 209.mp3"
+    },
+    {
+      "id": "vRock-0292",
+      "title": "V-Rock",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.3335,
+      "audioFileName": "VRock - Jingle 23 (1).mp3"
+    },
+    {
+      "id": "vRock-0293",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 9.168,
+      "audioFileName": "VRock - DJ intro 39.mp3"
+    },
+    {
+      "id": "vRock-0294",
+      "title": "Rhythm Of Love",
+      "artist": "Yes",
+      "type": "music",
+      "duration": 276.4335,
+      "audioFileName": "VRock - Yes - Rhythm Of Love.mp3"
+    },
+    {
+      "id": "vRock-0295",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 47.4335,
+      "audioFileName": "VRock - Talk 17.mp3"
+    },
+    {
+      "id": "vRock-0296",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 9.216,
+      "audioFileName": "VRock - DJ intro 41.mp3"
+    },
+    {
+      "id": "vRock-0297",
+      "title": "Got Me Under Pressure",
+      "artist": "Zztop",
+      "type": "music",
+      "duration": 226.6135,
+      "audioFileName": "VRock - Zztop - Got Me Under Pressure.mp3"
+    },
+    {
+      "id": "vRock-0298",
+      "title": "DJ Segment",
+      "artist": "V-Rock",
+      "type": "dj",
+      "duration": 56.9335,
+      "audioFileName": "VRock - Talk 18.mp3"
+    },
+    {
+      "id": "vRock-0299",
+      "title": "Everybody Wants You",
+      "artist": "Billysquier",
+      "type": "music",
+      "duration": 208.8135,
+      "audioFileName": "VRock - Billysquier - Everybody Wants You.mp3"
+    },
+    {
+      "id": "vRock-0300",
+      "title": "Everybody Wants You",
+      "artist": "Billysquier",
+      "type": "dj",
+      "duration": 9.336,
+      "audioFileName": "VRock - DJ outro - Everybody Wants You (2).mp3"
+    }
+  ]
+}

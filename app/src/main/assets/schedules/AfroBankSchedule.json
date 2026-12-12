@@ -1,0 +1,1726 @@
+{
+  "stationID": "afrobank",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "afrobank-0001",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.56,
+      "audioFileName": "Jingle 1.mp3"
+    },
+    {
+      "id": "afrobank-0002",
+      "title": "Holy Ghost",
+      "artist": "Omahlay",
+      "type": "dj",
+      "duration": 5.736,
+      "audioFileName": "DJ intro - Holy Ghost (1).mp3"
+    },
+    {
+      "id": "afrobank-0003",
+      "title": "Holy Ghost",
+      "artist": "Omahlay",
+      "type": "music",
+      "duration": 184.728,
+      "audioFileName": "Omahlay - Holy Ghost.mp3"
+    },
+    {
+      "id": "afrobank-0004",
+      "title": "Holy Ghost",
+      "artist": "Omahlay",
+      "type": "dj",
+      "duration": 3.072,
+      "audioFileName": "DJ outro - Holy Ghost (1).mp3"
+    },
+    {
+      "id": "afrobank-0005",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 4.632,
+      "audioFileName": "DJ line 109.mp3"
+    },
+    {
+      "id": "afrobank-0006",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.776,
+      "audioFileName": "Jingle 2.mp3"
+    },
+    {
+      "id": "afrobank-0007",
+      "title": "Sex Bills Bass Thrills",
+      "artist": "Ayrastarr",
+      "type": "dj",
+      "duration": 4.752,
+      "audioFileName": "DJ intro 1.mp3"
+    },
+    {
+      "id": "afrobank-0008",
+      "title": "Sex Bills Bass Thrills",
+      "artist": "Ayrastarr",
+      "type": "music",
+      "duration": 144.264,
+      "audioFileName": "Ayrastarr - Sex Bills Bass Thrills.mp3"
+    },
+    {
+      "id": "afrobank-0009",
+      "title": "Sex Bills Bass Thrills",
+      "artist": "Ayrastarr",
+      "type": "dj",
+      "duration": 10.992,
+      "audioFileName": "DJ outro 1.mp3"
+    },
+    {
+      "id": "afrobank-0010",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 8.04,
+      "audioFileName": "DJ line 110.mp3"
+    },
+    {
+      "id": "afrobank-0011",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 66.288,
+      "audioFileName": "DJ talk 1.mp3"
+    },
+    {
+      "id": "afrobank-0012",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.064,
+      "audioFileName": "Jingle 3.mp3"
+    },
+    {
+      "id": "afrobank-0013",
+      "title": "Joha",
+      "artist": "Asake",
+      "type": "dj",
+      "duration": 7.008,
+      "audioFileName": "DJ intro - Joha (1).mp3"
+    },
+    {
+      "id": "afrobank-0014",
+      "title": "Joha",
+      "artist": "Asake",
+      "type": "music",
+      "duration": 149.064,
+      "audioFileName": "Asake - Joha.mp3"
+    },
+    {
+      "id": "afrobank-0015",
+      "title": "Joha",
+      "artist": "Asake",
+      "type": "dj",
+      "duration": 5.184,
+      "audioFileName": "DJ outro - Joha (1).mp3"
+    },
+    {
+      "id": "afrobank-0016",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 12.072,
+      "audioFileName": "DJ line 112.mp3"
+    },
+    {
+      "id": "afrobank-0017",
+      "title": "Going to commercials",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 4.608,
+      "audioFileName": "DJ - over to the adverts 1.mp3"
+    },
+    {
+      "id": "afrobank-0018",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 36.888,
+      "audioFileName": "Advert 090.mp3"
+    },
+    {
+      "id": "afrobank-0019",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 51.144,
+      "audioFileName": "Advert 173.mp3"
+    },
+    {
+      "id": "afrobank-0020",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 20.784,
+      "audioFileName": "Advert 172.mp3"
+    },
+    {
+      "id": "afrobank-0021",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 51.744,
+      "audioFileName": "Advert 127.mp3"
+    },
+    {
+      "id": "afrobank-0022",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 38.376,
+      "audioFileName": "Advert 136.mp3"
+    },
+    {
+      "id": "afrobank-0023",
+      "title": "Back from the break",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 59.352,
+      "audioFileName": "DJ talk 2.mp3"
+    },
+    {
+      "id": "afrobank-0024",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.84,
+      "audioFileName": "Jingle 4.mp3"
+    },
+    {
+      "id": "afrobank-0025",
+      "title": "Sarama",
+      "artist": "Oumousangare",
+      "type": "dj",
+      "duration": 7.584,
+      "audioFileName": "DJ intro - Sarama (1).mp3"
+    },
+    {
+      "id": "afrobank-0026",
+      "title": "Sarama",
+      "artist": "Oumousangare",
+      "type": "music",
+      "duration": 214.56,
+      "audioFileName": "Oumousangare - Sarama.mp3"
+    },
+    {
+      "id": "afrobank-0027",
+      "title": "Sarama",
+      "artist": "Oumousangare",
+      "type": "dj",
+      "duration": 6.648,
+      "audioFileName": "DJ outro - Sarama (1).mp3"
+    },
+    {
+      "id": "afrobank-0028",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 9.552,
+      "audioFileName": "DJ line 113.mp3"
+    },
+    {
+      "id": "afrobank-0029",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.2,
+      "audioFileName": "Jingle 5.mp3"
+    },
+    {
+      "id": "afrobank-0030",
+      "title": "Giza",
+      "artist": "Burnaboy, Seyivibez",
+      "type": "dj",
+      "duration": 11.088,
+      "audioFileName": "DJ intro - Giza (1).mp3"
+    },
+    {
+      "id": "afrobank-0031",
+      "title": "Giza",
+      "artist": "Burnaboy, Seyivibez",
+      "type": "music",
+      "duration": 170.04,
+      "audioFileName": "Burnaboy, Seyivibez - Giza.mp3"
+    },
+    {
+      "id": "afrobank-0032",
+      "title": "Giza",
+      "artist": "Burnaboy, Seyivibez",
+      "type": "dj",
+      "duration": 7.56,
+      "audioFileName": "DJ outro - Giza (1).mp3"
+    },
+    {
+      "id": "afrobank-0033",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 4.68,
+      "audioFileName": "DJ line 114.mp3"
+    },
+    {
+      "id": "afrobank-0034",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.912,
+      "audioFileName": "Jingle 6.mp3"
+    },
+    {
+      "id": "afrobank-0035",
+      "title": "From London To Lagos Bayaka",
+      "artist": "Eparapo, Delesosimi, Bayaka",
+      "type": "dj",
+      "duration": 13.344,
+      "audioFileName": "DJ intro - From London To Lagos Bayaka (1).mp3"
+    },
+    {
+      "id": "afrobank-0036",
+      "title": "From London To Lagos Bayaka",
+      "artist": "Eparapo, Delesosimi, Bayaka",
+      "type": "music",
+      "duration": 265.32,
+      "audioFileName": "Eparapo, Delesosimi, Bayaka - From London To Lagos Bayaka.mp3"
+    },
+    {
+      "id": "afrobank-0037",
+      "title": "From London To Lagos Bayaka",
+      "artist": "Eparapo, Delesosimi, Bayaka",
+      "type": "dj",
+      "duration": 9.72,
+      "audioFileName": "DJ outro - From London To Lagos Bayaka (1).mp3"
+    },
+    {
+      "id": "afrobank-0038",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 5.472,
+      "audioFileName": "DJ line 115.mp3"
+    },
+    {
+      "id": "afrobank-0039",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.04,
+      "audioFileName": "Jingle 7.mp3"
+    },
+    {
+      "id": "afrobank-0040",
+      "title": "Bigger",
+      "artist": "Burnaboy",
+      "type": "dj",
+      "duration": 4.824,
+      "audioFileName": "DJ intro 2.mp3"
+    },
+    {
+      "id": "afrobank-0041",
+      "title": "Bigger",
+      "artist": "Burnaboy",
+      "type": "music",
+      "duration": 166.968,
+      "audioFileName": "Burnaboy - Bigger.mp3"
+    },
+    {
+      "id": "afrobank-0042",
+      "title": "Bigger",
+      "artist": "Burnaboy",
+      "type": "dj",
+      "duration": 13.32,
+      "audioFileName": "DJ outro 2.mp3"
+    },
+    {
+      "id": "afrobank-0043",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 5.232,
+      "audioFileName": "DJ line 116.mp3"
+    },
+    {
+      "id": "afrobank-0044",
+      "title": "Going to commercials",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 4.032,
+      "audioFileName": "DJ - over to the adverts 2.mp3"
+    },
+    {
+      "id": "afrobank-0045",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 44.712,
+      "audioFileName": "Advert 062.mp3"
+    },
+    {
+      "id": "afrobank-0046",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 34.248,
+      "audioFileName": "Advert 165.mp3"
+    },
+    {
+      "id": "afrobank-0047",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 52.392,
+      "audioFileName": "Advert 083.mp3"
+    },
+    {
+      "id": "afrobank-0048",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 36.672,
+      "audioFileName": "Advert 176.mp3"
+    },
+    {
+      "id": "afrobank-0049",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 52.2,
+      "audioFileName": "Advert 155.mp3"
+    },
+    {
+      "id": "afrobank-0050",
+      "title": "Back from the break",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 49.512,
+      "audioFileName": "DJ talk 3.mp3"
+    },
+    {
+      "id": "afrobank-0051",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.648,
+      "audioFileName": "Jingle 8.mp3"
+    },
+    {
+      "id": "afrobank-0052",
+      "title": "No Discrimination",
+      "artist": "Tonyallen, Theafromessengers",
+      "type": "dj",
+      "duration": 7.992,
+      "audioFileName": "DJ intro - No Discrimination (1).mp3"
+    },
+    {
+      "id": "afrobank-0053",
+      "title": "No Discrimination",
+      "artist": "Tonyallen, Theafromessengers",
+      "type": "music",
+      "duration": 308.64,
+      "audioFileName": "Tonyallen, Theafromessengers - No Discrimination.mp3"
+    },
+    {
+      "id": "afrobank-0054",
+      "title": "No Discrimination",
+      "artist": "Tonyallen, Theafromessengers",
+      "type": "dj",
+      "duration": 7.272,
+      "audioFileName": "DJ outro - No Discrimination (1).mp3"
+    },
+    {
+      "id": "afrobank-0055",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 9.36,
+      "audioFileName": "DJ line 117.mp3"
+    },
+    {
+      "id": "afrobank-0056",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.776,
+      "audioFileName": "Jingle 9.mp3"
+    },
+    {
+      "id": "afrobank-0057",
+      "title": "Oe Batla Kae",
+      "artist": "Demogulsa, Msmo, Makhensa",
+      "type": "dj",
+      "duration": 9.0,
+      "audioFileName": "DJ intro - Oe Batla Kae (1).mp3"
+    },
+    {
+      "id": "afrobank-0058",
+      "title": "Oe Batla Kae",
+      "artist": "Demogulsa, Msmo, Makhensa",
+      "type": "music",
+      "duration": 322.08,
+      "audioFileName": "Demogulsa, Msmo, Makhensa - Oe Batla Kae.mp3"
+    },
+    {
+      "id": "afrobank-0059",
+      "title": "Oe Batla Kae",
+      "artist": "Demogulsa, Msmo, Makhensa",
+      "type": "dj",
+      "duration": 6.72,
+      "audioFileName": "DJ outro - Oe Batla Kae (1).mp3"
+    },
+    {
+      "id": "afrobank-0060",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 4.56,
+      "audioFileName": "DJ line 118.mp3"
+    },
+    {
+      "id": "afrobank-0061",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.688,
+      "audioFileName": "Jingle 10.mp3"
+    },
+    {
+      "id": "afrobank-0062",
+      "title": "Fantastic Man",
+      "artist": "Williamonyeabor",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "DJ intro - Fantastic Man (1).mp3"
+    },
+    {
+      "id": "afrobank-0063",
+      "title": "Fantastic Man",
+      "artist": "Williamonyeabor",
+      "type": "music",
+      "duration": 276.456,
+      "audioFileName": "Williamonyeabor - Fantastic Man.mp3"
+    },
+    {
+      "id": "afrobank-0064",
+      "title": "Fantastic Man",
+      "artist": "Williamonyeabor",
+      "type": "dj",
+      "duration": 6.0,
+      "audioFileName": "DJ outro - Fantastic Man (1).mp3"
+    },
+    {
+      "id": "afrobank-0065",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 2.904,
+      "audioFileName": "DJ line 119.mp3"
+    },
+    {
+      "id": "afrobank-0066",
+      "title": "Going to commercials",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 5.928,
+      "audioFileName": "DJ - over to the adverts 3.mp3"
+    },
+    {
+      "id": "afrobank-0067",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 42.96,
+      "audioFileName": "Advert 055.mp3"
+    },
+    {
+      "id": "afrobank-0068",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 37.68,
+      "audioFileName": "Advert 069.mp3"
+    },
+    {
+      "id": "afrobank-0069",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 42.504,
+      "audioFileName": "Advert 035.mp3"
+    },
+    {
+      "id": "afrobank-0070",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 33.096,
+      "audioFileName": "Advert 110.mp3"
+    },
+    {
+      "id": "afrobank-0071",
+      "title": "Back from the break",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 33.792,
+      "audioFileName": "DJ talk 4.mp3"
+    },
+    {
+      "id": "afrobank-0072",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.672,
+      "audioFileName": "Jingle 11.mp3"
+    },
+    {
+      "id": "afrobank-0073",
+      "title": "Black Pepper",
+      "artist": "Yorubasingers",
+      "type": "dj",
+      "duration": 5.808,
+      "audioFileName": "DJ intro - Black Pepper (1).mp3"
+    },
+    {
+      "id": "afrobank-0074",
+      "title": "Black Pepper",
+      "artist": "Yorubasingers",
+      "type": "music",
+      "duration": 177.888,
+      "audioFileName": "Yorubasingers - Black Pepper.mp3"
+    },
+    {
+      "id": "afrobank-0075",
+      "title": "Black Pepper",
+      "artist": "Yorubasingers",
+      "type": "dj",
+      "duration": 7.536,
+      "audioFileName": "DJ outro - Black Pepper (1).mp3"
+    },
+    {
+      "id": "afrobank-0076",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 12.84,
+      "audioFileName": "DJ line 120.mp3"
+    },
+    {
+      "id": "afrobank-0077",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 54.816,
+      "audioFileName": "DJ talk 5.mp3"
+    },
+    {
+      "id": "afrobank-0078",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.448,
+      "audioFileName": "Jingle 12.mp3"
+    },
+    {
+      "id": "afrobank-0079",
+      "title": "How Far",
+      "artist": "No11, Ayjaybobo, Monochrome",
+      "type": "dj",
+      "duration": 7.632,
+      "audioFileName": "DJ intro - How Far (1).mp3"
+    },
+    {
+      "id": "afrobank-0080",
+      "title": "How Far",
+      "artist": "No11, Ayjaybobo, Monochrome",
+      "type": "music",
+      "duration": 157.08,
+      "audioFileName": "No11, Ayjaybobo, Monochrome - How Far.mp3"
+    },
+    {
+      "id": "afrobank-0081",
+      "title": "How Far",
+      "artist": "No11, Ayjaybobo, Monochrome",
+      "type": "dj",
+      "duration": 5.52,
+      "audioFileName": "DJ outro - How Far (1).mp3"
+    },
+    {
+      "id": "afrobank-0082",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 8.64,
+      "audioFileName": "DJ line 121.mp3"
+    },
+    {
+      "id": "afrobank-0083",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.44,
+      "audioFileName": "Jingle 13.mp3"
+    },
+    {
+      "id": "afrobank-0084",
+      "title": "Yawa",
+      "artist": "Fireboydml",
+      "type": "dj",
+      "duration": 2.256,
+      "audioFileName": "DJ intro 3.mp3"
+    },
+    {
+      "id": "afrobank-0085",
+      "title": "Yawa",
+      "artist": "Fireboydml",
+      "type": "music",
+      "duration": 179.88,
+      "audioFileName": "Fireboydml - Yawa.mp3"
+    },
+    {
+      "id": "afrobank-0086",
+      "title": "Yawa",
+      "artist": "Fireboydml",
+      "type": "dj",
+      "duration": 5.904,
+      "audioFileName": "DJ outro - Yawa (1).mp3"
+    },
+    {
+      "id": "afrobank-0087",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 5.28,
+      "audioFileName": "DJ line 123.mp3"
+    },
+    {
+      "id": "afrobank-0088",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.632,
+      "audioFileName": "Jingle 14.mp3"
+    },
+    {
+      "id": "afrobank-0089",
+      "title": "Run No More",
+      "artist": "Hughmasekela",
+      "type": "dj",
+      "duration": 3.048,
+      "audioFileName": "DJ intro 5.mp3"
+    },
+    {
+      "id": "afrobank-0090",
+      "title": "Run No More",
+      "artist": "Hughmasekela",
+      "type": "music",
+      "duration": 301.248,
+      "audioFileName": "Hughmasekela - Run No More.mp3"
+    },
+    {
+      "id": "afrobank-0091",
+      "title": "Run No More",
+      "artist": "Hughmasekela",
+      "type": "dj",
+      "duration": 3.312,
+      "audioFileName": "DJ outro 3.mp3"
+    },
+    {
+      "id": "afrobank-0092",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 5.64,
+      "audioFileName": "DJ line 124.mp3"
+    },
+    {
+      "id": "afrobank-0093",
+      "title": "Going to commercials",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 6.048,
+      "audioFileName": "DJ - over to the adverts 5.mp3"
+    },
+    {
+      "id": "afrobank-0094",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 46.8,
+      "audioFileName": "Advert 174.mp3"
+    },
+    {
+      "id": "afrobank-0095",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 27.216,
+      "audioFileName": "Advert 012.mp3"
+    },
+    {
+      "id": "afrobank-0096",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 35.64,
+      "audioFileName": "Advert 212.mp3"
+    },
+    {
+      "id": "afrobank-0097",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 29.52,
+      "audioFileName": "Advert 039.mp3"
+    },
+    {
+      "id": "afrobank-0098",
+      "title": "Back from the break",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 48.912,
+      "audioFileName": "DJ talk 6.mp3"
+    },
+    {
+      "id": "afrobank-0099",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.056,
+      "audioFileName": "Jingle 15.mp3"
+    },
+    {
+      "id": "afrobank-0100",
+      "title": "Goro City",
+      "artist": "Manudibango",
+      "type": "dj",
+      "duration": 6.24,
+      "audioFileName": "DJ intro - Goro City (1).mp3"
+    },
+    {
+      "id": "afrobank-0101",
+      "title": "Goro City",
+      "artist": "Manudibango",
+      "type": "music",
+      "duration": 305.136,
+      "audioFileName": "Manudibango - Goro City.mp3"
+    },
+    {
+      "id": "afrobank-0102",
+      "title": "Goro City",
+      "artist": "Manudibango",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "DJ outro - Goro City (1).mp3"
+    },
+    {
+      "id": "afrobank-0103",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 9.048,
+      "audioFileName": "DJ line 125.mp3"
+    },
+    {
+      "id": "afrobank-0104",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.2,
+      "audioFileName": "Jingle 16.mp3"
+    },
+    {
+      "id": "afrobank-0105",
+      "title": "Milandu Bhe",
+      "artist": "Djmoruti",
+      "type": "dj",
+      "duration": 10.848,
+      "audioFileName": "DJ intro - Milandu Bhe (1).mp3"
+    },
+    {
+      "id": "afrobank-0106",
+      "title": "Milandu Bhe",
+      "artist": "Djmoruti",
+      "type": "music",
+      "duration": 278.496,
+      "audioFileName": "Djmoruti - Milandu Bhe.mp3"
+    },
+    {
+      "id": "afrobank-0107",
+      "title": "Milandu Bhe",
+      "artist": "Djmoruti",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "DJ outro - Milandu Bhe (1).mp3"
+    },
+    {
+      "id": "afrobank-0108",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 8.16,
+      "audioFileName": "DJ line 126.mp3"
+    },
+    {
+      "id": "afrobank-0109",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.368,
+      "audioFileName": "Jingle 17.mp3"
+    },
+    {
+      "id": "afrobank-0110",
+      "title": "Kakalika",
+      "artist": "Dopenation",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "DJ intro 6.mp3"
+    },
+    {
+      "id": "afrobank-0111",
+      "title": "Kakalika",
+      "artist": "Dopenation",
+      "type": "music",
+      "duration": 179.304,
+      "audioFileName": "Dopenation - Kakalika.mp3"
+    },
+    {
+      "id": "afrobank-0112",
+      "title": "Kakalika",
+      "artist": "Dopenation",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "DJ outro - Kakalika (1).mp3"
+    },
+    {
+      "id": "afrobank-0113",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 6.0,
+      "audioFileName": "DJ line 128.mp3"
+    },
+    {
+      "id": "afrobank-0114",
+      "title": "Going to commercials",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 9.0,
+      "audioFileName": "DJ - over to the adverts 6.mp3"
+    },
+    {
+      "id": "afrobank-0115",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 26.544,
+      "audioFileName": "Advert 138.mp3"
+    },
+    {
+      "id": "afrobank-0116",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 43.896,
+      "audioFileName": "Advert 089.mp3"
+    },
+    {
+      "id": "afrobank-0117",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 40.68,
+      "audioFileName": "Advert 063.mp3"
+    },
+    {
+      "id": "afrobank-0118",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 26.88,
+      "audioFileName": "Advert 002.mp3"
+    },
+    {
+      "id": "afrobank-0119",
+      "title": "Back from the break",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 44.184,
+      "audioFileName": "DJ talk 7.mp3"
+    },
+    {
+      "id": "afrobank-0120",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.264,
+      "audioFileName": "Jingle 18.mp3"
+    },
+    {
+      "id": "afrobank-0121",
+      "title": "Wadibusa",
+      "artist": "Unclewaffles, Royalmusiq, Ohpsage, Pcee, Djybiza",
+      "type": "dj",
+      "duration": 7.272,
+      "audioFileName": "DJ intro - Wadibusa (1).mp3"
+    },
+    {
+      "id": "afrobank-0122",
+      "title": "Wadibusa",
+      "artist": "Unclewaffles, Royalmusiq, Ohpsage, Pcee, Djybiza",
+      "type": "music",
+      "duration": 257.112,
+      "audioFileName": "Unclewaffles, Royalmusiq, Ohpsage, Pcee, Djybiza - Wadibusa.mp3"
+    },
+    {
+      "id": "afrobank-0123",
+      "title": "Wadibusa",
+      "artist": "Unclewaffles, Royalmusiq, Ohpsage, Pcee, Djybiza",
+      "type": "dj",
+      "duration": 4.8,
+      "audioFileName": "DJ outro - Wadibusa (1).mp3"
+    },
+    {
+      "id": "afrobank-0124",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 10.656,
+      "audioFileName": "DJ line 129.mp3"
+    },
+    {
+      "id": "afrobank-0125",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.76,
+      "audioFileName": "Jingle 19.mp3"
+    },
+    {
+      "id": "afrobank-0126",
+      "title": "Assanssan",
+      "artist": "Alafia",
+      "type": "dj",
+      "duration": 7.968,
+      "audioFileName": "DJ intro - Assanssan (1).mp3"
+    },
+    {
+      "id": "afrobank-0127",
+      "title": "Assanssan",
+      "artist": "Alafia",
+      "type": "music",
+      "duration": 328.656,
+      "audioFileName": "Alafia - Assanssan.mp3"
+    },
+    {
+      "id": "afrobank-0128",
+      "title": "Assanssan",
+      "artist": "Alafia",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "DJ outro - Assanssan (1).mp3"
+    },
+    {
+      "id": "afrobank-0129",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 9.816,
+      "audioFileName": "DJ line 130.mp3"
+    },
+    {
+      "id": "afrobank-0130",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 49.2,
+      "audioFileName": "DJ talk 8.mp3"
+    },
+    {
+      "id": "afrobank-0131",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.28,
+      "audioFileName": "Jingle 20.mp3"
+    },
+    {
+      "id": "afrobank-0132",
+      "title": "Government",
+      "artist": "Balconymixafrica, Ladydu, Focalistic, Majorleaguedjz, Luudadeejay, Auntygelato",
+      "type": "dj",
+      "duration": 5.976,
+      "audioFileName": "DJ intro - Government (1).mp3"
+    },
+    {
+      "id": "afrobank-0133",
+      "title": "Government",
+      "artist": "Balconymixafrica, Ladydu, Focalistic, Majorleaguedjz, Luudadeejay, Auntygelato",
+      "type": "music",
+      "duration": 227.28,
+      "audioFileName": "Balconymixafrica, Ladydu, Focalistic, Majorleaguedjz, Luudadeejay, Auntygelato - Government.mp3"
+    },
+    {
+      "id": "afrobank-0134",
+      "title": "Government",
+      "artist": "Balconymixafrica, Ladydu, Focalistic, Majorleaguedjz, Luudadeejay, Auntygelato",
+      "type": "dj",
+      "duration": 6.264,
+      "audioFileName": "DJ outro - Government (1).mp3"
+    },
+    {
+      "id": "afrobank-0135",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 6.336,
+      "audioFileName": "DJ line 131.mp3"
+    },
+    {
+      "id": "afrobank-0136",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.912,
+      "audioFileName": "Jingle 21.mp3"
+    },
+    {
+      "id": "afrobank-0137",
+      "title": "Do I Remix",
+      "artist": "Phyno, Burnaboy",
+      "type": "dj",
+      "duration": 6.864,
+      "audioFileName": "DJ intro - Do I Remix (1).mp3"
+    },
+    {
+      "id": "afrobank-0138",
+      "title": "Do I Remix",
+      "artist": "Phyno, Burnaboy",
+      "type": "music",
+      "duration": 138.072,
+      "audioFileName": "Phyno, Burnaboy - Do I Remix.mp3"
+    },
+    {
+      "id": "afrobank-0139",
+      "title": "Do I Remix",
+      "artist": "Phyno, Burnaboy",
+      "type": "dj",
+      "duration": 5.352,
+      "audioFileName": "DJ outro - Do I Remix (1).mp3"
+    },
+    {
+      "id": "afrobank-0140",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 9.768,
+      "audioFileName": "DJ line 132.mp3"
+    },
+    {
+      "id": "afrobank-0141",
+      "title": "Going to commercials",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 4.8,
+      "audioFileName": "DJ - over to the adverts 7.mp3"
+    },
+    {
+      "id": "afrobank-0142",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 31.272,
+      "audioFileName": "Advert 151.mp3"
+    },
+    {
+      "id": "afrobank-0143",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 24.024,
+      "audioFileName": "Advert 192.mp3"
+    },
+    {
+      "id": "afrobank-0144",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 32.496,
+      "audioFileName": "Advert 056.mp3"
+    },
+    {
+      "id": "afrobank-0145",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 31.56,
+      "audioFileName": "Advert 152.mp3"
+    },
+    {
+      "id": "afrobank-0146",
+      "title": "Back from the break",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 42.672,
+      "audioFileName": "DJ talk 9.mp3"
+    },
+    {
+      "id": "afrobank-0147",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.04,
+      "audioFileName": "Jingle 22.mp3"
+    },
+    {
+      "id": "afrobank-0148",
+      "title": "Burning Jungle",
+      "artist": "Ofege",
+      "type": "dj",
+      "duration": 7.392,
+      "audioFileName": "DJ intro 8.mp3"
+    },
+    {
+      "id": "afrobank-0149",
+      "title": "Burning Jungle",
+      "artist": "Ofege",
+      "type": "music",
+      "duration": 188.496,
+      "audioFileName": "Ofege - Burning Jungle.mp3"
+    },
+    {
+      "id": "afrobank-0150",
+      "title": "Burning Jungle",
+      "artist": "Ofege",
+      "type": "dj",
+      "duration": 11.04,
+      "audioFileName": "DJ outro 4.mp3"
+    },
+    {
+      "id": "afrobank-0151",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 8.112,
+      "audioFileName": "DJ line 133.mp3"
+    },
+    {
+      "id": "afrobank-0152",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.368,
+      "audioFileName": "Jingle 23.mp3"
+    },
+    {
+      "id": "afrobank-0153",
+      "title": "Isaka",
+      "artist": "Ciza, Thukuthela, Jazzworx",
+      "type": "dj",
+      "duration": 8.664,
+      "audioFileName": "DJ intro - Isaka (1).mp3"
+    },
+    {
+      "id": "afrobank-0154",
+      "title": "Isaka",
+      "artist": "Ciza, Thukuthela, Jazzworx",
+      "type": "music",
+      "duration": 343.8,
+      "audioFileName": "Ciza, Thukuthela, Jazzworx - Isaka.mp3"
+    },
+    {
+      "id": "afrobank-0155",
+      "title": "Isaka",
+      "artist": "Ciza, Thukuthela, Jazzworx",
+      "type": "dj",
+      "duration": 6.12,
+      "audioFileName": "DJ outro 5.mp3"
+    },
+    {
+      "id": "afrobank-0156",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 8.76,
+      "audioFileName": "DJ line 134.mp3"
+    },
+    {
+      "id": "afrobank-0157",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.168,
+      "audioFileName": "Jingle 24.mp3"
+    },
+    {
+      "id": "afrobank-0158",
+      "title": "Tomorrow",
+      "artist": "Ntombindaba",
+      "type": "dj",
+      "duration": 5.904,
+      "audioFileName": "DJ intro - Tomorrow (1).mp3"
+    },
+    {
+      "id": "afrobank-0159",
+      "title": "Tomorrow",
+      "artist": "Ntombindaba",
+      "type": "music",
+      "duration": 260.784,
+      "audioFileName": "Ntombindaba - Tomorrow.mp3"
+    },
+    {
+      "id": "afrobank-0160",
+      "title": "Tomorrow",
+      "artist": "Ntombindaba",
+      "type": "dj",
+      "duration": 6.864,
+      "audioFileName": "DJ outro - Tomorrow (1).mp3"
+    },
+    {
+      "id": "afrobank-0161",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 6.24,
+      "audioFileName": "DJ line 135.mp3"
+    },
+    {
+      "id": "afrobank-0162",
+      "title": "Going to commercials",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 8.52,
+      "audioFileName": "DJ - over to the adverts 8.mp3"
+    },
+    {
+      "id": "afrobank-0163",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 30.24,
+      "audioFileName": "Advert 019.mp3"
+    },
+    {
+      "id": "afrobank-0164",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 46.08,
+      "audioFileName": "Advert 093.mp3"
+    },
+    {
+      "id": "afrobank-0165",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 27.864,
+      "audioFileName": "Advert 050.mp3"
+    },
+    {
+      "id": "afrobank-0166",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 44.952,
+      "audioFileName": "Advert 180.mp3"
+    },
+    {
+      "id": "afrobank-0167",
+      "title": "Back from the break",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 14.064,
+      "audioFileName": "DJ talk 10.mp3"
+    },
+    {
+      "id": "afrobank-0168",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.64,
+      "audioFileName": "Jingle 25.mp3"
+    },
+    {
+      "id": "afrobank-0169",
+      "title": "Gye Wani",
+      "artist": "Patthomas, Ebotaylor",
+      "type": "dj",
+      "duration": 7.104,
+      "audioFileName": "DJ intro - Gye Wani (1).mp3"
+    },
+    {
+      "id": "afrobank-0170",
+      "title": "Gye Wani",
+      "artist": "Patthomas, Ebotaylor",
+      "type": "music",
+      "duration": 314.64,
+      "audioFileName": "Patthomas, Ebotaylor - Gye Wani.mp3"
+    },
+    {
+      "id": "afrobank-0171",
+      "title": "Gye Wani",
+      "artist": "Patthomas, Ebotaylor",
+      "type": "dj",
+      "duration": 9.768,
+      "audioFileName": "DJ outro - Gye Wani (1).mp3"
+    },
+    {
+      "id": "afrobank-0172",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 7.752,
+      "audioFileName": "DJ line 136.mp3"
+    },
+    {
+      "id": "afrobank-0173",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.896,
+      "audioFileName": "Jingle 26.mp3"
+    },
+    {
+      "id": "afrobank-0174",
+      "title": "Guap Up",
+      "artist": "Zaylevelten",
+      "type": "dj",
+      "duration": 7.968,
+      "audioFileName": "DJ intro 9.mp3"
+    },
+    {
+      "id": "afrobank-0175",
+      "title": "Guap Up",
+      "artist": "Zaylevelten",
+      "type": "music",
+      "duration": 114.072,
+      "audioFileName": "Zaylevelten - Guap Up.mp3"
+    },
+    {
+      "id": "afrobank-0176",
+      "title": "Guap Up",
+      "artist": "Zaylevelten",
+      "type": "dj",
+      "duration": 8.424,
+      "audioFileName": "DJ outro 6.mp3"
+    },
+    {
+      "id": "afrobank-0177",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 4.32,
+      "audioFileName": "DJ line 137.mp3"
+    },
+    {
+      "id": "afrobank-0178",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.672,
+      "audioFileName": "Jingle 27.mp3"
+    },
+    {
+      "id": "afrobank-0179",
+      "title": "Keep On Dancing",
+      "artist": "Kikigyan",
+      "type": "dj",
+      "duration": 9.576,
+      "audioFileName": "DJ intro - Keep On Dancing (1).mp3"
+    },
+    {
+      "id": "afrobank-0180",
+      "title": "Keep On Dancing",
+      "artist": "Kikigyan",
+      "type": "music",
+      "duration": 310.704,
+      "audioFileName": "Kikigyan - Keep On Dancing.mp3"
+    },
+    {
+      "id": "afrobank-0181",
+      "title": "Keep On Dancing",
+      "artist": "Kikigyan",
+      "type": "dj",
+      "duration": 4.704,
+      "audioFileName": "DJ outro - Keep On Dancing (1).mp3"
+    },
+    {
+      "id": "afrobank-0182",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 8.712,
+      "audioFileName": "DJ line 138.mp3"
+    },
+    {
+      "id": "afrobank-0183",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.328,
+      "audioFileName": "Jingle 28.mp3"
+    },
+    {
+      "id": "afrobank-0184",
+      "title": "Disco Hi Life",
+      "artist": "Orlandojulius",
+      "type": "dj",
+      "duration": 9.144,
+      "audioFileName": "DJ intro 10.mp3"
+    },
+    {
+      "id": "afrobank-0185",
+      "title": "Disco Hi Life",
+      "artist": "Orlandojulius",
+      "type": "music",
+      "duration": 306.936,
+      "audioFileName": "Orlandojulius - Disco Hi Life.mp3"
+    },
+    {
+      "id": "afrobank-0186",
+      "title": "Disco Hi Life",
+      "artist": "Orlandojulius",
+      "type": "dj",
+      "duration": 5.52,
+      "audioFileName": "DJ outro - Disco Hi Life (1).mp3"
+    },
+    {
+      "id": "afrobank-0187",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 8.088,
+      "audioFileName": "DJ line 139.mp3"
+    },
+    {
+      "id": "afrobank-0188",
+      "title": "Going to commercials",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 7.512,
+      "audioFileName": "DJ - over to the adverts 9.mp3"
+    },
+    {
+      "id": "afrobank-0189",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 38.76,
+      "audioFileName": "Advert 116.mp3"
+    },
+    {
+      "id": "afrobank-0190",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 20.04,
+      "audioFileName": "Advert 158.mp3"
+    },
+    {
+      "id": "afrobank-0191",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 32.904,
+      "audioFileName": "Advert 026.mp3"
+    },
+    {
+      "id": "afrobank-0192",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 58.08,
+      "audioFileName": "Advert 094.mp3"
+    },
+    {
+      "id": "afrobank-0193",
+      "title": "Back from the break",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 45.12,
+      "audioFileName": "DJ talk 11.mp3"
+    },
+    {
+      "id": "afrobank-0194",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.584,
+      "audioFileName": "Jingle 29.mp3"
+    },
+    {
+      "id": "afrobank-0195",
+      "title": "Shaysana",
+      "artist": "Djlag, Robotboii, Kamomphela",
+      "type": "dj",
+      "duration": 3.48,
+      "audioFileName": "DJ intro 11.mp3"
+    },
+    {
+      "id": "afrobank-0196",
+      "title": "Shaysana",
+      "artist": "Djlag, Robotboii, Kamomphela",
+      "type": "music",
+      "duration": 204.96,
+      "audioFileName": "Djlag, Robotboii, Kamomphela - Shaysana.mp3"
+    },
+    {
+      "id": "afrobank-0197",
+      "title": "Shaysana",
+      "artist": "Djlag, Robotboii, Kamomphela",
+      "type": "dj",
+      "duration": 8.448,
+      "audioFileName": "DJ outro - Shaysana (1).mp3"
+    },
+    {
+      "id": "afrobank-0198",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 11.616,
+      "audioFileName": "DJ line 140.mp3"
+    },
+    {
+      "id": "afrobank-0199",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.152,
+      "audioFileName": "Jingle 30.mp3"
+    },
+    {
+      "id": "afrobank-0200",
+      "title": "Accuse",
+      "artist": "Alaska",
+      "type": "dj",
+      "duration": 9.12,
+      "audioFileName": "DJ intro - Accuse (1).mp3"
+    },
+    {
+      "id": "afrobank-0201",
+      "title": "Accuse",
+      "artist": "Alaska",
+      "type": "music",
+      "duration": 264.168,
+      "audioFileName": "Alaska - Accuse.mp3"
+    },
+    {
+      "id": "afrobank-0202",
+      "title": "Accuse",
+      "artist": "Alaska",
+      "type": "dj",
+      "duration": 4.896,
+      "audioFileName": "DJ outro - Accuse (1).mp3"
+    },
+    {
+      "id": "afrobank-0203",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 8.328,
+      "audioFileName": "DJ line 141.mp3"
+    },
+    {
+      "id": "afrobank-0204",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 14.472,
+      "audioFileName": "DJ talk 12.mp3"
+    },
+    {
+      "id": "afrobank-0205",
+      "title": "AfroBank FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.104,
+      "audioFileName": "Jingle 31.mp3"
+    },
+    {
+      "id": "afrobank-0206",
+      "title": "Bi Magni",
+      "artist": "Souleykante",
+      "type": "dj",
+      "duration": 7.8,
+      "audioFileName": "DJ intro - Bi Magni (1).mp3"
+    },
+    {
+      "id": "afrobank-0207",
+      "title": "Bi Magni",
+      "artist": "Souleykante",
+      "type": "music",
+      "duration": 315.744,
+      "audioFileName": "Souleykante - Bi Magni.mp3"
+    },
+    {
+      "id": "afrobank-0208",
+      "title": "Bi Magni",
+      "artist": "Souleykante",
+      "type": "dj",
+      "duration": 7.2,
+      "audioFileName": "DJ outro 7.mp3"
+    },
+    {
+      "id": "afrobank-0209",
+      "title": "DJ Segment",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 10.104,
+      "audioFileName": "DJ line 142.mp3"
+    },
+    {
+      "id": "afrobank-0210",
+      "title": "Going to commercials",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 6.096,
+      "audioFileName": "DJ - over to the adverts 10.mp3"
+    },
+    {
+      "id": "afrobank-0211",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 56.16,
+      "audioFileName": "Advert 137.mp3"
+    },
+    {
+      "id": "afrobank-0212",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 30.12,
+      "audioFileName": "Advert 105.mp3"
+    },
+    {
+      "id": "afrobank-0213",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 47.496,
+      "audioFileName": "Advert 195.mp3"
+    },
+    {
+      "id": "afrobank-0214",
+      "title": "Advertisement",
+      "artist": "AfroBank FM",
+      "type": "advertisement",
+      "duration": 42.792,
+      "audioFileName": "Advert 065.mp3"
+    },
+    {
+      "id": "afrobank-0215",
+      "title": "Back from the break",
+      "artist": "AfroBank FM",
+      "type": "talk",
+      "duration": 13.92,
+      "audioFileName": "DJ talk 13.mp3"
+    }
+  ]
+}

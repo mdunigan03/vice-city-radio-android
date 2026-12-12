@@ -1,0 +1,2062 @@
+{
+  "stationID": "radioLaOla",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "radioLaOla-0001",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.7935,
+      "audioFileName": "RadioLaOla - Jingle 1 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0002",
+      "title": "Que Viva Chango",
+      "artist": "Albitarodriguez, Willychirino",
+      "type": "dj",
+      "duration": 19.2,
+      "audioFileName": "RadioLaOla - DJ intro - Que Viva Chango (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0003",
+      "title": "Que Viva Chango",
+      "artist": "Albitarodriguez, Willychirino",
+      "type": "music",
+      "duration": 279.7535,
+      "audioFileName": "RadioLaOla - Albitarodriguez, Willychirino - Que Viva Chango (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0004",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 13.536,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 1 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0005",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 38.8335,
+      "audioFileName": "RadioLaOla - Advert 003 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0006",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 52.8535,
+      "audioFileName": "RadioLaOla - Advert 004 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0007",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.6535,
+      "audioFileName": "RadioLaOla - Jingle 2 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0008",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 10.68,
+      "audioFileName": "RadioLaOla - DJ intro 3 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0009",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 17.04,
+      "audioFileName": "RadioLaOla - DJ intro 4 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0010",
+      "title": "Music bed 1",
+      "artist": "Radio La Ola",
+      "type": "other",
+      "duration": 48.5335,
+      "audioFileName": "RadioLaOla - Music bed 1 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0011",
+      "title": "Sopa De Caracol",
+      "artist": "Bandablanca",
+      "type": "dj",
+      "duration": 16.8,
+      "audioFileName": "RadioLaOla - DJ intro - Sopa De Caracol (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0012",
+      "title": "Sopa De Caracol",
+      "artist": "Bandablanca",
+      "type": "music",
+      "duration": 285.4735,
+      "audioFileName": "RadioLaOla - Bandablanca - Sopa De Caracol (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0013",
+      "title": "Sopa De Caracol",
+      "artist": "Bandablanca",
+      "type": "dj",
+      "duration": 5.808,
+      "audioFileName": "RadioLaOla - DJ outro - Sopa De Caracol (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0014",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.8535,
+      "audioFileName": "RadioLaOla - Jingle 3 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0015",
+      "title": "Que Viva Chango",
+      "artist": "Albitarodriguez, Willychirino",
+      "type": "dj",
+      "duration": 12.672,
+      "audioFileName": "RadioLaOla - DJ intro 7 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0003-generic-intro-radioLaOla-0015",
+      "title": "Que Viva Chango",
+      "artist": "Albitarodriguez, Willychirino",
+      "type": "music",
+      "duration": 279.7535,
+      "audioFileName": "RadioLaOla - Albitarodriguez, Willychirino - Que Viva Chango (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0016",
+      "title": "Que Bueno Baila Usted",
+      "artist": "Bennymore",
+      "type": "dj",
+      "duration": 20.256,
+      "audioFileName": "RadioLaOla - DJ intro - Que Bueno Baila Usted (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0017",
+      "title": "Que Bueno Baila Usted",
+      "artist": "Bennymore",
+      "type": "music",
+      "duration": 193.7335,
+      "audioFileName": "RadioLaOla - Bennymore - Que Bueno Baila Usted (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0018",
+      "title": "Que Bueno Baila Usted",
+      "artist": "Bennymore",
+      "type": "dj",
+      "duration": 5.76,
+      "audioFileName": "RadioLaOla - DJ outro - Que Bueno Baila Usted (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0019",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.1135,
+      "audioFileName": "RadioLaOla - Jingle 4 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0020",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 16.416,
+      "audioFileName": "RadioLaOla - DJ intro 8 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0021",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 22.56,
+      "audioFileName": "RadioLaOla - DJ intro 10 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0022",
+      "title": "Descarga Cubana",
+      "artist": "Cachao",
+      "type": "dj",
+      "duration": 18.96,
+      "audioFileName": "RadioLaOla - DJ intro - Descarga Cubana (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0023",
+      "title": "Descarga Cubana",
+      "artist": "Cachao",
+      "type": "music",
+      "duration": 175.5335,
+      "audioFileName": "RadioLaOla - Cachao - Descarga Cubana (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0024",
+      "title": "Descarga Cubana",
+      "artist": "Cachao",
+      "type": "dj",
+      "duration": 4.872,
+      "audioFileName": "RadioLaOla - DJ outro - Descarga Cubana (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0025",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 11.496,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 2 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0026",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 55.2935,
+      "audioFileName": "RadioLaOla - Advert 005 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0027",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 38.1935,
+      "audioFileName": "RadioLaOla - Advert 010 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0028",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 28.9735,
+      "audioFileName": "RadioLaOla - Advert 013 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0029",
+      "title": "Sopa De Caracol",
+      "artist": "Bandablanca",
+      "type": "dj",
+      "duration": 18.12,
+      "audioFileName": "RadioLaOla - DJ intro 11 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0012-generic-intro-radioLaOla-0029",
+      "title": "Sopa De Caracol",
+      "artist": "Bandablanca",
+      "type": "music",
+      "duration": 285.4735,
+      "audioFileName": "RadioLaOla - Bandablanca - Sopa De Caracol (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0030",
+      "title": "Bemba Colora",
+      "artist": "Celiacruz",
+      "type": "dj",
+      "duration": 10.632,
+      "audioFileName": "RadioLaOla - DJ intro - Bemba Colora (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0031",
+      "title": "Bemba Colora",
+      "artist": "Celiacruz",
+      "type": "music",
+      "duration": 206.7935,
+      "audioFileName": "RadioLaOla - Celiacruz - Bemba Colora (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0032",
+      "title": "Bemba Colora",
+      "artist": "Celiacruz",
+      "type": "dj",
+      "duration": 5.592,
+      "audioFileName": "RadioLaOla - DJ outro - Bemba Colora (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0033",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.3335,
+      "audioFileName": "RadioLaOla - Jingle 5 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0034",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 12,
+      "audioFileName": "RadioLaOla - DJ intro 13 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0035",
+      "title": "Que Viva Chango",
+      "artist": "Albitarodriguez, Willychirino",
+      "type": "dj",
+      "duration": 16.68,
+      "audioFileName": "RadioLaOla - DJ intro 14 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0003-generic-intro-radioLaOla-0015-generic-intro-radioLaOla-0035",
+      "title": "Que Viva Chango",
+      "artist": "Albitarodriguez, Willychirino",
+      "type": "music",
+      "duration": 279.7535,
+      "audioFileName": "RadioLaOla - Albitarodriguez, Willychirino - Que Viva Chango (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0036",
+      "title": "Besito De Coco",
+      "artist": "Celiacruz, Justobetancourt, Johnnypacheco, Papolucca",
+      "type": "dj",
+      "duration": 12.504,
+      "audioFileName": "RadioLaOla - DJ intro - Besito De Coco (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0037",
+      "title": "Besito De Coco",
+      "artist": "Celiacruz, Justobetancourt, Johnnypacheco, Papolucca",
+      "type": "music",
+      "duration": 263.4335,
+      "audioFileName": "RadioLaOla - Celiacruz, Justobetancourt, Johnnypacheco, Papolucca - Besito De Coco (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0038",
+      "title": "Besito De Coco",
+      "artist": "Celiacruz, Justobetancourt, Johnnypacheco, Papolucca",
+      "type": "dj",
+      "duration": 7.416,
+      "audioFileName": "RadioLaOla - DJ outro - Besito De Coco (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0039",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.6935,
+      "audioFileName": "RadioLaOla - Jingle 6 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0040",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "RadioLaOla - DJ line 123 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0041",
+      "title": "La Hija De Lola",
+      "artist": "Charliepalmieri",
+      "type": "dj",
+      "duration": 10.92,
+      "audioFileName": "RadioLaOla - DJ intro - La Hija De Lola (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0042",
+      "title": "La Hija De Lola",
+      "artist": "Charliepalmieri",
+      "type": "music",
+      "duration": 270.1335,
+      "audioFileName": "RadioLaOla - Charliepalmieri - La Hija De Lola (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0043",
+      "title": "La Hija De Lola",
+      "artist": "Charliepalmieri",
+      "type": "dj",
+      "duration": 4.632,
+      "audioFileName": "RadioLaOla - DJ outro - La Hija De Lola (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0044",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 8.52,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 3 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0045",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 30.8935,
+      "audioFileName": "RadioLaOla - Advert 016 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0046",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 33.7135,
+      "audioFileName": "RadioLaOla - Advert 032 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0047",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 5.064,
+      "audioFileName": "RadioLaOla - DJ line 124 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0048",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 33.84,
+      "audioFileName": "RadioLaOla - DJ line 126.mp3"
+    },
+    {
+      "id": "radioLaOla-0049",
+      "title": "Music bed 2",
+      "artist": "Radio La Ola",
+      "type": "other",
+      "duration": 19.4335,
+      "audioFileName": "RadioLaOla - Music bed 2 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0050",
+      "title": "Anacaona",
+      "artist": "Cheofeliciano",
+      "type": "dj",
+      "duration": 24.36,
+      "audioFileName": "RadioLaOla - DJ intro - Anacaona (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0051",
+      "title": "Anacaona",
+      "artist": "Cheofeliciano",
+      "type": "music",
+      "duration": 250.0735,
+      "audioFileName": "RadioLaOla - Cheofeliciano - Anacaona (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0052",
+      "title": "Anacaona",
+      "artist": "Cheofeliciano",
+      "type": "dj",
+      "duration": 3.84,
+      "audioFileName": "RadioLaOla - DJ outro - Anacaona (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0053",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.5735,
+      "audioFileName": "RadioLaOla - Jingle 7 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0054",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 21.144,
+      "audioFileName": "RadioLaOla - DJ line 127 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0055",
+      "title": "Brujeria",
+      "artist": "Elgrancombodepuertorico",
+      "type": "dj",
+      "duration": 15.12,
+      "audioFileName": "RadioLaOla - DJ intro - Brujeria (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0056",
+      "title": "Brujeria",
+      "artist": "Elgrancombodepuertorico",
+      "type": "music",
+      "duration": 203.2535,
+      "audioFileName": "RadioLaOla - Elgrancombodepuertorico - Brujeria (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0057",
+      "title": "Brujeria",
+      "artist": "Elgrancombodepuertorico",
+      "type": "dj",
+      "duration": 4.8,
+      "audioFileName": "RadioLaOla - DJ outro - Brujeria (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0058",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.3935,
+      "audioFileName": "RadioLaOla - Jingle 8 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0059",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 14.232,
+      "audioFileName": "RadioLaOla - DJ line 128 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0060",
+      "title": "No Hay Cama Pa Tanta Gente",
+      "artist": "Elgrancombodepuertorico",
+      "type": "dj",
+      "duration": 18.6,
+      "audioFileName": "RadioLaOla - DJ intro - No Hay Cama Pa Tanta Gente (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0061",
+      "title": "No Hay Cama Pa Tanta Gente",
+      "artist": "Elgrancombodepuertorico",
+      "type": "music",
+      "duration": 267.0735,
+      "audioFileName": "RadioLaOla - Elgrancombodepuertorico - No Hay Cama Pa Tanta Gente (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0062",
+      "title": "No Hay Cama Pa Tanta Gente",
+      "artist": "Elgrancombodepuertorico",
+      "type": "dj",
+      "duration": 6.144,
+      "audioFileName": "RadioLaOla - DJ outro - No Hay Cama Pa Tanta Gente (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0063",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 11.76,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 5 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0064",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 38.2535,
+      "audioFileName": "RadioLaOla - Advert 033 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0065",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 52.0335,
+      "audioFileName": "RadioLaOla - Advert 034 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0066",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 55.9735,
+      "audioFileName": "RadioLaOla - Advert 037 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0067",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 2.712,
+      "audioFileName": "RadioLaOla - DJ line 129 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0068",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 9.84,
+      "audioFileName": "RadioLaOla - DJ line 130.mp3"
+    },
+    {
+      "id": "radioLaOla-0069",
+      "title": "Tu Con El Usul",
+      "artist": "Frankieruiz",
+      "type": "dj",
+      "duration": 3.168,
+      "audioFileName": "RadioLaOla - DJ intro - Tu Con El Usul (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0070",
+      "title": "Tu Con El Usul",
+      "artist": "Frankieruiz",
+      "type": "music",
+      "duration": 300.1535,
+      "audioFileName": "RadioLaOla - Frankieruiz - Tu Con El Usul (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0071",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.1935,
+      "audioFileName": "RadioLaOla - Jingle 9 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0072",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 18,
+      "audioFileName": "RadioLaOla - DJ line 131 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0073",
+      "title": "Mi Tierra",
+      "artist": "Gloriaestefan",
+      "type": "dj",
+      "duration": 39.72,
+      "audioFileName": "RadioLaOla - DJ intro - Mi Tierra (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0074",
+      "title": "Mi Tierra",
+      "artist": "Gloriaestefan",
+      "type": "music",
+      "duration": 268.4335,
+      "audioFileName": "RadioLaOla - Gloriaestefan - Mi Tierra (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0075",
+      "title": "Mi Tierra",
+      "artist": "Gloriaestefan",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "RadioLaOla - DJ outro - Mi Tierra (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0076",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.7935,
+      "audioFileName": "RadioLaOla - Jingle 10 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0077",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 28.344,
+      "audioFileName": "RadioLaOla - DJ line 132 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0078",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 9.264,
+      "audioFileName": "RadioLaOla - DJ line 133 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0079",
+      "title": "Kuku Cha Ku Cha",
+      "artist": "Hanselyraul",
+      "type": "dj",
+      "duration": 13.848,
+      "audioFileName": "RadioLaOla - DJ intro - Kuku Cha Ku Cha (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0080",
+      "title": "Kuku Cha Ku Cha",
+      "artist": "Hanselyraul",
+      "type": "music",
+      "duration": 256.7335,
+      "audioFileName": "RadioLaOla - Hanselyraul - Kuku Cha Ku Cha (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0081",
+      "title": "Kuku Cha Ku Cha",
+      "artist": "Hanselyraul",
+      "type": "dj",
+      "duration": 7.464,
+      "audioFileName": "RadioLaOla - DJ outro - Kuku Cha Ku Cha (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0082",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 16.272,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 6.mp3"
+    },
+    {
+      "id": "radioLaOla-0083",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 37.7935,
+      "audioFileName": "RadioLaOla - Advert 052 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0084",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 39.9135,
+      "audioFileName": "RadioLaOla - Advert 057 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0085",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 15.864,
+      "audioFileName": "RadioLaOla - DJ line 134 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0086",
+      "title": "Music bed 3",
+      "artist": "Radio La Ola",
+      "type": "other",
+      "duration": 24.2935,
+      "audioFileName": "RadioLaOla - Music bed 3 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0087",
+      "title": "Periodico De Ayer",
+      "artist": "Hectorlavoe",
+      "type": "dj",
+      "duration": 12.12,
+      "audioFileName": "RadioLaOla - DJ intro - Periodico De Ayer (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0088",
+      "title": "Periodico De Ayer",
+      "artist": "Hectorlavoe",
+      "type": "music",
+      "duration": 395.8135,
+      "audioFileName": "RadioLaOla - Hectorlavoe - Periodico De Ayer (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0089",
+      "title": "Periodico De Ayer",
+      "artist": "Hectorlavoe",
+      "type": "dj",
+      "duration": 6.528,
+      "audioFileName": "RadioLaOla - DJ outro - Periodico De Ayer (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0090",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.5535,
+      "audioFileName": "RadioLaOla - Jingle 11 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0091",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "RadioLaOla - DJ line 138 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0092",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 14.376,
+      "audioFileName": "RadioLaOla - DJ line 139 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0093",
+      "title": "Rebelion",
+      "artist": "Joearroyo, Laverdad",
+      "type": "dj",
+      "duration": 6.192,
+      "audioFileName": "RadioLaOla - DJ intro - Rebelion (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0094",
+      "title": "Rebelion",
+      "artist": "Joearroyo, Laverdad",
+      "type": "music",
+      "duration": 368.4535,
+      "audioFileName": "RadioLaOla - Joearroyo, Laverdad - Rebelion (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0095",
+      "title": "Rebelion",
+      "artist": "Joearroyo, Laverdad",
+      "type": "dj",
+      "duration": 7.104,
+      "audioFileName": "RadioLaOla - DJ outro - Rebelion (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0096",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.6335,
+      "audioFileName": "RadioLaOla - Jingle 12 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0097",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 21.12,
+      "audioFileName": "RadioLaOla - DJ line 140 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0098",
+      "title": "Pavo Real",
+      "artist": "Joseluisrodriguez",
+      "type": "dj",
+      "duration": 20.76,
+      "audioFileName": "RadioLaOla - DJ intro - Pavo Real (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0099",
+      "title": "Pavo Real",
+      "artist": "Joseluisrodriguez",
+      "type": "music",
+      "duration": 230.1335,
+      "audioFileName": "RadioLaOla - Joseluisrodriguez - Pavo Real (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0100",
+      "title": "Pavo Real",
+      "artist": "Joseluisrodriguez",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "RadioLaOla - DJ outro - Pavo Real (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0101",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 9.6,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 8 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0102",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 42.7535,
+      "audioFileName": "RadioLaOla - Advert 065 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0103",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 43.5135,
+      "audioFileName": "RadioLaOla - Advert 066 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0104",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 40.0335,
+      "audioFileName": "RadioLaOla - Advert 070 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0105",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 11.808,
+      "audioFileName": "RadioLaOla - DJ line 141.mp3"
+    },
+    {
+      "id": "radioLaOla-0106",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 11.952,
+      "audioFileName": "RadioLaOla - DJ line 142.mp3"
+    },
+    {
+      "id": "radioLaOla-0107",
+      "title": "El Tigueron",
+      "artist": "Jossieesteban, Lapatrulla15",
+      "type": "dj",
+      "duration": 7.272,
+      "audioFileName": "RadioLaOla - DJ intro - El Tigueron (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0108",
+      "title": "El Tigueron",
+      "artist": "Jossieesteban, Lapatrulla15",
+      "type": "music",
+      "duration": 303.0335,
+      "audioFileName": "RadioLaOla - Jossieesteban, Lapatrulla15 - El Tigueron (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0109",
+      "title": "El Tigueron",
+      "artist": "Jossieesteban, Lapatrulla15",
+      "type": "dj",
+      "duration": 7.2,
+      "audioFileName": "RadioLaOla - DJ outro - El Tigueron (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0110",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.1735,
+      "audioFileName": "RadioLaOla - Jingle 13 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0111",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 18.072,
+      "audioFileName": "RadioLaOla - DJ line 143 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0112",
+      "title": "La Cartera",
+      "artist": "Orquestaharlow, Juniorgonzalez",
+      "type": "dj",
+      "duration": 8.832,
+      "audioFileName": "RadioLaOla - DJ intro - La Cartera (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0113",
+      "title": "La Cartera",
+      "artist": "Orquestaharlow, Juniorgonzalez",
+      "type": "music",
+      "duration": 384.7935,
+      "audioFileName": "RadioLaOla - Orquestaharlow, Juniorgonzalez - La Cartera (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0114",
+      "title": "La Cartera",
+      "artist": "Orquestaharlow, Juniorgonzalez",
+      "type": "dj",
+      "duration": 5.304,
+      "audioFileName": "RadioLaOla - DJ outro - La Cartera (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0115",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.4735,
+      "audioFileName": "RadioLaOla - Jingle 14 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0116",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 10.08,
+      "audioFileName": "RadioLaOla - DJ line 144 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0117",
+      "title": "Lloraras",
+      "artist": "Oscardleon",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "RadioLaOla - DJ intro - Lloraras (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0118",
+      "title": "Lloraras",
+      "artist": "Oscardleon",
+      "type": "music",
+      "duration": 220.4335,
+      "audioFileName": "RadioLaOla - Oscardleon - Lloraras (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0119",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 5.952,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 9 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0120",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 49.5535,
+      "audioFileName": "RadioLaOla - Advert 075 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0121",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 61.1335,
+      "audioFileName": "RadioLaOla - Advert 084 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0122",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 10.32,
+      "audioFileName": "RadioLaOla - DJ line 145 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0123",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 19.872,
+      "audioFileName": "RadioLaOla - DJ line 146 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0124",
+      "title": "Music bed 4",
+      "artist": "Radio La Ola",
+      "type": "other",
+      "duration": 19.4335,
+      "audioFileName": "RadioLaOla - Music bed 4 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0125",
+      "title": "Catalina La O",
+      "artist": "Peteelconderodriguez",
+      "type": "dj",
+      "duration": 23.016,
+      "audioFileName": "RadioLaOla - DJ intro - Catalina La O (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0126",
+      "title": "Catalina La O",
+      "artist": "Peteelconderodriguez",
+      "type": "music",
+      "duration": 310.0535,
+      "audioFileName": "RadioLaOla - Peteelconderodriguez - Catalina La O (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0127",
+      "title": "Catalina La O",
+      "artist": "Peteelconderodriguez",
+      "type": "dj",
+      "duration": 5.136,
+      "audioFileName": "RadioLaOla - DJ outro - Catalina La O (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0128",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.9935,
+      "audioFileName": "RadioLaOla - Jingle 15 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0129",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 8.424,
+      "audioFileName": "RadioLaOla - DJ line 147.mp3"
+    },
+    {
+      "id": "radioLaOla-0130",
+      "title": "Caballo Viejo",
+      "artist": "Robertotorres",
+      "type": "dj",
+      "duration": 4.248,
+      "audioFileName": "RadioLaOla - DJ intro - Caballo Viejo (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0131",
+      "title": "Caballo Viejo",
+      "artist": "Robertotorres",
+      "type": "music",
+      "duration": 241.6535,
+      "audioFileName": "RadioLaOla - Robertotorres - Caballo Viejo (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0132",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.4935,
+      "audioFileName": "RadioLaOla - Jingle 16 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0133",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 17.448,
+      "audioFileName": "RadioLaOla - DJ line 148 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0134",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 24.216,
+      "audioFileName": "RadioLaOla - DJ line 149 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0135",
+      "title": "Ligia Elena",
+      "artist": "Rubenblades, Williecolon",
+      "type": "dj",
+      "duration": 16.176,
+      "audioFileName": "RadioLaOla - DJ intro - Ligia Elena (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0136",
+      "title": "Ligia Elena",
+      "artist": "Rubenblades, Williecolon",
+      "type": "music",
+      "duration": 350.8335,
+      "audioFileName": "RadioLaOla - Rubenblades, Williecolon - Ligia Elena (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0137",
+      "title": "Ligia Elena",
+      "artist": "Rubenblades, Williecolon",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "RadioLaOla - DJ outro - Ligia Elena (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0138",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 8.808,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 10 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0139",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 37.8335,
+      "audioFileName": "RadioLaOla - Advert 104 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0140",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 31.1535,
+      "audioFileName": "RadioLaOla - Advert 107 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0141",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 31.2935,
+      "audioFileName": "RadioLaOla - Advert 108 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0142",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 18.864,
+      "audioFileName": "RadioLaOla - DJ line 150 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0143",
+      "title": "Abusadora",
+      "artist": "Wilfridovargas",
+      "type": "dj",
+      "duration": 14.52,
+      "audioFileName": "RadioLaOla - DJ intro - Abusadora (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0144",
+      "title": "Abusadora",
+      "artist": "Wilfridovargas",
+      "type": "music",
+      "duration": 248.5335,
+      "audioFileName": "RadioLaOla - Wilfridovargas - Abusadora (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0145",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.2335,
+      "audioFileName": "RadioLaOla - Jingle 17 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0146",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 25.872,
+      "audioFileName": "RadioLaOla - DJ line 151 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0147",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 12.312,
+      "audioFileName": "RadioLaOla - DJ line 152 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0148",
+      "title": "Pedro Navaja",
+      "artist": "Williecolon, Rubenblades",
+      "type": "dj",
+      "duration": 12.36,
+      "audioFileName": "RadioLaOla - DJ intro - Pedro Navaja (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0149",
+      "title": "Pedro Navaja",
+      "artist": "Williecolon, Rubenblades",
+      "type": "music",
+      "duration": 430.7535,
+      "audioFileName": "RadioLaOla - Williecolon, Rubenblades - Pedro Navaja (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0150",
+      "title": "Pedro Navaja",
+      "artist": "Williecolon, Rubenblades",
+      "type": "dj",
+      "duration": 6.168,
+      "audioFileName": "RadioLaOla - DJ outro - Pedro Navaja (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0151",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.2135,
+      "audioFileName": "RadioLaOla - Jingle 18 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0152",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 13.272,
+      "audioFileName": "RadioLaOla - DJ line 153.mp3"
+    },
+    {
+      "id": "radioLaOla-0153",
+      "title": "Soy Guajiro",
+      "artist": "Willychirino",
+      "type": "dj",
+      "duration": 13.464,
+      "audioFileName": "RadioLaOla - DJ intro - Soy Guajiro (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0154",
+      "title": "Soy Guajiro",
+      "artist": "Willychirino",
+      "type": "music",
+      "duration": 310.3135,
+      "audioFileName": "RadioLaOla - Willychirino - Soy Guajiro (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0155",
+      "title": "Soy Guajiro",
+      "artist": "Willychirino",
+      "type": "dj",
+      "duration": 4.32,
+      "audioFileName": "RadioLaOla - DJ outro - Soy Guajiro (1) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0156",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 8.136,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 11.mp3"
+    },
+    {
+      "id": "radioLaOla-0157",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 50.0735,
+      "audioFileName": "RadioLaOla - Advert 109 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0158",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 40.8535,
+      "audioFileName": "RadioLaOla - Advert 113 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0159",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 17.352,
+      "audioFileName": "RadioLaOla - DJ line 154 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0160",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 3.816,
+      "audioFileName": "RadioLaOla - DJ outro 1 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0161",
+      "title": "Music bed 5",
+      "artist": "Radio La Ola",
+      "type": "other",
+      "duration": 73.1935,
+      "audioFileName": "RadioLaOla - Music bed 5 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0162",
+      "title": "Que Viva Chango",
+      "artist": "Albitarodriguez, Willychirino",
+      "type": "dj",
+      "duration": 17.424,
+      "audioFileName": "RadioLaOla - DJ intro - Que Viva Chango (2).mp3"
+    },
+    {
+      "id": "radioLaOla-0163",
+      "title": "Que Viva Chango",
+      "artist": "Albitarodriguez, Willychirino",
+      "type": "music",
+      "duration": 279.7535,
+      "audioFileName": "RadioLaOla - Albitarodriguez, Willychirino - Que Viva Chango (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0164",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.6735,
+      "audioFileName": "RadioLaOla - Jingle 19 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0165",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "RadioLaOla - DJ outro 2 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0166",
+      "title": "Que Bueno Baila Usted",
+      "artist": "Bennymore",
+      "type": "dj",
+      "duration": 15.48,
+      "audioFileName": "RadioLaOla - DJ intro - Que Bueno Baila Usted (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0167",
+      "title": "Que Bueno Baila Usted",
+      "artist": "Bennymore",
+      "type": "music",
+      "duration": 193.7335,
+      "audioFileName": "RadioLaOla - Bennymore - Que Bueno Baila Usted (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0168",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.3135,
+      "audioFileName": "RadioLaOla - Jingle 20 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0169",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 10.512,
+      "audioFileName": "RadioLaOla - DJ outro 4.mp3"
+    },
+    {
+      "id": "radioLaOla-0170",
+      "title": "Bemba Colora",
+      "artist": "Celiacruz",
+      "type": "dj",
+      "duration": 9.6,
+      "audioFileName": "RadioLaOla - DJ intro - Bemba Colora (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0171",
+      "title": "Bemba Colora",
+      "artist": "Celiacruz",
+      "type": "music",
+      "duration": 206.7935,
+      "audioFileName": "RadioLaOla - Celiacruz - Bemba Colora (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0172",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 10.344,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 12 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0173",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 50.0935,
+      "audioFileName": "RadioLaOla - Advert 115 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0174",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 47.9135,
+      "audioFileName": "RadioLaOla - Advert 123 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0175",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 25.5535,
+      "audioFileName": "RadioLaOla - Advert 132 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0176",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 19.848,
+      "audioFileName": "RadioLaOla - DJ outro 6 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0177",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 10.272,
+      "audioFileName": "RadioLaOla - DJ outro 7 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0178",
+      "title": "La Hija De Lola",
+      "artist": "Charliepalmieri",
+      "type": "dj",
+      "duration": 13.68,
+      "audioFileName": "RadioLaOla - DJ intro - La Hija De Lola (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0179",
+      "title": "La Hija De Lola",
+      "artist": "Charliepalmieri",
+      "type": "music",
+      "duration": 270.1335,
+      "audioFileName": "RadioLaOla - Charliepalmieri - La Hija De Lola (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0180",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.5135,
+      "audioFileName": "RadioLaOla - Jingle 21 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0181",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 11.208,
+      "audioFileName": "RadioLaOla - DJ outro 8 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0182",
+      "title": "Anacaona",
+      "artist": "Cheofeliciano",
+      "type": "dj",
+      "duration": 14.856,
+      "audioFileName": "RadioLaOla - DJ intro - Anacaona (3) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0183",
+      "title": "Anacaona",
+      "artist": "Cheofeliciano",
+      "type": "music",
+      "duration": 250.0735,
+      "audioFileName": "RadioLaOla - Cheofeliciano - Anacaona (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0184",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.4135,
+      "audioFileName": "RadioLaOla - Jingle 22 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0185",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 21.264,
+      "audioFileName": "RadioLaOla - DJ talk 1 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0186",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 21.888,
+      "audioFileName": "RadioLaOla - DJ talk 2 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0187",
+      "title": "Brujeria",
+      "artist": "Elgrancombodepuertorico",
+      "type": "dj",
+      "duration": 13.176,
+      "audioFileName": "RadioLaOla - DJ intro - Brujeria (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0188",
+      "title": "Brujeria",
+      "artist": "Elgrancombodepuertorico",
+      "type": "music",
+      "duration": 203.2535,
+      "audioFileName": "RadioLaOla - Elgrancombodepuertorico - Brujeria (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0189",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 5.472,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 13 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0190",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 38.1935,
+      "audioFileName": "RadioLaOla - Advert 135 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0191",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 53.7935,
+      "audioFileName": "RadioLaOla - Advert 145 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0192",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 15.84,
+      "audioFileName": "RadioLaOla - DJ talk 3 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0193",
+      "title": "Music bed 6",
+      "artist": "Radio La Ola",
+      "type": "other",
+      "duration": 53.3735,
+      "audioFileName": "RadioLaOla - Music bed 6 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0194",
+      "title": "No Hay Cama Pa Tanta Gente",
+      "artist": "Elgrancombodepuertorico",
+      "type": "dj",
+      "duration": 10.8,
+      "audioFileName": "RadioLaOla - DJ intro - No Hay Cama Pa Tanta Gente (3) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0195",
+      "title": "No Hay Cama Pa Tanta Gente",
+      "artist": "Elgrancombodepuertorico",
+      "type": "music",
+      "duration": 267.0735,
+      "audioFileName": "RadioLaOla - Elgrancombodepuertorico - No Hay Cama Pa Tanta Gente (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0196",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.6735,
+      "audioFileName": "RadioLaOla - Jingle 23 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0197",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 25.704,
+      "audioFileName": "RadioLaOla - DJ talk 4 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0198",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 30,
+      "audioFileName": "RadioLaOla - DJ talk 5 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0199",
+      "title": "Periodico De Ayer",
+      "artist": "Hectorlavoe",
+      "type": "dj",
+      "duration": 15.12,
+      "audioFileName": "RadioLaOla - DJ intro - Periodico De Ayer (2).mp3"
+    },
+    {
+      "id": "radioLaOla-0200",
+      "title": "Periodico De Ayer",
+      "artist": "Hectorlavoe",
+      "type": "music",
+      "duration": 395.8135,
+      "audioFileName": "RadioLaOla - Hectorlavoe - Periodico De Ayer (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0201",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.8735,
+      "audioFileName": "RadioLaOla - Jingle 24 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0202",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 16.272,
+      "audioFileName": "RadioLaOla - DJ talk 6 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0203",
+      "title": "Pavo Real",
+      "artist": "Joseluisrodriguez",
+      "type": "dj",
+      "duration": 12.768,
+      "audioFileName": "RadioLaOla - DJ intro - Pavo Real (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0204",
+      "title": "Pavo Real",
+      "artist": "Joseluisrodriguez",
+      "type": "music",
+      "duration": 230.1335,
+      "audioFileName": "RadioLaOla - Joseluisrodriguez - Pavo Real (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0205",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 9.36,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 15 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0206",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 72.8535,
+      "audioFileName": "RadioLaOla - Advert 160 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0207",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 38.8735,
+      "audioFileName": "RadioLaOla - Advert 163 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0208",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 20.7535,
+      "audioFileName": "RadioLaOla - Advert 172 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0209",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 12.216,
+      "audioFileName": "RadioLaOla - DJ talk 7 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0210",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 21.552,
+      "audioFileName": "RadioLaOla - DJ talk 8 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0211",
+      "title": "La Cartera",
+      "artist": "Orquestaharlow, Juniorgonzalez",
+      "type": "dj",
+      "duration": 9.96,
+      "audioFileName": "RadioLaOla - DJ intro - La Cartera (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0212",
+      "title": "La Cartera",
+      "artist": "Orquestaharlow, Juniorgonzalez",
+      "type": "music",
+      "duration": 384.7935,
+      "audioFileName": "RadioLaOla - Orquestaharlow, Juniorgonzalez - La Cartera (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0213",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.5935,
+      "audioFileName": "RadioLaOla - Jingle 25 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0214",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 28.08,
+      "audioFileName": "RadioLaOla - DJ talk 9 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0215",
+      "title": "Ligia Elena",
+      "artist": "Rubenblades, Williecolon",
+      "type": "dj",
+      "duration": 8.016,
+      "audioFileName": "RadioLaOla - DJ intro - Ligia Elena (2).mp3"
+    },
+    {
+      "id": "radioLaOla-0216",
+      "title": "Ligia Elena",
+      "artist": "Rubenblades, Williecolon",
+      "type": "music",
+      "duration": 350.8335,
+      "audioFileName": "RadioLaOla - Rubenblades, Williecolon - Ligia Elena (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0217",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.4735,
+      "audioFileName": "RadioLaOla - Jingle 26 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0218",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 10.992,
+      "audioFileName": "RadioLaOla - DJ talk 10 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0219",
+      "title": "Abusadora",
+      "artist": "Wilfridovargas",
+      "type": "dj",
+      "duration": 20.112,
+      "audioFileName": "RadioLaOla - DJ intro - Abusadora (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0220",
+      "title": "Abusadora",
+      "artist": "Wilfridovargas",
+      "type": "music",
+      "duration": 248.5335,
+      "audioFileName": "RadioLaOla - Wilfridovargas - Abusadora (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0221",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 9.168,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 16 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0222",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 42.7735,
+      "audioFileName": "RadioLaOla - Advert 177 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0223",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 43.7735,
+      "audioFileName": "RadioLaOla - Advert 189 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0224",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 29.064,
+      "audioFileName": "RadioLaOla - DJ talk 11 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0225",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 26.16,
+      "audioFileName": "RadioLaOla - DJ talk 12 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0226",
+      "title": "Music bed 7",
+      "artist": "Radio La Ola",
+      "type": "other",
+      "duration": 35.5935,
+      "audioFileName": "RadioLaOla - Music bed 7 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0227",
+      "title": "Pedro Navaja",
+      "artist": "Williecolon, Rubenblades",
+      "type": "dj",
+      "duration": 26.52,
+      "audioFileName": "RadioLaOla - DJ intro - Pedro Navaja (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0228",
+      "title": "Pedro Navaja",
+      "artist": "Williecolon, Rubenblades",
+      "type": "music",
+      "duration": 430.7535,
+      "audioFileName": "RadioLaOla - Williecolon, Rubenblades - Pedro Navaja (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0229",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.3335,
+      "audioFileName": "RadioLaOla - Jingle 27 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0230",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 25.704,
+      "audioFileName": "RadioLaOla - DJ talk 13 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0231",
+      "title": "Soy Guajiro",
+      "artist": "Willychirino",
+      "type": "dj",
+      "duration": 14.712,
+      "audioFileName": "RadioLaOla - DJ intro - Soy Guajiro (2) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0232",
+      "title": "Soy Guajiro",
+      "artist": "Willychirino",
+      "type": "music",
+      "duration": 310.3135,
+      "audioFileName": "RadioLaOla - Willychirino - Soy Guajiro (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0233",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.0935,
+      "audioFileName": "RadioLaOla - Jingle 28 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0234",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 17.88,
+      "audioFileName": "RadioLaOla - DJ talk 14.mp3"
+    },
+    {
+      "id": "radioLaOla-0235",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 7.32,
+      "audioFileName": "RadioLaOla - DJ talk 15 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0236",
+      "title": "Bemba Colora",
+      "artist": "Celiacruz",
+      "type": "dj",
+      "duration": 15.36,
+      "audioFileName": "RadioLaOla - DJ intro - Bemba Colora (4) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0237",
+      "title": "Bemba Colora",
+      "artist": "Celiacruz",
+      "type": "music",
+      "duration": 206.7935,
+      "audioFileName": "RadioLaOla - Celiacruz - Bemba Colora (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0238",
+      "title": "Coming up: advertisements",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 5.712,
+      "audioFileName": "RadioLaOla - DJ - over to the adverts 17 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0239",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 32.1135,
+      "audioFileName": "RadioLaOla - Advert 193 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0240",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 35.9335,
+      "audioFileName": "RadioLaOla - Advert 205 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0241",
+      "title": "Advertisement",
+      "artist": "Radio La Ola",
+      "type": "advertisement",
+      "duration": 49.2735,
+      "audioFileName": "RadioLaOla - Advert 207 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0242",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 11.64,
+      "audioFileName": "RadioLaOla - DJ talk 16 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0243",
+      "title": "Brujeria",
+      "artist": "Elgrancombodepuertorico",
+      "type": "dj",
+      "duration": 34.776,
+      "audioFileName": "RadioLaOla - DJ intro - Brujeria (3).mp3"
+    },
+    {
+      "id": "radioLaOla-0244",
+      "title": "Brujeria",
+      "artist": "Elgrancombodepuertorico",
+      "type": "music",
+      "duration": 203.2535,
+      "audioFileName": "RadioLaOla - Elgrancombodepuertorico - Brujeria (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0245",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.5935,
+      "audioFileName": "RadioLaOla - Jingle 29 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0246",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 28.152,
+      "audioFileName": "RadioLaOla - DJ talk 17 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0247",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 24.672,
+      "audioFileName": "RadioLaOla - DJ talk 18 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0248",
+      "title": "Pedro Navaja",
+      "artist": "Williecolon, Rubenblades",
+      "type": "dj",
+      "duration": 8.016,
+      "audioFileName": "RadioLaOla - DJ intro - Pedro Navaja (3).mp3"
+    },
+    {
+      "id": "radioLaOla-0249",
+      "title": "Pedro Navaja",
+      "artist": "Williecolon, Rubenblades",
+      "type": "music",
+      "duration": 430.7535,
+      "audioFileName": "RadioLaOla - Williecolon, Rubenblades - Pedro Navaja (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0250",
+      "title": "Radio La Ola",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.9335,
+      "audioFileName": "RadioLaOla - Jingle 30 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0251",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 26.64,
+      "audioFileName": "RadioLaOla - DJ talk 19 (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0252",
+      "title": "Brujeria",
+      "artist": "Elgrancombodepuertorico",
+      "type": "dj",
+      "duration": 28.56,
+      "audioFileName": "RadioLaOla - DJ intro - Brujeria (4) (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0253",
+      "title": "Brujeria",
+      "artist": "Elgrancombodepuertorico",
+      "type": "music",
+      "duration": 203.2535,
+      "audioFileName": "RadioLaOla - Elgrancombodepuertorico - Brujeria (1).mp3"
+    },
+    {
+      "id": "radioLaOla-0254",
+      "title": "DJ Segment",
+      "artist": "Radio La Ola",
+      "type": "dj",
+      "duration": 25.896,
+      "audioFileName": "RadioLaOla - DJ talk 20 (1).mp3"
+    }
+  ]
+}

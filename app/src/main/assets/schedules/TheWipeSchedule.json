@@ -1,0 +1,1590 @@
+{
+  "stationID": "theWipe",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "theWipe-0068",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 14.3935,
+      "audioFileName": "TheWipe - Talk 42.mp3"
+    },
+    {
+      "id": "theWipe-0001",
+      "title": "Ask Dr. Nita - Episode 1, Part 1",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 416.4735,
+      "audioFileName": "TheWipe - Ask Dr. Nita - episode 1, part 1.mp3"
+    },
+    {
+      "id": "theWipe-0002",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 26.8335,
+      "audioFileName": "TheWipe - Advert 002.mp3"
+    },
+    {
+      "id": "theWipe-0003",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 56.7935,
+      "audioFileName": "TheWipe - Advert 007.mp3"
+    },
+    {
+      "id": "theWipe-0004",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 33.2735,
+      "audioFileName": "TheWipe - Advert 008.mp3"
+    },
+    {
+      "id": "theWipe-0080",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.8335,
+      "audioFileName": "TheWipe - Talk 46.mp3"
+    },
+    {
+      "id": "theWipe-0005",
+      "title": "Ask Dr. Nita - Episode 1, Part 2",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 384.9535,
+      "audioFileName": "TheWipe - Ask Dr. Nita - episode 1, part 2.mp3"
+    },
+    {
+      "id": "theWipe-0006",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 33.1135,
+      "audioFileName": "TheWipe - Advert 009.mp3"
+    },
+    {
+      "id": "theWipe-0007",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 27.1735,
+      "audioFileName": "TheWipe - Advert 012.mp3"
+    },
+    {
+      "id": "theWipe-0008",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 35.2335,
+      "audioFileName": "TheWipe - Advert 015.mp3"
+    },
+    {
+      "id": "theWipe-0009",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.7535,
+      "audioFileName": "TheWipe - Talk 23.mp3"
+    },
+    {
+      "id": "theWipe-0011",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 40.7135,
+      "audioFileName": "TheWipe - Advert 017.mp3"
+    },
+    {
+      "id": "theWipe-0012",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 41.6335,
+      "audioFileName": "TheWipe - Advert 018.mp3"
+    },
+    {
+      "id": "theWipe-0013",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 30.2135,
+      "audioFileName": "TheWipe - Advert 019.mp3"
+    },
+    {
+      "id": "theWipe-0041",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 16.4535,
+      "audioFileName": "TheWipe - Talk 33.mp3"
+    },
+    {
+      "id": "theWipe-0017",
+      "title": "She Got Assets - Episode 1, Part 1",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 350.2535,
+      "audioFileName": "TheWipe - She Got Assets - episode 1, part 1.mp3"
+    },
+    {
+      "id": "theWipe-0018",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 34.8735,
+      "audioFileName": "TheWipe - Advert 020.mp3"
+    },
+    {
+      "id": "theWipe-0019",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 35.2735,
+      "audioFileName": "TheWipe - Advert 023.mp3"
+    },
+    {
+      "id": "theWipe-0020",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 51.2135,
+      "audioFileName": "TheWipe - Advert 024.mp3"
+    },
+    {
+      "id": "theWipe-0049",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 12.7335,
+      "audioFileName": "TheWipe - Talk 38.mp3"
+    },
+    {
+      "id": "theWipe-0021",
+      "title": "She Got Assets - Episode 1, Part 2",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 458.6135,
+      "audioFileName": "TheWipe - She Got Assets - episode 1, part 2.mp3"
+    },
+    {
+      "id": "theWipe-0022",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 32.8735,
+      "audioFileName": "TheWipe - Advert 026.mp3"
+    },
+    {
+      "id": "theWipe-0023",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 42.3335,
+      "audioFileName": "TheWipe - Advert 027.mp3"
+    },
+    {
+      "id": "theWipe-0024",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 41.1935,
+      "audioFileName": "TheWipe - Advert 028.mp3"
+    },
+    {
+      "id": "theWipe-0124-ad-separator-1",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.6935,
+      "audioFileName": "TheWipe - Talk 63.mp3"
+    },
+    {
+      "id": "theWipe-0027",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 65.4335,
+      "audioFileName": "TheWipe - Advert 029.mp3"
+    },
+    {
+      "id": "theWipe-0028",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 52.0335,
+      "audioFileName": "TheWipe - Advert 034.mp3"
+    },
+    {
+      "id": "theWipe-0029",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 29.4735,
+      "audioFileName": "TheWipe - Advert 039.mp3"
+    },
+    {
+      "id": "theWipe-0069",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 12.5135,
+      "audioFileName": "TheWipe - Talk 43.mp3"
+    },
+    {
+      "id": "theWipe-0033",
+      "title": "Ask Dr. Nita - Episode 2, Part 1",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 477.2135,
+      "audioFileName": "TheWipe - Ask Dr. Nita - episode 2, part 1.mp3"
+    },
+    {
+      "id": "theWipe-0034",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 69.4535,
+      "audioFileName": "TheWipe - Advert 041.mp3"
+    },
+    {
+      "id": "theWipe-0035",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 42.8335,
+      "audioFileName": "TheWipe - Advert 045.mp3"
+    },
+    {
+      "id": "theWipe-0036",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 38.3935,
+      "audioFileName": "TheWipe - Advert 046.mp3"
+    },
+    {
+      "id": "theWipe-0084",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 13.0935,
+      "audioFileName": "TheWipe - Talk 47.mp3"
+    },
+    {
+      "id": "theWipe-0037",
+      "title": "Ask Dr. Nita - Episode 2, Part 2",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 244.0135,
+      "audioFileName": "TheWipe - Ask Dr. Nita - episode 2, part 2.mp3"
+    },
+    {
+      "id": "theWipe-0038",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 40.5935,
+      "audioFileName": "TheWipe - Advert 047.mp3"
+    },
+    {
+      "id": "theWipe-0039",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 27.8335,
+      "audioFileName": "TheWipe - Advert 050.mp3"
+    },
+    {
+      "id": "theWipe-0040",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 35.2335,
+      "audioFileName": "TheWipe - Advert 051.mp3"
+    },
+    {
+      "id": "theWipe-0124-ad-separator-2",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.6935,
+      "audioFileName": "TheWipe - Talk 63.mp3"
+    },
+    {
+      "id": "theWipe-0044",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 37.7935,
+      "audioFileName": "TheWipe - Advert 052.mp3"
+    },
+    {
+      "id": "theWipe-0045",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 35.6335,
+      "audioFileName": "TheWipe - Advert 054.mp3"
+    },
+    {
+      "id": "theWipe-0046",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 42.9335,
+      "audioFileName": "TheWipe - Advert 055.mp3"
+    },
+    {
+      "id": "theWipe-0042",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 11.7935,
+      "audioFileName": "TheWipe - Talk 34.mp3"
+    },
+    {
+      "id": "theWipe-0050",
+      "title": "She Got Assets - Episode 2, Part 1",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 266.7935,
+      "audioFileName": "TheWipe - She Got Assets - episode 2, part 1.mp3"
+    },
+    {
+      "id": "theWipe-0051",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 32.4535,
+      "audioFileName": "TheWipe - Advert 056.mp3"
+    },
+    {
+      "id": "theWipe-0052",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 35.9935,
+      "audioFileName": "TheWipe - Advert 059.mp3"
+    },
+    {
+      "id": "theWipe-0053",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 29.8735,
+      "audioFileName": "TheWipe - Advert 060.mp3"
+    },
+    {
+      "id": "theWipe-0062",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 9.9335,
+      "audioFileName": "TheWipe - Talk 39.mp3"
+    },
+    {
+      "id": "theWipe-0054",
+      "title": "She Got Assets - Episode 2, Part 2",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 187.9135,
+      "audioFileName": "TheWipe - She Got Assets - episode 2, part 2.mp3"
+    },
+    {
+      "id": "theWipe-0055",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 41.3135,
+      "audioFileName": "TheWipe - Advert 061.mp3"
+    },
+    {
+      "id": "theWipe-0056",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 44.6735,
+      "audioFileName": "TheWipe - Advert 062.mp3"
+    },
+    {
+      "id": "theWipe-0057",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 40.6535,
+      "audioFileName": "TheWipe - Advert 063.mp3"
+    },
+    {
+      "id": "theWipe-0063",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 8.8135,
+      "audioFileName": "TheWipe - Talk 40.mp3"
+    },
+    {
+      "id": "theWipe-0058",
+      "title": "She Got Assets - Episode 2, Part 3",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 329.2935,
+      "audioFileName": "TheWipe - She Got Assets - episode 2, part 3.mp3"
+    },
+    {
+      "id": "theWipe-0059",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 42.7535,
+      "audioFileName": "TheWipe - Advert 065.mp3"
+    },
+    {
+      "id": "theWipe-0060",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 40.3935,
+      "audioFileName": "TheWipe - Advert 067.mp3"
+    },
+    {
+      "id": "theWipe-0061",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 37.6535,
+      "audioFileName": "TheWipe - Advert 069.mp3"
+    },
+    {
+      "id": "theWipe-0124-ad-separator-3",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.6935,
+      "audioFileName": "TheWipe - Talk 63.mp3"
+    },
+    {
+      "id": "theWipe-0064",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 52.0935,
+      "audioFileName": "TheWipe - Advert 071.mp3"
+    },
+    {
+      "id": "theWipe-0065",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 37.3535,
+      "audioFileName": "TheWipe - Advert 073.mp3"
+    },
+    {
+      "id": "theWipe-0066",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 46.4935,
+      "audioFileName": "TheWipe - Advert 076.mp3"
+    },
+    {
+      "id": "theWipe-0078",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 15.9735,
+      "audioFileName": "TheWipe - Talk 44.mp3"
+    },
+    {
+      "id": "theWipe-0070",
+      "title": "Ask Dr. Nita - Episode 3, Part 1",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 325.5135,
+      "audioFileName": "TheWipe - Ask Dr. Nita - episode 3, part 1.mp3"
+    },
+    {
+      "id": "theWipe-0071",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 54.4735,
+      "audioFileName": "TheWipe - Advert 082.mp3"
+    },
+    {
+      "id": "theWipe-0072",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 43.8535,
+      "audioFileName": "TheWipe - Advert 089.mp3"
+    },
+    {
+      "id": "theWipe-0073",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 36.8535,
+      "audioFileName": "TheWipe - Advert 090.mp3"
+    },
+    {
+      "id": "theWipe-0085",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 11.5935,
+      "audioFileName": "TheWipe - Talk 48.mp3"
+    },
+    {
+      "id": "theWipe-0074",
+      "title": "Ask Dr. Nita - Episode 3, Part 2",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 310.0735,
+      "audioFileName": "TheWipe - Ask Dr. Nita - episode 3, part 2.mp3"
+    },
+    {
+      "id": "theWipe-0075",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 32.5535,
+      "audioFileName": "TheWipe - Advert 091.mp3"
+    },
+    {
+      "id": "theWipe-0076",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 46.0335,
+      "audioFileName": "TheWipe - Advert 093.mp3"
+    },
+    {
+      "id": "theWipe-0077",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 38.0135,
+      "audioFileName": "TheWipe - Advert 102.mp3"
+    },
+    {
+      "id": "theWipe-0124-ad-separator-4",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.6935,
+      "audioFileName": "TheWipe - Talk 63.mp3"
+    },
+    {
+      "id": "theWipe-0081",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 62.0335,
+      "audioFileName": "TheWipe - Advert 103.mp3"
+    },
+    {
+      "id": "theWipe-0082",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 30.0735,
+      "audioFileName": "TheWipe - Advert 105.mp3"
+    },
+    {
+      "id": "theWipe-0083",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 31.1535,
+      "audioFileName": "TheWipe - Advert 107.mp3"
+    },
+    {
+      "id": "theWipe-0010",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 16.6335,
+      "audioFileName": "TheWipe - Talk 24.mp3"
+    },
+    {
+      "id": "theWipe-0087",
+      "title": "El Otro Lado - Episode 3, Part 1",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 587.5135,
+      "audioFileName": "TheWipe - El Otro Lado - episode 3, part 1.mp3"
+    },
+    {
+      "id": "theWipe-0088",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 33.0535,
+      "audioFileName": "TheWipe - Advert 110.mp3"
+    },
+    {
+      "id": "theWipe-0089",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 29.4735,
+      "audioFileName": "TheWipe - Advert 112.mp3"
+    },
+    {
+      "id": "theWipe-0090",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 49.3735,
+      "audioFileName": "TheWipe - Advert 114.mp3"
+    },
+    {
+      "id": "theWipe-0016",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 12.3135,
+      "audioFileName": "TheWipe - Talk 27.mp3"
+    },
+    {
+      "id": "theWipe-0091",
+      "title": "El Otro Lado - Episode 3, Part 2",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 434.5335,
+      "audioFileName": "TheWipe - El Otro Lado - episode 3, part 2.mp3"
+    },
+    {
+      "id": "theWipe-0092",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 38.7335,
+      "audioFileName": "TheWipe - Advert 116.mp3"
+    },
+    {
+      "id": "theWipe-0093",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 30.1535,
+      "audioFileName": "TheWipe - Advert 118.mp3"
+    },
+    {
+      "id": "theWipe-0094",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 38.4535,
+      "audioFileName": "TheWipe - Advert 119.mp3"
+    },
+    {
+      "id": "theWipe-0025",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.7335,
+      "audioFileName": "TheWipe - Talk 28.mp3"
+    },
+    {
+      "id": "theWipe-0095",
+      "title": "El Otro Lado - Episode 3, Part 3",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 111.9135,
+      "audioFileName": "TheWipe - El Otro Lado - episode 3, part 3.mp3"
+    },
+    {
+      "id": "theWipe-0096",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 38.9735,
+      "audioFileName": "TheWipe - Advert 120.mp3"
+    },
+    {
+      "id": "theWipe-0097",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 42.0535,
+      "audioFileName": "TheWipe - Advert 122.mp3"
+    },
+    {
+      "id": "theWipe-0098",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 51.7135,
+      "audioFileName": "TheWipe - Advert 127.mp3"
+    },
+    {
+      "id": "theWipe-0124-ad-separator-5",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.6935,
+      "audioFileName": "TheWipe - Talk 63.mp3"
+    },
+    {
+      "id": "theWipe-0101",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 29.2735,
+      "audioFileName": "TheWipe - Advert 129.mp3"
+    },
+    {
+      "id": "theWipe-0102",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 34.8335,
+      "audioFileName": "TheWipe - Advert 134.mp3"
+    },
+    {
+      "id": "theWipe-0103",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 38.3335,
+      "audioFileName": "TheWipe - Advert 136.mp3"
+    },
+    {
+      "id": "theWipe-0105",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 19.2535,
+      "audioFileName": "TheWipe - Talk 59.mp3"
+    },
+    {
+      "id": "theWipe-0043",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 10.1135,
+      "audioFileName": "TheWipe - Talk 35.mp3"
+    },
+    {
+      "id": "theWipe-0107",
+      "title": "She Got Assets - Episode 3, Part 1",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 377.4735,
+      "audioFileName": "TheWipe - She Got Assets - episode 3, part 1.mp3"
+    },
+    {
+      "id": "theWipe-0108",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 26.5135,
+      "audioFileName": "TheWipe - Advert 138.mp3"
+    },
+    {
+      "id": "theWipe-0109",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 27.0935,
+      "audioFileName": "TheWipe - Advert 139.mp3"
+    },
+    {
+      "id": "theWipe-0110",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 26.6935,
+      "audioFileName": "TheWipe - Advert 140.mp3"
+    },
+    {
+      "id": "theWipe-0067",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 8.2335,
+      "audioFileName": "TheWipe - Talk 41.mp3"
+    },
+    {
+      "id": "theWipe-0111",
+      "title": "She Got Assets - Episode 3, Part 2",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 163.8735,
+      "audioFileName": "TheWipe - She Got Assets - episode 3, part 2.mp3"
+    },
+    {
+      "id": "theWipe-0112",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 19.2735,
+      "audioFileName": "TheWipe - Advert 142.mp3"
+    },
+    {
+      "id": "theWipe-0113",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 24.3935,
+      "audioFileName": "TheWipe - Advert 143.mp3"
+    },
+    {
+      "id": "theWipe-0114",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 28.2335,
+      "audioFileName": "TheWipe - Advert 144.mp3"
+    },
+    {
+      "id": "theWipe-0048",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 15.4735,
+      "audioFileName": "TheWipe - Talk 37.mp3"
+    },
+    {
+      "id": "theWipe-0115",
+      "title": "She Got Assets - Episode 3, Part 3",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 248.0935,
+      "audioFileName": "TheWipe - She Got Assets - episode 3, part 3.mp3"
+    },
+    {
+      "id": "theWipe-0116",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 43.3135,
+      "audioFileName": "TheWipe - Advert 147.mp3"
+    },
+    {
+      "id": "theWipe-0117",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 36.6535,
+      "audioFileName": "TheWipe - Advert 148.mp3"
+    },
+    {
+      "id": "theWipe-0118",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 56.2735,
+      "audioFileName": "TheWipe - Advert 149.mp3"
+    },
+    {
+      "id": "theWipe-0124-ad-separator-6",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.6935,
+      "audioFileName": "TheWipe - Talk 63.mp3"
+    },
+    {
+      "id": "theWipe-0121",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 42.5535,
+      "audioFileName": "TheWipe - Advert 150.mp3"
+    },
+    {
+      "id": "theWipe-0122",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 31.5135,
+      "audioFileName": "TheWipe - Advert 152.mp3"
+    },
+    {
+      "id": "theWipe-0123",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 52.1535,
+      "audioFileName": "TheWipe - Advert 155.mp3"
+    },
+    {
+      "id": "theWipe-0124",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.6935,
+      "audioFileName": "TheWipe - Talk 63.mp3"
+    },
+    {
+      "id": "theWipe-0125",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 6.4535,
+      "audioFileName": "TheWipe - Talk 64.mp3"
+    },
+    {
+      "id": "theWipe-0126",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 8.0135,
+      "audioFileName": "TheWipe - Talk 65.mp3"
+    },
+    {
+      "id": "theWipe-0079",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 15.7135,
+      "audioFileName": "TheWipe - Talk 45.mp3"
+    },
+    {
+      "id": "theWipe-0127",
+      "title": "Ask Dr. Nita - Episode 4, Part 1",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 280.7535,
+      "audioFileName": "TheWipe - Ask Dr. Nita - episode 4, part 1.mp3"
+    },
+    {
+      "id": "theWipe-0128",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 65.4535,
+      "audioFileName": "TheWipe - Advert 156.mp3"
+    },
+    {
+      "id": "theWipe-0129",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 19.9935,
+      "audioFileName": "TheWipe - Advert 158.mp3"
+    },
+    {
+      "id": "theWipe-0130",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 62.1135,
+      "audioFileName": "TheWipe - Advert 159.mp3"
+    },
+    {
+      "id": "theWipe-0099",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 11.3335,
+      "audioFileName": "TheWipe - Talk 50.mp3"
+    },
+    {
+      "id": "theWipe-0131",
+      "title": "Ask Dr. Nita - Episode 4, Part 2",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 188.6935,
+      "audioFileName": "TheWipe - Ask Dr. Nita - episode 4, part 2.mp3"
+    },
+    {
+      "id": "theWipe-0132",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 22.4935,
+      "audioFileName": "TheWipe - Advert 161.mp3"
+    },
+    {
+      "id": "theWipe-0133",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 34.2135,
+      "audioFileName": "TheWipe - Advert 165.mp3"
+    },
+    {
+      "id": "theWipe-0134",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 38.3135,
+      "audioFileName": "TheWipe - Advert 166.mp3"
+    },
+    {
+      "id": "theWipe-0100",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 12.8535,
+      "audioFileName": "TheWipe - Talk 51.mp3"
+    },
+    {
+      "id": "theWipe-0135",
+      "title": "Ask Dr. Nita - Episode 4, Part 3",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 320.3335,
+      "audioFileName": "TheWipe - Ask Dr. Nita - episode 4, part 3.mp3"
+    },
+    {
+      "id": "theWipe-0136",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 41.0735,
+      "audioFileName": "TheWipe - Advert 167.mp3"
+    },
+    {
+      "id": "theWipe-0137",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 54.9135,
+      "audioFileName": "TheWipe - Advert 168.mp3"
+    },
+    {
+      "id": "theWipe-0138",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 42.8135,
+      "audioFileName": "TheWipe - Advert 169.mp3"
+    },
+    {
+      "id": "theWipe-0139",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.8535,
+      "audioFileName": "TheWipe - Talk 66.mp3"
+    },
+    {
+      "id": "theWipe-0140",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 9.6735,
+      "audioFileName": "TheWipe - Talk 67.mp3"
+    },
+    {
+      "id": "theWipe-0141",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 8.7135,
+      "audioFileName": "TheWipe - Talk 68.mp3"
+    },
+    {
+      "id": "theWipe-0142",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 37.8335,
+      "audioFileName": "TheWipe - Advert 171.mp3"
+    },
+    {
+      "id": "theWipe-0143",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 51.1135,
+      "audioFileName": "TheWipe - Advert 173.mp3"
+    },
+    {
+      "id": "theWipe-0144",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 46.7535,
+      "audioFileName": "TheWipe - Advert 174.mp3"
+    },
+    {
+      "id": "theWipe-0145",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 9.8535,
+      "audioFileName": "TheWipe - Talk 69.mp3"
+    },
+    {
+      "id": "theWipe-0146",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 10.5535,
+      "audioFileName": "TheWipe - Talk 70.mp3"
+    },
+    {
+      "id": "theWipe-0147",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 10.4335,
+      "audioFileName": "TheWipe - Talk 71.mp3"
+    },
+    {
+      "id": "theWipe-0047",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 12.7935,
+      "audioFileName": "TheWipe - Talk 36.mp3"
+    },
+    {
+      "id": "theWipe-0148",
+      "title": "She Got Assets - Episode 4, Part 1",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 395.8735,
+      "audioFileName": "TheWipe - She Got Assets - episode 4, part 1.mp3"
+    },
+    {
+      "id": "theWipe-0149",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 47.5535,
+      "audioFileName": "TheWipe - Advert 175.mp3"
+    },
+    {
+      "id": "theWipe-0150",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 36.6335,
+      "audioFileName": "TheWipe - Advert 176.mp3"
+    },
+    {
+      "id": "theWipe-0151",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 35.3935,
+      "audioFileName": "TheWipe - Advert 179.mp3"
+    },
+    {
+      "id": "theWipe-0106",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 14.5935,
+      "audioFileName": "TheWipe - Talk 60.mp3"
+    },
+    {
+      "id": "theWipe-0152",
+      "title": "She Got Assets - Episode 4, Part 2",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 334.2335,
+      "audioFileName": "TheWipe - She Got Assets - episode 4, part 2.mp3"
+    },
+    {
+      "id": "theWipe-0153",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 41.3735,
+      "audioFileName": "TheWipe - Advert 181.mp3"
+    },
+    {
+      "id": "theWipe-0154",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 30.2135,
+      "audioFileName": "TheWipe - Advert 183.mp3"
+    },
+    {
+      "id": "theWipe-0155",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 52.6535,
+      "audioFileName": "TheWipe - Advert 184.mp3"
+    },
+    {
+      "id": "theWipe-0156",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 9.7335,
+      "audioFileName": "TheWipe - Talk 72.mp3"
+    },
+    {
+      "id": "theWipe-0157",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.6335,
+      "audioFileName": "TheWipe - Talk 73.mp3"
+    },
+    {
+      "id": "theWipe-0158",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 33.6535,
+      "audioFileName": "TheWipe - Advert 185.mp3"
+    },
+    {
+      "id": "theWipe-0159",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 29.6135,
+      "audioFileName": "TheWipe - Advert 186.mp3"
+    },
+    {
+      "id": "theWipe-0160",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 33.2935,
+      "audioFileName": "TheWipe - Advert 188.mp3"
+    },
+    {
+      "id": "theWipe-0161",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 8.4735,
+      "audioFileName": "TheWipe - Talk 74.mp3"
+    },
+    {
+      "id": "theWipe-0162",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 8.3735,
+      "audioFileName": "TheWipe - Talk 75.mp3"
+    },
+    {
+      "id": "theWipe-0163",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 10.1935,
+      "audioFileName": "TheWipe - Talk 76.mp3"
+    },
+    {
+      "id": "theWipe-0026",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 10.1335,
+      "audioFileName": "TheWipe - Talk 29.mp3"
+    },
+    {
+      "id": "theWipe-0164",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 604.2335,
+      "audioFileName": "TheWipe - Talk 53.mp3"
+    },
+    {
+      "id": "theWipe-0165",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 27.2735,
+      "audioFileName": "TheWipe - Advert 190.mp3"
+    },
+    {
+      "id": "theWipe-0166",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 23.9935,
+      "audioFileName": "TheWipe - Advert 192.mp3"
+    },
+    {
+      "id": "theWipe-0167",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 32.1135,
+      "audioFileName": "TheWipe - Advert 193.mp3"
+    },
+    {
+      "id": "theWipe-0014",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 12.3935,
+      "audioFileName": "TheWipe - Talk 25.mp3"
+    },
+    {
+      "id": "theWipe-0168",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 170.5735,
+      "audioFileName": "TheWipe - Talk 54.mp3"
+    },
+    {
+      "id": "theWipe-0169",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 34.8935,
+      "audioFileName": "TheWipe - Advert 194.mp3"
+    },
+    {
+      "id": "theWipe-0170",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 47.4535,
+      "audioFileName": "TheWipe - Advert 195.mp3"
+    },
+    {
+      "id": "theWipe-0171",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 38.6935,
+      "audioFileName": "TheWipe - Advert 196.mp3"
+    },
+    {
+      "id": "theWipe-0015",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 12.4335,
+      "audioFileName": "TheWipe - Talk 26.mp3"
+    },
+    {
+      "id": "theWipe-0172",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 167.0135,
+      "audioFileName": "TheWipe - Talk 55.mp3"
+    },
+    {
+      "id": "theWipe-0173",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 7.0935,
+      "audioFileName": "TheWipe - Advert 197.mp3"
+    },
+    {
+      "id": "theWipe-0174",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 7.6335,
+      "audioFileName": "TheWipe - Advert 198.mp3"
+    },
+    {
+      "id": "theWipe-0175",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 7.1935,
+      "audioFileName": "TheWipe - Advert 199.mp3"
+    },
+    {
+      "id": "theWipe-0030",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 15.4935,
+      "audioFileName": "TheWipe - Talk 30.mp3"
+    },
+    {
+      "id": "theWipe-0176",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 453.9735,
+      "audioFileName": "TheWipe - Talk 56.mp3"
+    },
+    {
+      "id": "theWipe-0177",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 45.8935,
+      "audioFileName": "TheWipe - Advert 200.mp3"
+    },
+    {
+      "id": "theWipe-0178",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 54.0135,
+      "audioFileName": "TheWipe - Advert 201.mp3"
+    },
+    {
+      "id": "theWipe-0179",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 35.9935,
+      "audioFileName": "TheWipe - Advert 202.mp3"
+    },
+    {
+      "id": "theWipe-0031",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 12.3935,
+      "audioFileName": "TheWipe - Talk 31.mp3"
+    },
+    {
+      "id": "theWipe-0180",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 281.9935,
+      "audioFileName": "TheWipe - Talk 57.mp3"
+    },
+    {
+      "id": "theWipe-0181",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 28.6935,
+      "audioFileName": "TheWipe - Advert 203.mp3"
+    },
+    {
+      "id": "theWipe-0182",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 38.3135,
+      "audioFileName": "TheWipe - Advert 204.mp3"
+    },
+    {
+      "id": "theWipe-0183",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 35.9335,
+      "audioFileName": "TheWipe - Advert 205.mp3"
+    },
+    {
+      "id": "theWipe-0032",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 8.0335,
+      "audioFileName": "TheWipe - Talk 32.mp3"
+    },
+    {
+      "id": "theWipe-0184",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 411.0735,
+      "audioFileName": "TheWipe - Talk 58.mp3"
+    },
+    {
+      "id": "theWipe-0185",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 28.7335,
+      "audioFileName": "TheWipe - Advert 206.mp3"
+    },
+    {
+      "id": "theWipe-0186",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 43.3935,
+      "audioFileName": "TheWipe - Advert 208.mp3"
+    },
+    {
+      "id": "theWipe-0187",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 38.5135,
+      "audioFileName": "TheWipe - Advert 209.mp3"
+    },
+    {
+      "id": "theWipe-0188",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 8.5535,
+      "audioFileName": "TheWipe - Talk 77.mp3"
+    },
+    {
+      "id": "theWipe-0189",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.7335,
+      "audioFileName": "TheWipe - Talk 78.mp3"
+    },
+    {
+      "id": "theWipe-0190",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 7.8735,
+      "audioFileName": "TheWipe - Talk 79.mp3"
+    },
+    {
+      "id": "theWipe-0191",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 42.8535,
+      "audioFileName": "TheWipe - Advert 210.mp3"
+    },
+    {
+      "id": "theWipe-0192",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 31.8935,
+      "audioFileName": "TheWipe - Advert 211.mp3"
+    },
+    {
+      "id": "theWipe-0193",
+      "title": "Advertisement",
+      "artist": "The Wipe",
+      "type": "advertisement",
+      "duration": 35.3935,
+      "audioFileName": "TheWipe - Advert 213.mp3"
+    },
+    {
+      "id": "theWipe-0194",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 5.5335,
+      "audioFileName": "TheWipe - Talk 80.mp3"
+    },
+    {
+      "id": "theWipe-0195",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 6.6935,
+      "audioFileName": "TheWipe - Talk 81.mp3"
+    },
+    {
+      "id": "theWipe-0196",
+      "title": "Talk Segment",
+      "artist": "The Wipe",
+      "type": "talk",
+      "duration": 6.1935,
+      "audioFileName": "TheWipe - Talk 82.mp3"
+    }
+  ]
+}

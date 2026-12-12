@@ -1,0 +1,1374 @@
+{
+  "stationID": "symphonyFM",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "symphonyFM-0001",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.5535,
+      "audioFileName": "SymphonyFM - Jingle 1 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0002",
+      "title": "Mass in B Minor: Sanctus",
+      "artist": "Bach",
+      "type": "dj",
+      "duration": 10.8,
+      "audioFileName": "SymphonyFM - DJ intro - Symphonyfm Bach Massinbminor Sanctus (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0003",
+      "title": "Mass in B Minor: Sanctus",
+      "artist": "Bach",
+      "type": "music",
+      "duration": 316.7135,
+      "audioFileName": "SymphonyFM - Bach - Symphonyfm Bach Massinbminor Sanctus.mp3"
+    },
+    {
+      "id": "symphonyFM-0004",
+      "title": "Mass in B Minor: Sanctus",
+      "artist": "Bach",
+      "type": "dj",
+      "duration": 4.368,
+      "audioFileName": "SymphonyFM - DJ outro - Symphonyfm Bach Massinbminor Sanctus (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0005",
+      "title": "Coming up: advertisements",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 2.76,
+      "audioFileName": "SymphonyFM - DJ - over to the adverts 1 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0006",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.4535,
+      "audioFileName": "SymphonyFM - Advert 215.mp3"
+    },
+    {
+      "id": "symphonyFM-0007",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.4535,
+      "audioFileName": "SymphonyFM - Advert 216.mp3"
+    },
+    {
+      "id": "symphonyFM-0008",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 20.4935,
+      "audioFileName": "SymphonyFM - Advert 217.mp3"
+    },
+    {
+      "id": "symphonyFM-0009",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 7.872,
+      "audioFileName": "SymphonyFM - DJ line 84.mp3"
+    },
+    {
+      "id": "symphonyFM-0010",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.6935,
+      "audioFileName": "SymphonyFM - Jingle 2 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0011",
+      "title": "Symphony No. 7",
+      "artist": "Beethoven",
+      "type": "dj",
+      "duration": 8.448,
+      "audioFileName": "SymphonyFM - DJ intro - Beethoven Symphony Seven (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0012",
+      "title": "Symphony No. 7",
+      "artist": "Beethoven",
+      "type": "music",
+      "duration": 483.8935,
+      "audioFileName": "SymphonyFM - Beethoven - Beethoven Symphony Seven.mp3"
+    },
+    {
+      "id": "symphonyFM-0013",
+      "title": "Symphony No. 7",
+      "artist": "Beethoven",
+      "type": "dj",
+      "duration": 5.808,
+      "audioFileName": "SymphonyFM - DJ outro - Beethoven Symphony Seven (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0014",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 10.08,
+      "audioFileName": "SymphonyFM - DJ line 85.mp3"
+    },
+    {
+      "id": "symphonyFM-0015",
+      "title": "Symphony No. 3: Poco Allegretto",
+      "artist": "Brahms",
+      "type": "dj",
+      "duration": 13.536,
+      "audioFileName": "SymphonyFM - DJ intro - Symphonyfm Brahms Symphonyno3 Pocoallegretto (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0016",
+      "title": "Symphony No. 3: Poco Allegretto",
+      "artist": "Brahms",
+      "type": "music",
+      "duration": 349.0135,
+      "audioFileName": "SymphonyFM - Brahms - Symphonyfm Brahms Symphonyno3 Pocoallegretto.mp3"
+    },
+    {
+      "id": "symphonyFM-0017",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 13.848,
+      "audioFileName": "SymphonyFM - DJ outro 1 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0018",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 11.976,
+      "audioFileName": "SymphonyFM - DJ line 86.mp3"
+    },
+    {
+      "id": "symphonyFM-0019",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.6935,
+      "audioFileName": "SymphonyFM - Jingle 3 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0020",
+      "title": "Nocturnes, L. 91: Fetes",
+      "artist": "Debussy",
+      "type": "dj",
+      "duration": 3.408,
+      "audioFileName": "SymphonyFM - DJ intro - Symphonyfm Debussy Nocturnesl91nocturnesfetes (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0021",
+      "title": "Nocturnes, L. 91: Fetes",
+      "artist": "Debussy",
+      "type": "music",
+      "duration": 394.1535,
+      "audioFileName": "SymphonyFM - Debussy - Symphonyfm Debussy Nocturnesl91nocturnesfetes.mp3"
+    },
+    {
+      "id": "symphonyFM-0022",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 8.904,
+      "audioFileName": "SymphonyFM - DJ line 87.mp3"
+    },
+    {
+      "id": "symphonyFM-0089",
+      "title": "Symphony No. 5 in D Minor, Op. 47 IV. Allegro non troppo",
+      "artist": "Dmitri Shostakovich",
+      "type": "dj",
+      "duration": 12.12,
+      "audioFileName": "SymphonyFM - DJ line 104.mp3"
+    },
+    {
+      "id": "symphonyFM-0024",
+      "title": "Symphony No. 5 in D Minor, Op. 47 IV. Allegro non troppo",
+      "artist": "Dmitri Shostakovich",
+      "type": "music",
+      "duration": 630.1935,
+      "audioFileName": "SymphonyFM - Dmitri Shostakovich - Symphony No. 5 in D Minor, Op. 47 IV. Allegro non troppo.mp3"
+    },
+    {
+      "id": "symphonyFM-0092",
+      "title": "Symphony No. 5 in D Minor, Op. 47 IV. Allegro non troppo",
+      "artist": "Dmitri Shostakovich",
+      "type": "dj",
+      "duration": 4.368,
+      "audioFileName": "SymphonyFM - DJ line 105.mp3"
+    },
+    {
+      "id": "symphonyFM-0025",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 20.4935,
+      "audioFileName": "SymphonyFM - Advert 218.mp3"
+    },
+    {
+      "id": "symphonyFM-0026",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 18.4535,
+      "audioFileName": "SymphonyFM - Advert 219.mp3"
+    },
+    {
+      "id": "symphonyFM-0027",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 19.4135,
+      "audioFileName": "SymphonyFM - Advert 220.mp3"
+    },
+    {
+      "id": "symphonyFM-0029",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 7.104,
+      "audioFileName": "SymphonyFM - DJ intro 4 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0030",
+      "title": "Messiah: I Know That My Redeemer",
+      "artist": "Handel",
+      "type": "music",
+      "duration": 324.3335,
+      "audioFileName": "SymphonyFM - Handel - Symphonyfm Handel Messiah I Know That My Redeemer.mp3"
+    },
+    {
+      "id": "symphonyFM-0031",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 5.448,
+      "audioFileName": "SymphonyFM - DJ line 91.mp3"
+    },
+    {
+      "id": "symphonyFM-0032",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.2935,
+      "audioFileName": "SymphonyFM - Jingle 4 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0033",
+      "title": "Sinfonietta: Allegro",
+      "artist": "Janacek",
+      "type": "dj",
+      "duration": 5.496,
+      "audioFileName": "SymphonyFM - DJ intro - Symphonyfm Janacek Sinfoniettaallegro (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0034",
+      "title": "Sinfonietta: Allegro",
+      "artist": "Janacek",
+      "type": "music",
+      "duration": 391.4135,
+      "audioFileName": "SymphonyFM - Janacek - Symphonyfm Janacek Sinfoniettaallegro.mp3"
+    },
+    {
+      "id": "symphonyFM-0035",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "SymphonyFM - DJ line 93.mp3"
+    },
+    {
+      "id": "symphonyFM-0036",
+      "title": "Les Preludes",
+      "artist": "Liszt",
+      "type": "dj",
+      "duration": 9.312,
+      "audioFileName": "SymphonyFM - DJ intro - Symphonyfm Liszt Lespreludes (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0037",
+      "title": "Les Preludes",
+      "artist": "Liszt",
+      "type": "music",
+      "duration": 665.0335,
+      "audioFileName": "SymphonyFM - Liszt - Symphonyfm Liszt Lespreludes.mp3"
+    },
+    {
+      "id": "symphonyFM-0038",
+      "title": "Les Preludes",
+      "artist": "Liszt",
+      "type": "dj",
+      "duration": 3.12,
+      "audioFileName": "SymphonyFM - DJ outro - Symphonyfm Liszt Lespreludes (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0039",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 11.304,
+      "audioFileName": "SymphonyFM - DJ line 94.mp3"
+    },
+    {
+      "id": "symphonyFM-0040",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 4.464,
+      "audioFileName": "SymphonyFM - DJ intro 5 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0041",
+      "title": "Concerto: Intrada, Allegro",
+      "artist": "Lutoslawski",
+      "type": "music",
+      "duration": 306.2335,
+      "audioFileName": "SymphonyFM - Lutoslawski - Symphonyfm Lutoslawski Concerto Intrada Allegro.mp3"
+    },
+    {
+      "id": "symphonyFM-0042",
+      "title": "Concerto: Intrada, Allegro",
+      "artist": "Lutoslawski",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "SymphonyFM - DJ outro - Symphonyfm Lutoslawski Concerto Intrada Allegro (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0043",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 18.0135,
+      "audioFileName": "SymphonyFM - Advert 221.mp3"
+    },
+    {
+      "id": "symphonyFM-0044",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.5935,
+      "audioFileName": "SymphonyFM - Advert 222.mp3"
+    },
+    {
+      "id": "symphonyFM-0045",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.5135,
+      "audioFileName": "SymphonyFM - Advert 223.mp3"
+    },
+    {
+      "id": "symphonyFM-0046",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 6.744,
+      "audioFileName": "SymphonyFM - DJ line 95.mp3"
+    },
+    {
+      "id": "symphonyFM-0047",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.5535,
+      "audioFileName": "SymphonyFM - Jingle 5 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0048",
+      "title": "Symphony No. 6: Allegro Energico",
+      "artist": "Mahler",
+      "type": "dj",
+      "duration": 10.08,
+      "audioFileName": "SymphonyFM - DJ intro - Symphonyfm Mahler Symphonyno6 Allegroenergico (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0049",
+      "title": "Symphony No. 6: Allegro Energico",
+      "artist": "Mahler",
+      "type": "music",
+      "duration": 423.0335,
+      "audioFileName": "SymphonyFM - Mahler - Symphonyfm Mahler Symphonyno6 Allegroenergico.mp3"
+    },
+    {
+      "id": "symphonyFM-0050",
+      "title": "Symphony No. 6: Allegro Energico",
+      "artist": "Mahler",
+      "type": "dj",
+      "duration": 5.472,
+      "audioFileName": "SymphonyFM - DJ outro - Symphonyfm Mahler Symphonyno6 Allegroenergico (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0051",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 9.048,
+      "audioFileName": "SymphonyFM - DJ line 96.mp3"
+    },
+    {
+      "id": "symphonyFM-0052",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 5.016,
+      "audioFileName": "SymphonyFM - DJ intro 6 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0053",
+      "title": "Mozart Sinfonia Concertante",
+      "artist": "Mozart",
+      "type": "music",
+      "duration": 665.3135,
+      "audioFileName": "SymphonyFM - Mozart - Mozart Sinfonia Concertante.mp3"
+    },
+    {
+      "id": "symphonyFM-0054",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 10.416,
+      "audioFileName": "SymphonyFM - DJ line 97.mp3"
+    },
+    {
+      "id": "symphonyFM-0055",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.5335,
+      "audioFileName": "SymphonyFM - Jingle 6 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0056",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 2.928,
+      "audioFileName": "SymphonyFM - DJ intro 8 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0057",
+      "title": "Piano Concerto No. 2: Finale",
+      "artist": "Prokofiev",
+      "type": "music",
+      "duration": 628.3735,
+      "audioFileName": "SymphonyFM - Prokofiev - Symphonyfm Prokofiev Pianoconcertono2 Finale.mp3"
+    },
+    {
+      "id": "symphonyFM-0058",
+      "title": "Piano Concerto No. 2: Finale",
+      "artist": "Prokofiev",
+      "type": "dj",
+      "duration": 5.304,
+      "audioFileName": "SymphonyFM - DJ outro - Symphonyfm Prokofiev Pianoconcertono2 Finale (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0059",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 15.24,
+      "audioFileName": "SymphonyFM - DJ line 98.mp3"
+    },
+    {
+      "id": "symphonyFM-0060",
+      "title": "La Valse",
+      "artist": "Ravel",
+      "type": "dj",
+      "duration": 14.304,
+      "audioFileName": "SymphonyFM - DJ intro - Symphonyfm Ravel Lavalse (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0061",
+      "title": "La Valse",
+      "artist": "Ravel",
+      "type": "music",
+      "duration": 698.0335,
+      "audioFileName": "SymphonyFM - Ravel - Symphonyfm Ravel Lavalse.mp3"
+    },
+    {
+      "id": "symphonyFM-0062",
+      "title": "La Valse",
+      "artist": "Ravel",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "SymphonyFM - DJ outro - Symphonyfm Ravel Lavalse (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0063",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 8.832,
+      "audioFileName": "SymphonyFM - DJ line 99.mp3"
+    },
+    {
+      "id": "symphonyFM-0064",
+      "title": "Erlkonig",
+      "artist": "Schubert",
+      "type": "dj",
+      "duration": 12.816,
+      "audioFileName": "SymphonyFM - DJ intro - Symphonyfm Schubert Erlkonig (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0065",
+      "title": "Erlkonig",
+      "artist": "Schubert",
+      "type": "music",
+      "duration": 263.8935,
+      "audioFileName": "SymphonyFM - Schubert - Symphonyfm Schubert Erlkonig.mp3"
+    },
+    {
+      "id": "symphonyFM-0066",
+      "title": "Erlkonig",
+      "artist": "Schubert",
+      "type": "dj",
+      "duration": 2.28,
+      "audioFileName": "SymphonyFM - DJ outro - Symphonyfm Schubert Erlkonig (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0067",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.2735,
+      "audioFileName": "SymphonyFM - Advert 224.mp3"
+    },
+    {
+      "id": "symphonyFM-0068",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.6535,
+      "audioFileName": "SymphonyFM - Advert 225.mp3"
+    },
+    {
+      "id": "symphonyFM-0069",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.4935,
+      "audioFileName": "SymphonyFM - Advert 226.mp3"
+    },
+    {
+      "id": "symphonyFM-0070",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 11.904,
+      "audioFileName": "SymphonyFM - DJ line 100.mp3"
+    },
+    {
+      "id": "symphonyFM-0071",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.6535,
+      "audioFileName": "SymphonyFM - Jingle 7 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0072",
+      "title": "Symphony No. 5 in E-flat Major: III. Allegro Molto",
+      "artist": "Sibelius",
+      "type": "dj",
+      "duration": 11.616,
+      "audioFileName": "SymphonyFM - DJ intro - Symphonyfm Sibelius Symphonyno5e Flat Major Iiiallegromolto (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0073",
+      "title": "Symphony No. 5 in E-flat Major: III. Allegro Molto",
+      "artist": "Sibelius",
+      "type": "music",
+      "duration": 514.2735,
+      "audioFileName": "SymphonyFM - Sibelius - Symphonyfm Sibelius Symphonyno5e Flat Major Iiiallegromolto.mp3"
+    },
+    {
+      "id": "symphonyFM-0074",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 9.864,
+      "audioFileName": "SymphonyFM - DJ line 101.mp3"
+    },
+    {
+      "id": "symphonyFM-0075",
+      "title": "Symphony No. 5",
+      "artist": "Tchaikovsky",
+      "type": "dj",
+      "duration": 12.552,
+      "audioFileName": "SymphonyFM - DJ intro - Symphonyfm Tchaikovsky Symphonyno5 (2).mp3"
+    },
+    {
+      "id": "symphonyFM-0076",
+      "title": "Symphony No. 5",
+      "artist": "Tchaikovsky",
+      "type": "music",
+      "duration": 740.7535,
+      "audioFileName": "SymphonyFM - Tchaikovsky - Symphonyfm Tchaikovsky Symphonyno5.mp3"
+    },
+    {
+      "id": "symphonyFM-0077",
+      "title": "Symphony No. 5",
+      "artist": "Tchaikovsky",
+      "type": "dj",
+      "duration": 4.872,
+      "audioFileName": "SymphonyFM - DJ outro - Symphonyfm Tchaikovsky Symphonyno5 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0078",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 9.72,
+      "audioFileName": "SymphonyFM - DJ line 102.mp3"
+    },
+    {
+      "id": "symphonyFM-0079",
+      "title": "Symphony No. 7",
+      "artist": "Beethoven",
+      "type": "dj",
+      "duration": 8.76,
+      "audioFileName": "SymphonyFM - DJ intro - Beethoven Symphony Seven (2).mp3"
+    },
+    {
+      "id": "symphonyFM-0080",
+      "title": "Symphony No. 7",
+      "artist": "Beethoven",
+      "type": "music",
+      "duration": 483.8935,
+      "audioFileName": "SymphonyFM - Beethoven - Beethoven Symphony Seven.mp3"
+    },
+    {
+      "id": "symphonyFM-0081",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 9.36,
+      "audioFileName": "SymphonyFM - DJ line 103.mp3"
+    },
+    {
+      "id": "symphonyFM-0082",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.8335,
+      "audioFileName": "SymphonyFM - Jingle 8 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0083",
+      "title": "Symphony No. 3: Poco Allegretto",
+      "artist": "Brahms",
+      "type": "dj",
+      "duration": 10.152,
+      "audioFileName": "SymphonyFM - DJ intro - Symphonyfm Brahms Symphonyno3 Pocoallegretto (2).mp3"
+    },
+    {
+      "id": "symphonyFM-0084",
+      "title": "Symphony No. 3: Poco Allegretto",
+      "artist": "Brahms",
+      "type": "music",
+      "duration": 349.0135,
+      "audioFileName": "SymphonyFM - Brahms - Symphonyfm Brahms Symphonyno3 Pocoallegretto.mp3"
+    },
+    {
+      "id": "symphonyFM-0085",
+      "title": "Coming up: advertisements",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 2.448,
+      "audioFileName": "SymphonyFM - DJ - over to the adverts 2 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0086",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.4535,
+      "audioFileName": "SymphonyFM - Advert 227.mp3"
+    },
+    {
+      "id": "symphonyFM-0087",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.3335,
+      "audioFileName": "SymphonyFM - Advert 228.mp3"
+    },
+    {
+      "id": "symphonyFM-0088",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 18.2535,
+      "audioFileName": "SymphonyFM - Advert 229.mp3"
+    },
+    {
+      "id": "symphonyFM-0090",
+      "title": "Sinfonietta: Allegro",
+      "artist": "Janacek",
+      "type": "dj",
+      "duration": 9.96,
+      "audioFileName": "SymphonyFM - DJ intro - Symphonyfm Janacek Sinfoniettaallegro (2).mp3"
+    },
+    {
+      "id": "symphonyFM-0091",
+      "title": "Sinfonietta: Allegro",
+      "artist": "Janacek",
+      "type": "music",
+      "duration": 391.4135,
+      "audioFileName": "SymphonyFM - Janacek - Symphonyfm Janacek Sinfoniettaallegro.mp3"
+    },
+    {
+      "id": "symphonyFM-0093",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.1735,
+      "audioFileName": "SymphonyFM - Jingle 9 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0094",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 3.744,
+      "audioFileName": "SymphonyFM - DJ intro 9.mp3"
+    },
+    {
+      "id": "symphonyFM-0095",
+      "title": "Mass in B Minor: Sanctus",
+      "artist": "Bach",
+      "type": "music",
+      "duration": 316.7135,
+      "audioFileName": "SymphonyFM - Bach - Symphonyfm Bach Massinbminor Sanctus.mp3"
+    },
+    {
+      "id": "symphonyFM-0096",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 4.944,
+      "audioFileName": "SymphonyFM - DJ line 106.mp3"
+    },
+    {
+      "id": "symphonyFM-0097",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 4.152,
+      "audioFileName": "SymphonyFM - DJ intro 10 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0098",
+      "title": "Symphony No. 7",
+      "artist": "Beethoven",
+      "type": "music",
+      "duration": 483.8935,
+      "audioFileName": "SymphonyFM - Beethoven - Beethoven Symphony Seven.mp3"
+    },
+    {
+      "id": "symphonyFM-0099",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 7.2,
+      "audioFileName": "SymphonyFM - DJ line 107.mp3"
+    },
+    {
+      "id": "symphonyFM-0100",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 5.856,
+      "audioFileName": "SymphonyFM - DJ intro 11 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0101",
+      "title": "Symphony No. 3: Poco Allegretto",
+      "artist": "Brahms",
+      "type": "music",
+      "duration": 349.0135,
+      "audioFileName": "SymphonyFM - Brahms - Symphonyfm Brahms Symphonyno3 Pocoallegretto.mp3"
+    },
+    {
+      "id": "symphonyFM-0102",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 8.4,
+      "audioFileName": "SymphonyFM - DJ line 109.mp3"
+    },
+    {
+      "id": "symphonyFM-0103",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.4335,
+      "audioFileName": "SymphonyFM - Jingle 10 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0104",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 5.616,
+      "audioFileName": "SymphonyFM - DJ intro 12.mp3"
+    },
+    {
+      "id": "symphonyFM-0105",
+      "title": "Nocturnes, L. 91: Fetes",
+      "artist": "Debussy",
+      "type": "music",
+      "duration": 394.1535,
+      "audioFileName": "SymphonyFM - Debussy - Symphonyfm Debussy Nocturnesl91nocturnesfetes.mp3"
+    },
+    {
+      "id": "symphonyFM-0106",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 18.0335,
+      "audioFileName": "SymphonyFM - Advert 230.mp3"
+    },
+    {
+      "id": "symphonyFM-0107",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.2735,
+      "audioFileName": "SymphonyFM - Advert 231.mp3"
+    },
+    {
+      "id": "symphonyFM-0108",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 18.1335,
+      "audioFileName": "SymphonyFM - Advert 232.mp3"
+    },
+    {
+      "id": "symphonyFM-0109",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 10.128,
+      "audioFileName": "SymphonyFM - DJ line 111.mp3"
+    },
+    {
+      "id": "symphonyFM-0110",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "SymphonyFM - DJ intro 13.mp3"
+    },
+    {
+      "id": "symphonyFM-0111",
+      "title": "Symphony No. 5 in D Minor, Op. 47 IV. Allegro non troppo",
+      "artist": "Dmitri Shostakovich",
+      "type": "music",
+      "duration": 630.1935,
+      "audioFileName": "SymphonyFM - Dmitri Shostakovich - Symphony No. 5 in D Minor, Op. 47 IV. Allegro non troppo.mp3"
+    },
+    {
+      "id": "symphonyFM-0115",
+      "title": "Symphony No. 5 in D Minor, Op. 47 IV. Allegro non troppo",
+      "artist": "Dmitri Shostakovich",
+      "type": "dj",
+      "duration": 2.664,
+      "audioFileName": "SymphonyFM - DJ line 114.mp3"
+    },
+    {
+      "id": "symphonyFM-0112",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 8.976,
+      "audioFileName": "SymphonyFM - DJ line 112.mp3"
+    },
+    {
+      "id": "symphonyFM-0113",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 3.84,
+      "audioFileName": "SymphonyFM - DJ intro 14.mp3"
+    },
+    {
+      "id": "symphonyFM-0114",
+      "title": "Messiah: I Know That My Redeemer",
+      "artist": "Handel",
+      "type": "music",
+      "duration": 324.3335,
+      "audioFileName": "SymphonyFM - Handel - Symphonyfm Handel Messiah I Know That My Redeemer.mp3"
+    },
+    {
+      "id": "symphonyFM-0116",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.7935,
+      "audioFileName": "SymphonyFM - Jingle 11 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0117",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 4.872,
+      "audioFileName": "SymphonyFM - DJ intro 15.mp3"
+    },
+    {
+      "id": "symphonyFM-0118",
+      "title": "Sinfonietta: Allegro",
+      "artist": "Janacek",
+      "type": "music",
+      "duration": 391.4135,
+      "audioFileName": "SymphonyFM - Janacek - Symphonyfm Janacek Sinfoniettaallegro.mp3"
+    },
+    {
+      "id": "symphonyFM-0119",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 13.56,
+      "audioFileName": "SymphonyFM - DJ line 115.mp3"
+    },
+    {
+      "id": "symphonyFM-0120",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 16.272,
+      "audioFileName": "SymphonyFM - DJ intro 16.mp3"
+    },
+    {
+      "id": "symphonyFM-0121",
+      "title": "Les Preludes",
+      "artist": "Liszt",
+      "type": "music",
+      "duration": 665.0335,
+      "audioFileName": "SymphonyFM - Liszt - Symphonyfm Liszt Lespreludes.mp3"
+    },
+    {
+      "id": "symphonyFM-0122",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 18.1935,
+      "audioFileName": "SymphonyFM - Advert 233.mp3"
+    },
+    {
+      "id": "symphonyFM-0123",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.3935,
+      "audioFileName": "SymphonyFM - Advert 234.mp3"
+    },
+    {
+      "id": "symphonyFM-0124",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.8735,
+      "audioFileName": "SymphonyFM - Advert 235.mp3"
+    },
+    {
+      "id": "symphonyFM-0125",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 6.72,
+      "audioFileName": "SymphonyFM - DJ line 116.mp3"
+    },
+    {
+      "id": "symphonyFM-0126",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.6735,
+      "audioFileName": "SymphonyFM - Jingle 12 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0127",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 14.472,
+      "audioFileName": "SymphonyFM - DJ intro 17.mp3"
+    },
+    {
+      "id": "symphonyFM-0128",
+      "title": "Concerto: Intrada, Allegro",
+      "artist": "Lutoslawski",
+      "type": "music",
+      "duration": 306.2335,
+      "audioFileName": "SymphonyFM - Lutoslawski - Symphonyfm Lutoslawski Concerto Intrada Allegro.mp3"
+    },
+    {
+      "id": "symphonyFM-0129",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 15.048,
+      "audioFileName": "SymphonyFM - DJ talk 1 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0130",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 15.048,
+      "audioFileName": "SymphonyFM - DJ intro 22.mp3"
+    },
+    {
+      "id": "symphonyFM-0131",
+      "title": "Symphony No. 6: Allegro Energico",
+      "artist": "Mahler",
+      "type": "music",
+      "duration": 423.0335,
+      "audioFileName": "SymphonyFM - Mahler - Symphonyfm Mahler Symphonyno6 Allegroenergico.mp3"
+    },
+    {
+      "id": "symphonyFM-0132",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 10.92,
+      "audioFileName": "SymphonyFM - DJ talk 2 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0133",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 11.904,
+      "audioFileName": "SymphonyFM - DJ intro 23.mp3"
+    },
+    {
+      "id": "symphonyFM-0134",
+      "title": "Mozart Sinfonia Concertante",
+      "artist": "Mozart",
+      "type": "music",
+      "duration": 665.3135,
+      "audioFileName": "SymphonyFM - Mozart - Mozart Sinfonia Concertante.mp3"
+    },
+    {
+      "id": "symphonyFM-0135",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 25.512,
+      "audioFileName": "SymphonyFM - DJ talk 3 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0136",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.2735,
+      "audioFileName": "SymphonyFM - Jingle 13 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0137",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 16.656,
+      "audioFileName": "SymphonyFM - DJ intro 24.mp3"
+    },
+    {
+      "id": "symphonyFM-0138",
+      "title": "Piano Concerto No. 2: Finale",
+      "artist": "Prokofiev",
+      "type": "music",
+      "duration": 628.3735,
+      "audioFileName": "SymphonyFM - Prokofiev - Symphonyfm Prokofiev Pianoconcertono2 Finale.mp3"
+    },
+    {
+      "id": "symphonyFM-0139",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 11.16,
+      "audioFileName": "SymphonyFM - DJ talk 4 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0140",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 14.616,
+      "audioFileName": "SymphonyFM - DJ intro 25.mp3"
+    },
+    {
+      "id": "symphonyFM-0141",
+      "title": "La Valse",
+      "artist": "Ravel",
+      "type": "music",
+      "duration": 698.0335,
+      "audioFileName": "SymphonyFM - Ravel - Symphonyfm Ravel Lavalse.mp3"
+    },
+    {
+      "id": "symphonyFM-0142",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.4135,
+      "audioFileName": "SymphonyFM - Advert 236.mp3"
+    },
+    {
+      "id": "symphonyFM-0143",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 18.3535,
+      "audioFileName": "SymphonyFM - Advert 237.mp3"
+    },
+    {
+      "id": "symphonyFM-0144",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.3335,
+      "audioFileName": "SymphonyFM - Advert 238.mp3"
+    },
+    {
+      "id": "symphonyFM-0145",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 11.64,
+      "audioFileName": "SymphonyFM - DJ talk 5 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0146",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 15.768,
+      "audioFileName": "SymphonyFM - DJ intro 26.mp3"
+    },
+    {
+      "id": "symphonyFM-0147",
+      "title": "Erlkonig",
+      "artist": "Schubert",
+      "type": "music",
+      "duration": 263.8935,
+      "audioFileName": "SymphonyFM - Schubert - Symphonyfm Schubert Erlkonig.mp3"
+    },
+    {
+      "id": "symphonyFM-0148",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 12.24,
+      "audioFileName": "SymphonyFM - DJ talk 6 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0149",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 5.6535,
+      "audioFileName": "SymphonyFM - Jingle 14 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0150",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 8.52,
+      "audioFileName": "SymphonyFM - DJ intro 28.mp3"
+    },
+    {
+      "id": "symphonyFM-0151",
+      "title": "Symphony No. 5 in E-flat Major: III. Allegro Molto",
+      "artist": "Sibelius",
+      "type": "music",
+      "duration": 514.2735,
+      "audioFileName": "SymphonyFM - Sibelius - Symphonyfm Sibelius Symphonyno5e Flat Major Iiiallegromolto.mp3"
+    },
+    {
+      "id": "symphonyFM-0152",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 16.68,
+      "audioFileName": "SymphonyFM - DJ talk 7 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0153",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 12.672,
+      "audioFileName": "SymphonyFM - DJ intro 30.mp3"
+    },
+    {
+      "id": "symphonyFM-0154",
+      "title": "Symphony No. 5",
+      "artist": "Tchaikovsky",
+      "type": "music",
+      "duration": 740.7535,
+      "audioFileName": "SymphonyFM - Tchaikovsky - Symphonyfm Tchaikovsky Symphonyno5.mp3"
+    },
+    {
+      "id": "symphonyFM-0155",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 10.32,
+      "audioFileName": "SymphonyFM - DJ talk 8 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0156",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.6735,
+      "audioFileName": "SymphonyFM - Jingle 15 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0157",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 16.8,
+      "audioFileName": "SymphonyFM - DJ intro 31.mp3"
+    },
+    {
+      "id": "symphonyFM-0158",
+      "title": "Mass in B Minor: Sanctus",
+      "artist": "Bach",
+      "type": "music",
+      "duration": 316.7135,
+      "audioFileName": "SymphonyFM - Bach - Symphonyfm Bach Massinbminor Sanctus.mp3"
+    },
+    {
+      "id": "symphonyFM-0159",
+      "title": "Advertisement",
+      "artist": "Symphony FM",
+      "type": "advertisement",
+      "duration": 17.3535,
+      "audioFileName": "SymphonyFM - Advert 239.mp3"
+    },
+    {
+      "id": "symphonyFM-0160",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 16.464,
+      "audioFileName": "SymphonyFM - DJ talk 9 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0161",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 5.088,
+      "audioFileName": "SymphonyFM - DJ intro 33.mp3"
+    },
+    {
+      "id": "symphonyFM-0162",
+      "title": "Symphony No. 7",
+      "artist": "Beethoven",
+      "type": "music",
+      "duration": 483.8935,
+      "audioFileName": "SymphonyFM - Beethoven - Beethoven Symphony Seven.mp3"
+    },
+    {
+      "id": "symphonyFM-0163",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 19.152,
+      "audioFileName": "SymphonyFM - DJ talk 10 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0164",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 8.376,
+      "audioFileName": "SymphonyFM - DJ intro 34.mp3"
+    },
+    {
+      "id": "symphonyFM-0165",
+      "title": "Symphony No. 3: Poco Allegretto",
+      "artist": "Brahms",
+      "type": "music",
+      "duration": 349.0135,
+      "audioFileName": "SymphonyFM - Brahms - Symphonyfm Brahms Symphonyno3 Pocoallegretto.mp3"
+    },
+    {
+      "id": "symphonyFM-0166",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 14.4,
+      "audioFileName": "SymphonyFM - DJ talk 11 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0167",
+      "title": "Symphony FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.7535,
+      "audioFileName": "SymphonyFM - Jingle 16 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0168",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 5.976,
+      "audioFileName": "SymphonyFM - DJ intro 36.mp3"
+    },
+    {
+      "id": "symphonyFM-0169",
+      "title": "Nocturnes, L. 91: Fetes",
+      "artist": "Debussy",
+      "type": "music",
+      "duration": 394.1535,
+      "audioFileName": "SymphonyFM - Debussy - Symphonyfm Debussy Nocturnesl91nocturnesfetes.mp3"
+    },
+    {
+      "id": "symphonyFM-0170",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 20.856,
+      "audioFileName": "SymphonyFM - DJ talk 12 (1).mp3"
+    },
+    {
+      "id": "symphonyFM-0171",
+      "title": "Symphony No. 5 in D Minor, Op. 47 IV. Allegro non troppo",
+      "artist": "Dmitri Shostakovich",
+      "type": "music",
+      "duration": 630.1935,
+      "audioFileName": "SymphonyFM - Dmitri Shostakovich - Symphony No. 5 in D Minor, Op. 47 IV. Allegro non troppo.mp3"
+    },
+    {
+      "id": "symphonyFM-0028",
+      "title": "Symphony No. 5 in D Minor, Op. 47 IV. Allegro non troppo",
+      "artist": "Dmitri Shostakovich",
+      "type": "dj",
+      "duration": 9.6,
+      "audioFileName": "SymphonyFM - DJ line 88.mp3"
+    },
+    {
+      "id": "symphonyFM-0172",
+      "title": "DJ Segment",
+      "artist": "Symphony FM",
+      "type": "dj",
+      "duration": 13.176,
+      "audioFileName": "SymphonyFM - DJ talk 14.mp3"
+    }
+  ]
+}

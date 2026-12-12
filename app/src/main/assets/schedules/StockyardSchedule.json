@@ -1,0 +1,1678 @@
+{
+  "stationID": "stockyard",
+  "revision": 1,
+  "segments": [
+    {
+      "id": "stockyard-0001",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.8935,
+      "audioFileName": "Stockyard - Jingle 1 (1).mp3"
+    },
+    {
+      "id": "stockyard-0002",
+      "title": "Playa Rosa",
+      "artist": "Alexfrankel",
+      "type": "dj",
+      "duration": 4.776,
+      "audioFileName": "Stockyard - DJ intro - Playa Rosa (1).mp3"
+    },
+    {
+      "id": "stockyard-0003",
+      "title": "Playa Rosa",
+      "artist": "Alexfrankel",
+      "type": "music",
+      "duration": 229.8535,
+      "audioFileName": "Stockyard - Alexfrankel - Playa Rosa.mp3"
+    },
+    {
+      "id": "stockyard-0004",
+      "title": "Playa Rosa",
+      "artist": "Alexfrankel",
+      "type": "dj",
+      "duration": 4.416,
+      "audioFileName": "Stockyard - DJ outro - Playa Rosa (1).mp3"
+    },
+    {
+      "id": "stockyard-0005",
+      "title": "Coming up: advertisements",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 9.096,
+      "audioFileName": "Stockyard - DJ - over to the adverts 7 (1).mp3"
+    },
+    {
+      "id": "stockyard-0006",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 37.2335,
+      "audioFileName": "Stockyard - Advert 001.mp3"
+    },
+    {
+      "id": "stockyard-0007",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 33.1135,
+      "audioFileName": "Stockyard - Advert 009.mp3"
+    },
+    {
+      "id": "stockyard-0008",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 27.1735,
+      "audioFileName": "Stockyard - Advert 012.mp3"
+    },
+    {
+      "id": "stockyard-0009",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 5.448,
+      "audioFileName": "Stockyard - DJ line 135.mp3"
+    },
+    {
+      "id": "stockyard-0010",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.8735,
+      "audioFileName": "Stockyard - Jingle 2 (1).mp3"
+    },
+    {
+      "id": "stockyard-0011",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 1.248,
+      "audioFileName": "Stockyard - DJ intro 1 (1).mp3"
+    },
+    {
+      "id": "stockyard-0012",
+      "title": "Paradise",
+      "artist": "Anotr",
+      "type": "music",
+      "duration": 234.7735,
+      "audioFileName": "Stockyard - Anotr - Paradise.mp3"
+    },
+    {
+      "id": "stockyard-0013",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 1.872,
+      "audioFileName": "Stockyard - DJ outro 1 (1).mp3"
+    },
+    {
+      "id": "stockyard-0014",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 4.944,
+      "audioFileName": "Stockyard - DJ line 136 (1).mp3"
+    },
+    {
+      "id": "stockyard-0015",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.0535,
+      "audioFileName": "Stockyard - Jingle 3 (1).mp3"
+    },
+    {
+      "id": "stockyard-0016",
+      "title": "Inner Light",
+      "artist": "Bobmoses, Elderbrook",
+      "type": "dj",
+      "duration": 6.792,
+      "audioFileName": "Stockyard - DJ intro - Inner Light (1).mp3"
+    },
+    {
+      "id": "stockyard-0017",
+      "title": "Inner Light",
+      "artist": "Bobmoses, Elderbrook",
+      "type": "music",
+      "duration": 255.9135,
+      "audioFileName": "Stockyard - Bobmoses, Elderbrook - Inner Light.mp3"
+    },
+    {
+      "id": "stockyard-0018",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 54.3135,
+      "audioFileName": "Stockyard - Advert 014.mp3"
+    },
+    {
+      "id": "stockyard-0019",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 41.6335,
+      "audioFileName": "Stockyard - Advert 018.mp3"
+    },
+    {
+      "id": "stockyard-0020",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 30.2135,
+      "audioFileName": "Stockyard - Advert 019.mp3"
+    },
+    {
+      "id": "stockyard-0021",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 8.232,
+      "audioFileName": "Stockyard - DJ line 138.mp3"
+    },
+    {
+      "id": "stockyard-0022",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 1.968,
+      "audioFileName": "Stockyard - DJ intro 2 (1).mp3"
+    },
+    {
+      "id": "stockyard-0023",
+      "title": "Never Come Back",
+      "artist": "Caribou",
+      "type": "music",
+      "duration": 264.5535,
+      "audioFileName": "Stockyard - Caribou - Never Come Back.mp3"
+    },
+    {
+      "id": "stockyard-0024",
+      "title": "Never Come Back",
+      "artist": "Caribou",
+      "type": "dj",
+      "duration": 4.536,
+      "audioFileName": "Stockyard - DJ outro - Never Come Back (1).mp3"
+    },
+    {
+      "id": "stockyard-0025",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.1135,
+      "audioFileName": "Stockyard - Jingle 4 (1).mp3"
+    },
+    {
+      "id": "stockyard-0026",
+      "title": "All U Writers",
+      "artist": "Chikchikchik",
+      "type": "dj",
+      "duration": 3.576,
+      "audioFileName": "Stockyard - DJ intro - All U Writers (1).mp3"
+    },
+    {
+      "id": "stockyard-0027",
+      "title": "All U Writers",
+      "artist": "Chikchikchik",
+      "type": "music",
+      "duration": 291.2735,
+      "audioFileName": "Stockyard - Chikchikchik - All U Writers.mp3"
+    },
+    {
+      "id": "stockyard-0028",
+      "title": "All U Writers",
+      "artist": "Chikchikchik",
+      "type": "dj",
+      "duration": 4.056,
+      "audioFileName": "Stockyard - DJ outro - All U Writers (1).mp3"
+    },
+    {
+      "id": "stockyard-0029",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 34.8735,
+      "audioFileName": "Stockyard - Advert 020.mp3"
+    },
+    {
+      "id": "stockyard-0030",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 51.2135,
+      "audioFileName": "Stockyard - Advert 024.mp3"
+    },
+    {
+      "id": "stockyard-0031",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 42.3335,
+      "audioFileName": "Stockyard - Advert 027.mp3"
+    },
+    {
+      "id": "stockyard-0032",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 4.728,
+      "audioFileName": "Stockyard - DJ line 140.mp3"
+    },
+    {
+      "id": "stockyard-0033",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.0535,
+      "audioFileName": "Stockyard - Jingle 5 (1).mp3"
+    },
+    {
+      "id": "stockyard-0034",
+      "title": "Off The Grid",
+      "artist": "Chikchikchik, Meahpace",
+      "type": "dj",
+      "duration": 5.52,
+      "audioFileName": "Stockyard - DJ intro - Off The Grid (1).mp3"
+    },
+    {
+      "id": "stockyard-0035",
+      "title": "Off The Grid",
+      "artist": "Chikchikchik, Meahpace",
+      "type": "music",
+      "duration": 218.0535,
+      "audioFileName": "Stockyard - Chikchikchik, Meahpace - Off The Grid.mp3"
+    },
+    {
+      "id": "stockyard-0036",
+      "title": "Off The Grid",
+      "artist": "Chikchikchik, Meahpace",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "Stockyard - DJ outro - Off The Grid (1).mp3"
+    },
+    {
+      "id": "stockyard-0037",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 4.512,
+      "audioFileName": "Stockyard - DJ line 142.mp3"
+    },
+    {
+      "id": "stockyard-0038",
+      "title": "No Stress",
+      "artist": "Cmdctrl",
+      "type": "dj",
+      "duration": 5.4,
+      "audioFileName": "Stockyard - DJ intro - No Stress (1).mp3"
+    },
+    {
+      "id": "stockyard-0039",
+      "title": "No Stress",
+      "artist": "Cmdctrl",
+      "type": "music",
+      "duration": 207.1135,
+      "audioFileName": "Stockyard - Cmdctrl - No Stress.mp3"
+    },
+    {
+      "id": "stockyard-0040",
+      "title": "No Stress",
+      "artist": "Cmdctrl",
+      "type": "dj",
+      "duration": 6.264,
+      "audioFileName": "Stockyard - DJ outro - No Stress (1).mp3"
+    },
+    {
+      "id": "stockyard-0041",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.1535,
+      "audioFileName": "Stockyard - Jingle 6 (1).mp3"
+    },
+    {
+      "id": "stockyard-0042",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 1.8,
+      "audioFileName": "Stockyard - DJ intro 3.mp3"
+    },
+    {
+      "id": "stockyard-0043",
+      "title": "Space Invaders",
+      "artist": "Digitalism",
+      "type": "music",
+      "duration": 173.3335,
+      "audioFileName": "Stockyard - Digitalism - Space Invaders.mp3"
+    },
+    {
+      "id": "stockyard-0044",
+      "title": "Space Invaders",
+      "artist": "Digitalism",
+      "type": "dj",
+      "duration": 6.336,
+      "audioFileName": "Stockyard - DJ outro - Space Invaders (1).mp3"
+    },
+    {
+      "id": "stockyard-0045",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 41.1935,
+      "audioFileName": "Stockyard - Advert 028.mp3"
+    },
+    {
+      "id": "stockyard-0046",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 42.4735,
+      "audioFileName": "Stockyard - Advert 035.mp3"
+    },
+    {
+      "id": "stockyard-0047",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 29.4735,
+      "audioFileName": "Stockyard - Advert 039.mp3"
+    },
+    {
+      "id": "stockyard-0048",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 11.472,
+      "audioFileName": "Stockyard - DJ line 143 (1).mp3"
+    },
+    {
+      "id": "stockyard-0049",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.3935,
+      "audioFileName": "Stockyard - Jingle 7 (1).mp3"
+    },
+    {
+      "id": "stockyard-0050",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 1.896,
+      "audioFileName": "Stockyard - DJ intro 4 (1).mp3"
+    },
+    {
+      "id": "stockyard-0051",
+      "title": "There Is Only Us",
+      "artist": "Favorednations",
+      "type": "music",
+      "duration": 264.8135,
+      "audioFileName": "Stockyard - Favorednations - There Is Only Us.mp3"
+    },
+    {
+      "id": "stockyard-0052",
+      "title": "There Is Only Us",
+      "artist": "Favorednations",
+      "type": "dj",
+      "duration": 5.352,
+      "audioFileName": "Stockyard - DJ outro - There Is Only Us (1).mp3"
+    },
+    {
+      "id": "stockyard-0053",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 6.936,
+      "audioFileName": "Stockyard - DJ line 146 (1).mp3"
+    },
+    {
+      "id": "stockyard-0054",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 3.912,
+      "audioFileName": "Stockyard - DJ intro 6 (1).mp3"
+    },
+    {
+      "id": "stockyard-0055",
+      "title": "Only One",
+      "artist": "Fcukers",
+      "type": "music",
+      "duration": 144.5135,
+      "audioFileName": "Stockyard - Fcukers - Only One.mp3"
+    },
+    {
+      "id": "stockyard-0056",
+      "title": "Only One",
+      "artist": "Fcukers",
+      "type": "dj",
+      "duration": 2.856,
+      "audioFileName": "Stockyard - DJ outro - Only One (1).mp3"
+    },
+    {
+      "id": "stockyard-0057",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 69.4535,
+      "audioFileName": "Stockyard - Advert 041.mp3"
+    },
+    {
+      "id": "stockyard-0058",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 35.6335,
+      "audioFileName": "Stockyard - Advert 054.mp3"
+    },
+    {
+      "id": "stockyard-0059",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 29.8735,
+      "audioFileName": "Stockyard - Advert 060.mp3"
+    },
+    {
+      "id": "stockyard-0060",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.7735,
+      "audioFileName": "Stockyard - Jingle 8 (1).mp3"
+    },
+    {
+      "id": "stockyard-0061",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 2.736,
+      "audioFileName": "Stockyard - DJ intro 7 (1).mp3"
+    },
+    {
+      "id": "stockyard-0062",
+      "title": "Emerge",
+      "artist": "Fischerspooner",
+      "type": "music",
+      "duration": 229.1335,
+      "audioFileName": "Stockyard - Fischerspooner - Emerge.mp3"
+    },
+    {
+      "id": "stockyard-0063",
+      "title": "Emerge",
+      "artist": "Fischerspooner",
+      "type": "dj",
+      "duration": 2.328,
+      "audioFileName": "Stockyard - DJ outro - Emerge (1).mp3"
+    },
+    {
+      "id": "stockyard-0064",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 7.488,
+      "audioFileName": "Stockyard - DJ line 149 (1).mp3"
+    },
+    {
+      "id": "stockyard-0065",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.4535,
+      "audioFileName": "Stockyard - Jingle 9 (1).mp3"
+    },
+    {
+      "id": "stockyard-0066",
+      "title": "Bring Me Down",
+      "artist": "Fredjesse, Fredagain, Jesserutherford",
+      "type": "music",
+      "duration": 198.7735,
+      "audioFileName": "Stockyard - Fredjesse, Fredagain, Jesserutherford - Bring Me Down.mp3"
+    },
+    {
+      "id": "stockyard-0067",
+      "title": "Bring Me Down",
+      "artist": "Fredjesse, Fredagain, Jesserutherford",
+      "type": "dj",
+      "duration": 1.488,
+      "audioFileName": "Stockyard - DJ outro - Bring Me Down (1).mp3"
+    },
+    {
+      "id": "stockyard-0068",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 41.3135,
+      "audioFileName": "Stockyard - Advert 061.mp3"
+    },
+    {
+      "id": "stockyard-0069",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 42.7535,
+      "audioFileName": "Stockyard - Advert 065.mp3"
+    },
+    {
+      "id": "stockyard-0070",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 37.6535,
+      "audioFileName": "Stockyard - Advert 069.mp3"
+    },
+    {
+      "id": "stockyard-0071",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 12.288,
+      "audioFileName": "Stockyard - DJ line 153.mp3"
+    },
+    {
+      "id": "stockyard-0072",
+      "title": "Storm I",
+      "artist": "Gener8ion, Yunglean",
+      "type": "dj",
+      "duration": 5.64,
+      "audioFileName": "Stockyard - DJ intro - Storm I (1).mp3"
+    },
+    {
+      "id": "stockyard-0073",
+      "title": "Storm I",
+      "artist": "Gener8ion, Yunglean",
+      "type": "music",
+      "duration": 204.6135,
+      "audioFileName": "Stockyard - Gener8ion, Yunglean - Storm I.mp3"
+    },
+    {
+      "id": "stockyard-0074",
+      "title": "Storm I",
+      "artist": "Gener8ion, Yunglean",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "Stockyard - DJ outro - Storm I (1).mp3"
+    },
+    {
+      "id": "stockyard-0075",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.5335,
+      "audioFileName": "Stockyard - Jingle 10 (1).mp3"
+    },
+    {
+      "id": "stockyard-0076",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 4.3935,
+      "audioFileName": "Stockyard - DJ intro 8 (1).mp3"
+    },
+    {
+      "id": "stockyard-0077",
+      "title": "Nightmare",
+      "artist": "Health",
+      "type": "music",
+      "duration": 202.9135,
+      "audioFileName": "Stockyard - Health - Nightmare.mp3"
+    },
+    {
+      "id": "stockyard-0078",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 1.92,
+      "audioFileName": "Stockyard - DJ outro 2.mp3"
+    },
+    {
+      "id": "stockyard-0079",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 9.576,
+      "audioFileName": "Stockyard - DJ line 156.mp3"
+    },
+    {
+      "id": "stockyard-0080",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.6135,
+      "audioFileName": "Stockyard - Jingle 11 (1).mp3"
+    },
+    {
+      "id": "stockyard-0081",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 10.632,
+      "audioFileName": "Stockyard - DJ intro 10 (1).mp3"
+    },
+    {
+      "id": "stockyard-0082",
+      "title": "Soon",
+      "artist": "Holyghost",
+      "type": "music",
+      "duration": 252.5335,
+      "audioFileName": "Stockyard - Holyghost - Soon.mp3"
+    },
+    {
+      "id": "stockyard-0083",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 39.9935,
+      "audioFileName": "Stockyard - Advert 072.mp3"
+    },
+    {
+      "id": "stockyard-0084",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 46.4935,
+      "audioFileName": "Stockyard - Advert 076.mp3"
+    },
+    {
+      "id": "stockyard-0085",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 31.6735,
+      "audioFileName": "Stockyard - Advert 092.mp3"
+    },
+    {
+      "id": "stockyard-0086",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 6.936,
+      "audioFileName": "Stockyard - DJ line 157.mp3"
+    },
+    {
+      "id": "stockyard-0087",
+      "title": "Hungry Child",
+      "artist": "Hotchip",
+      "type": "dj",
+      "duration": 4.392,
+      "audioFileName": "Stockyard - DJ intro - Hungry Child (1).mp3"
+    },
+    {
+      "id": "stockyard-0088",
+      "title": "Hungry Child",
+      "artist": "Hotchip",
+      "type": "music",
+      "duration": 205.0335,
+      "audioFileName": "Stockyard - Hotchip - Hungry Child.mp3"
+    },
+    {
+      "id": "stockyard-0089",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 2.688,
+      "audioFileName": "Stockyard - DJ outro 3 (1).mp3"
+    },
+    {
+      "id": "stockyard-0090",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.5535,
+      "audioFileName": "Stockyard - Jingle 12 (1).mp3"
+    },
+    {
+      "id": "stockyard-0091",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 6.744,
+      "audioFileName": "Stockyard - DJ intro 11 (1).mp3"
+    },
+    {
+      "id": "stockyard-0092",
+      "title": "Afterimage",
+      "artist": "Justice, Rimon",
+      "type": "music",
+      "duration": 245.7535,
+      "audioFileName": "Stockyard - Justice, Rimon - Afterimage.mp3"
+    },
+    {
+      "id": "stockyard-0093",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 38.4535,
+      "audioFileName": "Stockyard - Advert 119.mp3"
+    },
+    {
+      "id": "stockyard-0094",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 45.2535,
+      "audioFileName": "Stockyard - Advert 121.mp3"
+    },
+    {
+      "id": "stockyard-0095",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 42.0535,
+      "audioFileName": "Stockyard - Advert 122.mp3"
+    },
+    {
+      "id": "stockyard-0096",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 5.136,
+      "audioFileName": "Stockyard - DJ line 158.mp3"
+    },
+    {
+      "id": "stockyard-0097",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.5135,
+      "audioFileName": "Stockyard - Jingle 13 (1).mp3"
+    },
+    {
+      "id": "stockyard-0098",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 13.08,
+      "audioFileName": "Stockyard - DJ intro 15.mp3"
+    },
+    {
+      "id": "stockyard-0099",
+      "title": "One Night All Night",
+      "artist": "Justice, Tameimpala",
+      "type": "music",
+      "duration": 259.8335,
+      "audioFileName": "Stockyard - Justice, Tameimpala - One Night All Night.mp3"
+    },
+    {
+      "id": "stockyard-0100",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 7.176,
+      "audioFileName": "Stockyard - DJ line 159.mp3"
+    },
+    {
+      "id": "stockyard-0101",
+      "title": "Time Machine",
+      "artist": "Kittycah, Thundercat, Jamesfauntleroy",
+      "type": "dj",
+      "duration": 6.6,
+      "audioFileName": "Stockyard - DJ intro - Time Machine (1).mp3"
+    },
+    {
+      "id": "stockyard-0102",
+      "title": "Time Machine",
+      "artist": "Kittycah, Thundercat, Jamesfauntleroy",
+      "type": "music",
+      "duration": 246.0935,
+      "audioFileName": "Stockyard - Kittycah, Thundercat, Jamesfauntleroy - Time Machine.mp3"
+    },
+    {
+      "id": "stockyard-0103",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 2.784,
+      "audioFileName": "Stockyard - DJ outro 5.mp3"
+    },
+    {
+      "id": "stockyard-0104",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 51.7135,
+      "audioFileName": "Stockyard - Advert 127.mp3"
+    },
+    {
+      "id": "stockyard-0105",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 29.2735,
+      "audioFileName": "Stockyard - Advert 129.mp3"
+    },
+    {
+      "id": "stockyard-0106",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 34.8335,
+      "audioFileName": "Stockyard - Advert 134.mp3"
+    },
+    {
+      "id": "stockyard-0107",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.8535,
+      "audioFileName": "Stockyard - Jingle 14 (1).mp3"
+    },
+    {
+      "id": "stockyard-0108",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 12.6,
+      "audioFileName": "Stockyard - DJ intro 16.mp3"
+    },
+    {
+      "id": "stockyard-0109",
+      "title": "North American Scum",
+      "artist": "Lcdsoundsystem",
+      "type": "music",
+      "duration": 308.1535,
+      "audioFileName": "Stockyard - Lcdsoundsystem - North American Scum.mp3"
+    },
+    {
+      "id": "stockyard-0110",
+      "title": "North American Scum",
+      "artist": "Lcdsoundsystem",
+      "type": "dj",
+      "duration": 6.672,
+      "audioFileName": "Stockyard - DJ outro - North American Scum (1).mp3"
+    },
+    {
+      "id": "stockyard-0111",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 12.096,
+      "audioFileName": "Stockyard - DJ talk 2 (1).mp3"
+    },
+    {
+      "id": "stockyard-0112",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 6.96,
+      "audioFileName": "Stockyard - DJ intro 20.mp3"
+    },
+    {
+      "id": "stockyard-0113",
+      "title": "I Wanna Be Your Slave",
+      "artist": "Maneskin",
+      "type": "music",
+      "duration": 167.8735,
+      "audioFileName": "Stockyard - Maneskin - I Wanna Be Your Slave.mp3"
+    },
+    {
+      "id": "stockyard-0114",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 13.128,
+      "audioFileName": "Stockyard - DJ talk 3 (1).mp3"
+    },
+    {
+      "id": "stockyard-0115",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.7335,
+      "audioFileName": "Stockyard - Jingle 15 (1).mp3"
+    },
+    {
+      "id": "stockyard-0116",
+      "title": "Monroe",
+      "artist": "Mountkimbie",
+      "type": "dj",
+      "duration": 7.248,
+      "audioFileName": "Stockyard - DJ intro - Monroe (1).mp3"
+    },
+    {
+      "id": "stockyard-0117",
+      "title": "Monroe",
+      "artist": "Mountkimbie",
+      "type": "music",
+      "duration": 250.6735,
+      "audioFileName": "Stockyard - Mountkimbie - Monroe.mp3"
+    },
+    {
+      "id": "stockyard-0118",
+      "title": "Monroe",
+      "artist": "Mountkimbie",
+      "type": "dj",
+      "duration": 5.712,
+      "audioFileName": "Stockyard - DJ outro - Monroe (1).mp3"
+    },
+    {
+      "id": "stockyard-0119",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 26.6935,
+      "audioFileName": "Stockyard - Advert 140.mp3"
+    },
+    {
+      "id": "stockyard-0120",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 43.3135,
+      "audioFileName": "Stockyard - Advert 147.mp3"
+    },
+    {
+      "id": "stockyard-0121",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 31.5135,
+      "audioFileName": "Stockyard - Advert 152.mp3"
+    },
+    {
+      "id": "stockyard-0122",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.1935,
+      "audioFileName": "Stockyard - Jingle 16 (1).mp3"
+    },
+    {
+      "id": "stockyard-0123",
+      "title": "Across That Fine Line",
+      "artist": "Nationoflanguage",
+      "type": "dj",
+      "duration": 8.136,
+      "audioFileName": "Stockyard - DJ intro - Across That Fine Line (1).mp3"
+    },
+    {
+      "id": "stockyard-0124",
+      "title": "Across That Fine Line",
+      "artist": "Nationoflanguage",
+      "type": "music",
+      "duration": 298.2135,
+      "audioFileName": "Stockyard - Nationoflanguage - Across That Fine Line.mp3"
+    },
+    {
+      "id": "stockyard-0125",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 12.264,
+      "audioFileName": "Stockyard - DJ outro 7 (1).mp3"
+    },
+    {
+      "id": "stockyard-0126",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 10.704,
+      "audioFileName": "Stockyard - DJ talk 4 (1).mp3"
+    },
+    {
+      "id": "stockyard-0127",
+      "title": "You Move Me",
+      "artist": "Neilfrances",
+      "type": "dj",
+      "duration": 7.824,
+      "audioFileName": "Stockyard - DJ intro - You Move Me (1).mp3"
+    },
+    {
+      "id": "stockyard-0128",
+      "title": "You Move Me",
+      "artist": "Neilfrances",
+      "type": "music",
+      "duration": 242.0935,
+      "audioFileName": "Stockyard - Neilfrances - You Move Me.mp3"
+    },
+    {
+      "id": "stockyard-0129",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 65.4535,
+      "audioFileName": "Stockyard - Advert 156.mp3"
+    },
+    {
+      "id": "stockyard-0130",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 19.9935,
+      "audioFileName": "Stockyard - Advert 158.mp3"
+    },
+    {
+      "id": "stockyard-0131",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 29.6735,
+      "audioFileName": "Stockyard - Advert 162.mp3"
+    },
+    {
+      "id": "stockyard-0132",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 22.224,
+      "audioFileName": "Stockyard - DJ talk 5 (1).mp3"
+    },
+    {
+      "id": "stockyard-0133",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.9535,
+      "audioFileName": "Stockyard - Jingle 17 (1).mp3"
+    },
+    {
+      "id": "stockyard-0134",
+      "title": "Good Lies",
+      "artist": "Overmono",
+      "type": "music",
+      "duration": 161.5535,
+      "audioFileName": "Stockyard - Overmono - Good Lies.mp3"
+    },
+    {
+      "id": "stockyard-0135",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 19.5335,
+      "audioFileName": "Stockyard - Jingle 18 (1).mp3"
+    },
+    {
+      "id": "stockyard-0136",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 8.712,
+      "audioFileName": "Stockyard - DJ intro 21.mp3"
+    },
+    {
+      "id": "stockyard-0137",
+      "title": "Even Angels Ghost",
+      "artist": "Overmono, Kindora",
+      "type": "music",
+      "duration": 261.0335,
+      "audioFileName": "Stockyard - Overmono, Kindora - Even Angels Ghost.mp3"
+    },
+    {
+      "id": "stockyard-0138",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 6.576,
+      "audioFileName": "Stockyard - DJ outro 9 (1).mp3"
+    },
+    {
+      "id": "stockyard-0139",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 29.0735,
+      "audioFileName": "Stockyard - Advert 164.mp3"
+    },
+    {
+      "id": "stockyard-0140",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 38.3135,
+      "audioFileName": "Stockyard - Advert 166.mp3"
+    },
+    {
+      "id": "stockyard-0141",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 41.0735,
+      "audioFileName": "Stockyard - Advert 167.mp3"
+    },
+    {
+      "id": "stockyard-0142",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 16.536,
+      "audioFileName": "Stockyard - DJ talk 6 (1).mp3"
+    },
+    {
+      "id": "stockyard-0143",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 8.76,
+      "audioFileName": "Stockyard - DJ intro 23.mp3"
+    },
+    {
+      "id": "stockyard-0144",
+      "title": "Illegal",
+      "artist": "Pinkpantheress",
+      "type": "music",
+      "duration": 150.1135,
+      "audioFileName": "Stockyard - Pinkpantheress - Illegal.mp3"
+    },
+    {
+      "id": "stockyard-0145",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 8.472,
+      "audioFileName": "Stockyard - DJ talk 7 (1).mp3"
+    },
+    {
+      "id": "stockyard-0146",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.7935,
+      "audioFileName": "Stockyard - Jingle 19 (1).mp3"
+    },
+    {
+      "id": "stockyard-0147",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 9.96,
+      "audioFileName": "Stockyard - DJ intro 28.mp3"
+    },
+    {
+      "id": "stockyard-0148",
+      "title": "French Dip",
+      "artist": "Psychicmirrors",
+      "type": "music",
+      "duration": 228.9335,
+      "audioFileName": "Stockyard - Psychicmirrors - French Dip.mp3"
+    },
+    {
+      "id": "stockyard-0149",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 12,
+      "audioFileName": "Stockyard - DJ outro 12.mp3"
+    },
+    {
+      "id": "stockyard-0150",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.1735,
+      "audioFileName": "Stockyard - Jingle 20 (1).mp3"
+    },
+    {
+      "id": "stockyard-0151",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 7.728,
+      "audioFileName": "Stockyard - DJ intro 29.mp3"
+    },
+    {
+      "id": "stockyard-0152",
+      "title": "Overpowered",
+      "artist": "Roisinmurphy",
+      "type": "music",
+      "duration": 281.5535,
+      "audioFileName": "Stockyard - Roisinmurphy - Overpowered.mp3"
+    },
+    {
+      "id": "stockyard-0153",
+      "title": "Overpowered",
+      "artist": "Roisinmurphy",
+      "type": "dj",
+      "duration": 5.496,
+      "audioFileName": "Stockyard - DJ outro - Overpowered (1).mp3"
+    },
+    {
+      "id": "stockyard-0154",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 46.7535,
+      "audioFileName": "Stockyard - Advert 174.mp3"
+    },
+    {
+      "id": "stockyard-0155",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 36.6335,
+      "audioFileName": "Stockyard - Advert 176.mp3"
+    },
+    {
+      "id": "stockyard-0156",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 35.3935,
+      "audioFileName": "Stockyard - Advert 179.mp3"
+    },
+    {
+      "id": "stockyard-0157",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 7.344,
+      "audioFileName": "Stockyard - DJ talk 9 (1).mp3"
+    },
+    {
+      "id": "stockyard-0158",
+      "title": "4eva",
+      "artist": "Shygirl, Kingdom, Empressof",
+      "type": "dj",
+      "duration": 8.76,
+      "audioFileName": "Stockyard - DJ intro - 4eva (1).mp3"
+    },
+    {
+      "id": "stockyard-0159",
+      "title": "4eva",
+      "artist": "Shygirl, Kingdom, Empressof",
+      "type": "music",
+      "duration": 137.6135,
+      "audioFileName": "Stockyard - Shygirl, Kingdom, Empressof - 4eva.mp3"
+    },
+    {
+      "id": "stockyard-0160",
+      "title": "4eva",
+      "artist": "Shygirl, Kingdom, Empressof",
+      "type": "dj",
+      "duration": 7.224,
+      "audioFileName": "Stockyard - DJ outro - 4eva (1).mp3"
+    },
+    {
+      "id": "stockyard-0161",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 9.12,
+      "audioFileName": "Stockyard - DJ talk 10 (1).mp3"
+    },
+    {
+      "id": "stockyard-0162",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.9535,
+      "audioFileName": "Stockyard - Jingle 21 (1).mp3"
+    },
+    {
+      "id": "stockyard-0163",
+      "title": "Internet Star",
+      "artist": "Slayyyter",
+      "type": "dj",
+      "duration": 5.496,
+      "audioFileName": "Stockyard - DJ intro - Internet Star (1).mp3"
+    },
+    {
+      "id": "stockyard-0164",
+      "title": "Internet Star",
+      "artist": "Slayyyter",
+      "type": "music",
+      "duration": 200.0335,
+      "audioFileName": "Stockyard - Slayyyter - Internet Star.mp3"
+    },
+    {
+      "id": "stockyard-0165",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 44.9135,
+      "audioFileName": "Stockyard - Advert 180.mp3"
+    },
+    {
+      "id": "stockyard-0166",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 52.6535,
+      "audioFileName": "Stockyard - Advert 184.mp3"
+    },
+    {
+      "id": "stockyard-0167",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 33.6535,
+      "audioFileName": "Stockyard - Advert 185.mp3"
+    },
+    {
+      "id": "stockyard-0168",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.6935,
+      "audioFileName": "Stockyard - Jingle 22 (1).mp3"
+    },
+    {
+      "id": "stockyard-0169",
+      "title": "Interesting",
+      "artist": "Thedare",
+      "type": "dj",
+      "duration": 6.672,
+      "audioFileName": "Stockyard - DJ intro - Interesting (1).mp3"
+    },
+    {
+      "id": "stockyard-0170",
+      "title": "Interesting",
+      "artist": "Thedare",
+      "type": "music",
+      "duration": 201.3135,
+      "audioFileName": "Stockyard - Thedare - Interesting.mp3"
+    },
+    {
+      "id": "stockyard-0171",
+      "title": "Interesting",
+      "artist": "Thedare",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "Stockyard - DJ outro - Interesting (1).mp3"
+    },
+    {
+      "id": "stockyard-0172",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 9.36,
+      "audioFileName": "Stockyard - DJ talk 11 (1).mp3"
+    },
+    {
+      "id": "stockyard-0173",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 7.32,
+      "audioFileName": "Stockyard - DJ intro 31.mp3"
+    },
+    {
+      "id": "stockyard-0174",
+      "title": "Million Dollar Baby",
+      "artist": "Tommyrichman",
+      "type": "music",
+      "duration": 154.9935,
+      "audioFileName": "Stockyard - Tommyrichman - Million Dollar Baby.mp3"
+    },
+    {
+      "id": "stockyard-0175",
+      "title": "Million Dollar Baby",
+      "artist": "Tommyrichman",
+      "type": "dj",
+      "duration": 4.8,
+      "audioFileName": "Stockyard - DJ outro - Million Dollar Baby (1).mp3"
+    },
+    {
+      "id": "stockyard-0176",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 29.6135,
+      "audioFileName": "Stockyard - Advert 186.mp3"
+    },
+    {
+      "id": "stockyard-0177",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 33.2935,
+      "audioFileName": "Stockyard - Advert 188.mp3"
+    },
+    {
+      "id": "stockyard-0178",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 27.2735,
+      "audioFileName": "Stockyard - Advert 190.mp3"
+    },
+    {
+      "id": "stockyard-0179",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 15.552,
+      "audioFileName": "Stockyard - DJ talk 12 (1).mp3"
+    },
+    {
+      "id": "stockyard-0180",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.3935,
+      "audioFileName": "Stockyard - Jingle 23 (1).mp3"
+    },
+    {
+      "id": "stockyard-0181",
+      "title": "Do It",
+      "artist": "Underscores",
+      "type": "dj",
+      "duration": 5.568,
+      "audioFileName": "Stockyard - DJ intro - Do It (1).mp3"
+    },
+    {
+      "id": "stockyard-0182",
+      "title": "Do It",
+      "artist": "Underscores",
+      "type": "music",
+      "duration": 205.7335,
+      "audioFileName": "Stockyard - Underscores - Do It.mp3"
+    },
+    {
+      "id": "stockyard-0183",
+      "title": "Do It",
+      "artist": "Underscores",
+      "type": "dj",
+      "duration": 4.848,
+      "audioFileName": "Stockyard - DJ outro - Do It (1).mp3"
+    },
+    {
+      "id": "stockyard-0184",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.4735,
+      "audioFileName": "Stockyard - Jingle 24 (1).mp3"
+    },
+    {
+      "id": "stockyard-0185",
+      "title": "Mangetout Dare Remix",
+      "artist": "Wetleg, Thedare",
+      "type": "dj",
+      "duration": 8.28,
+      "audioFileName": "Stockyard - DJ intro - Mangetout Dare Remix (1).mp3"
+    },
+    {
+      "id": "stockyard-0186",
+      "title": "Mangetout Dare Remix",
+      "artist": "Wetleg, Thedare",
+      "type": "music",
+      "duration": 185.7935,
+      "audioFileName": "Stockyard - Wetleg, Thedare - Mangetout Dare Remix.mp3"
+    },
+    {
+      "id": "stockyard-0187",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 10.152,
+      "audioFileName": "Stockyard - DJ talk 13 (1).mp3"
+    },
+    {
+      "id": "stockyard-0188",
+      "title": "Abu Simbel",
+      "artist": "Whomadewho, Rampa",
+      "type": "dj",
+      "duration": 4.824,
+      "audioFileName": "Stockyard - DJ intro - Abu Simbel (1).mp3"
+    },
+    {
+      "id": "stockyard-0189",
+      "title": "Abu Simbel",
+      "artist": "Whomadewho, Rampa",
+      "type": "music",
+      "duration": 262.3735,
+      "audioFileName": "Stockyard - Whomadewho, Rampa - Abu Simbel.mp3"
+    },
+    {
+      "id": "stockyard-0190",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 7.848,
+      "audioFileName": "Stockyard - DJ outro 14.mp3"
+    },
+    {
+      "id": "stockyard-0191",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 23.9935,
+      "audioFileName": "Stockyard - Advert 192.mp3"
+    },
+    {
+      "id": "stockyard-0192",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 34.8935,
+      "audioFileName": "Stockyard - Advert 194.mp3"
+    },
+    {
+      "id": "stockyard-0193",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 7.1935,
+      "audioFileName": "Stockyard - Advert 199.mp3"
+    },
+    {
+      "id": "stockyard-0194",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 11.592,
+      "audioFileName": "Stockyard - DJ talk 14.mp3"
+    },
+    {
+      "id": "stockyard-0195",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.0735,
+      "audioFileName": "Stockyard - Jingle 25 (1).mp3"
+    },
+    {
+      "id": "stockyard-0196",
+      "title": "What Love Is",
+      "artist": "Zimmer90",
+      "type": "music",
+      "duration": 218.0535,
+      "audioFileName": "Stockyard - Zimmer90 - What Love Is.mp3"
+    },
+    {
+      "id": "stockyard-0197",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.0135,
+      "audioFileName": "Stockyard - Jingle 26 (1).mp3"
+    },
+    {
+      "id": "stockyard-0198",
+      "title": "You Move Me",
+      "artist": "Neilfrances",
+      "type": "dj",
+      "duration": 1.992,
+      "audioFileName": "Stockyard - DJ intro - You Move Me (2).mp3"
+    },
+    {
+      "id": "stockyard-0199",
+      "title": "You Move Me",
+      "artist": "Neilfrances",
+      "type": "music",
+      "duration": 242.0935,
+      "audioFileName": "Stockyard - Neilfrances - You Move Me.mp3"
+    },
+    {
+      "id": "stockyard-0200",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 8.28,
+      "audioFileName": "Stockyard - DJ outro 16.mp3"
+    },
+    {
+      "id": "stockyard-0201",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 28.6935,
+      "audioFileName": "Stockyard - Advert 203.mp3"
+    },
+    {
+      "id": "stockyard-0202",
+      "title": "Advertisement",
+      "artist": "Stockyard FM",
+      "type": "advertisement",
+      "duration": 31.8935,
+      "audioFileName": "Stockyard - Advert 211.mp3"
+    },
+    {
+      "id": "stockyard-0203",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 12.264,
+      "audioFileName": "Stockyard - DJ talk 16 (1).mp3"
+    },
+    {
+      "id": "stockyard-0204",
+      "title": "4eva",
+      "artist": "Shygirl, Kingdom, Empressof",
+      "type": "dj",
+      "duration": 2.4,
+      "audioFileName": "Stockyard - DJ intro - 4eva (2).mp3"
+    },
+    {
+      "id": "stockyard-0205",
+      "title": "4eva",
+      "artist": "Shygirl, Kingdom, Empressof",
+      "type": "music",
+      "duration": 137.6135,
+      "audioFileName": "Stockyard - Shygirl, Kingdom, Empressof - 4eva.mp3"
+    },
+    {
+      "id": "stockyard-0206",
+      "title": "DJ Segment",
+      "artist": "Stockyard FM",
+      "type": "dj",
+      "duration": 10.776,
+      "audioFileName": "Stockyard - DJ talk 17 (1).mp3"
+    },
+    {
+      "id": "stockyard-0207",
+      "title": "Stockyard FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.0135,
+      "audioFileName": "Stockyard - Jingle 27 (1).mp3"
+    },
+    {
+      "id": "stockyard-0208",
+      "title": "Interesting",
+      "artist": "Thedare",
+      "type": "dj",
+      "duration": 2.664,
+      "audioFileName": "Stockyard - DJ intro - Interesting (3).mp3"
+    },
+    {
+      "id": "stockyard-0209",
+      "title": "Interesting",
+      "artist": "Thedare",
+      "type": "music",
+      "duration": 201.3135,
+      "audioFileName": "Stockyard - Thedare - Interesting.mp3"
+    }
+  ]
+}

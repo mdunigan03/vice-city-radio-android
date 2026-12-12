@@ -1,0 +1,3214 @@
+{
+  "stationID": "honeyFM",
+  "revision": 2,
+  "segments": [
+    {
+      "id": "honeyFM-0001",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.448,
+      "audioFileName": "HoneyFM - Jingle 1.mp3"
+    },
+    {
+      "id": "honeyFM-0002",
+      "title": "Dance With Me",
+      "artist": "112",
+      "type": "dj",
+      "duration": 3.72,
+      "audioFileName": "HoneyFM - DJ intro - Dance With Me (1).mp3"
+    },
+    {
+      "id": "honeyFM-0004",
+      "title": "Dance With Me",
+      "artist": "112",
+      "type": "music",
+      "duration": 173.88,
+      "audioFileName": "HoneyFM - 112 - Dance With Me.mp3"
+    },
+    {
+      "id": "honeyFM-0005",
+      "title": "Dance With Me",
+      "artist": "112",
+      "type": "dj",
+      "duration": 5.352,
+      "audioFileName": "HoneyFM - DJ outro - Dance With Me (1).mp3"
+    },
+    {
+      "id": "honeyFM-0007",
+      "title": "Locked Up",
+      "artist": "Akon, Stylesp",
+      "type": "dj",
+      "duration": 4.704,
+      "audioFileName": "HoneyFM - DJ intro - Locked Up (1).mp3"
+    },
+    {
+      "id": "honeyFM-0008",
+      "title": "Locked Up",
+      "artist": "Akon, Stylesp",
+      "type": "music",
+      "duration": 225.384,
+      "audioFileName": "HoneyFM - Akon, Stylesp - Locked Up.mp3"
+    },
+    {
+      "id": "honeyFM-0009",
+      "title": "Locked Up",
+      "artist": "Akon, Stylesp",
+      "type": "dj",
+      "duration": 6.6,
+      "audioFileName": "HoneyFM - DJ outro - Locked Up (1).mp3"
+    },
+    {
+      "id": "honeyFM-0010",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.608,
+      "audioFileName": "HoneyFM - Jingle 2.mp3"
+    },
+    {
+      "id": "honeyFM-0003",
+      "title": "Dance With Me",
+      "artist": "112",
+      "type": "dj",
+      "duration": 2.544,
+      "audioFileName": "HoneyFM - DJ intro - Dance With Me (2).mp3"
+    },
+    {
+      "id": "honeyFM-0004-intro-variant-2",
+      "title": "Dance With Me",
+      "artist": "112",
+      "type": "music",
+      "duration": 173.88,
+      "audioFileName": "HoneyFM - 112 - Dance With Me.mp3"
+    },
+    {
+      "id": "honeyFM-0011",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 50.28,
+      "audioFileName": "HoneyFM - Show link 1.mp3"
+    },
+    {
+      "id": "honeyFM-0012",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 10.8,
+      "audioFileName": "HoneyFM - DJ line 250.mp3"
+    },
+    {
+      "id": "honeyFM-0013",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 15.12,
+      "audioFileName": "HoneyFM - DJ talk 1.mp3"
+    },
+    {
+      "id": "honeyFM-0014",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 80.064,
+      "audioFileName": "HoneyFM - Show link 2.mp3"
+    },
+    {
+      "id": "honeyFM-0015",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 226.872,
+      "audioFileName": "HoneyFM - Talk 1.mp3"
+    },
+    {
+      "id": "honeyFM-0016",
+      "title": "Music Bed",
+      "artist": "Honey FM",
+      "type": "other",
+      "duration": 20.952,
+      "audioFileName": "HoneyFM - Music bed 1.mp3"
+    },
+    {
+      "id": "honeyFM-0066",
+      "title": "Ad Break",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 8.184,
+      "audioFileName": "HoneyFM - DJ - over to the adverts 1.mp3"
+    },
+    {
+      "id": "honeyFM-0017",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 26.88,
+      "audioFileName": "HoneyFM - Advert 002.mp3"
+    },
+    {
+      "id": "honeyFM-0018",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 33.144,
+      "audioFileName": "HoneyFM - Advert 009.mp3"
+    },
+    {
+      "id": "honeyFM-0019",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 27.216,
+      "audioFileName": "HoneyFM - Advert 012.mp3"
+    },
+    {
+      "id": "honeyFM-0020",
+      "title": "Sweet Love",
+      "artist": "Anitabaker",
+      "type": "dj",
+      "duration": 7.44,
+      "audioFileName": "HoneyFM - DJ intro - Sweet Love (2).mp3"
+    },
+    {
+      "id": "honeyFM-0021",
+      "title": "Sweet Love",
+      "artist": "Anitabaker",
+      "type": "music",
+      "duration": 249.0,
+      "audioFileName": "HoneyFM - Anitabaker - Sweet Love.mp3"
+    },
+    {
+      "id": "honeyFM-0022",
+      "title": "Sweet Love",
+      "artist": "Anitabaker",
+      "type": "dj",
+      "duration": 6.432,
+      "audioFileName": "HoneyFM - DJ outro - Sweet Love (1).mp3"
+    },
+    {
+      "id": "honeyFM-0023",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 10.824,
+      "audioFileName": "HoneyFM - DJ outro 2.mp3"
+    },
+    {
+      "id": "honeyFM-0024",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 18.84,
+      "audioFileName": "HoneyFM - Jingle 4.mp3"
+    },
+    {
+      "id": "honeyFM-0025",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 23.496,
+      "audioFileName": "HoneyFM - DJ intro 2.mp3"
+    },
+    {
+      "id": "honeyFM-0026",
+      "title": "Solid",
+      "artist": "Ashfordandsimpson",
+      "type": "dj",
+      "duration": 2.376,
+      "audioFileName": "HoneyFM - DJ intro - Solid (2).mp3"
+    },
+    {
+      "id": "honeyFM-0027",
+      "title": "Solid",
+      "artist": "Ashfordandsimpson",
+      "type": "music",
+      "duration": 302.472,
+      "audioFileName": "HoneyFM - Ashfordandsimpson - Solid.mp3"
+    },
+    {
+      "id": "honeyFM-0028",
+      "title": "Solid",
+      "artist": "Ashfordandsimpson",
+      "type": "dj",
+      "duration": 15.312,
+      "audioFileName": "HoneyFM - DJ outro - Solid (1).mp3"
+    },
+    {
+      "id": "honeyFM-0029",
+      "title": "Solid",
+      "artist": "Ashfordandsimpson",
+      "type": "dj",
+      "duration": 2.592,
+      "audioFileName": "HoneyFM - DJ outro - Solid (2).mp3"
+    },
+    {
+      "id": "honeyFM-0030",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.272,
+      "audioFileName": "HoneyFM - Jingle 5.mp3"
+    },
+    {
+      "id": "honeyFM-0032",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 53.88,
+      "audioFileName": "HoneyFM - Show link 3.mp3"
+    },
+    {
+      "id": "honeyFM-0033",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 9.36,
+      "audioFileName": "HoneyFM - DJ line 252.mp3"
+    },
+    {
+      "id": "honeyFM-0034",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 15.6,
+      "audioFileName": "HoneyFM - DJ talk 2.mp3"
+    },
+    {
+      "id": "honeyFM-0035",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 289.32,
+      "audioFileName": "HoneyFM - Talk 2.mp3"
+    },
+    {
+      "id": "honeyFM-0036",
+      "title": "Music Bed",
+      "artist": "Honey FM",
+      "type": "other",
+      "duration": 65.28,
+      "audioFileName": "HoneyFM - Music bed 2.mp3"
+    },
+    {
+      "id": "honeyFM-0037",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 35.28,
+      "audioFileName": "HoneyFM - Advert 015.mp3"
+    },
+    {
+      "id": "honeyFM-0038",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 35.304,
+      "audioFileName": "HoneyFM - Advert 023.mp3"
+    },
+    {
+      "id": "honeyFM-0039",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 32.904,
+      "audioFileName": "HoneyFM - Advert 026.mp3"
+    },
+    {
+      "id": "honeyFM-0040",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 5.472,
+      "audioFileName": "HoneyFM - DJ intro 2 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0041",
+      "title": "Cyclone",
+      "artist": "Babybash, Tpain",
+      "type": "dj",
+      "duration": 4.536,
+      "audioFileName": "HoneyFM - DJ intro - Cyclone (1).mp3"
+    },
+    {
+      "id": "honeyFM-0043",
+      "title": "Cyclone",
+      "artist": "Babybash, Tpain",
+      "type": "music",
+      "duration": 198.432,
+      "audioFileName": "HoneyFM - Babybash, Tpain - Cyclone.mp3"
+    },
+    {
+      "id": "honeyFM-0044",
+      "title": "Cyclone",
+      "artist": "Babybash, Tpain",
+      "type": "dj",
+      "duration": 6.168,
+      "audioFileName": "HoneyFM - DJ outro - Cyclone (2).mp3"
+    },
+    {
+      "id": "honeyFM-0045",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 7.56,
+      "audioFileName": "HoneyFM - DJ outro 2 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0046",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.144,
+      "audioFileName": "HoneyFM - Jingle 6.mp3"
+    },
+    {
+      "id": "honeyFM-0047",
+      "title": "Whip Appeal",
+      "artist": "Babyface",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "HoneyFM - DJ intro - Whip Appeal (1).mp3"
+    },
+    {
+      "id": "honeyFM-0048",
+      "title": "Whip Appeal",
+      "artist": "Babyface",
+      "type": "music",
+      "duration": 252.6,
+      "audioFileName": "HoneyFM - Babyface - Whip Appeal.mp3"
+    },
+    {
+      "id": "honeyFM-0049",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 49.2,
+      "audioFileName": "HoneyFM - Show link 4.mp3"
+    },
+    {
+      "id": "honeyFM-0050",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 11.52,
+      "audioFileName": "HoneyFM - DJ line 253.mp3"
+    },
+    {
+      "id": "honeyFM-0051",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 86.688,
+      "audioFileName": "HoneyFM - Talk 3.mp3"
+    },
+    {
+      "id": "honeyFM-0052",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 15.696,
+      "audioFileName": "HoneyFM - DJ talk 4.mp3"
+    },
+    {
+      "id": "honeyFM-0053",
+      "title": "Music Bed",
+      "artist": "Honey FM",
+      "type": "other",
+      "duration": 53.952,
+      "audioFileName": "HoneyFM - Music bed 3.mp3"
+    },
+    {
+      "id": "honeyFM-0054",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 42.36,
+      "audioFileName": "HoneyFM - Advert 027.mp3"
+    },
+    {
+      "id": "honeyFM-0055",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 41.232,
+      "audioFileName": "HoneyFM - Advert 028.mp3"
+    },
+    {
+      "id": "honeyFM-0056",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 46.416,
+      "audioFileName": "HoneyFM - Advert 030.mp3"
+    },
+    {
+      "id": "honeyFM-0057",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 6.624,
+      "audioFileName": "HoneyFM - DJ intro 3.mp3"
+    },
+    {
+      "id": "honeyFM-0058",
+      "title": "Your Sweetness Is My Weakness",
+      "artist": "Barrywhite",
+      "type": "dj",
+      "duration": 48.12,
+      "audioFileName": "HoneyFM - DJ intro - Your Sweetness Is My Weakness (1).mp3"
+    },
+    {
+      "id": "honeyFM-0059",
+      "title": "Your Sweetness Is My Weakness",
+      "artist": "Barrywhite",
+      "type": "music",
+      "duration": 473.184,
+      "audioFileName": "HoneyFM - Barrywhite - Your Sweetness Is My Weakness.mp3"
+    },
+    {
+      "id": "honeyFM-0060",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 7.08,
+      "audioFileName": "HoneyFM - DJ outro 3 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0061",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.76,
+      "audioFileName": "HoneyFM - Jingle 7.mp3"
+    },
+    {
+      "id": "honeyFM-0062",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 6.48,
+      "audioFileName": "HoneyFM - DJ intro 3 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0063",
+      "title": "The Vampire That Ate Miami",
+      "artist": "Blowfly",
+      "type": "dj",
+      "duration": 34.848,
+      "audioFileName": "HoneyFM - DJ intro - The Vampire That Ate Miami (1).mp3"
+    },
+    {
+      "id": "honeyFM-0064",
+      "title": "The Vampire That Ate Miami",
+      "artist": "Blowfly",
+      "type": "music",
+      "duration": 283.488,
+      "audioFileName": "HoneyFM - Blowfly - The Vampire That Ate Miami.mp3"
+    },
+    {
+      "id": "honeyFM-0065",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.056,
+      "audioFileName": "HoneyFM - Jingle 8.mp3"
+    },
+    {
+      "id": "honeyFM-0067",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 93.96,
+      "audioFileName": "HoneyFM - Show link 5.mp3"
+    },
+    {
+      "id": "honeyFM-0068",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 9.24,
+      "audioFileName": "HoneyFM - DJ line 255.mp3"
+    },
+    {
+      "id": "honeyFM-0069",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 172.704,
+      "audioFileName": "HoneyFM - Talk 4.mp3"
+    },
+    {
+      "id": "honeyFM-0070",
+      "title": "Music Bed",
+      "artist": "Honey FM",
+      "type": "other",
+      "duration": 58.848,
+      "audioFileName": "HoneyFM - Music bed 4.mp3"
+    },
+    {
+      "id": "honeyFM-0071",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 29.52,
+      "audioFileName": "HoneyFM - Advert 039.mp3"
+    },
+    {
+      "id": "honeyFM-0072",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 69.48,
+      "audioFileName": "HoneyFM - Advert 041.mp3"
+    },
+    {
+      "id": "honeyFM-0073",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 35.664,
+      "audioFileName": "HoneyFM - Advert 054.mp3"
+    },
+    {
+      "id": "honeyFM-0074",
+      "title": "Hit Em Up",
+      "artist": "Blucantrell",
+      "type": "dj",
+      "duration": 3.264,
+      "audioFileName": "HoneyFM - DJ intro - Hit Em Up (2).mp3"
+    },
+    {
+      "id": "honeyFM-0075",
+      "title": "Hit Em Up",
+      "artist": "Blucantrell",
+      "type": "music",
+      "duration": 220.128,
+      "audioFileName": "HoneyFM - Blucantrell - Hit Em Up.mp3"
+    },
+    {
+      "id": "honeyFM-0076",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.104,
+      "audioFileName": "HoneyFM - Jingle 9.mp3"
+    },
+    {
+      "id": "honeyFM-0077",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 15.744,
+      "audioFileName": "HoneyFM - DJ intro 5.mp3"
+    },
+    {
+      "id": "honeyFM-0078",
+      "title": "Humpin Around",
+      "artist": "Bobbybrown",
+      "type": "music",
+      "duration": 344.16,
+      "audioFileName": "HoneyFM - Bobbybrown - Humpin Around.mp3"
+    },
+    {
+      "id": "honeyFM-0079",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 13.824,
+      "audioFileName": "HoneyFM - DJ outro 4.mp3"
+    },
+    {
+      "id": "honeyFM-0080",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.68,
+      "audioFileName": "HoneyFM - Jingle 10.mp3"
+    },
+    {
+      "id": "honeyFM-0082",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 57.84,
+      "audioFileName": "HoneyFM - Show link 6.mp3"
+    },
+    {
+      "id": "honeyFM-0083",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 12.024,
+      "audioFileName": "HoneyFM - DJ line 256.mp3"
+    },
+    {
+      "id": "honeyFM-0084",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 35.112,
+      "audioFileName": "HoneyFM - DJ talk 5.mp3"
+    },
+    {
+      "id": "honeyFM-0085",
+      "title": "Music Bed",
+      "artist": "Honey FM",
+      "type": "other",
+      "duration": 46.92,
+      "audioFileName": "HoneyFM - Music bed 5.mp3"
+    },
+    {
+      "id": "honeyFM-0086",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 42.96,
+      "audioFileName": "HoneyFM - Advert 055.mp3"
+    },
+    {
+      "id": "honeyFM-0087",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 32.496,
+      "audioFileName": "HoneyFM - Advert 056.mp3"
+    },
+    {
+      "id": "honeyFM-0088",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 44.712,
+      "audioFileName": "HoneyFM - Advert 062.mp3"
+    },
+    {
+      "id": "honeyFM-0089",
+      "title": "Baby",
+      "artist": "Brandy",
+      "type": "dj",
+      "duration": 4.752,
+      "audioFileName": "HoneyFM - DJ intro - Baby (1).mp3"
+    },
+    {
+      "id": "honeyFM-0090",
+      "title": "Baby",
+      "artist": "Brandy",
+      "type": "music",
+      "duration": 303.984,
+      "audioFileName": "HoneyFM - Brandy - Baby.mp3"
+    },
+    {
+      "id": "honeyFM-0091",
+      "title": "Baby",
+      "artist": "Brandy",
+      "type": "dj",
+      "duration": 6.192,
+      "audioFileName": "HoneyFM - DJ outro - Baby (1).mp3"
+    },
+    {
+      "id": "honeyFM-0092",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.328,
+      "audioFileName": "HoneyFM - Jingle 11.mp3"
+    },
+    {
+      "id": "honeyFM-0093",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 12.864,
+      "audioFileName": "HoneyFM - DJ intro 6.mp3"
+    },
+    {
+      "id": "honeyFM-0094",
+      "title": "The Boy Is Mine",
+      "artist": "Brandy, Monica",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "HoneyFM - DJ intro - The Boy Is Mine (1).mp3"
+    },
+    {
+      "id": "honeyFM-0095",
+      "title": "The Boy Is Mine",
+      "artist": "Brandy, Monica",
+      "type": "music",
+      "duration": 259.464,
+      "audioFileName": "HoneyFM - Brandy, Monica - The Boy Is Mine.mp3"
+    },
+    {
+      "id": "honeyFM-0096",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 13.56,
+      "audioFileName": "HoneyFM - DJ outro 4 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0097",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 66.336,
+      "audioFileName": "HoneyFM - Show link 7.mp3"
+    },
+    {
+      "id": "honeyFM-0098",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 3.744,
+      "audioFileName": "HoneyFM - DJ line 257.mp3"
+    },
+    {
+      "id": "honeyFM-0042",
+      "title": "Cyclone",
+      "artist": "Babybash, Tpain",
+      "type": "dj",
+      "duration": 4.392,
+      "audioFileName": "HoneyFM - DJ intro - Cyclone (2).mp3"
+    },
+    {
+      "id": "honeyFM-0043-intro-variant-2",
+      "title": "Cyclone",
+      "artist": "Babybash, Tpain",
+      "type": "music",
+      "duration": 198.432,
+      "audioFileName": "HoneyFM - Babybash, Tpain - Cyclone.mp3"
+    },
+    {
+      "id": "honeyFM-0099",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 177.0,
+      "audioFileName": "HoneyFM - Talk 5.mp3"
+    },
+    {
+      "id": "honeyFM-0100",
+      "title": "Music Bed",
+      "artist": "Honey FM",
+      "type": "other",
+      "duration": 73.248,
+      "audioFileName": "HoneyFM - Music bed 6.mp3"
+    },
+    {
+      "id": "honeyFM-0101",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 40.68,
+      "audioFileName": "HoneyFM - Advert 063.mp3"
+    },
+    {
+      "id": "honeyFM-0102",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 42.792,
+      "audioFileName": "HoneyFM - Advert 065.mp3"
+    },
+    {
+      "id": "honeyFM-0103",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 40.44,
+      "audioFileName": "HoneyFM - Advert 067.mp3"
+    },
+    {
+      "id": "honeyFM-0104",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 6.408,
+      "audioFileName": "HoneyFM - DJ intro 6 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0105",
+      "title": "Pullin Me Back",
+      "artist": "Chingy, Tyrese",
+      "type": "music",
+      "duration": 205.512,
+      "audioFileName": "HoneyFM - Chingy, Tyrese - Pullin Me Back.mp3"
+    },
+    {
+      "id": "honeyFM-0106",
+      "title": "Pullin Me Back",
+      "artist": "Chingy, Tyrese",
+      "type": "dj",
+      "duration": 4.848,
+      "audioFileName": "HoneyFM - DJ outro - Pullin Me Back (1).mp3"
+    },
+    {
+      "id": "honeyFM-0107",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.4,
+      "audioFileName": "HoneyFM - Jingle 12.mp3"
+    },
+    {
+      "id": "honeyFM-0108",
+      "title": "I Adore Mi Amor",
+      "artist": "Colormebadd",
+      "type": "dj",
+      "duration": 3.552,
+      "audioFileName": "HoneyFM - DJ intro - I Adore Mi Amor (1).mp3"
+    },
+    {
+      "id": "honeyFM-0109",
+      "title": "I Adore Mi Amor",
+      "artist": "Colormebadd",
+      "type": "music",
+      "duration": 272.52,
+      "audioFileName": "HoneyFM - Colormebadd - I Adore Mi Amor.mp3"
+    },
+    {
+      "id": "honeyFM-0110",
+      "title": "I Adore Mi Amor",
+      "artist": "Colormebadd",
+      "type": "dj",
+      "duration": 5.424,
+      "audioFileName": "HoneyFM - DJ outro - I Adore Mi Amor (1).mp3"
+    },
+    {
+      "id": "honeyFM-0111",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 12.168,
+      "audioFileName": "HoneyFM - DJ outro 6.mp3"
+    },
+    {
+      "id": "honeyFM-0112",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.16,
+      "audioFileName": "HoneyFM - Jingle 13.mp3"
+    },
+    {
+      "id": "honeyFM-0113",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 78.984,
+      "audioFileName": "HoneyFM - Show link 8.mp3"
+    },
+    {
+      "id": "honeyFM-0114",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 8.52,
+      "audioFileName": "HoneyFM - DJ line 259.mp3"
+    },
+    {
+      "id": "honeyFM-0115",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 15.792,
+      "audioFileName": "HoneyFM - DJ talk 6.mp3"
+    },
+    {
+      "id": "honeyFM-0116",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 37.68,
+      "audioFileName": "HoneyFM - Advert 069.mp3"
+    },
+    {
+      "id": "honeyFM-0117",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 38.616,
+      "audioFileName": "HoneyFM - Advert 081.mp3"
+    },
+    {
+      "id": "honeyFM-0118",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 52.392,
+      "audioFileName": "HoneyFM - Advert 083.mp3"
+    },
+    {
+      "id": "honeyFM-0119",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 21.576,
+      "audioFileName": "HoneyFM - DJ intro 7.mp3"
+    },
+    {
+      "id": "honeyFM-0120",
+      "title": "Lady",
+      "artist": "Dangelo",
+      "type": "music",
+      "duration": 244.104,
+      "audioFileName": "HoneyFM - Dangelo - Lady.mp3"
+    },
+    {
+      "id": "honeyFM-0121",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.448,
+      "audioFileName": "HoneyFM - Jingle 14.mp3"
+    },
+    {
+      "id": "honeyFM-0122",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 6.624,
+      "audioFileName": "HoneyFM - DJ intro 7 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0123",
+      "title": "After The Love Is Gone",
+      "artist": "Earthwindfire",
+      "type": "music",
+      "duration": 261.384,
+      "audioFileName": "HoneyFM - Earthwindfire - After The Love Is Gone.mp3"
+    },
+    {
+      "id": "honeyFM-0124",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.928,
+      "audioFileName": "HoneyFM - Jingle 15.mp3"
+    },
+    {
+      "id": "honeyFM-0126",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 56.184,
+      "audioFileName": "HoneyFM - Show link 9.mp3"
+    },
+    {
+      "id": "honeyFM-0127",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 6.456,
+      "audioFileName": "HoneyFM - DJ line 261.mp3"
+    },
+    {
+      "id": "honeyFM-0128",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 109.608,
+      "audioFileName": "HoneyFM - Talk 6.mp3"
+    },
+    {
+      "id": "honeyFM-0129",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 43.896,
+      "audioFileName": "HoneyFM - Advert 089.mp3"
+    },
+    {
+      "id": "honeyFM-0130",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 36.888,
+      "audioFileName": "HoneyFM - Advert 090.mp3"
+    },
+    {
+      "id": "honeyFM-0131",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 32.592,
+      "audioFileName": "HoneyFM - Advert 091.mp3"
+    },
+    {
+      "id": "honeyFM-0132",
+      "title": "I Need A Freak",
+      "artist": "Egyptianlover",
+      "type": "dj",
+      "duration": 35.52,
+      "audioFileName": "HoneyFM - DJ intro - I Need A Freak (1).mp3"
+    },
+    {
+      "id": "honeyFM-0133",
+      "title": "I Need A Freak",
+      "artist": "Egyptianlover",
+      "type": "music",
+      "duration": 289.464,
+      "audioFileName": "HoneyFM - Egyptianlover - I Need A Freak.mp3"
+    },
+    {
+      "id": "honeyFM-0134",
+      "title": "I Need A Freak",
+      "artist": "Egyptianlover",
+      "type": "dj",
+      "duration": 8.784,
+      "audioFileName": "HoneyFM - DJ outro - I Need A Freak (1).mp3"
+    },
+    {
+      "id": "honeyFM-0135",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 5.016,
+      "audioFileName": "HoneyFM - DJ outro 6 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0136",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 15.576,
+      "audioFileName": "HoneyFM - DJ intro 8 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0137",
+      "title": "Love Like This",
+      "artist": "Faithevans",
+      "type": "dj",
+      "duration": 5.328,
+      "audioFileName": "HoneyFM - DJ intro - Love Like This (1).mp3"
+    },
+    {
+      "id": "honeyFM-0138",
+      "title": "Love Like This",
+      "artist": "Faithevans",
+      "type": "music",
+      "duration": 263.136,
+      "audioFileName": "HoneyFM - Faithevans - Love Like This.mp3"
+    },
+    {
+      "id": "honeyFM-0139",
+      "title": "Love Like This",
+      "artist": "Faithevans",
+      "type": "dj",
+      "duration": 3.24,
+      "audioFileName": "HoneyFM - DJ outro - Love Like This (1).mp3"
+    },
+    {
+      "id": "honeyFM-0140",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.448,
+      "audioFileName": "HoneyFM - Jingle 16.mp3"
+    },
+    {
+      "id": "honeyFM-0141",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 53.28,
+      "audioFileName": "HoneyFM - Show link 10.mp3"
+    },
+    {
+      "id": "honeyFM-0142",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 16.416,
+      "audioFileName": "HoneyFM - DJ line 262.mp3"
+    },
+    {
+      "id": "honeyFM-0143",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 23.664,
+      "audioFileName": "HoneyFM - DJ talk 7.mp3"
+    },
+    {
+      "id": "honeyFM-0144",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 46.08,
+      "audioFileName": "HoneyFM - Advert 093.mp3"
+    },
+    {
+      "id": "honeyFM-0145",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 58.08,
+      "audioFileName": "HoneyFM - Advert 094.mp3"
+    },
+    {
+      "id": "honeyFM-0146",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 30.12,
+      "audioFileName": "HoneyFM - Advert 105.mp3"
+    },
+    {
+      "id": "honeyFM-0147",
+      "title": "Shake You Down",
+      "artist": "Gregoryabbott",
+      "type": "dj",
+      "duration": 17.016,
+      "audioFileName": "HoneyFM - DJ intro - Shake You Down (1).mp3"
+    },
+    {
+      "id": "honeyFM-0148",
+      "title": "Shake You Down",
+      "artist": "Gregoryabbott",
+      "type": "music",
+      "duration": 234.624,
+      "audioFileName": "HoneyFM - Gregoryabbott - Shake You Down.mp3"
+    },
+    {
+      "id": "honeyFM-0149",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 6.12,
+      "audioFileName": "HoneyFM - DJ outro 7 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0150",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 17.76,
+      "audioFileName": "HoneyFM - Jingle 17.mp3"
+    },
+    {
+      "id": "honeyFM-0151",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 7.584,
+      "audioFileName": "HoneyFM - DJ intro 9.mp3"
+    },
+    {
+      "id": "honeyFM-0152",
+      "title": "Tell Me",
+      "artist": "Groovetheory",
+      "type": "dj",
+      "duration": 3.792,
+      "audioFileName": "HoneyFM - DJ intro - Tell Me (1).mp3"
+    },
+    {
+      "id": "honeyFM-0153",
+      "title": "Tell Me",
+      "artist": "Groovetheory",
+      "type": "music",
+      "duration": 218.232,
+      "audioFileName": "HoneyFM - Groovetheory - Tell Me.mp3"
+    },
+    {
+      "id": "honeyFM-0154",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.424,
+      "audioFileName": "HoneyFM - Jingle 18.mp3"
+    },
+    {
+      "id": "honeyFM-0155",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 46.056,
+      "audioFileName": "HoneyFM - Show link 11.mp3"
+    },
+    {
+      "id": "honeyFM-0156",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 5.808,
+      "audioFileName": "HoneyFM - DJ line 263.mp3"
+    },
+    {
+      "id": "honeyFM-0157",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 131.568,
+      "audioFileName": "HoneyFM - Talk 7.mp3"
+    },
+    {
+      "id": "honeyFM-0195",
+      "title": "Ad Break",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 8.16,
+      "audioFileName": "HoneyFM - DJ - over to the adverts 6.mp3"
+    },
+    {
+      "id": "honeyFM-0158",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 33.096,
+      "audioFileName": "HoneyFM - Advert 110.mp3"
+    },
+    {
+      "id": "honeyFM-0159",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 49.416,
+      "audioFileName": "HoneyFM - Advert 114.mp3"
+    },
+    {
+      "id": "honeyFM-0160",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 4.776,
+      "audioFileName": "HoneyFM - DJ intro 10.mp3"
+    },
+    {
+      "id": "honeyFM-0161",
+      "title": "Where The Party At",
+      "artist": "Jaggededge, Nelly",
+      "type": "dj",
+      "duration": 6.816,
+      "audioFileName": "HoneyFM - DJ intro - Where The Party At (1).mp3"
+    },
+    {
+      "id": "honeyFM-0162",
+      "title": "Where The Party At",
+      "artist": "Jaggededge, Nelly",
+      "type": "music",
+      "duration": 214.296,
+      "audioFileName": "HoneyFM - Jaggededge, Nelly - Where The Party At.mp3"
+    },
+    {
+      "id": "honeyFM-0163",
+      "title": "Where The Party At",
+      "artist": "Jaggededge, Nelly",
+      "type": "dj",
+      "duration": 5.784,
+      "audioFileName": "HoneyFM - DJ outro - Where The Party At (1).mp3"
+    },
+    {
+      "id": "honeyFM-0164",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 11.232,
+      "audioFileName": "HoneyFM - DJ outro 8.mp3"
+    },
+    {
+      "id": "honeyFM-0165",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.816,
+      "audioFileName": "HoneyFM - Jingle 19.mp3"
+    },
+    {
+      "id": "honeyFM-0166",
+      "title": "Birthday Sex",
+      "artist": "Jeremih",
+      "type": "dj",
+      "duration": 24.48,
+      "audioFileName": "HoneyFM - DJ intro - Birthday Sex (1).mp3"
+    },
+    {
+      "id": "honeyFM-0167",
+      "title": "Birthday Sex",
+      "artist": "Jeremih",
+      "type": "music",
+      "duration": 218.112,
+      "audioFileName": "HoneyFM - Jeremih - Birthday Sex.mp3"
+    },
+    {
+      "id": "honeyFM-0168",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.76,
+      "audioFileName": "HoneyFM - Jingle 20.mp3"
+    },
+    {
+      "id": "honeyFM-0170",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 66.576,
+      "audioFileName": "HoneyFM - Show link 12.mp3"
+    },
+    {
+      "id": "honeyFM-0171",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 6.96,
+      "audioFileName": "HoneyFM - DJ line 264.mp3"
+    },
+    {
+      "id": "honeyFM-0172",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 27.96,
+      "audioFileName": "HoneyFM - DJ talk 8.mp3"
+    },
+    {
+      "id": "honeyFM-0173",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 38.76,
+      "audioFileName": "HoneyFM - Advert 116.mp3"
+    },
+    {
+      "id": "honeyFM-0174",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 30.192,
+      "audioFileName": "HoneyFM - Advert 118.mp3"
+    },
+    {
+      "id": "honeyFM-0175",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "HoneyFM - DJ intro 11.mp3"
+    },
+    {
+      "id": "honeyFM-0176",
+      "title": "Feenin Night",
+      "artist": "Jodeci",
+      "type": "music",
+      "duration": 311.568,
+      "audioFileName": "HoneyFM - Jodeci - Feenin Night.mp3"
+    },
+    {
+      "id": "honeyFM-0177",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 16.752,
+      "audioFileName": "HoneyFM - DJ intro 11 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0178",
+      "title": "Feenin",
+      "artist": "Jodeci",
+      "type": "music",
+      "duration": 311.568,
+      "audioFileName": "HoneyFM - Jodeci - Feenin.mp3"
+    },
+    {
+      "id": "honeyFM-0179",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 8.16,
+      "audioFileName": "HoneyFM - DJ outro 9.mp3"
+    },
+    {
+      "id": "honeyFM-0180",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.968,
+      "audioFileName": "HoneyFM - Jingle 21.mp3"
+    },
+    {
+      "id": "honeyFM-0181",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 48.576,
+      "audioFileName": "HoneyFM - Show link 13.mp3"
+    },
+    {
+      "id": "honeyFM-0182",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 10.464,
+      "audioFileName": "HoneyFM - DJ line 266.mp3"
+    },
+    {
+      "id": "honeyFM-0183",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 274.416,
+      "audioFileName": "HoneyFM - Talk 8.mp3"
+    },
+    {
+      "id": "honeyFM-0184",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 39.0,
+      "audioFileName": "HoneyFM - Advert 120.mp3"
+    },
+    {
+      "id": "honeyFM-0185",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 42.096,
+      "audioFileName": "HoneyFM - Advert 122.mp3"
+    },
+    {
+      "id": "honeyFM-0006",
+      "title": "Looking For A New Love",
+      "artist": "Jodywatley",
+      "type": "dj",
+      "duration": 20.736,
+      "audioFileName": "HoneyFM - DJ intro 1.mp3"
+    },
+    {
+      "id": "honeyFM-0186",
+      "title": "Looking For A New Love",
+      "artist": "Jodywatley",
+      "type": "music",
+      "duration": 291.72,
+      "audioFileName": "HoneyFM - Jodywatley - Looking For A New Love.mp3"
+    },
+    {
+      "id": "honeyFM-0187",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.832,
+      "audioFileName": "HoneyFM - Jingle 22.mp3"
+    },
+    {
+      "id": "honeyFM-0188",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 5.952,
+      "audioFileName": "HoneyFM - DJ intro 12.mp3"
+    },
+    {
+      "id": "honeyFM-0189",
+      "title": "Ride Wit U",
+      "artist": "Joe, Gunit",
+      "type": "dj",
+      "duration": 3.768,
+      "audioFileName": "HoneyFM - DJ intro - Ride Wit U (1).mp3"
+    },
+    {
+      "id": "honeyFM-0190",
+      "title": "Ride Wit U",
+      "artist": "Joe, Gunit",
+      "type": "music",
+      "duration": 217.488,
+      "audioFileName": "HoneyFM - Joe, Gunit - Ride Wit U.mp3"
+    },
+    {
+      "id": "honeyFM-0191",
+      "title": "Ride Wit U",
+      "artist": "Joe, Gunit",
+      "type": "dj",
+      "duration": 3.768,
+      "audioFileName": "HoneyFM - DJ outro - Ride Wit U (1).mp3"
+    },
+    {
+      "id": "honeyFM-0192",
+      "title": "Ride Wit U",
+      "artist": "Joe, Gunit",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "HoneyFM - DJ outro - Ride Wit U (2).mp3"
+    },
+    {
+      "id": "honeyFM-0193",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 8.52,
+      "audioFileName": "HoneyFM - DJ outro 10.mp3"
+    },
+    {
+      "id": "honeyFM-0194",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.28,
+      "audioFileName": "HoneyFM - Jingle 23.mp3"
+    },
+    {
+      "id": "honeyFM-0196",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 57.936,
+      "audioFileName": "HoneyFM - Show link 14.mp3"
+    },
+    {
+      "id": "honeyFM-0197",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 11.184,
+      "audioFileName": "HoneyFM - DJ line 268.mp3"
+    },
+    {
+      "id": "honeyFM-0198",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 26.28,
+      "audioFileName": "HoneyFM - DJ talk 9.mp3"
+    },
+    {
+      "id": "honeyFM-0199",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 51.744,
+      "audioFileName": "HoneyFM - Advert 127.mp3"
+    },
+    {
+      "id": "honeyFM-0200",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 29.304,
+      "audioFileName": "HoneyFM - Advert 129.mp3"
+    },
+    {
+      "id": "honeyFM-0328",
+      "title": "What About Your Friends",
+      "artist": "Tlc",
+      "type": "dj",
+      "duration": 3.12,
+      "audioFileName": "HoneyFM - DJ intro - What About Your Friends (2).mp3"
+    },
+    {
+      "id": "honeyFM-0329-intro-variant-2",
+      "title": "What About Your Friends",
+      "artist": "Tlc",
+      "type": "music",
+      "duration": 260.76,
+      "audioFileName": "HoneyFM - Tlc - What About Your Friends.mp3"
+    },
+    {
+      "id": "honeyFM-0201",
+      "title": "Twisted",
+      "artist": "Keithsweat",
+      "type": "music",
+      "duration": 241.968,
+      "audioFileName": "HoneyFM - Keithsweat - Twisted.mp3"
+    },
+    {
+      "id": "honeyFM-0202",
+      "title": "Twisted",
+      "artist": "Keithsweat",
+      "type": "dj",
+      "duration": 2.256,
+      "audioFileName": "HoneyFM - DJ outro - Twisted (1).mp3"
+    },
+    {
+      "id": "honeyFM-0203",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.48,
+      "audioFileName": "HoneyFM - Jingle 24.mp3"
+    },
+    {
+      "id": "honeyFM-0204",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 4.944,
+      "audioFileName": "HoneyFM - DJ intro 13.mp3"
+    },
+    {
+      "id": "honeyFM-0205",
+      "title": "Intimate Connection",
+      "artist": "Kleeer",
+      "type": "music",
+      "duration": 251.352,
+      "audioFileName": "HoneyFM - Kleeer - Intimate Connection.mp3"
+    },
+    {
+      "id": "honeyFM-0206",
+      "title": "Intimate Connection",
+      "artist": "Kleeer",
+      "type": "dj",
+      "duration": 21.504,
+      "audioFileName": "HoneyFM - DJ outro - Intimate Connection (1).mp3"
+    },
+    {
+      "id": "honeyFM-0207",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 13.08,
+      "audioFileName": "HoneyFM - DJ outro 12.mp3"
+    },
+    {
+      "id": "honeyFM-0208",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.352,
+      "audioFileName": "HoneyFM - Jingle 25.mp3"
+    },
+    {
+      "id": "honeyFM-0210",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 49.152,
+      "audioFileName": "HoneyFM - Show link 15.mp3"
+    },
+    {
+      "id": "honeyFM-0211",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 8.28,
+      "audioFileName": "HoneyFM - DJ line 269.mp3"
+    },
+    {
+      "id": "honeyFM-0212",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 209.544,
+      "audioFileName": "HoneyFM - Talk 9.mp3"
+    },
+    {
+      "id": "honeyFM-0213",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 34.872,
+      "audioFileName": "HoneyFM - Advert 134.mp3"
+    },
+    {
+      "id": "honeyFM-0214",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 38.376,
+      "audioFileName": "HoneyFM - Advert 136.mp3"
+    },
+    {
+      "id": "honeyFM-0215",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 20.376,
+      "audioFileName": "HoneyFM - DJ intro 13 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0216",
+      "title": "Casanova",
+      "artist": "Levert",
+      "type": "dj",
+      "duration": 8.4,
+      "audioFileName": "HoneyFM - DJ intro - Casanova (1).mp3"
+    },
+    {
+      "id": "honeyFM-0217",
+      "title": "Casanova",
+      "artist": "Levert",
+      "type": "music",
+      "duration": 240.936,
+      "audioFileName": "HoneyFM - Levert - Casanova.mp3"
+    },
+    {
+      "id": "honeyFM-0218",
+      "title": "Slow Down",
+      "artist": "Looseends",
+      "type": "dj",
+      "duration": 26.64,
+      "audioFileName": "HoneyFM - DJ intro - Slow Down (1).mp3"
+    },
+    {
+      "id": "honeyFM-0219",
+      "title": "Slow Down",
+      "artist": "Looseends",
+      "type": "music",
+      "duration": 286.608,
+      "audioFileName": "HoneyFM - Looseends - Slow Down.mp3"
+    },
+    {
+      "id": "honeyFM-0220",
+      "title": "Slow Down",
+      "artist": "Looseends",
+      "type": "dj",
+      "duration": 5.616,
+      "audioFileName": "HoneyFM - DJ outro - Slow Down (1).mp3"
+    },
+    {
+      "id": "honeyFM-0221",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.056,
+      "audioFileName": "HoneyFM - Jingle 27.mp3"
+    },
+    {
+      "id": "honeyFM-0222",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 58.272,
+      "audioFileName": "HoneyFM - Show link 16.mp3"
+    },
+    {
+      "id": "honeyFM-0223",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 3.456,
+      "audioFileName": "HoneyFM - DJ line 271.mp3"
+    },
+    {
+      "id": "honeyFM-0224",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 28.656,
+      "audioFileName": "HoneyFM - DJ talk 10.mp3"
+    },
+    {
+      "id": "honeyFM-0225",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 56.16,
+      "audioFileName": "HoneyFM - Advert 137.mp3"
+    },
+    {
+      "id": "honeyFM-0226",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 26.544,
+      "audioFileName": "HoneyFM - Advert 138.mp3"
+    },
+    {
+      "id": "honeyFM-0227",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 17.856,
+      "audioFileName": "HoneyFM - DJ intro 14 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0228",
+      "title": "Vision Of Love",
+      "artist": "Mariahcarey",
+      "type": "dj",
+      "duration": 21.264,
+      "audioFileName": "HoneyFM - DJ intro - Vision Of Love (1).mp3"
+    },
+    {
+      "id": "honeyFM-0229",
+      "title": "Vision Of Love",
+      "artist": "Mariahcarey",
+      "type": "music",
+      "duration": 202.56,
+      "audioFileName": "HoneyFM - Mariahcarey - Vision Of Love.mp3"
+    },
+    {
+      "id": "honeyFM-0230",
+      "title": "Vision Of Love",
+      "artist": "Mariahcarey",
+      "type": "dj",
+      "duration": 11.016,
+      "audioFileName": "HoneyFM - DJ outro - Vision Of Love (1).mp3"
+    },
+    {
+      "id": "honeyFM-0231",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 7.848,
+      "audioFileName": "HoneyFM - DJ outro 13 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0232",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.56,
+      "audioFileName": "HoneyFM - Jingle 28.mp3"
+    },
+    {
+      "id": "honeyFM-0233",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 23.088,
+      "audioFileName": "HoneyFM - DJ intro 16.mp3"
+    },
+    {
+      "id": "honeyFM-0234",
+      "title": "Get Your Number",
+      "artist": "Mariahcarey, Jermainedupri",
+      "type": "dj",
+      "duration": 7.176,
+      "audioFileName": "HoneyFM - DJ intro - Get Your Number (1).mp3"
+    },
+    {
+      "id": "honeyFM-0235",
+      "title": "Get Your Number",
+      "artist": "Mariahcarey, Jermainedupri",
+      "type": "music",
+      "duration": 195.312,
+      "audioFileName": "HoneyFM - Mariahcarey, Jermainedupri - Get Your Number.mp3"
+    },
+    {
+      "id": "honeyFM-0236",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.968,
+      "audioFileName": "HoneyFM - Jingle 29.mp3"
+    },
+    {
+      "id": "honeyFM-0237",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 60.144,
+      "audioFileName": "HoneyFM - Show link 17.mp3"
+    },
+    {
+      "id": "honeyFM-0238",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 8.112,
+      "audioFileName": "HoneyFM - DJ line 272.mp3"
+    },
+    {
+      "id": "honeyFM-0239",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 184.68,
+      "audioFileName": "HoneyFM - Talk 10.mp3"
+    },
+    {
+      "id": "honeyFM-0240",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 26.952,
+      "audioFileName": "HoneyFM - Advert 141.mp3"
+    },
+    {
+      "id": "honeyFM-0241",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 36.696,
+      "audioFileName": "HoneyFM - Advert 148.mp3"
+    },
+    {
+      "id": "honeyFM-0242",
+      "title": "My Life",
+      "artist": "Maryjblige",
+      "type": "music",
+      "duration": 240.168,
+      "audioFileName": "HoneyFM - Maryjblige - My Life.mp3"
+    },
+    {
+      "id": "honeyFM-0243",
+      "title": "My Life",
+      "artist": "Maryjblige",
+      "type": "dj",
+      "duration": 3.24,
+      "audioFileName": "HoneyFM - DJ outro - My Life (1).mp3"
+    },
+    {
+      "id": "honeyFM-0244",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "HoneyFM - DJ outro 14 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0245",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.96,
+      "audioFileName": "HoneyFM - Jingle 30.mp3"
+    },
+    {
+      "id": "honeyFM-0246",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 7.56,
+      "audioFileName": "HoneyFM - DJ intro 17.mp3"
+    },
+    {
+      "id": "honeyFM-0247",
+      "title": "Slow Jam",
+      "artist": "Midnightstar",
+      "type": "music",
+      "duration": 231.36,
+      "audioFileName": "HoneyFM - Midnightstar - Slow Jam.mp3"
+    },
+    {
+      "id": "honeyFM-0249",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 87.72,
+      "audioFileName": "HoneyFM - Show link 18.mp3"
+    },
+    {
+      "id": "honeyFM-0250",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 12.936,
+      "audioFileName": "HoneyFM - DJ line 276.mp3"
+    },
+    {
+      "id": "honeyFM-0251",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 18.552,
+      "audioFileName": "HoneyFM - DJ talk 11.mp3"
+    },
+    {
+      "id": "honeyFM-0252",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 31.272,
+      "audioFileName": "HoneyFM - Advert 151.mp3"
+    },
+    {
+      "id": "honeyFM-0253",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 31.56,
+      "audioFileName": "HoneyFM - Advert 152.mp3"
+    },
+    {
+      "id": "honeyFM-0254",
+      "title": "Get It On Tonite",
+      "artist": "Montelljordan",
+      "type": "dj",
+      "duration": 4.608,
+      "audioFileName": "HoneyFM - DJ intro - Get It On Tonite (1).mp3"
+    },
+    {
+      "id": "honeyFM-0255",
+      "title": "Get It On Tonite",
+      "artist": "Montelljordan",
+      "type": "music",
+      "duration": 243.792,
+      "audioFileName": "HoneyFM - Montelljordan - Get It On Tonite.mp3"
+    },
+    {
+      "id": "honeyFM-0256",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "HoneyFM - DJ outro 15.mp3"
+    },
+    {
+      "id": "honeyFM-0257",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.208,
+      "audioFileName": "HoneyFM - Jingle 31.mp3"
+    },
+    {
+      "id": "honeyFM-0258",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 7.824,
+      "audioFileName": "HoneyFM - DJ intro 18.mp3"
+    },
+    {
+      "id": "honeyFM-0259",
+      "title": "Too Close",
+      "artist": "Next",
+      "type": "music",
+      "duration": 244.752,
+      "audioFileName": "HoneyFM - Next - Too Close.mp3"
+    },
+    {
+      "id": "honeyFM-0260",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.288,
+      "audioFileName": "HoneyFM - Jingle 32.mp3"
+    },
+    {
+      "id": "honeyFM-0261",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 368.976,
+      "audioFileName": "HoneyFM - Show link 19.mp3"
+    },
+    {
+      "id": "honeyFM-0262",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 14.976,
+      "audioFileName": "HoneyFM - DJ line 277.mp3"
+    },
+    {
+      "id": "honeyFM-0263",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 232.2,
+      "audioFileName": "HoneyFM - Talk 11.mp3"
+    },
+    {
+      "id": "honeyFM-0264",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 52.2,
+      "audioFileName": "HoneyFM - Advert 155.mp3"
+    },
+    {
+      "id": "honeyFM-0265",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 20.04,
+      "audioFileName": "HoneyFM - Advert 158.mp3"
+    },
+    {
+      "id": "honeyFM-0266",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 8.976,
+      "audioFileName": "HoneyFM - DJ intro 20.mp3"
+    },
+    {
+      "id": "honeyFM-0267",
+      "title": "Handcuffs",
+      "artist": "Parliament",
+      "type": "dj",
+      "duration": 19.248,
+      "audioFileName": "HoneyFM - DJ intro - Handcuffs (1).mp3"
+    },
+    {
+      "id": "honeyFM-0268",
+      "title": "Handcuffs",
+      "artist": "Parliament",
+      "type": "music",
+      "duration": 225.576,
+      "audioFileName": "HoneyFM - Parliament - Handcuffs.mp3"
+    },
+    {
+      "id": "honeyFM-0269",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.752,
+      "audioFileName": "HoneyFM - Jingle 33.mp3"
+    },
+    {
+      "id": "honeyFM-0270",
+      "title": "Here We Go Again",
+      "artist": "Portrait",
+      "type": "dj",
+      "duration": 3.24,
+      "audioFileName": "HoneyFM - DJ intro - Here We Go Again (2).mp3"
+    },
+    {
+      "id": "honeyFM-0271",
+      "title": "Here We Go Again",
+      "artist": "Portrait",
+      "type": "music",
+      "duration": 247.776,
+      "audioFileName": "HoneyFM - Portrait - Here We Go Again.mp3"
+    },
+    {
+      "id": "honeyFM-0272",
+      "title": "Here We Go Again",
+      "artist": "Portrait",
+      "type": "dj",
+      "duration": 3.12,
+      "audioFileName": "HoneyFM - DJ outro - Here We Go Again (1).mp3"
+    },
+    {
+      "id": "honeyFM-0273",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 4.368,
+      "audioFileName": "HoneyFM - DJ outro 16.mp3"
+    },
+    {
+      "id": "honeyFM-0274",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.624,
+      "audioFileName": "HoneyFM - Jingle 34.mp3"
+    },
+    {
+      "id": "honeyFM-0275",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 450.072,
+      "audioFileName": "HoneyFM - Show link 20.mp3"
+    },
+    {
+      "id": "honeyFM-0276",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 13.488,
+      "audioFileName": "HoneyFM - DJ line 278.mp3"
+    },
+    {
+      "id": "honeyFM-0277",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 16.128,
+      "audioFileName": "HoneyFM - DJ talk 12.mp3"
+    },
+    {
+      "id": "honeyFM-0316",
+      "title": "Ad Break",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 7.92,
+      "audioFileName": "HoneyFM - DJ - over to the adverts 7.mp3"
+    },
+    {
+      "id": "honeyFM-0278",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 29.712,
+      "audioFileName": "HoneyFM - Advert 162.mp3"
+    },
+    {
+      "id": "honeyFM-0279",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 29.112,
+      "audioFileName": "HoneyFM - Advert 164.mp3"
+    },
+    {
+      "id": "honeyFM-0280",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 5.64,
+      "audioFileName": "HoneyFM - DJ intro 21.mp3"
+    },
+    {
+      "id": "honeyFM-0281",
+      "title": "On The Hotline",
+      "artist": "Prettyricky",
+      "type": "dj",
+      "duration": 6.192,
+      "audioFileName": "HoneyFM - DJ intro - On The Hotline (1).mp3"
+    },
+    {
+      "id": "honeyFM-0282",
+      "title": "On The Hotline",
+      "artist": "Prettyricky",
+      "type": "music",
+      "duration": 228.816,
+      "audioFileName": "HoneyFM - Prettyricky - On The Hotline.mp3"
+    },
+    {
+      "id": "honeyFM-0283",
+      "title": "On The Hotline",
+      "artist": "Prettyricky",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "HoneyFM - DJ outro - On The Hotline (2).mp3"
+    },
+    {
+      "id": "honeyFM-0284",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.76,
+      "audioFileName": "HoneyFM - Jingle 36.mp3"
+    },
+    {
+      "id": "honeyFM-0285",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "HoneyFM - DJ intro 23.mp3"
+    },
+    {
+      "id": "honeyFM-0286",
+      "title": "She Blew My Mind",
+      "artist": "Rickjames",
+      "type": "music",
+      "duration": 247.032,
+      "audioFileName": "HoneyFM - Rickjames - She Blew My Mind.mp3"
+    },
+    {
+      "id": "honeyFM-0287",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 7.92,
+      "audioFileName": "HoneyFM - DJ outro 16 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0289",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 61.344,
+      "audioFileName": "HoneyFM - Show link 21.mp3"
+    },
+    {
+      "id": "honeyFM-0290",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 9.408,
+      "audioFileName": "HoneyFM - DJ line 279.mp3"
+    },
+    {
+      "id": "honeyFM-0291",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 108.84,
+      "audioFileName": "HoneyFM - Talk 12.mp3"
+    },
+    {
+      "id": "honeyFM-0292",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 34.248,
+      "audioFileName": "HoneyFM - Advert 165.mp3"
+    },
+    {
+      "id": "honeyFM-0293",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 54.96,
+      "audioFileName": "HoneyFM - Advert 168.mp3"
+    },
+    {
+      "id": "honeyFM-0294",
+      "title": "Love Dont Live Here Anymore",
+      "artist": "Roseroyce",
+      "type": "dj",
+      "duration": 21.336,
+      "audioFileName": "HoneyFM - DJ intro - Love Dont Live Here Anymore (1).mp3"
+    },
+    {
+      "id": "honeyFM-0295",
+      "title": "Love Dont Live Here Anymore",
+      "artist": "Roseroyce",
+      "type": "music",
+      "duration": 229.872,
+      "audioFileName": "HoneyFM - Roseroyce - Love Dont Live Here Anymore.mp3"
+    },
+    {
+      "id": "honeyFM-0296",
+      "title": "Love Dont Live Here Anymore",
+      "artist": "Roseroyce",
+      "type": "dj",
+      "duration": 8.352,
+      "audioFileName": "HoneyFM - DJ outro - Love Dont Live Here Anymore (1).mp3"
+    },
+    {
+      "id": "honeyFM-0297",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.496,
+      "audioFileName": "HoneyFM - Jingle 37.mp3"
+    },
+    {
+      "id": "honeyFM-0298",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 8.016,
+      "audioFileName": "HoneyFM - DJ intro 24.mp3"
+    },
+    {
+      "id": "honeyFM-0299",
+      "title": "Silk Freak Me",
+      "artist": "Silk",
+      "type": "music",
+      "duration": 263.76,
+      "audioFileName": "HoneyFM - Silk - Silk Freak Me.mp3"
+    },
+    {
+      "id": "honeyFM-0300",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 13.176,
+      "audioFileName": "HoneyFM - DJ outro 17 (2).mp3"
+    },
+    {
+      "id": "honeyFM-0301",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.8,
+      "audioFileName": "HoneyFM - Jingle 38.mp3"
+    },
+    {
+      "id": "honeyFM-0368",
+      "title": "Im In Luv",
+      "artist": "Tpain, Mikejones",
+      "type": "dj",
+      "duration": 5.04,
+      "audioFileName": "HoneyFM - DJ intro - Im In Luv (2).mp3"
+    },
+    {
+      "id": "honeyFM-0369-intro-variant-2",
+      "title": "Im In Luv",
+      "artist": "Tpain, Mikejones",
+      "type": "music",
+      "duration": 251.16,
+      "audioFileName": "HoneyFM - Tpain, Mikejones - Im In Luv.mp3"
+    },
+    {
+      "id": "honeyFM-0302",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 102.48,
+      "audioFileName": "HoneyFM - Show link 22.mp3"
+    },
+    {
+      "id": "honeyFM-0303",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 7.56,
+      "audioFileName": "HoneyFM - DJ line 280.mp3"
+    },
+    {
+      "id": "honeyFM-0304",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 30.768,
+      "audioFileName": "HoneyFM - DJ talk 13.mp3"
+    },
+    {
+      "id": "honeyFM-0305",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 42.84,
+      "audioFileName": "HoneyFM - Advert 169.mp3"
+    },
+    {
+      "id": "honeyFM-0306",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 37.872,
+      "audioFileName": "HoneyFM - Advert 171.mp3"
+    },
+    {
+      "id": "honeyFM-0307",
+      "title": "Silk",
+      "artist": "Silk",
+      "type": "dj",
+      "duration": 3.048,
+      "audioFileName": "HoneyFM - DJ intro - Silk (1).mp3"
+    },
+    {
+      "id": "honeyFM-0308",
+      "title": "Silk",
+      "artist": "Silk",
+      "type": "music",
+      "duration": 259.344,
+      "audioFileName": "HoneyFM - Silk - Silk.mp3"
+    },
+    {
+      "id": "honeyFM-0309",
+      "title": "Silk",
+      "artist": "Silk",
+      "type": "dj",
+      "duration": 5.52,
+      "audioFileName": "HoneyFM - DJ outro - Silk (1).mp3"
+    },
+    {
+      "id": "honeyFM-0310",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.76,
+      "audioFileName": "HoneyFM - Jingle 39.mp3"
+    },
+    {
+      "id": "honeyFM-0311",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 13.512,
+      "audioFileName": "HoneyFM - DJ intro 25.mp3"
+    },
+    {
+      "id": "honeyFM-0312",
+      "title": "Optimistic",
+      "artist": "Soundsofblackness",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "HoneyFM - DJ intro - Optimistic (1).mp3"
+    },
+    {
+      "id": "honeyFM-0313",
+      "title": "Optimistic",
+      "artist": "Soundsofblackness",
+      "type": "music",
+      "duration": 230.352,
+      "audioFileName": "HoneyFM - Soundsofblackness - Optimistic.mp3"
+    },
+    {
+      "id": "honeyFM-0314",
+      "title": "Optimistic",
+      "artist": "Soundsofblackness",
+      "type": "dj",
+      "duration": 5.256,
+      "audioFileName": "HoneyFM - DJ outro - Optimistic (2).mp3"
+    },
+    {
+      "id": "honeyFM-0315",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 17.496,
+      "audioFileName": "HoneyFM - Jingle 40.mp3"
+    },
+    {
+      "id": "honeyFM-0317",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 29.064,
+      "audioFileName": "HoneyFM - Show link 23.mp3"
+    },
+    {
+      "id": "honeyFM-0318",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 6.264,
+      "audioFileName": "HoneyFM - DJ line 281.mp3"
+    },
+    {
+      "id": "honeyFM-0319",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 136.8,
+      "audioFileName": "HoneyFM - Talk 13.mp3"
+    },
+    {
+      "id": "honeyFM-0320",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 51.144,
+      "audioFileName": "HoneyFM - Advert 173.mp3"
+    },
+    {
+      "id": "honeyFM-0321",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 36.672,
+      "audioFileName": "HoneyFM - Advert 176.mp3"
+    },
+    {
+      "id": "honeyFM-0322",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 5.472,
+      "audioFileName": "HoneyFM - DJ intro 26.mp3"
+    },
+    {
+      "id": "honeyFM-0323",
+      "title": "Creep",
+      "artist": "Tlc",
+      "type": "dj",
+      "duration": 5.352,
+      "audioFileName": "HoneyFM - DJ intro - Creep (2).mp3"
+    },
+    {
+      "id": "honeyFM-0324",
+      "title": "Creep",
+      "artist": "Tlc",
+      "type": "music",
+      "duration": 228.696,
+      "audioFileName": "HoneyFM - Tlc - Creep.mp3"
+    },
+    {
+      "id": "honeyFM-0325",
+      "title": "Creep",
+      "artist": "Tlc",
+      "type": "dj",
+      "duration": 1.464,
+      "audioFileName": "HoneyFM - DJ outro - Creep (1).mp3"
+    },
+    {
+      "id": "honeyFM-0326",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 5.76,
+      "audioFileName": "HoneyFM - DJ outro 18.mp3"
+    },
+    {
+      "id": "honeyFM-0327",
+      "title": "What About Your Friends",
+      "artist": "Tlc",
+      "type": "dj",
+      "duration": 10.44,
+      "audioFileName": "HoneyFM - DJ intro - What About Your Friends (1).mp3"
+    },
+    {
+      "id": "honeyFM-0329",
+      "title": "What About Your Friends",
+      "artist": "Tlc",
+      "type": "music",
+      "duration": 260.76,
+      "audioFileName": "HoneyFM - Tlc - What About Your Friends.mp3"
+    },
+    {
+      "id": "honeyFM-0330",
+      "title": "What About Your Friends",
+      "artist": "Tlc",
+      "type": "dj",
+      "duration": 9.648,
+      "audioFileName": "HoneyFM - DJ outro - What About Your Friends (1).mp3"
+    },
+    {
+      "id": "honeyFM-0331",
+      "title": "What About Your Friends",
+      "artist": "Tlc",
+      "type": "dj",
+      "duration": 7.56,
+      "audioFileName": "HoneyFM - DJ outro - What About Your Friends (3).mp3"
+    },
+    {
+      "id": "honeyFM-0332",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.72,
+      "audioFileName": "HoneyFM - Jingle 41.mp3"
+    },
+    {
+      "id": "honeyFM-0334",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 38.952,
+      "audioFileName": "HoneyFM - Show link 24.mp3"
+    },
+    {
+      "id": "honeyFM-0335",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 5.256,
+      "audioFileName": "HoneyFM - DJ line 290.mp3"
+    },
+    {
+      "id": "honeyFM-0336",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 22.32,
+      "audioFileName": "HoneyFM - DJ talk 14.mp3"
+    },
+    {
+      "id": "honeyFM-0337",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 35.52,
+      "audioFileName": "HoneyFM - Advert 178.mp3"
+    },
+    {
+      "id": "honeyFM-0338",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 30.24,
+      "audioFileName": "HoneyFM - Advert 183.mp3"
+    },
+    {
+      "id": "honeyFM-0339",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 6.504,
+      "audioFileName": "HoneyFM - DJ intro 27.mp3"
+    },
+    {
+      "id": "honeyFM-0340",
+      "title": "Youre Makin Me High",
+      "artist": "Tonibraxton",
+      "type": "dj",
+      "duration": 3.864,
+      "audioFileName": "HoneyFM - DJ intro - Youre Makin Me High (2).mp3"
+    },
+    {
+      "id": "honeyFM-0341",
+      "title": "Youre Makin Me High",
+      "artist": "Tonibraxton",
+      "type": "music",
+      "duration": 235.944,
+      "audioFileName": "HoneyFM - Tonibraxton - Youre Makin Me High.mp3"
+    },
+    {
+      "id": "honeyFM-0342",
+      "title": "Youre Makin Me High",
+      "artist": "Tonibraxton",
+      "type": "dj",
+      "duration": 5.184,
+      "audioFileName": "HoneyFM - DJ outro - Youre Makin Me High (1).mp3"
+    },
+    {
+      "id": "honeyFM-0343",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 13.728,
+      "audioFileName": "HoneyFM - DJ outro 19.mp3"
+    },
+    {
+      "id": "honeyFM-0344",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.216,
+      "audioFileName": "HoneyFM - Jingle 42.mp3"
+    },
+    {
+      "id": "honeyFM-0345",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 7.896,
+      "audioFileName": "HoneyFM - DJ intro 31.mp3"
+    },
+    {
+      "id": "honeyFM-0346",
+      "title": "Hit The Freeway",
+      "artist": "Tonibraxton, Loon",
+      "type": "dj",
+      "duration": 6.672,
+      "audioFileName": "HoneyFM - DJ intro - Hit The Freeway (1).mp3"
+    },
+    {
+      "id": "honeyFM-0347",
+      "title": "Hit The Freeway",
+      "artist": "Tonibraxton, Loon",
+      "type": "music",
+      "duration": 229.152,
+      "audioFileName": "HoneyFM - Tonibraxton, Loon - Hit The Freeway.mp3"
+    },
+    {
+      "id": "honeyFM-0348",
+      "title": "Hit The Freeway",
+      "artist": "Tonibraxton, Loon",
+      "type": "dj",
+      "duration": 9.504,
+      "audioFileName": "HoneyFM - DJ outro - Hit The Freeway (1).mp3"
+    },
+    {
+      "id": "honeyFM-0349",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.92,
+      "audioFileName": "HoneyFM - Jingle 43.mp3"
+    },
+    {
+      "id": "honeyFM-0350",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 30.072,
+      "audioFileName": "HoneyFM - Show link 25.mp3"
+    },
+    {
+      "id": "honeyFM-0351",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 12.84,
+      "audioFileName": "HoneyFM - DJ line 294.mp3"
+    },
+    {
+      "id": "honeyFM-0352",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 20.88,
+      "audioFileName": "HoneyFM - DJ talk 15.mp3"
+    },
+    {
+      "id": "honeyFM-0353",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 33.696,
+      "audioFileName": "HoneyFM - Advert 185.mp3"
+    },
+    {
+      "id": "honeyFM-0354",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 33.336,
+      "audioFileName": "HoneyFM - Advert 188.mp3"
+    },
+    {
+      "id": "honeyFM-0355",
+      "title": "Feels Good",
+      "artist": "Tonytonitone",
+      "type": "music",
+      "duration": 230.88,
+      "audioFileName": "HoneyFM - Tonytonitone - Feels Good.mp3"
+    },
+    {
+      "id": "honeyFM-0356",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 11.976,
+      "audioFileName": "HoneyFM - DJ outro 21.mp3"
+    },
+    {
+      "id": "honeyFM-0357",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.176,
+      "audioFileName": "HoneyFM - Jingle 44.mp3"
+    },
+    {
+      "id": "honeyFM-0358",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 12.072,
+      "audioFileName": "HoneyFM - DJ intro 32.mp3"
+    },
+    {
+      "id": "honeyFM-0359",
+      "title": "Cant You See",
+      "artist": "Total, Thenotoriousbig",
+      "type": "dj",
+      "duration": 7.728,
+      "audioFileName": "HoneyFM - DJ intro - Cant You See (1).mp3"
+    },
+    {
+      "id": "honeyFM-0360",
+      "title": "Cant You See",
+      "artist": "Total, Thenotoriousbig",
+      "type": "music",
+      "duration": 226.896,
+      "audioFileName": "HoneyFM - Total, Thenotoriousbig - Cant You See.mp3"
+    },
+    {
+      "id": "honeyFM-0361",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.544,
+      "audioFileName": "HoneyFM - Jingle 45.mp3"
+    },
+    {
+      "id": "honeyFM-0362",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 25.56,
+      "audioFileName": "HoneyFM - Show link 26.mp3"
+    },
+    {
+      "id": "honeyFM-0363",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 6.528,
+      "audioFileName": "HoneyFM - DJ line 295.mp3"
+    },
+    {
+      "id": "honeyFM-0364",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 54.336,
+      "audioFileName": "HoneyFM - DJ talk 16.mp3"
+    },
+    {
+      "id": "honeyFM-0365",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 27.312,
+      "audioFileName": "HoneyFM - Advert 190.mp3"
+    },
+    {
+      "id": "honeyFM-0366",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 24.024,
+      "audioFileName": "HoneyFM - Advert 192.mp3"
+    },
+    {
+      "id": "honeyFM-0367",
+      "title": "Im In Luv",
+      "artist": "Tpain, Mikejones",
+      "type": "dj",
+      "duration": 24.432,
+      "audioFileName": "HoneyFM - DJ intro - Im In Luv (1).mp3"
+    },
+    {
+      "id": "honeyFM-0369",
+      "title": "Im In Luv",
+      "artist": "Tpain, Mikejones",
+      "type": "music",
+      "duration": 251.16,
+      "audioFileName": "HoneyFM - Tpain, Mikejones - Im In Luv.mp3"
+    },
+    {
+      "id": "honeyFM-0370",
+      "title": "Im In Luv",
+      "artist": "Tpain, Mikejones",
+      "type": "dj",
+      "duration": 12.696,
+      "audioFileName": "HoneyFM - DJ outro - Im In Luv (1).mp3"
+    },
+    {
+      "id": "honeyFM-0371",
+      "title": "Im In Luv",
+      "artist": "Tpain, Mikejones",
+      "type": "dj",
+      "duration": 6.744,
+      "audioFileName": "HoneyFM - DJ outro - Im In Luv (2).mp3"
+    },
+    {
+      "id": "honeyFM-0372",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 14.52,
+      "audioFileName": "HoneyFM - DJ intro 35.mp3"
+    },
+    {
+      "id": "honeyFM-0373",
+      "title": "Buy U A Drank",
+      "artist": "Tpain, Yungjoc",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "HoneyFM - DJ intro - Buy U A Drank (1).mp3"
+    },
+    {
+      "id": "honeyFM-0374",
+      "title": "Buy U A Drank",
+      "artist": "Tpain, Yungjoc",
+      "type": "music",
+      "duration": 228.648,
+      "audioFileName": "HoneyFM - Tpain, Yungjoc - Buy U A Drank.mp3"
+    },
+    {
+      "id": "honeyFM-0375",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 14.184,
+      "audioFileName": "HoneyFM - DJ outro 22.mp3"
+    },
+    {
+      "id": "honeyFM-0376",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.848,
+      "audioFileName": "HoneyFM - Jingle 46.mp3"
+    },
+    {
+      "id": "honeyFM-0378",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 36.12,
+      "audioFileName": "HoneyFM - Show link 27.mp3"
+    },
+    {
+      "id": "honeyFM-0379",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 19.296,
+      "audioFileName": "HoneyFM - DJ line 297.mp3"
+    },
+    {
+      "id": "honeyFM-0380",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 27.0,
+      "audioFileName": "HoneyFM - DJ talk 17.mp3"
+    },
+    {
+      "id": "honeyFM-0381",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 32.16,
+      "audioFileName": "HoneyFM - Advert 193.mp3"
+    },
+    {
+      "id": "honeyFM-0382",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 34.92,
+      "audioFileName": "HoneyFM - Advert 194.mp3"
+    },
+    {
+      "id": "honeyFM-0383",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 12.24,
+      "audioFileName": "HoneyFM - DJ intro 36.mp3"
+    },
+    {
+      "id": "honeyFM-0384",
+      "title": "Bad Girl Night",
+      "artist": "Usher",
+      "type": "music",
+      "duration": 260.496,
+      "audioFileName": "HoneyFM - Usher - Bad Girl Night.mp3"
+    },
+    {
+      "id": "honeyFM-0385",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.072,
+      "audioFileName": "HoneyFM - Jingle 47.mp3"
+    },
+    {
+      "id": "honeyFM-0386",
+      "title": "Bad Girl",
+      "artist": "Usher",
+      "type": "music",
+      "duration": 260.496,
+      "audioFileName": "HoneyFM - Usher - Bad Girl.mp3"
+    },
+    {
+      "id": "honeyFM-0387",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 12.72,
+      "audioFileName": "HoneyFM - DJ outro 24.mp3"
+    },
+    {
+      "id": "honeyFM-0388",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.728,
+      "audioFileName": "HoneyFM - Jingle 48.mp3"
+    },
+    {
+      "id": "honeyFM-0389",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 28.08,
+      "audioFileName": "HoneyFM - Show link 28.mp3"
+    },
+    {
+      "id": "honeyFM-0390",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 8.064,
+      "audioFileName": "HoneyFM - DJ line 300.mp3"
+    },
+    {
+      "id": "honeyFM-0391",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 20.28,
+      "audioFileName": "HoneyFM - DJ talk 18.mp3"
+    },
+    {
+      "id": "honeyFM-0392",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 47.496,
+      "audioFileName": "HoneyFM - Advert 195.mp3"
+    },
+    {
+      "id": "honeyFM-0393",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 54.048,
+      "audioFileName": "HoneyFM - Advert 201.mp3"
+    },
+    {
+      "id": "honeyFM-0394",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 11.52,
+      "audioFileName": "HoneyFM - DJ intro 37.mp3"
+    },
+    {
+      "id": "honeyFM-0395",
+      "title": "No Letting Go",
+      "artist": "Waynewonder",
+      "type": "music",
+      "duration": 193.296,
+      "audioFileName": "HoneyFM - Waynewonder - No Letting Go.mp3"
+    },
+    {
+      "id": "honeyFM-0396",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.344,
+      "audioFileName": "HoneyFM - Jingle 49.mp3"
+    },
+    {
+      "id": "honeyFM-0397",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 14.28,
+      "audioFileName": "HoneyFM - DJ intro 38.mp3"
+    },
+    {
+      "id": "honeyFM-0398",
+      "title": "Hey Mr DJ",
+      "artist": "Zhane",
+      "type": "music",
+      "duration": 243.288,
+      "audioFileName": "HoneyFM - Zhane - Hey Mr DJ.mp3"
+    },
+    {
+      "id": "honeyFM-0399",
+      "title": "Hey Mr DJ",
+      "artist": "Zhane",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "HoneyFM - DJ outro - Hey Mr DJ (1).mp3"
+    },
+    {
+      "id": "honeyFM-0400",
+      "title": "DJ Segment",
+      "artist": "Honey FM",
+      "type": "dj",
+      "duration": 11.904,
+      "audioFileName": "HoneyFM - DJ outro 25.mp3"
+    },
+    {
+      "id": "honeyFM-0401",
+      "title": "Honey FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.568,
+      "audioFileName": "HoneyFM - Jingle 50.mp3"
+    },
+    {
+      "id": "honeyFM-0403",
+      "title": "Show Link",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 27.96,
+      "audioFileName": "HoneyFM - Show link 29.mp3"
+    },
+    {
+      "id": "honeyFM-0404",
+      "title": "DJ Line",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 5.4,
+      "audioFileName": "HoneyFM - DJ line 301.mp3"
+    },
+    {
+      "id": "honeyFM-0405",
+      "title": "DJ Talk",
+      "artist": "Honey FM",
+      "type": "talk",
+      "duration": 55.344,
+      "audioFileName": "HoneyFM - DJ talk 19.mp3"
+    },
+    {
+      "id": "honeyFM-0406",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 28.776,
+      "audioFileName": "HoneyFM - Advert 206.mp3"
+    },
+    {
+      "id": "honeyFM-0407",
+      "title": "Advertisement",
+      "artist": "Honey FM",
+      "type": "advertisement",
+      "duration": 35.64,
+      "audioFileName": "HoneyFM - Advert 212.mp3"
+    }
+  ]
+}

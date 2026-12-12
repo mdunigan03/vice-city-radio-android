@@ -1,0 +1,3958 @@
+{
+  "stationID": "flashFM",
+  "revision": 2,
+  "segments": [
+    {
+      "id": "flashFM-0001",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.616,
+      "audioFileName": "FlashFM - Jingle 1.mp3"
+    },
+    {
+      "id": "flashFM-0003",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 2.448,
+      "audioFileName": "FlashFM - DJ - over to the adverts 1.mp3"
+    },
+    {
+      "id": "flashFM-0002",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 37.272,
+      "audioFileName": "FlashFM - Advert 001.mp3"
+    },
+    {
+      "id": "flashFM-0062",
+      "title": "Hot to Go!",
+      "artist": "Chappell Roan",
+      "type": "dj",
+      "duration": 5.88,
+      "audioFileName": "FlashFM - DJ intro - Hot To Go (2).mp3"
+    },
+    {
+      "id": "flashFM-0063-intro-variant-2",
+      "title": "Hot to Go!",
+      "artist": "Chappell Roan",
+      "type": "music",
+      "duration": 180.816,
+      "audioFileName": "FlashFM - Chappellroan - Hot To Go.mp3"
+    },
+    {
+      "id": "flashFM-0006",
+      "title": "Good Ones",
+      "artist": "Charli xcx",
+      "type": "dj",
+      "duration": 8.256,
+      "audioFileName": "FlashFM - DJ intro - Good Ones (1).mp3"
+    },
+    {
+      "id": "flashFM-0007",
+      "title": "Good Ones",
+      "artist": "Charli xcx",
+      "type": "music",
+      "duration": 132.24,
+      "audioFileName": "FlashFM - Charlixcx - Good Ones.mp3"
+    },
+    {
+      "id": "flashFM-0008",
+      "title": "Good Ones",
+      "artist": "Charli xcx",
+      "type": "dj",
+      "duration": 4.608,
+      "audioFileName": "FlashFM - DJ outro - Good Ones (1).mp3"
+    },
+    {
+      "id": "flashFM-0009",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 33.312,
+      "audioFileName": "FlashFM - Advert 008.mp3"
+    },
+    {
+      "id": "flashFM-0012",
+      "title": "Electric Feel",
+      "artist": "MGMT",
+      "type": "dj",
+      "duration": 4.776,
+      "audioFileName": "FlashFM - DJ intro - Electric Feel (1).mp3"
+    },
+    {
+      "id": "flashFM-0013",
+      "title": "Electric Feel",
+      "artist": "MGMT",
+      "type": "music",
+      "duration": 217.464,
+      "audioFileName": "FlashFM - Mgmt - Electric Feel.mp3"
+    },
+    {
+      "id": "flashFM-0014",
+      "title": "Electric Feel",
+      "artist": "MGMT",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "FlashFM - DJ outro - Electric Feel (1).mp3"
+    },
+    {
+      "id": "flashFM-0015",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.816,
+      "audioFileName": "FlashFM - Jingle 3.mp3"
+    },
+    {
+      "id": "flashFM-0016",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 33.144,
+      "audioFileName": "FlashFM - Advert 009.mp3"
+    },
+    {
+      "id": "flashFM-0019",
+      "title": "Love Sex Magic",
+      "artist": "Ciara ft. Justin Timberlake",
+      "type": "dj",
+      "duration": 4.872,
+      "audioFileName": "FlashFM - DJ intro - Love Sex Magic (1).mp3"
+    },
+    {
+      "id": "flashFM-0020",
+      "title": "Love Sex Magic",
+      "artist": "Ciara ft. Justin Timberlake",
+      "type": "music",
+      "duration": 217.392,
+      "audioFileName": "FlashFM - Ciara, Justin Timberlake - Love Sex Magic.mp3"
+    },
+    {
+      "id": "flashFM-0021",
+      "title": "Love Sex Magic",
+      "artist": "Ciara ft. Justin Timberlake",
+      "type": "dj",
+      "duration": 6.24,
+      "audioFileName": "FlashFM - DJ outro - Love Sex Magic (1).mp3"
+    },
+    {
+      "id": "flashFM-0022",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 41.664,
+      "audioFileName": "FlashFM - Advert 018.mp3"
+    },
+    {
+      "id": "flashFM-0026",
+      "title": "Spinning Around",
+      "artist": "Kylie Minogue",
+      "type": "dj",
+      "duration": 5.304,
+      "audioFileName": "FlashFM - DJ intro - Spinning Around (1).mp3"
+    },
+    {
+      "id": "flashFM-0027",
+      "title": "Spinning Around",
+      "artist": "Kylie Minogue",
+      "type": "music",
+      "duration": 182.088,
+      "audioFileName": "FlashFM - Kylieminogue - Spinning Around.mp3"
+    },
+    {
+      "id": "flashFM-0028",
+      "title": "Spinning Around",
+      "artist": "Kylie Minogue",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "FlashFM - DJ outro - Spinning Around (1).mp3"
+    },
+    {
+      "id": "flashFM-0029",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 30.24,
+      "audioFileName": "FlashFM - Advert 019.mp3"
+    },
+    {
+      "id": "flashFM-0032",
+      "title": "Hold On, We're Going Home",
+      "artist": "Drake ft. Majid Jordan",
+      "type": "dj",
+      "duration": 5.616,
+      "audioFileName": "FlashFM - DJ intro - Hold On Were Going Home (1).mp3"
+    },
+    {
+      "id": "flashFM-0033",
+      "title": "Hold On, We're Going Home",
+      "artist": "Drake ft. Majid Jordan",
+      "type": "music",
+      "duration": 203.664,
+      "audioFileName": "FlashFM - Drake - Hold On Were Going Home.mp3"
+    },
+    {
+      "id": "flashFM-0034",
+      "title": "Hold On, We're Going Home",
+      "artist": "Drake ft. Majid Jordan",
+      "type": "dj",
+      "duration": 4.368,
+      "audioFileName": "FlashFM - DJ outro - Hold On Were Going Home (1).mp3"
+    },
+    {
+      "id": "flashFM-0035",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.52,
+      "audioFileName": "FlashFM - Jingle 4.mp3"
+    },
+    {
+      "id": "flashFM-0038",
+      "title": "Lazy",
+      "artist": "X-Press 2 ft. David Byrne",
+      "type": "dj",
+      "duration": 5.664,
+      "audioFileName": "FlashFM - DJ intro - Lazy (1).mp3"
+    },
+    {
+      "id": "flashFM-0039",
+      "title": "Lazy",
+      "artist": "X-Press 2 ft. David Byrne",
+      "type": "music",
+      "duration": 235.08,
+      "audioFileName": "FlashFM - Xpress2, Davidbyrne - Lazy.mp3"
+    },
+    {
+      "id": "flashFM-0040",
+      "title": "Lazy",
+      "artist": "X-Press 2 ft. David Byrne",
+      "type": "dj",
+      "duration": 6.072,
+      "audioFileName": "FlashFM - DJ outro - Lazy (1).mp3"
+    },
+    {
+      "id": "flashFM-0041",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 34.92,
+      "audioFileName": "FlashFM - Advert 020.mp3"
+    },
+    {
+      "id": "flashFM-0044",
+      "title": "Fame Is a Gun",
+      "artist": "Addison Rae",
+      "type": "dj",
+      "duration": 6.072,
+      "audioFileName": "FlashFM - DJ intro - Fame Is A Gun (1).mp3"
+    },
+    {
+      "id": "flashFM-0045",
+      "title": "Fame Is a Gun",
+      "artist": "Addison Rae",
+      "type": "music",
+      "duration": 181.68,
+      "audioFileName": "FlashFM - Addisonrae - Fame Is A Gun.mp3"
+    },
+    {
+      "id": "flashFM-0046",
+      "title": "Fame Is a Gun",
+      "artist": "Addison Rae",
+      "type": "dj",
+      "duration": 3.672,
+      "audioFileName": "FlashFM - DJ outro - Fame Is A Gun (1).mp3"
+    },
+    {
+      "id": "flashFM-0047",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 70.248,
+      "audioFileName": "FlashFM - Advert 022.mp3"
+    },
+    {
+      "id": "flashFM-0085",
+      "title": "Gabriela",
+      "artist": "KATSEYE",
+      "type": "dj",
+      "duration": 6.312,
+      "audioFileName": "FlashFM - DJ intro 12.mp3"
+    },
+    {
+      "id": "flashFM-0051",
+      "title": "Gabriela",
+      "artist": "KATSEYE",
+      "type": "music",
+      "duration": 192.792,
+      "audioFileName": "FlashFM - Katseye - Gabriela.mp3"
+    },
+    {
+      "id": "flashFM-0052",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.04,
+      "audioFileName": "FlashFM - Jingle 5.mp3"
+    },
+    {
+      "id": "flashFM-0053",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 42.36,
+      "audioFileName": "FlashFM - Advert 027.mp3"
+    },
+    {
+      "id": "flashFM-0055",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.072,
+      "audioFileName": "FlashFM - DJ intro 1.mp3"
+    },
+    {
+      "id": "flashFM-0056",
+      "title": "Break Free",
+      "artist": "Ariana Grande ft. Zedd",
+      "type": "music",
+      "duration": 213.96,
+      "audioFileName": "FlashFM - Arianagrande, Zedd - Break Free.mp3"
+    },
+    {
+      "id": "flashFM-0057",
+      "title": "Break Free",
+      "artist": "Ariana Grande ft. Zedd",
+      "type": "dj",
+      "duration": 5.304,
+      "audioFileName": "FlashFM - DJ outro - Break Free (1).mp3"
+    },
+    {
+      "id": "flashFM-0058",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 41.232,
+      "audioFileName": "FlashFM - Advert 028.mp3"
+    },
+    {
+      "id": "flashFM-0059",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.68,
+      "audioFileName": "FlashFM - DJ intro 3.mp3"
+    },
+    {
+      "id": "flashFM-0060",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "FlashFM - DJ intro 4.mp3"
+    },
+    {
+      "id": "flashFM-0061",
+      "title": "Hot to Go!",
+      "artist": "Chappell Roan",
+      "type": "dj",
+      "duration": 7.008,
+      "audioFileName": "FlashFM - DJ intro - Hot To Go (1).mp3"
+    },
+    {
+      "id": "flashFM-0063",
+      "title": "Hot to Go!",
+      "artist": "Chappell Roan",
+      "type": "music",
+      "duration": 180.816,
+      "audioFileName": "FlashFM - Chappellroan - Hot To Go.mp3"
+    },
+    {
+      "id": "flashFM-0064",
+      "title": "Hot to Go!",
+      "artist": "Chappell Roan",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "FlashFM - DJ outro - Hot To Go (1).mp3"
+    },
+    {
+      "id": "flashFM-0065",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.52,
+      "audioFileName": "FlashFM - DJ intro 5.mp3"
+    },
+    {
+      "id": "flashFM-0066",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.08,
+      "audioFileName": "FlashFM - DJ intro 6.mp3"
+    },
+    {
+      "id": "flashFM-0067",
+      "title": "Earthquake",
+      "artist": "JISOO",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "FlashFM - DJ intro - Earthquake (1).mp3"
+    },
+    {
+      "id": "flashFM-0068",
+      "title": "Earthquake",
+      "artist": "JISOO",
+      "type": "music",
+      "duration": 188.4,
+      "audioFileName": "FlashFM - Jisoo - Earthquake.mp3"
+    },
+    {
+      "id": "flashFM-0069",
+      "title": "Earthquake",
+      "artist": "JISOO",
+      "type": "dj",
+      "duration": 3.168,
+      "audioFileName": "FlashFM - DJ outro - Earthquake (1).mp3"
+    },
+    {
+      "id": "flashFM-0070",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.08,
+      "audioFileName": "FlashFM - Jingle 6.mp3"
+    },
+    {
+      "id": "flashFM-0004",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.88,
+      "audioFileName": "FlashFM - DJ - over to the adverts 2.mp3"
+    },
+    {
+      "id": "flashFM-0071",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 65.472,
+      "audioFileName": "FlashFM - Advert 029.mp3"
+    },
+    {
+      "id": "flashFM-0072",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.104,
+      "audioFileName": "FlashFM - DJ intro 7.mp3"
+    },
+    {
+      "id": "flashFM-0073",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 15.12,
+      "audioFileName": "FlashFM - DJ intro 8.mp3"
+    },
+    {
+      "id": "flashFM-0074",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "FlashFM - DJ intro 9.mp3"
+    },
+    {
+      "id": "flashFM-0075",
+      "title": "Houdini",
+      "artist": "Dua Lipa",
+      "type": "dj",
+      "duration": 5.76,
+      "audioFileName": "FlashFM - DJ intro - Houdini (1).mp3"
+    },
+    {
+      "id": "flashFM-0076",
+      "title": "Houdini",
+      "artist": "Dua Lipa",
+      "type": "music",
+      "duration": 182.544,
+      "audioFileName": "FlashFM - Dualipa - Houdini.mp3"
+    },
+    {
+      "id": "flashFM-0077",
+      "title": "Houdini",
+      "artist": "Dua Lipa",
+      "type": "dj",
+      "duration": 3.456,
+      "audioFileName": "FlashFM - DJ outro - Houdini (1).mp3"
+    },
+    {
+      "id": "flashFM-0078",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 42.504,
+      "audioFileName": "FlashFM - Advert 035.mp3"
+    },
+    {
+      "id": "flashFM-0079",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.176,
+      "audioFileName": "FlashFM - DJ intro 10.mp3"
+    },
+    {
+      "id": "flashFM-0080",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 11.4,
+      "audioFileName": "FlashFM - DJ intro 11.mp3"
+    },
+    {
+      "id": "flashFM-0081",
+      "title": "Lunch",
+      "artist": "Billie Eilish",
+      "type": "dj",
+      "duration": 7.32,
+      "audioFileName": "FlashFM - DJ intro - Lunch (1).mp3"
+    },
+    {
+      "id": "flashFM-0082",
+      "title": "Lunch",
+      "artist": "Billie Eilish",
+      "type": "music",
+      "duration": 174.432,
+      "audioFileName": "FlashFM - Billieeilish - Lunch.mp3"
+    },
+    {
+      "id": "flashFM-0083",
+      "title": "Lunch",
+      "artist": "Billie Eilish",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "FlashFM - DJ outro - Lunch (1).mp3"
+    },
+    {
+      "id": "flashFM-0084",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 29.52,
+      "audioFileName": "FlashFM - Advert 039.mp3"
+    },
+    {
+      "id": "flashFM-0086",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.272,
+      "audioFileName": "FlashFM - DJ intro 13.mp3"
+    },
+    {
+      "id": "flashFM-0087",
+      "title": "Wanderlust",
+      "artist": "The Weeknd",
+      "type": "dj",
+      "duration": 4.464,
+      "audioFileName": "FlashFM - DJ intro - Wanderlust (1).mp3"
+    },
+    {
+      "id": "flashFM-0088",
+      "title": "Wanderlust",
+      "artist": "The Weeknd",
+      "type": "music",
+      "duration": 283.44,
+      "audioFileName": "FlashFM - Theweeknd - Wanderlust.mp3"
+    },
+    {
+      "id": "flashFM-0089",
+      "title": "Wanderlust",
+      "artist": "The Weeknd",
+      "type": "dj",
+      "duration": 5.064,
+      "audioFileName": "FlashFM - DJ outro - Wanderlust (1).mp3"
+    },
+    {
+      "id": "flashFM-0090",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 14.88,
+      "audioFileName": "FlashFM - Jingle 7.mp3"
+    },
+    {
+      "id": "flashFM-0091",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 69.48,
+      "audioFileName": "FlashFM - Advert 041.mp3"
+    },
+    {
+      "id": "flashFM-0092",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.464,
+      "audioFileName": "FlashFM - DJ intro 14.mp3"
+    },
+    {
+      "id": "flashFM-0093",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.2,
+      "audioFileName": "FlashFM - DJ intro 15.mp3"
+    },
+    {
+      "id": "flashFM-0095",
+      "title": "Dare",
+      "artist": "Gorillaz",
+      "type": "dj",
+      "duration": 6.648,
+      "audioFileName": "FlashFM - DJ intro - Dare (1).mp3"
+    },
+    {
+      "id": "flashFM-0096",
+      "title": "Dare",
+      "artist": "Gorillaz",
+      "type": "music",
+      "duration": 244.152,
+      "audioFileName": "FlashFM - Gorillaz, Shaunryder, Rosesgabor - Dare.mp3"
+    },
+    {
+      "id": "flashFM-0097",
+      "title": "Dare",
+      "artist": "Gorillaz",
+      "type": "dj",
+      "duration": 3.816,
+      "audioFileName": "FlashFM - DJ outro - Dare (1).mp3"
+    },
+    {
+      "id": "flashFM-0098",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 40.632,
+      "audioFileName": "FlashFM - Advert 047.mp3"
+    },
+    {
+      "id": "flashFM-0100",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.872,
+      "audioFileName": "FlashFM - DJ intro 19.mp3"
+    },
+    {
+      "id": "flashFM-0101",
+      "title": "Crush",
+      "artist": "Jennifer Paige",
+      "type": "dj",
+      "duration": 6.792,
+      "audioFileName": "FlashFM - DJ intro - Crush (1).mp3"
+    },
+    {
+      "id": "flashFM-0102",
+      "title": "Crush",
+      "artist": "Jennifer Paige",
+      "type": "music",
+      "duration": 189.456,
+      "audioFileName": "FlashFM - Jenniferpaige - Crush.mp3"
+    },
+    {
+      "id": "flashFM-0103",
+      "title": "Crush",
+      "artist": "Jennifer Paige",
+      "type": "dj",
+      "duration": 5.256,
+      "audioFileName": "FlashFM - DJ outro - Crush (1).mp3"
+    },
+    {
+      "id": "flashFM-0104",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 15.696,
+      "audioFileName": "FlashFM - Jingle 8.mp3"
+    },
+    {
+      "id": "flashFM-0105",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.104,
+      "audioFileName": "FlashFM - DJ intro 20.mp3"
+    },
+    {
+      "id": "flashFM-0106",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 12.48,
+      "audioFileName": "FlashFM - DJ intro 22.mp3"
+    },
+    {
+      "id": "flashFM-0107",
+      "title": "Around the World",
+      "artist": "Daft Punk",
+      "type": "dj",
+      "duration": 7.08,
+      "audioFileName": "FlashFM - DJ intro - Around The World (1).mp3"
+    },
+    {
+      "id": "flashFM-0109",
+      "title": "Around the World",
+      "artist": "Daft Punk",
+      "type": "music",
+      "duration": 231.12,
+      "audioFileName": "FlashFM - Daftpunk - Around The World.mp3"
+    },
+    {
+      "id": "flashFM-0110",
+      "title": "Around the World",
+      "artist": "Daft Punk",
+      "type": "dj",
+      "duration": 4.296,
+      "audioFileName": "FlashFM - DJ outro - Around The World (1).mp3"
+    },
+    {
+      "id": "flashFM-0111",
+      "title": "Around the World",
+      "artist": "Daft Punk",
+      "type": "dj",
+      "duration": 5.664,
+      "audioFileName": "FlashFM - DJ outro - Around The World (2).mp3"
+    },
+    {
+      "id": "flashFM-0112",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 35.664,
+      "audioFileName": "FlashFM - Advert 054.mp3"
+    },
+    {
+      "id": "flashFM-0113",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "FlashFM - DJ intro 23.mp3"
+    },
+    {
+      "id": "flashFM-0114",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.712,
+      "audioFileName": "FlashFM - DJ intro 24.mp3"
+    },
+    {
+      "id": "flashFM-0115",
+      "title": "Forever More",
+      "artist": "Moloko",
+      "type": "dj",
+      "duration": 4.056,
+      "audioFileName": "FlashFM - DJ intro - Forever More (1).mp3"
+    },
+    {
+      "id": "flashFM-0116",
+      "title": "Forever More",
+      "artist": "Moloko",
+      "type": "music",
+      "duration": 224.712,
+      "audioFileName": "FlashFM - Moloko - Forever More.mp3"
+    },
+    {
+      "id": "flashFM-0117",
+      "title": "Forever More",
+      "artist": "Moloko",
+      "type": "dj",
+      "duration": 5.304,
+      "audioFileName": "FlashFM - DJ outro - Forever More (1).mp3"
+    },
+    {
+      "id": "flashFM-0118",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 29.904,
+      "audioFileName": "FlashFM - Advert 060.mp3"
+    },
+    {
+      "id": "flashFM-0119",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 8.904,
+      "audioFileName": "FlashFM - DJ intro 25.mp3"
+    },
+    {
+      "id": "flashFM-0121",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.144,
+      "audioFileName": "FlashFM - DJ intro 28.mp3"
+    },
+    {
+      "id": "flashFM-0122",
+      "title": "Give Me All Your Luvin'",
+      "artist": "Madonna ft. Nicki Minaj & M.I.A.",
+      "type": "music",
+      "duration": 200.976,
+      "audioFileName": "FlashFM - Madonna, Nickiminaj, Mia - Give Me All Your Luvin.mp3"
+    },
+    {
+      "id": "flashFM-0123",
+      "title": "Give Me All Your Luvin'",
+      "artist": "Madonna ft. Nicki Minaj & M.I.A.",
+      "type": "dj",
+      "duration": 4.344,
+      "audioFileName": "FlashFM - DJ outro - Give Me All Your Luvin (1).mp3"
+    },
+    {
+      "id": "flashFM-0124",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.944,
+      "audioFileName": "FlashFM - Jingle 9.mp3"
+    },
+    {
+      "id": "flashFM-0125",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 41.352,
+      "audioFileName": "FlashFM - Advert 061.mp3"
+    },
+    {
+      "id": "flashFM-0126",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.76,
+      "audioFileName": "FlashFM - DJ intro 29.mp3"
+    },
+    {
+      "id": "flashFM-0127",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.008,
+      "audioFileName": "FlashFM - DJ intro 30.mp3"
+    },
+    {
+      "id": "flashFM-0128",
+      "title": "Lost",
+      "artist": "Frank Ocean",
+      "type": "dj",
+      "duration": 5.352,
+      "audioFileName": "FlashFM - DJ intro - Lost (1).mp3"
+    },
+    {
+      "id": "flashFM-0129",
+      "title": "Lost",
+      "artist": "Frank Ocean",
+      "type": "music",
+      "duration": 212.904,
+      "audioFileName": "FlashFM - Frankocean - Lost.mp3"
+    },
+    {
+      "id": "flashFM-0130",
+      "title": "Lost",
+      "artist": "Frank Ocean",
+      "type": "dj",
+      "duration": 7.08,
+      "audioFileName": "FlashFM - DJ outro - Lost (1).mp3"
+    },
+    {
+      "id": "flashFM-0131",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 44.712,
+      "audioFileName": "FlashFM - Advert 062.mp3"
+    },
+    {
+      "id": "flashFM-0132",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 11.16,
+      "audioFileName": "FlashFM - DJ intro 31.mp3"
+    },
+    {
+      "id": "flashFM-0133",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.36,
+      "audioFileName": "FlashFM - DJ intro 32.mp3"
+    },
+    {
+      "id": "flashFM-0134",
+      "title": "Sports Car",
+      "artist": "Tate McRae",
+      "type": "dj",
+      "duration": 3.48,
+      "audioFileName": "FlashFM - DJ intro - Sports Car (1).mp3"
+    },
+    {
+      "id": "flashFM-0135",
+      "title": "Sports Car",
+      "artist": "Tate McRae",
+      "type": "music",
+      "duration": 163.56,
+      "audioFileName": "FlashFM - Tatemcrae - Sports Car.mp3"
+    },
+    {
+      "id": "flashFM-0136",
+      "title": "Sports Car",
+      "artist": "Tate McRae",
+      "type": "dj",
+      "duration": 3.6,
+      "audioFileName": "FlashFM - DJ outro - Sports Car (1).mp3"
+    },
+    {
+      "id": "flashFM-0137",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 2.208,
+      "audioFileName": "FlashFM - DJ intro 33.mp3"
+    },
+    {
+      "id": "flashFM-0138",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 2.736,
+      "audioFileName": "FlashFM - DJ intro 34.mp3"
+    },
+    {
+      "id": "flashFM-0139",
+      "title": "Motivation",
+      "artist": "Kelly Rowland ft. Lil Wayne",
+      "type": "dj",
+      "duration": 6.888,
+      "audioFileName": "FlashFM - DJ intro - Motivation (1).mp3"
+    },
+    {
+      "id": "flashFM-0140",
+      "title": "Motivation",
+      "artist": "Kelly Rowland ft. Lil Wayne",
+      "type": "music",
+      "duration": 226.8,
+      "audioFileName": "FlashFM - Kellyrowland - Motivation.mp3"
+    },
+    {
+      "id": "flashFM-0141",
+      "title": "Motivation",
+      "artist": "Kelly Rowland ft. Lil Wayne",
+      "type": "dj",
+      "duration": 4.8,
+      "audioFileName": "FlashFM - DJ outro - Motivation (1).mp3"
+    },
+    {
+      "id": "flashFM-0142",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.952,
+      "audioFileName": "FlashFM - Jingle 10.mp3"
+    },
+    {
+      "id": "flashFM-0143",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 40.68,
+      "audioFileName": "FlashFM - Advert 063.mp3"
+    },
+    {
+      "id": "flashFM-0108",
+      "title": "Around the World",
+      "artist": "Daft Punk",
+      "type": "dj",
+      "duration": 5.376,
+      "audioFileName": "FlashFM - DJ intro - Around The World (2).mp3"
+    },
+    {
+      "id": "flashFM-0109-intro-variant-2",
+      "title": "Around the World",
+      "artist": "Daft Punk",
+      "type": "music",
+      "duration": 231.12,
+      "audioFileName": "FlashFM - Daftpunk - Around The World.mp3"
+    },
+    {
+      "id": "flashFM-0144",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 2.304,
+      "audioFileName": "FlashFM - DJ intro 35.mp3"
+    },
+    {
+      "id": "flashFM-0145",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 6.072,
+      "audioFileName": "FlashFM - DJ intro 36.mp3"
+    },
+    {
+      "id": "flashFM-0146",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.12,
+      "audioFileName": "FlashFM - DJ intro 37.mp3"
+    },
+    {
+      "id": "flashFM-0147",
+      "title": "Someday",
+      "artist": "Mariah Carey",
+      "type": "music",
+      "duration": 233.28,
+      "audioFileName": "FlashFM - Mariahcarey - Someday.mp3"
+    },
+    {
+      "id": "flashFM-0005",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.84,
+      "audioFileName": "FlashFM - DJ - over to the adverts 4.mp3"
+    },
+    {
+      "id": "flashFM-0148",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 42.792,
+      "audioFileName": "FlashFM - Advert 065.mp3"
+    },
+    {
+      "id": "flashFM-0149",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.672,
+      "audioFileName": "FlashFM - DJ intro 38.mp3"
+    },
+    {
+      "id": "flashFM-0150",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.36,
+      "audioFileName": "FlashFM - DJ intro 40.mp3"
+    },
+    {
+      "id": "flashFM-0151",
+      "title": "Mr. Cool",
+      "artist": "Kenya Grace",
+      "type": "dj",
+      "duration": 5.472,
+      "audioFileName": "FlashFM - DJ intro - Mr Cool (1).mp3"
+    },
+    {
+      "id": "flashFM-0152",
+      "title": "Mr. Cool",
+      "artist": "Kenya Grace",
+      "type": "music",
+      "duration": 216.288,
+      "audioFileName": "FlashFM - Kenyagrace - Mr Cool.mp3"
+    },
+    {
+      "id": "flashFM-0153",
+      "title": "Mr. Cool",
+      "artist": "Kenya Grace",
+      "type": "dj",
+      "duration": 6.672,
+      "audioFileName": "FlashFM - DJ outro - Mr Cool (1).mp3"
+    },
+    {
+      "id": "flashFM-0154",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 37.68,
+      "audioFileName": "FlashFM - Advert 069.mp3"
+    },
+    {
+      "id": "flashFM-0155",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.144,
+      "audioFileName": "FlashFM - DJ intro 41.mp3"
+    },
+    {
+      "id": "flashFM-0156",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "FlashFM - DJ intro 42.mp3"
+    },
+    {
+      "id": "flashFM-0157",
+      "title": "Persuasive",
+      "artist": "Doechii & SZA",
+      "type": "dj",
+      "duration": 5.376,
+      "audioFileName": "FlashFM - DJ intro - Persuasive (1).mp3"
+    },
+    {
+      "id": "flashFM-0158",
+      "title": "Persuasive",
+      "artist": "Doechii & SZA",
+      "type": "music",
+      "duration": 162.408,
+      "audioFileName": "FlashFM - Doechii, Sza - Persuasive.mp3"
+    },
+    {
+      "id": "flashFM-0159",
+      "title": "Persuasive",
+      "artist": "Doechii & SZA",
+      "type": "dj",
+      "duration": 5.304,
+      "audioFileName": "FlashFM - DJ outro - Persuasive (1).mp3"
+    },
+    {
+      "id": "flashFM-0160",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.328,
+      "audioFileName": "FlashFM - Jingle 11.mp3"
+    },
+    {
+      "id": "flashFM-0161",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 40.032,
+      "audioFileName": "FlashFM - Advert 072.mp3"
+    },
+    {
+      "id": "flashFM-0162",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 9.168,
+      "audioFileName": "FlashFM - DJ intro 43.mp3"
+    },
+    {
+      "id": "flashFM-0163",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 9.12,
+      "audioFileName": "FlashFM - DJ intro 44.mp3"
+    },
+    {
+      "id": "flashFM-0164",
+      "title": "Mine O' Mine",
+      "artist": "Aluna & Jayda G",
+      "type": "dj",
+      "duration": 6.0,
+      "audioFileName": "FlashFM - DJ intro - Mine O Mine (1).mp3"
+    },
+    {
+      "id": "flashFM-0165",
+      "title": "Mine O' Mine",
+      "artist": "Aluna & Jayda G",
+      "type": "music",
+      "duration": 183.264,
+      "audioFileName": "FlashFM - Aluna, Jaydag - Mine O Mine.mp3"
+    },
+    {
+      "id": "flashFM-0166",
+      "title": "Mine O' Mine",
+      "artist": "Aluna & Jayda G",
+      "type": "dj",
+      "duration": 5.232,
+      "audioFileName": "FlashFM - DJ outro - Mine O Mine (1).mp3"
+    },
+    {
+      "id": "flashFM-0167",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 37.392,
+      "audioFileName": "FlashFM - Advert 073.mp3"
+    },
+    {
+      "id": "flashFM-0168",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 9.84,
+      "audioFileName": "FlashFM - DJ intro 45.mp3"
+    },
+    {
+      "id": "flashFM-0169",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 8.4,
+      "audioFileName": "FlashFM - DJ intro 46.mp3"
+    },
+    {
+      "id": "flashFM-0170",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 8.568,
+      "audioFileName": "FlashFM - DJ intro 47.mp3"
+    },
+    {
+      "id": "flashFM-0171",
+      "title": "Shine",
+      "artist": "Booty Luv",
+      "type": "music",
+      "duration": 192.168,
+      "audioFileName": "FlashFM - Bootyluv - Shine.mp3"
+    },
+    {
+      "id": "flashFM-0172",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 9.912,
+      "audioFileName": "FlashFM - DJ intro 48.mp3"
+    },
+    {
+      "id": "flashFM-0173",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "FlashFM - DJ intro 49.mp3"
+    },
+    {
+      "id": "flashFM-0174",
+      "title": "Prove It to You",
+      "artist": "Brittany Howard",
+      "type": "dj",
+      "duration": 5.016,
+      "audioFileName": "FlashFM - DJ intro - Prove It To You (1).mp3"
+    },
+    {
+      "id": "flashFM-0175",
+      "title": "Prove It to You",
+      "artist": "Brittany Howard",
+      "type": "music",
+      "duration": 183.312,
+      "audioFileName": "FlashFM - Brittanyhoward - Prove It To You.mp3"
+    },
+    {
+      "id": "flashFM-0176",
+      "title": "Prove It to You",
+      "artist": "Brittany Howard",
+      "type": "dj",
+      "duration": 6.456,
+      "audioFileName": "FlashFM - DJ outro - Prove It To You (1).mp3"
+    },
+    {
+      "id": "flashFM-0177",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.992,
+      "audioFileName": "FlashFM - Jingle 12.mp3"
+    },
+    {
+      "id": "flashFM-0178",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 46.536,
+      "audioFileName": "FlashFM - Advert 076.mp3"
+    },
+    {
+      "id": "flashFM-0179",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.104,
+      "audioFileName": "FlashFM - DJ intro 50.mp3"
+    },
+    {
+      "id": "flashFM-0180",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.776,
+      "audioFileName": "FlashFM - DJ intro 52.mp3"
+    },
+    {
+      "id": "flashFM-0181",
+      "title": "No Rain, No Flowers",
+      "artist": "The Black Keys",
+      "type": "dj",
+      "duration": 4.704,
+      "audioFileName": "FlashFM - DJ intro - No Rain No Flowers (1).mp3"
+    },
+    {
+      "id": "flashFM-0182",
+      "title": "No Rain, No Flowers",
+      "artist": "The Black Keys",
+      "type": "music",
+      "duration": 183.24,
+      "audioFileName": "FlashFM - Theblackkeys - No Rain No Flowers.mp3"
+    },
+    {
+      "id": "flashFM-0183",
+      "title": "No Rain, No Flowers",
+      "artist": "The Black Keys",
+      "type": "dj",
+      "duration": 4.776,
+      "audioFileName": "FlashFM - DJ outro - No Rain No Flowers (1).mp3"
+    },
+    {
+      "id": "flashFM-0184",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 38.616,
+      "audioFileName": "FlashFM - Advert 081.mp3"
+    },
+    {
+      "id": "flashFM-0185",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 8.04,
+      "audioFileName": "FlashFM - DJ intro 53.mp3"
+    },
+    {
+      "id": "flashFM-0186",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.2,
+      "audioFileName": "FlashFM - DJ intro 54.mp3"
+    },
+    {
+      "id": "flashFM-0188",
+      "title": "Sexy Magic",
+      "artist": "CA7RIEL",
+      "type": "dj",
+      "duration": 8.4,
+      "audioFileName": "FlashFM - DJ intro - Sexy Magic (1).mp3"
+    },
+    {
+      "id": "flashFM-0189",
+      "title": "Sexy Magic",
+      "artist": "CA7RIEL",
+      "type": "music",
+      "duration": 190.152,
+      "audioFileName": "FlashFM - Fredagain, Ca7riel, Pacoamoroso, Pinkpantheress, Etiennedecrecy - Sexy Magic.mp3"
+    },
+    {
+      "id": "flashFM-0190",
+      "title": "Sexy Magic",
+      "artist": "CA7RIEL",
+      "type": "dj",
+      "duration": 10.344,
+      "audioFileName": "FlashFM - DJ outro - Sexy Magic (1).mp3"
+    },
+    {
+      "id": "flashFM-0191",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 54.504,
+      "audioFileName": "FlashFM - Advert 082.mp3"
+    },
+    {
+      "id": "flashFM-0192",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.208,
+      "audioFileName": "FlashFM - DJ line 258.mp3"
+    },
+    {
+      "id": "flashFM-0193",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.92,
+      "audioFileName": "FlashFM - DJ line 259.mp3"
+    },
+    {
+      "id": "flashFM-0194",
+      "title": "Cola",
+      "artist": "CamelPhat & Elderbrook",
+      "type": "dj",
+      "duration": 6.264,
+      "audioFileName": "FlashFM - DJ intro - Cola (1).mp3"
+    },
+    {
+      "id": "flashFM-0195",
+      "title": "Cola",
+      "artist": "CamelPhat & Elderbrook",
+      "type": "music",
+      "duration": 213.648,
+      "audioFileName": "FlashFM - Camelphat, Elderbrook - Cola.mp3"
+    },
+    {
+      "id": "flashFM-0196",
+      "title": "Cola",
+      "artist": "CamelPhat & Elderbrook",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "FlashFM - DJ outro - Cola (1).mp3"
+    },
+    {
+      "id": "flashFM-0197",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.976,
+      "audioFileName": "FlashFM - Jingle 14.mp3"
+    },
+    {
+      "id": "flashFM-0198",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 28.08,
+      "audioFileName": "FlashFM - Advert 086.mp3"
+    },
+    {
+      "id": "flashFM-0199",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.352,
+      "audioFileName": "FlashFM - DJ line 260.mp3"
+    },
+    {
+      "id": "flashFM-0200",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.448,
+      "audioFileName": "FlashFM - DJ line 262.mp3"
+    },
+    {
+      "id": "flashFM-0201",
+      "title": "Sweet Like Candy",
+      "artist": "Camila Cabello",
+      "type": "dj",
+      "duration": 8.376,
+      "audioFileName": "FlashFM - DJ intro - Sweet Like Candy (1).mp3"
+    },
+    {
+      "id": "flashFM-0202",
+      "title": "Sweet Like Candy",
+      "artist": "Camila Cabello",
+      "type": "music",
+      "duration": 178.272,
+      "audioFileName": "FlashFM - Camilacabello - Sweet Like Candy.mp3"
+    },
+    {
+      "id": "flashFM-0203",
+      "title": "Sweet Like Candy",
+      "artist": "Camila Cabello",
+      "type": "dj",
+      "duration": 6.6,
+      "audioFileName": "FlashFM - DJ outro - Sweet Like Candy (1).mp3"
+    },
+    {
+      "id": "flashFM-0204",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.848,
+      "audioFileName": "FlashFM - DJ line 263.mp3"
+    },
+    {
+      "id": "flashFM-0205",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.416,
+      "audioFileName": "FlashFM - DJ line 264.mp3"
+    },
+    {
+      "id": "flashFM-0206",
+      "title": "Run Away with Me",
+      "artist": "Carly Rae Jepsen",
+      "type": "dj",
+      "duration": 5.04,
+      "audioFileName": "FlashFM - DJ intro - Run Away With Me (1).mp3"
+    },
+    {
+      "id": "flashFM-0207",
+      "title": "Run Away with Me",
+      "artist": "Carly Rae Jepsen",
+      "type": "music",
+      "duration": 248.208,
+      "audioFileName": "FlashFM - Carlyraejepsen - Run Away With Me.mp3"
+    },
+    {
+      "id": "flashFM-0208",
+      "title": "Run Away with Me",
+      "artist": "Carly Rae Jepsen",
+      "type": "dj",
+      "duration": 7.296,
+      "audioFileName": "FlashFM - DJ outro - Run Away With Me (1).mp3"
+    },
+    {
+      "id": "flashFM-0209",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.776,
+      "audioFileName": "FlashFM - Jingle 15.mp3"
+    },
+    {
+      "id": "flashFM-0210",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 36.888,
+      "audioFileName": "FlashFM - Advert 090.mp3"
+    },
+    {
+      "id": "flashFM-0211",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "FlashFM - DJ line 266.mp3"
+    },
+    {
+      "id": "flashFM-0212",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.224,
+      "audioFileName": "FlashFM - DJ line 267.mp3"
+    },
+    {
+      "id": "flashFM-0213",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.88,
+      "audioFileName": "FlashFM - DJ line 268.mp3"
+    },
+    {
+      "id": "flashFM-0214",
+      "title": "Oyster",
+      "artist": "Chloe Moriondo",
+      "type": "dj",
+      "duration": 7.2,
+      "audioFileName": "FlashFM - DJ intro - Oyster (1).mp3"
+    },
+    {
+      "id": "flashFM-0215",
+      "title": "Oyster",
+      "artist": "Chloe Moriondo",
+      "type": "music",
+      "duration": 173.64,
+      "audioFileName": "FlashFM - Chloemoriondo - Oyster.mp3"
+    },
+    {
+      "id": "flashFM-0010",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.752,
+      "audioFileName": "FlashFM - DJ - over to the adverts 5.mp3"
+    },
+    {
+      "id": "flashFM-0216",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 32.592,
+      "audioFileName": "FlashFM - Advert 091.mp3"
+    },
+    {
+      "id": "flashFM-0217",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.848,
+      "audioFileName": "FlashFM - DJ line 270.mp3"
+    },
+    {
+      "id": "flashFM-0218",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.6,
+      "audioFileName": "FlashFM - DJ line 271.mp3"
+    },
+    {
+      "id": "flashFM-0219",
+      "title": "Adventure of a Lifetime",
+      "artist": "Coldplay",
+      "type": "dj",
+      "duration": 7.464,
+      "audioFileName": "FlashFM - DJ intro - Adventure Of A Lifetime (1).mp3"
+    },
+    {
+      "id": "flashFM-0221",
+      "title": "Adventure of a Lifetime",
+      "artist": "Coldplay",
+      "type": "music",
+      "duration": 254.136,
+      "audioFileName": "FlashFM - Coldplay - Adventure Of A Lifetime.mp3"
+    },
+    {
+      "id": "flashFM-0222",
+      "title": "Adventure of a Lifetime",
+      "artist": "Coldplay",
+      "type": "dj",
+      "duration": 5.424,
+      "audioFileName": "FlashFM - DJ outro - Adventure Of A Lifetime (2).mp3"
+    },
+    {
+      "id": "flashFM-0223",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 38.04,
+      "audioFileName": "FlashFM - Advert 102.mp3"
+    },
+    {
+      "id": "flashFM-0224",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.752,
+      "audioFileName": "FlashFM - DJ line 272.mp3"
+    },
+    {
+      "id": "flashFM-0225",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.944,
+      "audioFileName": "FlashFM - DJ line 274.mp3"
+    },
+    {
+      "id": "flashFM-0094",
+      "title": "Jaded",
+      "artist": "Disclosure",
+      "type": "dj",
+      "duration": 6.504,
+      "audioFileName": "FlashFM - DJ intro 16.mp3"
+    },
+    {
+      "id": "flashFM-0226",
+      "title": "Jaded",
+      "artist": "Disclosure",
+      "type": "music",
+      "duration": 248.496,
+      "audioFileName": "FlashFM - Disclosure - Jaded.mp3"
+    },
+    {
+      "id": "flashFM-0227",
+      "title": "Jaded",
+      "artist": "Disclosure",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "FlashFM - DJ outro - Jaded (1).mp3"
+    },
+    {
+      "id": "flashFM-0228",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.928,
+      "audioFileName": "FlashFM - Jingle 16.mp3"
+    },
+    {
+      "id": "flashFM-0229",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 62.064,
+      "audioFileName": "FlashFM - Advert 103.mp3"
+    },
+    {
+      "id": "flashFM-0230",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.84,
+      "audioFileName": "FlashFM - DJ line 275.mp3"
+    },
+    {
+      "id": "flashFM-0231",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.32,
+      "audioFileName": "FlashFM - DJ line 276.mp3"
+    },
+    {
+      "id": "flashFM-0232",
+      "title": "Go Easy",
+      "artist": "Dua Lipa",
+      "type": "dj",
+      "duration": 6.12,
+      "audioFileName": "FlashFM - DJ intro - Go Easy (1).mp3"
+    },
+    {
+      "id": "flashFM-0233",
+      "title": "Go Easy",
+      "artist": "Dua Lipa",
+      "type": "music",
+      "duration": 191.16,
+      "audioFileName": "FlashFM - Dualipa - Go Easy.mp3"
+    },
+    {
+      "id": "flashFM-0234",
+      "title": "Go Easy",
+      "artist": "Dua Lipa",
+      "type": "dj",
+      "duration": 5.04,
+      "audioFileName": "FlashFM - DJ outro - Go Easy (1).mp3"
+    },
+    {
+      "id": "flashFM-0235",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 31.2,
+      "audioFileName": "FlashFM - Advert 107.mp3"
+    },
+    {
+      "id": "flashFM-0236",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.304,
+      "audioFileName": "FlashFM - DJ line 277.mp3"
+    },
+    {
+      "id": "flashFM-0237",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 2.208,
+      "audioFileName": "FlashFM - DJ line 278.mp3"
+    },
+    {
+      "id": "flashFM-0238",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.128,
+      "audioFileName": "FlashFM - DJ line 279.mp3"
+    },
+    {
+      "id": "flashFM-0239",
+      "title": "Cool Kids",
+      "artist": "Echosmith",
+      "type": "dj",
+      "duration": 3.288,
+      "audioFileName": "FlashFM - DJ intro - Cool Kids (1).mp3"
+    },
+    {
+      "id": "flashFM-0240",
+      "title": "Cool Kids",
+      "artist": "Echosmith",
+      "type": "music",
+      "duration": 209.328,
+      "audioFileName": "FlashFM - Echosmith - Cool Kids.mp3"
+    },
+    {
+      "id": "flashFM-0241",
+      "title": "Cool Kids",
+      "artist": "Echosmith",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "FlashFM - DJ outro - Cool Kids (1).mp3"
+    },
+    {
+      "id": "flashFM-0242",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.064,
+      "audioFileName": "FlashFM - DJ line 280.mp3"
+    },
+    {
+      "id": "flashFM-0243",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 6.72,
+      "audioFileName": "FlashFM - DJ line 281.mp3"
+    },
+    {
+      "id": "flashFM-0244",
+      "title": "Be Her",
+      "artist": "Ella Langley",
+      "type": "dj",
+      "duration": 5.352,
+      "audioFileName": "FlashFM - DJ intro - Be Her (1).mp3"
+    },
+    {
+      "id": "flashFM-0245",
+      "title": "Be Her",
+      "artist": "Ella Langley",
+      "type": "music",
+      "duration": 202.296,
+      "audioFileName": "FlashFM - Ellalangley - Be Her.mp3"
+    },
+    {
+      "id": "flashFM-0246",
+      "title": "Be Her",
+      "artist": "Ella Langley",
+      "type": "dj",
+      "duration": 4.032,
+      "audioFileName": "FlashFM - DJ outro - Be Her (1).mp3"
+    },
+    {
+      "id": "flashFM-0247",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.896,
+      "audioFileName": "FlashFM - Jingle 17.mp3"
+    },
+    {
+      "id": "flashFM-0248",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 29.52,
+      "audioFileName": "FlashFM - Advert 112.mp3"
+    },
+    {
+      "id": "flashFM-0249",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 14.88,
+      "audioFileName": "FlashFM - DJ line 283.mp3"
+    },
+    {
+      "id": "flashFM-0250",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.152,
+      "audioFileName": "FlashFM - DJ line 284.mp3"
+    },
+    {
+      "id": "flashFM-0251",
+      "title": "Pumped Up Kicks",
+      "artist": "Foster the People",
+      "type": "dj",
+      "duration": 3.072,
+      "audioFileName": "FlashFM - DJ intro - Pumped Up Kicks (1).mp3"
+    },
+    {
+      "id": "flashFM-0252",
+      "title": "Pumped Up Kicks",
+      "artist": "Foster the People",
+      "type": "music",
+      "duration": 215.76,
+      "audioFileName": "FlashFM - Fosterthepeople - Pumped Up Kicks.mp3"
+    },
+    {
+      "id": "flashFM-0253",
+      "title": "Pumped Up Kicks",
+      "artist": "Foster the People",
+      "type": "dj",
+      "duration": 5.712,
+      "audioFileName": "FlashFM - DJ outro - Pumped Up Kicks (1).mp3"
+    },
+    {
+      "id": "flashFM-0254",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 30.192,
+      "audioFileName": "FlashFM - Advert 118.mp3"
+    },
+    {
+      "id": "flashFM-0220",
+      "title": "Adventure of a Lifetime",
+      "artist": "Coldplay",
+      "type": "dj",
+      "duration": 7.296,
+      "audioFileName": "FlashFM - DJ intro - Adventure Of A Lifetime (2).mp3"
+    },
+    {
+      "id": "flashFM-0221-intro-variant-2",
+      "title": "Adventure of a Lifetime",
+      "artist": "Coldplay",
+      "type": "music",
+      "duration": 254.136,
+      "audioFileName": "FlashFM - Coldplay - Adventure Of A Lifetime.mp3"
+    },
+    {
+      "id": "flashFM-0255",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.272,
+      "audioFileName": "FlashFM - DJ line 285.mp3"
+    },
+    {
+      "id": "flashFM-0256",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "FlashFM - DJ line 286.mp3"
+    },
+    {
+      "id": "flashFM-0257",
+      "title": "Only Happy When It Rains",
+      "artist": "Garbage",
+      "type": "dj",
+      "duration": 6.264,
+      "audioFileName": "FlashFM - DJ intro - Only Happy When It Rains (1).mp3"
+    },
+    {
+      "id": "flashFM-0258",
+      "title": "Only Happy When It Rains",
+      "artist": "Garbage",
+      "type": "music",
+      "duration": 219.072,
+      "audioFileName": "FlashFM - Garbage - Only Happy When It Rains.mp3"
+    },
+    {
+      "id": "flashFM-0259",
+      "title": "Only Happy When It Rains",
+      "artist": "Garbage",
+      "type": "dj",
+      "duration": 10.368,
+      "audioFileName": "FlashFM - DJ outro - Only Happy When It Rains (1).mp3"
+    },
+    {
+      "id": "flashFM-0260",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 39.0,
+      "audioFileName": "FlashFM - Advert 120.mp3"
+    },
+    {
+      "id": "flashFM-0261",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "FlashFM - DJ line 287.mp3"
+    },
+    {
+      "id": "flashFM-0262",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 10.248,
+      "audioFileName": "FlashFM - DJ line 288.mp3"
+    },
+    {
+      "id": "flashFM-0263",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.176,
+      "audioFileName": "FlashFM - DJ line 290.mp3"
+    },
+    {
+      "id": "flashFM-0264",
+      "title": "Strict Machine",
+      "artist": "Goldfrapp",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "FlashFM - DJ intro - Strict Machine (1).mp3"
+    },
+    {
+      "id": "flashFM-0265",
+      "title": "Strict Machine",
+      "artist": "Goldfrapp",
+      "type": "music",
+      "duration": 209.712,
+      "audioFileName": "FlashFM - Goldfrapp - Strict Machine.mp3"
+    },
+    {
+      "id": "flashFM-0266",
+      "title": "Strict Machine",
+      "artist": "Goldfrapp",
+      "type": "dj",
+      "duration": 5.112,
+      "audioFileName": "FlashFM - DJ outro - Strict Machine (1).mp3"
+    },
+    {
+      "id": "flashFM-0267",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.096,
+      "audioFileName": "FlashFM - Jingle 18.mp3"
+    },
+    {
+      "id": "flashFM-0268",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 42.096,
+      "audioFileName": "FlashFM - Advert 122.mp3"
+    },
+    {
+      "id": "flashFM-0269",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.2,
+      "audioFileName": "FlashFM - DJ line 293.mp3"
+    },
+    {
+      "id": "flashFM-0270",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "FlashFM - DJ line 294.mp3"
+    },
+    {
+      "id": "flashFM-0271",
+      "title": "What You Waiting For?",
+      "artist": "Gwen Stefani",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "FlashFM - DJ intro - What You Waiting For (1).mp3"
+    },
+    {
+      "id": "flashFM-0272",
+      "title": "What You Waiting For?",
+      "artist": "Gwen Stefani",
+      "type": "music",
+      "duration": 196.176,
+      "audioFileName": "FlashFM - Gwenstefani - What You Waiting For.mp3"
+    },
+    {
+      "id": "flashFM-0273",
+      "title": "What You Waiting For?",
+      "artist": "Gwen Stefani",
+      "type": "dj",
+      "duration": 3.264,
+      "audioFileName": "FlashFM - DJ outro - What You Waiting For (1).mp3"
+    },
+    {
+      "id": "flashFM-0274",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 2.76,
+      "audioFileName": "FlashFM - DJ line 295.mp3"
+    },
+    {
+      "id": "flashFM-0275",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.36,
+      "audioFileName": "FlashFM - DJ line 296.mp3"
+    },
+    {
+      "id": "flashFM-0276",
+      "title": "Rich Girl",
+      "artist": "Gwen Stefani ft. Eve",
+      "type": "dj",
+      "duration": 5.448,
+      "audioFileName": "FlashFM - DJ intro - Rich Girl (1).mp3"
+    },
+    {
+      "id": "flashFM-0277",
+      "title": "Rich Girl",
+      "artist": "Gwen Stefani ft. Eve",
+      "type": "music",
+      "duration": 206.64,
+      "audioFileName": "FlashFM - Gwenstefani, Eve - Rich Girl.mp3"
+    },
+    {
+      "id": "flashFM-0278",
+      "title": "Rich Girl",
+      "artist": "Gwen Stefani ft. Eve",
+      "type": "dj",
+      "duration": 4.272,
+      "audioFileName": "FlashFM - DJ outro - Rich Girl (1).mp3"
+    },
+    {
+      "id": "flashFM-0279",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 51.744,
+      "audioFileName": "FlashFM - Advert 127.mp3"
+    },
+    {
+      "id": "flashFM-0280",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 6.672,
+      "audioFileName": "FlashFM - DJ line 297.mp3"
+    },
+    {
+      "id": "flashFM-0281",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.96,
+      "audioFileName": "FlashFM - DJ line 299.mp3"
+    },
+    {
+      "id": "flashFM-0282",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 6.84,
+      "audioFileName": "FlashFM - DJ line 300.mp3"
+    },
+    {
+      "id": "flashFM-0283",
+      "title": "Power Trip",
+      "artist": "JENNIE",
+      "type": "dj",
+      "duration": 4.536,
+      "audioFileName": "FlashFM - DJ intro - Powertrip (1).mp3"
+    },
+    {
+      "id": "flashFM-0284",
+      "title": "Power Trip",
+      "artist": "JENNIE",
+      "type": "music",
+      "duration": 195.504,
+      "audioFileName": "FlashFM - Jennie - Powertrip.mp3"
+    },
+    {
+      "id": "flashFM-0285",
+      "title": "Power Trip",
+      "artist": "JENNIE",
+      "type": "dj",
+      "duration": 4.296,
+      "audioFileName": "FlashFM - DJ outro - Powertrip (1).mp3"
+    },
+    {
+      "id": "flashFM-0286",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.12,
+      "audioFileName": "FlashFM - Jingle 19.mp3"
+    },
+    {
+      "id": "flashFM-0287",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 29.304,
+      "audioFileName": "FlashFM - Advert 129.mp3"
+    },
+    {
+      "id": "flashFM-0288",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.272,
+      "audioFileName": "FlashFM - DJ line 301.mp3"
+    },
+    {
+      "id": "flashFM-0289",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.68,
+      "audioFileName": "FlashFM - DJ line 302.mp3"
+    },
+    {
+      "id": "flashFM-0290",
+      "title": "Wild Ones",
+      "artist": "Jessie Murph & Jelly Roll",
+      "type": "dj",
+      "duration": 5.712,
+      "audioFileName": "FlashFM - DJ intro - Wild Ones (1).mp3"
+    },
+    {
+      "id": "flashFM-0291",
+      "title": "Wild Ones",
+      "artist": "Jessie Murph & Jelly Roll",
+      "type": "music",
+      "duration": 143.232,
+      "audioFileName": "FlashFM - Jessiemurph, Jellyroll - Wild Ones.mp3"
+    },
+    {
+      "id": "flashFM-0292",
+      "title": "Wild Ones",
+      "artist": "Jessie Murph & Jelly Roll",
+      "type": "dj",
+      "duration": 5.976,
+      "audioFileName": "FlashFM - DJ outro - Wild Ones (1).mp3"
+    },
+    {
+      "id": "flashFM-0011",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "FlashFM - DJ - over to the adverts 6.mp3"
+    },
+    {
+      "id": "flashFM-0293",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 34.872,
+      "audioFileName": "FlashFM - Advert 134.mp3"
+    },
+    {
+      "id": "flashFM-0294",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.512,
+      "audioFileName": "FlashFM - DJ line 303.mp3"
+    },
+    {
+      "id": "flashFM-0295",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 2.4,
+      "audioFileName": "FlashFM - DJ line 304.mp3"
+    },
+    {
+      "id": "flashFM-0296",
+      "title": "DVNO",
+      "artist": "Justice",
+      "type": "dj",
+      "duration": 6.408,
+      "audioFileName": "FlashFM - DJ intro - Dvno (1).mp3"
+    },
+    {
+      "id": "flashFM-0297",
+      "title": "DVNO",
+      "artist": "Justice",
+      "type": "music",
+      "duration": 230.664,
+      "audioFileName": "FlashFM - Justice - Dvno.mp3"
+    },
+    {
+      "id": "flashFM-0298",
+      "title": "DVNO",
+      "artist": "Justice",
+      "type": "dj",
+      "duration": 5.04,
+      "audioFileName": "FlashFM - DJ outro - Dvno (1).mp3"
+    },
+    {
+      "id": "flashFM-0299",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 27.12,
+      "audioFileName": "FlashFM - Advert 139.mp3"
+    },
+    {
+      "id": "flashFM-0300",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.904,
+      "audioFileName": "FlashFM - DJ line 305.mp3"
+    },
+    {
+      "id": "flashFM-0301",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 2.28,
+      "audioFileName": "FlashFM - DJ outro 1.mp3"
+    },
+    {
+      "id": "flashFM-0302",
+      "title": "Friends",
+      "artist": "Justin Bieber ft. BloodPop",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "FlashFM - DJ intro - Friends (1).mp3"
+    },
+    {
+      "id": "flashFM-0303",
+      "title": "Friends",
+      "artist": "Justin Bieber ft. BloodPop",
+      "type": "music",
+      "duration": 184.92,
+      "audioFileName": "FlashFM - Justinbieber, Bloodpop - Friends.mp3"
+    },
+    {
+      "id": "flashFM-0304",
+      "title": "Friends",
+      "artist": "Justin Bieber ft. BloodPop",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "FlashFM - DJ outro - Friends (1).mp3"
+    },
+    {
+      "id": "flashFM-0305",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 8.904,
+      "audioFileName": "FlashFM - Jingle 20.mp3"
+    },
+    {
+      "id": "flashFM-0306",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 43.344,
+      "audioFileName": "FlashFM - Advert 147.mp3"
+    },
+    {
+      "id": "flashFM-0307",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.504,
+      "audioFileName": "FlashFM - DJ outro 2.mp3"
+    },
+    {
+      "id": "flashFM-0308",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 10.368,
+      "audioFileName": "FlashFM - DJ outro 3.mp3"
+    },
+    {
+      "id": "flashFM-0309",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 11.616,
+      "audioFileName": "FlashFM - DJ outro 4.mp3"
+    },
+    {
+      "id": "flashFM-0310",
+      "title": "Tenderoni",
+      "artist": "Kele",
+      "type": "dj",
+      "duration": 4.848,
+      "audioFileName": "FlashFM - DJ intro - Tenderoni (1).mp3"
+    },
+    {
+      "id": "flashFM-0311",
+      "title": "Tenderoni",
+      "artist": "Kele",
+      "type": "music",
+      "duration": 265.2,
+      "audioFileName": "FlashFM - Kele - Tenderoni.mp3"
+    },
+    {
+      "id": "flashFM-0312",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.344,
+      "audioFileName": "FlashFM - DJ outro 5.mp3"
+    },
+    {
+      "id": "flashFM-0313",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.944,
+      "audioFileName": "FlashFM - DJ outro 7.mp3"
+    },
+    {
+      "id": "flashFM-0099",
+      "title": "Turn Me On",
+      "artist": "Kevin Lyttle",
+      "type": "dj",
+      "duration": 5.544,
+      "audioFileName": "FlashFM - DJ intro 18.mp3"
+    },
+    {
+      "id": "flashFM-0314",
+      "title": "Turn Me On",
+      "artist": "Kevin Lyttle",
+      "type": "music",
+      "duration": 187.248,
+      "audioFileName": "FlashFM - Kevinlyttle - Turn Me On.mp3"
+    },
+    {
+      "id": "flashFM-0315",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 12.384,
+      "audioFileName": "FlashFM - Jingle 21.mp3"
+    },
+    {
+      "id": "flashFM-0316",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 36.696,
+      "audioFileName": "FlashFM - Advert 148.mp3"
+    },
+    {
+      "id": "flashFM-0317",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 6.216,
+      "audioFileName": "FlashFM - DJ outro 8.mp3"
+    },
+    {
+      "id": "flashFM-0318",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.256,
+      "audioFileName": "FlashFM - DJ outro 9.mp3"
+    },
+    {
+      "id": "flashFM-0319",
+      "title": "Bulletproof",
+      "artist": "La Roux",
+      "type": "dj",
+      "duration": 6.24,
+      "audioFileName": "FlashFM - DJ intro - Bulletproof (1).mp3"
+    },
+    {
+      "id": "flashFM-0320",
+      "title": "Bulletproof",
+      "artist": "La Roux",
+      "type": "music",
+      "duration": 190.896,
+      "audioFileName": "FlashFM - Laroux - Bulletproof.mp3"
+    },
+    {
+      "id": "flashFM-0321",
+      "title": "Bulletproof",
+      "artist": "La Roux",
+      "type": "dj",
+      "duration": 7.752,
+      "audioFileName": "FlashFM - DJ outro - Bulletproof (1).mp3"
+    },
+    {
+      "id": "flashFM-0322",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 31.56,
+      "audioFileName": "FlashFM - Advert 152.mp3"
+    },
+    {
+      "id": "flashFM-0323",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.248,
+      "audioFileName": "FlashFM - DJ outro 12.mp3"
+    },
+    {
+      "id": "flashFM-0324",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.152,
+      "audioFileName": "FlashFM - DJ outro 13.mp3"
+    },
+    {
+      "id": "flashFM-0325",
+      "title": "Crazy for You",
+      "artist": "Lana Del Rey",
+      "type": "dj",
+      "duration": 7.776,
+      "audioFileName": "FlashFM - DJ intro - Crazy For You (1).mp3"
+    },
+    {
+      "id": "flashFM-0326",
+      "title": "Crazy for You",
+      "artist": "Lana Del Rey",
+      "type": "music",
+      "duration": 216.072,
+      "audioFileName": "FlashFM - Lanadelrey - Crazy For You.mp3"
+    },
+    {
+      "id": "flashFM-0327",
+      "title": "Crazy for You",
+      "artist": "Lana Del Rey",
+      "type": "dj",
+      "duration": 4.656,
+      "audioFileName": "FlashFM - DJ outro - Crazy For You (1).mp3"
+    },
+    {
+      "id": "flashFM-0328",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 20.04,
+      "audioFileName": "FlashFM - Advert 158.mp3"
+    },
+    {
+      "id": "flashFM-0329",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 9.648,
+      "audioFileName": "FlashFM - DJ outro 15.mp3"
+    },
+    {
+      "id": "flashFM-0330",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "FlashFM - DJ outro 16.mp3"
+    },
+    {
+      "id": "flashFM-0331",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 1.608,
+      "audioFileName": "FlashFM - DJ outro 17.mp3"
+    },
+    {
+      "id": "flashFM-0332",
+      "title": "Green Light",
+      "artist": "Lorde",
+      "type": "dj",
+      "duration": 3.768,
+      "audioFileName": "FlashFM - DJ intro - Green Light (1).mp3"
+    },
+    {
+      "id": "flashFM-0333",
+      "title": "Green Light",
+      "artist": "Lorde",
+      "type": "music",
+      "duration": 232.488,
+      "audioFileName": "FlashFM - Lorde - Green Light.mp3"
+    },
+    {
+      "id": "flashFM-0334",
+      "title": "Green Light",
+      "artist": "Lorde",
+      "type": "dj",
+      "duration": 4.176,
+      "audioFileName": "FlashFM - DJ outro - Green Light (1).mp3"
+    },
+    {
+      "id": "flashFM-0335",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 7.656,
+      "audioFileName": "FlashFM - Jingle 22.mp3"
+    },
+    {
+      "id": "flashFM-0336",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 22.536,
+      "audioFileName": "FlashFM - Advert 161.mp3"
+    },
+    {
+      "id": "flashFM-0337",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "FlashFM - DJ outro 18.mp3"
+    },
+    {
+      "id": "flashFM-0338",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.184,
+      "audioFileName": "FlashFM - DJ outro 19.mp3"
+    },
+    {
+      "id": "flashFM-0339",
+      "title": "Lean On",
+      "artist": "Major Lazer & DJ Snake ft. MØ",
+      "type": "dj",
+      "duration": 6.648,
+      "audioFileName": "FlashFM - DJ intro - Lean On (1).mp3"
+    },
+    {
+      "id": "flashFM-0340",
+      "title": "Lean On",
+      "artist": "Major Lazer & DJ Snake ft. MØ",
+      "type": "music",
+      "duration": 167.976,
+      "audioFileName": "FlashFM - Majorlazer, Djsnake, M0 - Lean On.mp3"
+    },
+    {
+      "id": "flashFM-0341",
+      "title": "Lean On",
+      "artist": "Major Lazer & DJ Snake ft. MØ",
+      "type": "dj",
+      "duration": 3.84,
+      "audioFileName": "FlashFM - DJ outro - Lean On (1).mp3"
+    },
+    {
+      "id": "flashFM-0342",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 4.2,
+      "audioFileName": "FlashFM - DJ outro 20.mp3"
+    },
+    {
+      "id": "flashFM-0343",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 2.64,
+      "audioFileName": "FlashFM - DJ outro 21.mp3"
+    },
+    {
+      "id": "flashFM-0344",
+      "title": "Candy",
+      "artist": "Mandy Moore",
+      "type": "dj",
+      "duration": 7.944,
+      "audioFileName": "FlashFM - DJ intro - Candy (1).mp3"
+    },
+    {
+      "id": "flashFM-0345",
+      "title": "Candy",
+      "artist": "Mandy Moore",
+      "type": "music",
+      "duration": 209.232,
+      "audioFileName": "FlashFM - Mandy Moore - Candy.mp3"
+    },
+    {
+      "id": "flashFM-0346",
+      "title": "Candy",
+      "artist": "Mandy Moore",
+      "type": "dj",
+      "duration": 5.064,
+      "audioFileName": "FlashFM - DJ outro - Candy (1).mp3"
+    },
+    {
+      "id": "flashFM-0347",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 29.112,
+      "audioFileName": "FlashFM - Advert 164.mp3"
+    },
+    {
+      "id": "flashFM-0348",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.096,
+      "audioFileName": "FlashFM - DJ outro 22.mp3"
+    },
+    {
+      "id": "flashFM-0349",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.552,
+      "audioFileName": "FlashFM - DJ outro 23.mp3"
+    },
+    {
+      "id": "flashFM-0350",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 3.552,
+      "audioFileName": "FlashFM - DJ outro 24.mp3"
+    },
+    {
+      "id": "flashFM-0351",
+      "title": "Last Thing You Need",
+      "artist": "Morgan Wallen",
+      "type": "dj",
+      "duration": 8.52,
+      "audioFileName": "FlashFM - DJ intro - Last Thing You Need (1).mp3"
+    },
+    {
+      "id": "flashFM-0352",
+      "title": "Last Thing You Need",
+      "artist": "Morgan Wallen",
+      "type": "music",
+      "duration": 188.28,
+      "audioFileName": "FlashFM - Morganwallen - Last Thing You Need.mp3"
+    },
+    {
+      "id": "flashFM-0353",
+      "title": "Last Thing You Need",
+      "artist": "Morgan Wallen",
+      "type": "dj",
+      "duration": 5.16,
+      "audioFileName": "FlashFM - DJ outro - Last Thing You Need (1).mp3"
+    },
+    {
+      "id": "flashFM-0354",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.624,
+      "audioFileName": "FlashFM - Jingle 23.mp3"
+    },
+    {
+      "id": "flashFM-0355",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 34.248,
+      "audioFileName": "FlashFM - Advert 165.mp3"
+    },
+    {
+      "id": "flashFM-0356",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 2.304,
+      "audioFileName": "FlashFM - DJ outro 25.mp3"
+    },
+    {
+      "id": "flashFM-0357",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 2.64,
+      "audioFileName": "FlashFM - DJ outro 26.mp3"
+    },
+    {
+      "id": "flashFM-0358",
+      "title": "Got Your Money",
+      "artist": "Ol' Dirty Bastard ft. Kelis",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "FlashFM - DJ intro - Got Your Money (1).mp3"
+    },
+    {
+      "id": "flashFM-0359",
+      "title": "Got Your Money",
+      "artist": "Ol' Dirty Bastard ft. Kelis",
+      "type": "music",
+      "duration": 225.072,
+      "audioFileName": "FlashFM - Oldirtybastard, Kelis - Got Your Money.mp3"
+    },
+    {
+      "id": "flashFM-0017",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.544,
+      "audioFileName": "FlashFM - DJ - over to the adverts 7.mp3"
+    },
+    {
+      "id": "flashFM-0360",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 38.352,
+      "audioFileName": "FlashFM - Advert 166.mp3"
+    },
+    {
+      "id": "flashFM-0362",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 43.944,
+      "audioFileName": "FlashFM - DJ talk 1.mp3"
+    },
+    {
+      "id": "flashFM-0363",
+      "title": "Good 4 U",
+      "artist": "Olivia Rodrigo",
+      "type": "dj",
+      "duration": 5.448,
+      "audioFileName": "FlashFM - DJ intro - Good 4 U (1).mp3"
+    },
+    {
+      "id": "flashFM-0364",
+      "title": "Good 4 U",
+      "artist": "Olivia Rodrigo",
+      "type": "music",
+      "duration": 169.68,
+      "audioFileName": "FlashFM - Oliviarodrigo - Good 4 U.mp3"
+    },
+    {
+      "id": "flashFM-0365",
+      "title": "Good 4 U",
+      "artist": "Olivia Rodrigo",
+      "type": "dj",
+      "duration": 4.848,
+      "audioFileName": "FlashFM - DJ outro - Good 4 U (1).mp3"
+    },
+    {
+      "id": "flashFM-0366",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 54.96,
+      "audioFileName": "FlashFM - Advert 168.mp3"
+    },
+    {
+      "id": "flashFM-0367",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 37.8,
+      "audioFileName": "FlashFM - DJ talk 2.mp3"
+    },
+    {
+      "id": "flashFM-0368",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 18.672,
+      "audioFileName": "FlashFM - DJ talk 3.mp3"
+    },
+    {
+      "id": "flashFM-0369",
+      "title": "1901",
+      "artist": "Phoenix",
+      "type": "dj",
+      "duration": 4.2,
+      "audioFileName": "FlashFM - DJ intro - 1901 (1).mp3"
+    },
+    {
+      "id": "flashFM-0370",
+      "title": "1901",
+      "artist": "Phoenix",
+      "type": "music",
+      "duration": 190.56,
+      "audioFileName": "FlashFM - Phoenix - 1901.mp3"
+    },
+    {
+      "id": "flashFM-0371",
+      "title": "1901",
+      "artist": "Phoenix",
+      "type": "dj",
+      "duration": 4.752,
+      "audioFileName": "FlashFM - DJ outro - 1901 (2).mp3"
+    },
+    {
+      "id": "flashFM-0372",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.912,
+      "audioFileName": "FlashFM - Jingle 25.mp3"
+    },
+    {
+      "id": "flashFM-0373",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 20.784,
+      "audioFileName": "FlashFM - Advert 172.mp3"
+    },
+    {
+      "id": "flashFM-0374",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 14.712,
+      "audioFileName": "FlashFM - DJ talk 4.mp3"
+    },
+    {
+      "id": "flashFM-0375",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 16.176,
+      "audioFileName": "FlashFM - DJ talk 5.mp3"
+    },
+    {
+      "id": "flashFM-0376",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 19.2,
+      "audioFileName": "FlashFM - DJ talk 6.mp3"
+    },
+    {
+      "id": "flashFM-0377",
+      "title": "So Hot",
+      "artist": "Prospa ft. Halsey",
+      "type": "dj",
+      "duration": 5.472,
+      "audioFileName": "FlashFM - DJ intro - So Hot (1).mp3"
+    },
+    {
+      "id": "flashFM-0378",
+      "title": "So Hot",
+      "artist": "Prospa ft. Halsey",
+      "type": "music",
+      "duration": 158.256,
+      "audioFileName": "FlashFM - Prospa, Halsey - So Hot.mp3"
+    },
+    {
+      "id": "flashFM-0379",
+      "title": "So Hot",
+      "artist": "Prospa ft. Halsey",
+      "type": "dj",
+      "duration": 4.872,
+      "audioFileName": "FlashFM - DJ outro - So Hot (1).mp3"
+    },
+    {
+      "id": "flashFM-0380",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 20.52,
+      "audioFileName": "FlashFM - DJ talk 7.mp3"
+    },
+    {
+      "id": "flashFM-0381",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 19.104,
+      "audioFileName": "FlashFM - DJ talk 8.mp3"
+    },
+    {
+      "id": "flashFM-0382",
+      "title": "TRDWFE",
+      "artist": "Rina Sawayama",
+      "type": "dj",
+      "duration": 6.768,
+      "audioFileName": "FlashFM - DJ intro - Trdwfe (1).mp3"
+    },
+    {
+      "id": "flashFM-0383",
+      "title": "TRDWFE",
+      "artist": "Rina Sawayama",
+      "type": "music",
+      "duration": 155.016,
+      "audioFileName": "FlashFM - Rinasawayama - Trdwfe.mp3"
+    },
+    {
+      "id": "flashFM-0384",
+      "title": "TRDWFE",
+      "artist": "Rina Sawayama",
+      "type": "dj",
+      "duration": 5.016,
+      "audioFileName": "FlashFM - DJ outro - Trdwfe (1).mp3"
+    },
+    {
+      "id": "flashFM-0385",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 51.144,
+      "audioFileName": "FlashFM - Advert 173.mp3"
+    },
+    {
+      "id": "flashFM-0386",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 17.712,
+      "audioFileName": "FlashFM - DJ talk 9.mp3"
+    },
+    {
+      "id": "flashFM-0387",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 23.76,
+      "audioFileName": "FlashFM - DJ talk 10.mp3"
+    },
+    {
+      "id": "flashFM-0120",
+      "title": "Blow My Mind",
+      "artist": "Robyn",
+      "type": "dj",
+      "duration": 5.616,
+      "audioFileName": "FlashFM - DJ intro 26.mp3"
+    },
+    {
+      "id": "flashFM-0388",
+      "title": "Blow My Mind",
+      "artist": "Robyn",
+      "type": "music",
+      "duration": 167.16,
+      "audioFileName": "FlashFM - Robyn, Ca7riel, Pacoamoroso - Blow My Mind.mp3"
+    },
+    {
+      "id": "flashFM-0389",
+      "title": "Blow My Mind",
+      "artist": "Robyn",
+      "type": "dj",
+      "duration": 5.064,
+      "audioFileName": "FlashFM - DJ outro - Blow My Mind (1).mp3"
+    },
+    {
+      "id": "flashFM-0390",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 6.12,
+      "audioFileName": "FlashFM - Jingle 26.mp3"
+    },
+    {
+      "id": "flashFM-0391",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 36.672,
+      "audioFileName": "FlashFM - Advert 176.mp3"
+    },
+    {
+      "id": "flashFM-0392",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 17.28,
+      "audioFileName": "FlashFM - DJ talk 11.mp3"
+    },
+    {
+      "id": "flashFM-0393",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 23.04,
+      "audioFileName": "FlashFM - DJ talk 12.mp3"
+    },
+    {
+      "id": "flashFM-0394",
+      "title": "People Watching",
+      "artist": "Sam Fender",
+      "type": "music",
+      "duration": 297.072,
+      "audioFileName": "FlashFM - Samfender - People Watching.mp3"
+    },
+    {
+      "id": "flashFM-0395",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 35.424,
+      "audioFileName": "FlashFM - Advert 179.mp3"
+    },
+    {
+      "id": "flashFM-0396",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 8.016,
+      "audioFileName": "FlashFM - DJ talk 13.mp3"
+    },
+    {
+      "id": "flashFM-0397",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 36.36,
+      "audioFileName": "FlashFM - DJ talk 15.mp3"
+    },
+    {
+      "id": "flashFM-0398",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 33.216,
+      "audioFileName": "FlashFM - DJ talk 16.mp3"
+    },
+    {
+      "id": "flashFM-0399",
+      "title": "Disparate Youth",
+      "artist": "Santigold",
+      "type": "dj",
+      "duration": 4.44,
+      "audioFileName": "FlashFM - DJ intro - Disparate Youth (1).mp3"
+    },
+    {
+      "id": "flashFM-0400",
+      "title": "Disparate Youth",
+      "artist": "Santigold",
+      "type": "music",
+      "duration": 270.6,
+      "audioFileName": "FlashFM - Santigold - Disparate Youth.mp3"
+    },
+    {
+      "id": "flashFM-0401",
+      "title": "Disparate Youth",
+      "artist": "Santigold",
+      "type": "dj",
+      "duration": 4.656,
+      "audioFileName": "FlashFM - DJ outro - Disparate Youth (1).mp3"
+    },
+    {
+      "id": "flashFM-0402",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 52.68,
+      "audioFileName": "FlashFM - Advert 184.mp3"
+    },
+    {
+      "id": "flashFM-0403",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 9.888,
+      "audioFileName": "FlashFM - DJ talk 17.mp3"
+    },
+    {
+      "id": "flashFM-0404",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.92,
+      "audioFileName": "FlashFM - DJ talk 18.mp3"
+    },
+    {
+      "id": "flashFM-0405",
+      "title": "Cheap Thrills",
+      "artist": "Sia",
+      "type": "dj",
+      "duration": 3.048,
+      "audioFileName": "FlashFM - DJ intro - Cheap Thrills (1).mp3"
+    },
+    {
+      "id": "flashFM-0406",
+      "title": "Cheap Thrills",
+      "artist": "Sia",
+      "type": "music",
+      "duration": 183.072,
+      "audioFileName": "FlashFM - Sia - Cheap Thrills.mp3"
+    },
+    {
+      "id": "flashFM-0407",
+      "title": "Cheap Thrills",
+      "artist": "Sia",
+      "type": "dj",
+      "duration": 3.36,
+      "audioFileName": "FlashFM - DJ outro - Cheap Thrills (1).mp3"
+    },
+    {
+      "id": "flashFM-0408",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 9.84,
+      "audioFileName": "FlashFM - Jingle 27.mp3"
+    },
+    {
+      "id": "flashFM-0497",
+      "title": "Fast Emotion",
+      "artist": "Zaralarsson",
+      "type": "dj",
+      "duration": 4.92,
+      "audioFileName": "FlashFM - DJ intro - Fast Emotion (2).mp3"
+    },
+    {
+      "id": "flashFM-0498-intro-variant-2",
+      "title": "Fast Emotion",
+      "artist": "Zaralarsson",
+      "type": "music",
+      "duration": 171.288,
+      "audioFileName": "FlashFM - Zaralarsson - Fast Emotion.mp3"
+    },
+    {
+      "id": "flashFM-0409",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 11.76,
+      "audioFileName": "FlashFM - DJ talk 19.mp3"
+    },
+    {
+      "id": "flashFM-0410",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 10.728,
+      "audioFileName": "FlashFM - DJ talk 20.mp3"
+    },
+    {
+      "id": "flashFM-0411",
+      "title": "Inner Smile",
+      "artist": "Texas",
+      "type": "dj",
+      "duration": 5.232,
+      "audioFileName": "FlashFM - DJ intro - Inner Smile (1).mp3"
+    },
+    {
+      "id": "flashFM-0412",
+      "title": "Inner Smile",
+      "artist": "Texas",
+      "type": "music",
+      "duration": 214.92,
+      "audioFileName": "FlashFM - Texas - Inner Smile.mp3"
+    },
+    {
+      "id": "flashFM-0413",
+      "title": "Inner Smile",
+      "artist": "Texas",
+      "type": "dj",
+      "duration": 5.112,
+      "audioFileName": "FlashFM - DJ outro - Inner Smile (1).mp3"
+    },
+    {
+      "id": "flashFM-0414",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 33.696,
+      "audioFileName": "FlashFM - Advert 185.mp3"
+    },
+    {
+      "id": "flashFM-0415",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 10.248,
+      "audioFileName": "FlashFM - DJ talk 21.mp3"
+    },
+    {
+      "id": "flashFM-0416",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 6.96,
+      "audioFileName": "FlashFM - DJ talk 22.mp3"
+    },
+    {
+      "id": "flashFM-0417",
+      "title": "Heat",
+      "artist": "Tove Lo & SG Lewis",
+      "type": "dj",
+      "duration": 6.0,
+      "audioFileName": "FlashFM - DJ intro - Heat (1).mp3"
+    },
+    {
+      "id": "flashFM-0418",
+      "title": "Heat",
+      "artist": "Tove Lo & SG Lewis",
+      "type": "music",
+      "duration": 194.544,
+      "audioFileName": "FlashFM - Tovelo, Sglewis - Heat.mp3"
+    },
+    {
+      "id": "flashFM-0419",
+      "title": "Heat",
+      "artist": "Tove Lo & SG Lewis",
+      "type": "dj",
+      "duration": 4.008,
+      "audioFileName": "FlashFM - DJ outro - Heat (1).mp3"
+    },
+    {
+      "id": "flashFM-0420",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 16.608,
+      "audioFileName": "FlashFM - Jingle 28.mp3"
+    },
+    {
+      "id": "flashFM-0421",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 29.64,
+      "audioFileName": "FlashFM - Advert 186.mp3"
+    },
+    {
+      "id": "flashFM-0422",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 9.72,
+      "audioFileName": "FlashFM - DJ talk 23.mp3"
+    },
+    {
+      "id": "flashFM-0423",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 8.016,
+      "audioFileName": "FlashFM - DJ talk 25.mp3"
+    },
+    {
+      "id": "flashFM-0424",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 17.04,
+      "audioFileName": "FlashFM - DJ talk 26.mp3"
+    },
+    {
+      "id": "flashFM-0425",
+      "title": "Blood in Your Eyes",
+      "artist": "Tove Lo",
+      "type": "dj",
+      "duration": 11.664,
+      "audioFileName": "FlashFM - DJ intro - Blood In Your Eyes (1).mp3"
+    },
+    {
+      "id": "flashFM-0426",
+      "title": "Blood in Your Eyes",
+      "artist": "Tove Lo",
+      "type": "music",
+      "duration": 143.52,
+      "audioFileName": "FlashFM - Tovelo - Blood In Your Eyes.mp3"
+    },
+    {
+      "id": "flashFM-0427",
+      "title": "Blood in Your Eyes",
+      "artist": "Tove Lo",
+      "type": "dj",
+      "duration": 5.376,
+      "audioFileName": "FlashFM - DJ outro - Blood In Your Eyes (1).mp3"
+    },
+    {
+      "id": "flashFM-0428",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 33.336,
+      "audioFileName": "FlashFM - Advert 188.mp3"
+    },
+    {
+      "id": "flashFM-0429",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 22.512,
+      "audioFileName": "FlashFM - DJ talk 27.mp3"
+    },
+    {
+      "id": "flashFM-0430",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 7.608,
+      "audioFileName": "FlashFM - DJ talk 28.mp3"
+    },
+    {
+      "id": "flashFM-0431",
+      "title": "Girls",
+      "artist": "TSHA ft. Rose Gray",
+      "type": "dj",
+      "duration": 6.264,
+      "audioFileName": "FlashFM - DJ intro - Girls (1).mp3"
+    },
+    {
+      "id": "flashFM-0432",
+      "title": "Girls",
+      "artist": "TSHA ft. Rose Gray",
+      "type": "music",
+      "duration": 204.168,
+      "audioFileName": "FlashFM - Tsha, Rosegray - Girls.mp3"
+    },
+    {
+      "id": "flashFM-0018",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 5.28,
+      "audioFileName": "FlashFM - DJ - over to the adverts 8.mp3"
+    },
+    {
+      "id": "flashFM-0433",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 27.312,
+      "audioFileName": "FlashFM - Advert 190.mp3"
+    },
+    {
+      "id": "flashFM-0434",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 6.72,
+      "audioFileName": "FlashFM - DJ talk 29.mp3"
+    },
+    {
+      "id": "flashFM-0435",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 9.576,
+      "audioFileName": "FlashFM - DJ talk 30.mp3"
+    },
+    {
+      "id": "flashFM-0436",
+      "title": "Lemon",
+      "artist": "U2",
+      "type": "dj",
+      "duration": 4.08,
+      "audioFileName": "FlashFM - DJ intro - Lemon (1).mp3"
+    },
+    {
+      "id": "flashFM-0437",
+      "title": "Lemon",
+      "artist": "U2",
+      "type": "music",
+      "duration": 262.512,
+      "audioFileName": "FlashFM - U2 - Lemon.mp3"
+    },
+    {
+      "id": "flashFM-0438",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 13.032,
+      "audioFileName": "FlashFM - Jingle 29.mp3"
+    },
+    {
+      "id": "flashFM-0439",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 24.024,
+      "audioFileName": "FlashFM - Advert 192.mp3"
+    },
+    {
+      "id": "flashFM-0440",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 9.6,
+      "audioFileName": "FlashFM - DJ talk 31.mp3"
+    },
+    {
+      "id": "flashFM-0441",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 11.184,
+      "audioFileName": "FlashFM - DJ talk 32.mp3"
+    },
+    {
+      "id": "flashFM-0442",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 9.888,
+      "audioFileName": "FlashFM - DJ talk 33.mp3"
+    },
+    {
+      "id": "flashFM-0443",
+      "title": "DJ Got Us Fallin' in Love",
+      "artist": "Usher ft. Pitbull",
+      "type": "dj",
+      "duration": 7.992,
+      "audioFileName": "FlashFM - DJ intro - DJ Got Us Fallin In Love (1).mp3"
+    },
+    {
+      "id": "flashFM-0444",
+      "title": "DJ Got Us Fallin' in Love",
+      "artist": "Usher ft. Pitbull",
+      "type": "music",
+      "duration": 219.072,
+      "audioFileName": "FlashFM - Usher, Pitbull - DJ Got Us Fallin In Love.mp3"
+    },
+    {
+      "id": "flashFM-0445",
+      "title": "DJ Got Us Fallin' in Love",
+      "artist": "Usher ft. Pitbull",
+      "type": "dj",
+      "duration": 6.48,
+      "audioFileName": "FlashFM - DJ outro - DJ Got Us Fallin In Love (1).mp3"
+    },
+    {
+      "id": "flashFM-0446",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 12.048,
+      "audioFileName": "FlashFM - DJ talk 34.mp3"
+    },
+    {
+      "id": "flashFM-0447",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 9.408,
+      "audioFileName": "FlashFM - DJ talk 35.mp3"
+    },
+    {
+      "id": "flashFM-0448",
+      "title": "Move Your Body",
+      "artist": "Xpansions",
+      "type": "music",
+      "duration": 214.632,
+      "audioFileName": "FlashFM - Xpansions - Move Your Body.mp3"
+    },
+    {
+      "id": "flashFM-0449",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 34.92,
+      "audioFileName": "FlashFM - Advert 194.mp3"
+    },
+    {
+      "id": "flashFM-0450",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 11.736,
+      "audioFileName": "FlashFM - DJ talk 36.mp3"
+    },
+    {
+      "id": "flashFM-0451",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 10.272,
+      "audioFileName": "FlashFM - DJ talk 37.mp3"
+    },
+    {
+      "id": "flashFM-0452",
+      "title": "Feels",
+      "artist": "Calvinharris, Pharrellwilliams, Katyperry, Bigsean",
+      "type": "music",
+      "duration": 200.736,
+      "audioFileName": "FlashFM - Calvinharris, Pharrellwilliams, Katyperry, Bigsean - Feels.mp3"
+    },
+    {
+      "id": "flashFM-0453",
+      "title": "Feels",
+      "artist": "Calvinharris, Pharrellwilliams, Katyperry, Bigsean",
+      "type": "dj",
+      "duration": 6.12,
+      "audioFileName": "FlashFM - DJ outro - Feels (1).mp3"
+    },
+    {
+      "id": "flashFM-0454",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.392,
+      "audioFileName": "FlashFM - Jingle 30.mp3"
+    },
+    {
+      "id": "flashFM-0455",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 7.128,
+      "audioFileName": "FlashFM - Advert 197.mp3"
+    },
+    {
+      "id": "flashFM-0456",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 9.144,
+      "audioFileName": "FlashFM - DJ talk 38.mp3"
+    },
+    {
+      "id": "flashFM-0457",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 20.28,
+      "audioFileName": "FlashFM - DJ talk 39.mp3"
+    },
+    {
+      "id": "flashFM-0458",
+      "title": "Fastlove",
+      "artist": "Georgemichael",
+      "type": "dj",
+      "duration": 7.464,
+      "audioFileName": "FlashFM - DJ intro - Fastlove (1).mp3"
+    },
+    {
+      "id": "flashFM-0459",
+      "title": "Fastlove",
+      "artist": "Georgemichael",
+      "type": "music",
+      "duration": 260.976,
+      "audioFileName": "FlashFM - Georgemichael - Fastlove.mp3"
+    },
+    {
+      "id": "flashFM-0460",
+      "title": "Fastlove",
+      "artist": "Georgemichael",
+      "type": "dj",
+      "duration": 6.312,
+      "audioFileName": "FlashFM - DJ outro - Fastlove (1).mp3"
+    },
+    {
+      "id": "flashFM-0461",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 45.936,
+      "audioFileName": "FlashFM - Advert 200.mp3"
+    },
+    {
+      "id": "flashFM-0462",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 13.176,
+      "audioFileName": "FlashFM - DJ talk 40.mp3"
+    },
+    {
+      "id": "flashFM-0463",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 12.36,
+      "audioFileName": "FlashFM - DJ talk 41.mp3"
+    },
+    {
+      "id": "flashFM-0464",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 10.152,
+      "audioFileName": "FlashFM - DJ talk 42.mp3"
+    },
+    {
+      "id": "flashFM-0465",
+      "title": "The Nights Coming",
+      "artist": "Justice",
+      "type": "dj",
+      "duration": 5.928,
+      "audioFileName": "FlashFM - DJ intro - The Nights Coming (1).mp3"
+    },
+    {
+      "id": "flashFM-0466",
+      "title": "The Nights Coming",
+      "artist": "Justice",
+      "type": "music",
+      "duration": 256.56,
+      "audioFileName": "FlashFM - Justice - The Nights Coming.mp3"
+    },
+    {
+      "id": "flashFM-0467",
+      "title": "The Nights Coming",
+      "artist": "Justice",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "FlashFM - DJ outro - The Nights Coming (1).mp3"
+    },
+    {
+      "id": "flashFM-0468",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 28.728,
+      "audioFileName": "FlashFM - Advert 203.mp3"
+    },
+    {
+      "id": "flashFM-0469",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 14.016,
+      "audioFileName": "FlashFM - DJ talk 43.mp3"
+    },
+    {
+      "id": "flashFM-0470",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 16.68,
+      "audioFileName": "FlashFM - DJ talk 44.mp3"
+    },
+    {
+      "id": "flashFM-0471",
+      "title": "Flowers In A Hurricane",
+      "artist": "Justice, Tameimpala, Sza, Kinggizzardandthelizardwizard",
+      "type": "music",
+      "duration": 179.856,
+      "audioFileName": "FlashFM - Justice, Tameimpala, Sza, Kinggizzardandthelizardwizard - Flowers In A Hurricane.mp3"
+    },
+    {
+      "id": "flashFM-0472",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 10.08,
+      "audioFileName": "FlashFM - Jingle 32.mp3"
+    },
+    {
+      "id": "flashFM-0473",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 11.04,
+      "audioFileName": "FlashFM - DJ talk 45.mp3"
+    },
+    {
+      "id": "flashFM-0474",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 10.416,
+      "audioFileName": "FlashFM - DJ talk 46.mp3"
+    },
+    {
+      "id": "flashFM-0475",
+      "title": "My Only Vice",
+      "artist": "Justice, Theweeknd",
+      "type": "music",
+      "duration": 281.568,
+      "audioFileName": "FlashFM - Justice, Theweeknd - My Only Vice.mp3"
+    },
+    {
+      "id": "flashFM-0476",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 43.44,
+      "audioFileName": "FlashFM - Advert 208.mp3"
+    },
+    {
+      "id": "flashFM-0477",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 15.96,
+      "audioFileName": "FlashFM - DJ talk 47.mp3"
+    },
+    {
+      "id": "flashFM-0478",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 16.368,
+      "audioFileName": "FlashFM - DJ talk 48.mp3"
+    },
+    {
+      "id": "flashFM-0479",
+      "title": "Unwritten",
+      "artist": "Natasha Bedingfield",
+      "type": "music",
+      "duration": 236.112,
+      "audioFileName": "FlashFM - Natasha Bedingfield - Unwritten.mp3"
+    },
+    {
+      "id": "flashFM-0480",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 42.888,
+      "audioFileName": "FlashFM - Advert 210.mp3"
+    },
+    {
+      "id": "flashFM-0481",
+      "title": "DJ Segment",
+      "artist": "Flash FM",
+      "type": "dj",
+      "duration": 13.872,
+      "audioFileName": "FlashFM - DJ talk 49.mp3"
+    },
+    {
+      "id": "flashFM-0482",
+      "title": "Music bed 1",
+      "artist": "Flash FM",
+      "type": "other",
+      "duration": 30.792,
+      "audioFileName": "FlashFM - Music bed 1.mp3"
+    },
+    {
+      "id": "flashFM-0483",
+      "title": "Music bed 2",
+      "artist": "Flash FM",
+      "type": "other",
+      "duration": 61.512,
+      "audioFileName": "FlashFM - Music bed 2.mp3"
+    },
+    {
+      "id": "flashFM-0484",
+      "title": "Robyn Show Me Love",
+      "artist": "Robyn",
+      "type": "dj",
+      "duration": 3.36,
+      "audioFileName": "FlashFM - DJ intro - Robyn Show Me Love (1).mp3"
+    },
+    {
+      "id": "flashFM-0485",
+      "title": "Robyn Show Me Love",
+      "artist": "Robyn",
+      "type": "music",
+      "duration": 223.584,
+      "audioFileName": "FlashFM - Robyn - Robyn Show Me Love.mp3"
+    },
+    {
+      "id": "flashFM-0486",
+      "title": "Flash FM",
+      "artist": "Station ID",
+      "type": "stationID",
+      "duration": 11.664,
+      "audioFileName": "FlashFM - Jingle 33.mp3"
+    },
+    {
+      "id": "flashFM-0487",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 31.92,
+      "audioFileName": "FlashFM - Advert 211.mp3"
+    },
+    {
+      "id": "flashFM-0488",
+      "title": "Music bed 3",
+      "artist": "Flash FM",
+      "type": "other",
+      "duration": 46.536,
+      "audioFileName": "FlashFM - Music bed 3.mp3"
+    },
+    {
+      "id": "flashFM-0489",
+      "title": "Music bed 4",
+      "artist": "Flash FM",
+      "type": "other",
+      "duration": 66.864,
+      "audioFileName": "FlashFM - Music bed 4.mp3"
+    },
+    {
+      "id": "flashFM-0490",
+      "title": "All Again",
+      "artist": "Rosegray",
+      "type": "dj",
+      "duration": 5.016,
+      "audioFileName": "FlashFM - DJ intro - All Again (1).mp3"
+    },
+    {
+      "id": "flashFM-0491",
+      "title": "All Again",
+      "artist": "Rosegray",
+      "type": "music",
+      "duration": 215.352,
+      "audioFileName": "FlashFM - Rosegray - All Again.mp3"
+    },
+    {
+      "id": "flashFM-0492",
+      "title": "All Again",
+      "artist": "Rosegray",
+      "type": "dj",
+      "duration": 7.08,
+      "audioFileName": "FlashFM - DJ outro - All Again (1).mp3"
+    },
+    {
+      "id": "flashFM-0493",
+      "title": "Advertisement",
+      "artist": "Flash FM",
+      "type": "advertisement",
+      "duration": 35.424,
+      "audioFileName": "FlashFM - Advert 213.mp3"
+    },
+    {
+      "id": "flashFM-0494",
+      "title": "Music bed 5",
+      "artist": "Flash FM",
+      "type": "other",
+      "duration": 50.16,
+      "audioFileName": "FlashFM - Music bed 5.mp3"
+    },
+    {
+      "id": "flashFM-0495",
+      "title": "Music bed 6",
+      "artist": "Flash FM",
+      "type": "other",
+      "duration": 40.08,
+      "audioFileName": "FlashFM - Music bed 6.mp3"
+    },
+    {
+      "id": "flashFM-0496",
+      "title": "Fast Emotion",
+      "artist": "Zaralarsson",
+      "type": "dj",
+      "duration": 7.68,
+      "audioFileName": "FlashFM - DJ intro - Fast Emotion (1).mp3"
+    },
+    {
+      "id": "flashFM-0498",
+      "title": "Fast Emotion",
+      "artist": "Zaralarsson",
+      "type": "music",
+      "duration": 171.288,
+      "audioFileName": "FlashFM - Zaralarsson - Fast Emotion.mp3"
+    },
+    {
+      "id": "flashFM-0499",
+      "title": "Fast Emotion",
+      "artist": "Zaralarsson",
+      "type": "dj",
+      "duration": 4.56,
+      "audioFileName": "FlashFM - DJ outro - Fast Emotion (1).mp3"
+    },
+    {
+      "id": "flashFM-0500",
+      "title": "Fast Emotion",
+      "artist": "Zaralarsson",
+      "type": "dj",
+      "duration": 6.36,
+      "audioFileName": "FlashFM - DJ outro - Fast Emotion (2).mp3"
+    },
+    {
+      "id": "flashFM-0501",
+      "title": "Music bed 7",
+      "artist": "Flash FM",
+      "type": "other",
+      "duration": 61.32,
+      "audioFileName": "FlashFM - Music bed 7.mp3"
+    },
+    {
+      "id": "flashFM-0502",
+      "title": "Music bed 8",
+      "artist": "Flash FM",
+      "type": "other",
+      "duration": 63.024,
+      "audioFileName": "FlashFM - Music bed 8.mp3"
+    },
+    {
+      "id": "flashFM-0503",
+      "title": "Midnight Sun",
+      "artist": "Zaralarsson, Pinkpantheress",
+      "type": "dj",
+      "duration": 7.296,
+      "audioFileName": "FlashFM - DJ intro - Midnight Sun (1).mp3"
+    },
+    {
+      "id": "flashFM-0504",
+      "title": "Midnight Sun",
+      "artist": "Zaralarsson, Pinkpantheress",
+      "type": "music",
+      "duration": 168.528,
+      "audioFileName": "FlashFM - Zaralarsson, Pinkpantheress - Midnight Sun.mp3"
+    },
+    {
+      "id": "flashFM-0505",
+      "title": "Midnight Sun",
+      "artist": "Zaralarsson, Pinkpantheress",
+      "type": "dj",
+      "duration": 7.08,
+      "audioFileName": "FlashFM - DJ outro - Midnight Sun (1).mp3"
+    }
+  ]
+}
